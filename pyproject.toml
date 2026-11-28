@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fcsim"
+version = "1.0.0"
+description = "Financial contagion simulator: network mathematics, cascade models and Monte Carlo stress tests on bank, credit and supply-chain networks built from public data."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "RasmusCodes" }]
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "pandas>=2.1",
+  "pyyaml>=6",
+]
+
+[project.optional-dependencies]
+data = ["requests>=2.31", "pyarrow>=14", "sqlalchemy>=2", "psycopg2-binary>=2.9"]
+research = ["matplotlib>=3.8", "scikit-learn>=1.4", "statsmodels>=0.14", "plotly>=5", "networkx>=3.2", "duckdb>=1.0"]
+api = ["fastapi>=0.110", "uvicorn>=0.29", "httpx>=0.27"]
+dev = ["pytest>=8", "networkx>=3.2", "jsonschema>=4.21", "httpx>=0.27", "fastapi>=0.110"]
+
+[project.scripts]
+fcsim = "fcsim.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+fcsim = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+  "slow: long-running statistical checks (deselect with -m 'not slow')",
+  "data: needs locally downloaded data (skipped when absent)",
+]

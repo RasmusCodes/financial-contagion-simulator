@@ -1,0 +1,132 @@
+# Pre-registration of the real-data tests
+
+Written and committed to git on 2026-11-28, before any outcome data (2023 deposit flows, 2008-2011
+failures, supplier stock returns around customer bankruptcies, reconstruction errors) was downloaded or
+looked at. The commit that adds this file is the timestamp. Anything changed after that commit is listed
+in the "Deviations" section at the bottom with the reason. Synthetic experiments are not pre-registered
+(their answers are known by construction or computed exactly) and are labelled as such in the report.
+
+Common rules for every test below:
+
+* Features are measured strictly before outcomes (chronological split). Nothing is tuned on outcomes:
+  every model parameter is fixed in this file or in code committed with it.
+* Each test reports its effect size, a confidence interval and a p-value; the family of primary
+  hypotheses of each study is corrected with Holm's method. A hypothesis is "supported" only if it
+  passes after correction and the sign matches the prediction.
+* Results that fail are reported in the same place and the same detail as results that pass.
+
+---
+
+## Study A - US banks in 2023: does network position predict who was hit?
+
+**Data.** FDIC Call Reports (BankFind Suite API). Features from the 2022-12-31 report (filed by
+2023-01-30, public before Silicon Valley Bank failed on 2023-03-10). Outcomes from the 2023-03-31 and
+2023-06-30 reports and the FDIC failed-bank list.
+
+**Sample.** Insured institutions with total assets of at least $1 billion at 2022-12-31 (the size from
+which estimated uninsured deposits are reported). For deposit outcomes: institutions that also filed for
+2023-03-31, excluding absolute deposit changes above 50% (mergers). Banks that failed before filing the
+2023-03-31 report are reported separately (failure outcome).
+
+**Outcomes.** O1 failure between 2023-01-01 and 2023-12-31 (descriptive only: five events).
+O2 (primary) deposit growth 2022Q4 -> 2023Q1, g = DEP(2023Q1) / DEP(2022Q4) - 1.
+O3 (secondary) the same for estimated uninsured deposits.
+
+**Features (all from 2022Q4).**
+
+* Balance-sheet baseline B: log total assets; uninsured share = DEPUNA / DEP; unrealised securities loss
+  = [(HTM amortised cost - HTM fair value) + (AFS amortised cost - AFS fair value)] / total assets;
+  book equity / assets; cash / assets.
+* N1 fire-sale indirect vulnerability (Greenwood-Landier-Thesmar): banks x 9 asset classes (Treasury and
+  agency securities, residential MBS, municipal securities, other securities, 1-4 family loans, CRE and
+  multifamily loans, construction loans, C&I loans, all other loans). Shock F = minus each class's
+  mark-to-market loss from the 2022 rate rise implied by its maturity buckets (code in
+  fcsim.data.us_banks). Price impact 1e-13 per dollar sold for every class (GLT's assumption: selling $10bn
+  moves the price by 0.1%). IV_i = spillover loss / equity.
+* N2 overlap centrality: eigenvector centrality of the bank x bank similarity network W = M~ M~' where
+  M~[i, k] = holding of bank i in class k / total holdings of class k.
+* N3 interbank DebtRank: maximum-entropy reconstruction of bilateral interbank exposures from each bank's
+  interbank assets and liabilities, DebtRank of each bank's own default (equal value weights).
+* M1 run fragility (model-based, balance sheet only): book equity after selling assets at fair value to
+  meet a withdrawal of 50% of uninsured deposits (cash first, then securities, realised losses booked),
+  divided by total assets; fragility = minus that ratio.
+
+**Hypotheses (primary family, Holm-corrected, alpha 0.05).**
+
+* A1. N1 adds to B: in OLS of g on standardised B + N1 (HC3 errors), the N1 coefficient is negative
+  (higher indirect vulnerability, larger outflows), t <= -1.96.
+* A2. N2 adds to B: same test for N2.
+* A3. N3 adds to B: same test for N3.
+
+**Secondary.** M1 vs uninsured share alone: Spearman correlation with -g, difference of the two
+correlations with a bootstrap 95% interval (2,000 resamples). Percentile ranks of the failed banks under
+each measure. Placebo: the same regressions with 2018Q4 features and 2018Q4 -> 2019Q1 deposit growth;
+a feature that "predicts" outflows equally well in a calm quarter is not evidence about contagion.
+
+**Prediction stated in advance.** The 2023 run is usually explained by uninsured deposits and
+unrealised losses; I expect A1-A3 not to be supported (network features add little beyond the balance
+sheet), and M1 to beat the uninsured share alone.
+
+## Study B - US banks 2008-2011: secondary, chronological train/test
+
+**Data.** Call Reports 2007-12-31 (train features) and 2009-12-31 (test features); failures from the FDIC
+list. Train outcome: failure in 2008-01-01 .. 2009-12-31; test outcome: failure in 2010-01-01 ..
+2011-12-31 among banks alive at 2009-12-31. All insured institutions with assets of at least $100 million.
+
+**Models.** Logistic regression on B' = {log assets, equity/assets, construction loans / loans,
+CRE + multifamily / loans, brokered deposits / deposits, one-year asset growth} (baseline) and on B' + N1
+where N1 is GLT indirect vulnerability with fixed class shocks F = construction -15%, CRE and multifamily
+-8%, 1-4 family -6%, C&I -4%, consumer -4%, other loans -2%, securities -1% and the same price impact.
+Fitted on the train sample only; evaluated on the test sample.
+
+**Hypothesis B1.** Test-sample AUC of B' + N1 exceeds that of B' (DeLong-style paired bootstrap, 2,000
+resamples, one-sided 5%). **Prediction:** not supported (failures of 2010-11 were driven by own loan
+books).
+
+## Study C - Supply chains: do suppliers suffer when a major customer files for bankruptcy?
+
+**Data (WRDS, licensed; only aggregates published).** Compustat customer segments (customer names and
+sales to each customer), CRSP daily returns and the CRSP value-weighted index. Bankruptcy filing dates:
+SEC 8-K filings with Item 1.03 (Bankruptcy or Receivership), 2004-2024, for customers that are themselves
+SEC registrants. Customer names are matched to registrants by normalised name (rules in
+fcsim.data.supplychain); a random sample of 50 matches is checked by hand and the error rate reported.
+
+**Sample.** Supplier-customer pairs where the supplier reported sales to the customer in its last fiscal
+year ending before the filing date and has CRSP returns over [-250, +20] trading days.
+
+**Outcomes.** Market-adjusted cumulative abnormal return CAR[-1, +1] and CAR[-10, +10] around the 8-K
+filing date; standard errors clustered by event.
+
+**Hypotheses (Holm over C1, C2).**
+
+* C1. Mean CAR[-1, +1] < 0 (one-sided).
+* C2. CAR[-1, +1] falls with dependence: slope on the customer's share of supplier sales < 0 (one-sided).
+
+**Placebo.** The same pairs with the event date moved 250 trading days earlier. **Prediction:** C1 and
+C2 supported but small (Hertzel et al. 2008 report about -1% for suppliers).
+
+## Study D - Missing links: how wrong are reconstructed networks?
+
+**Data.** BIS consolidated banking statistics: claims of each reporting country's banks on banks resident
+in the other reporting countries (the true bilateral matrix), quarterly from 2005.
+
+**Method.** Each quarter: keep only row and column sums, reconstruct with maximum entropy (ME), minimum
+density (MD) and the fitness ensemble (FE, 100 draws, number of links = true count; a second variant uses
+last year's count). Contagion metric: threshold cascade (LGD 1) after each single node's default, with
+capital = kappa x the node's total claims on reporting countries' banks, kappa in {0.25, 0.5, 1};
+DebtRank of each node.
+
+**Hypotheses.**
+
+* D1. ME underestimates the mean number of defaults per single-node trigger relative to the true network
+  (sign test over quarters, kappa = 0.5).
+* D2. MD overestimates it (same test).
+* D3. FE has a lower mean absolute error in DebtRank than ME (paired over quarters).
+* D4. The top-5 systemic nodes by DebtRank under ME match the true top-5 with Spearman >= 0.8 in at
+  least 80% of quarters.
+
+Quarter-to-quarter dependence is handled by a block bootstrap over years.
+
+## Deviations
+
+(none yet)

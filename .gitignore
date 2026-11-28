@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+dist/
+
+# Local data: raw downloads and licensed (WRDS) extracts never leave this machine.
+# Anchored so that code packages named "data" (src/fcsim/data) stay tracked.
+/data/raw/
+/data/cache/
+/data/wrds/
+/data/processed/private/
+/scratch/
+/logs/
+
+# Local-only outputs built from licensed rows
+/results/private/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
