@@ -1,0 +1,106 @@
+{
+ "schema": "qros.run-manifest/1",
+ "project": "financial-contagion-simulator",
+ "experiment": {
+  "name": "FCS-A-us-banks-2023",
+  "family": "historical-preregistered",
+  "model": "fcsim",
+  "model_version": "fcsim-engine-1.0",
+  "tags": [
+   "historical-preregistered"
+  ],
+  "notes": "Did network position predict which US banks were hit in 2023?"
+ },
+ "code": {
+  "repo": "https://github.com/RasmusCodes/financial-contagion-simulator",
+  "language": "python",
+  "commit": "0edeb5392a4fbdd7f61d9317d81cd27e1986477b",
+  "dirty": true,
+  "command": "python scripts/run_bank_studies.py",
+  "cwd": "."
+ },
+ "params": {
+  "min_assets_musd": 1000,
+  "price_impact_per_dollar": 1e-13,
+  "run_share": 0.5,
+  "merger_filter_abs_growth": 0.5
+ },
+ "seed": null,
+ "data": [
+  {
+   "dataset": "fdic_financials_20221231",
+   "sha256": "d3bbd1ff0ec8242a1d65f50e6dcb5e639015799fbb6344e1166cd163a40a4a81",
+   "source": "fdic",
+   "knowledge_time": "2026-11-28T20:18:42Z"
+  },
+  {
+   "dataset": "fdic_financials_20230331",
+   "sha256": "5c0d51a7f57bcfc91bc3a99914d0b86338d510f7123b948aa2b70edca8157a14",
+   "source": "fdic",
+   "knowledge_time": "2026-11-29T16:04:10Z"
+  },
+  {
+   "dataset": "fdic_financials_20181231",
+   "sha256": "56555c860f127271570985862ae677a97bdb74d60e0b68ec50c53efab53b7920",
+   "source": "fdic",
+   "knowledge_time": "2026-11-28T20:18:53Z"
+  },
+  {
+   "dataset": "fdic_financials_20190331",
+   "sha256": "b01e94ded6f0321fce951fc9f2003ddd7aae5b007b77a6c8339e8befe41c8809",
+   "source": "fdic",
+   "knowledge_time": "2026-11-29T16:04:14Z"
+  },
+  {
+   "dataset": "fdic_failures_2023-01-01_2023-12-31",
+   "sha256": "062dfb8d7f88226f847ae24940c55deb4e0de31f438826d7dace36de71f7e8d2",
+   "source": "fdic",
+   "knowledge_time": "2026-11-29T16:05:46Z"
+  },
+  {
+   "dataset": "study_a_features_20221231",
+   "sha256": "b5d36be3cd66ae753a080d2b27bb3cbaf4d7c8d905b6d2ee69a73f26db620462",
+   "source": "fdic",
+   "knowledge_time": "2026-11-29T16:03:23Z"
+  },
+  {
+   "dataset": "study_a_features_20181231",
+   "sha256": "dfbbff55e6ef2f620c999ded3b073f0d12db332cd000b8629271045029b80818",
+   "source": "fdic",
+   "knowledge_time": "2026-11-29T16:03:26Z"
+  }
+ ],
+ "results": {
+  "metrics": {
+   "A1_t": -0.19482438730619261,
+   "A2_t": -0.39426566057018975,
+   "A3_t": 0.3005393515518472,
+   "A1_p_holm": 1.0,
+   "A2_p_holm": 1.0,
+   "A3_p_holm": 1.0
+  },
+  "meta": {
+   "verdict": "not supported (A1-A3)"
+  }
+ },
+ "artifacts": [
+  {
+   "name": "result",
+   "path": "result.json"
+  },
+  {
+   "name": "bank_sample.csv",
+   "path": "bank_sample.csv"
+  },
+  {
+   "name": "failed_bank_ranks.csv",
+   "path": "failed_bank_ranks.csv"
+  },
+  {
+   "name": "failed_banks_2023.csv",
+   "path": "failed_banks_2023.csv"
+  }
+ ],
+ "started_at": "2026-11-29T16:05:50Z",
+ "finished_at": "2026-11-29T16:05:50Z"
+}

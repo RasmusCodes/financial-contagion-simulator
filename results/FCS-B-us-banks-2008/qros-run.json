@@ -1,0 +1,77 @@
+{
+ "schema": "qros.run-manifest/1",
+ "project": "financial-contagion-simulator",
+ "experiment": {
+  "name": "FCS-B-us-banks-2008",
+  "family": "historical-preregistered",
+  "model": "fcsim",
+  "model_version": "fcsim-engine-1.0",
+  "tags": [
+   "historical-preregistered"
+  ],
+  "notes": "Did fire-sale vulnerability add to failure prediction in 2008-2011?"
+ },
+ "code": {
+  "repo": "https://github.com/RasmusCodes/financial-contagion-simulator",
+  "language": "python",
+  "commit": "0edeb5392a4fbdd7f61d9317d81cd27e1986477b",
+  "dirty": true,
+  "command": "python scripts/run_bank_studies.py",
+  "cwd": "."
+ },
+ "params": {
+  "min_assets_musd": 100,
+  "class_shocks": "fixed (pre-registered)"
+ },
+ "seed": null,
+ "data": [
+  {
+   "dataset": "fdic_financials_20071231",
+   "sha256": "f6217b12bf6bdc19f1e3f62fb63d9d05085b9f991ee7c7058dd9230524132f29",
+   "source": "fdic",
+   "knowledge_time": "2026-11-28T20:19:05Z"
+  },
+  {
+   "dataset": "fdic_financials_20091231",
+   "sha256": "b9da68564c33565813443167c5ef4bc09bcb3e5f415b6e158f555ef24747124b",
+   "source": "fdic",
+   "knowledge_time": "2026-11-28T20:19:25Z"
+  },
+  {
+   "dataset": "fdic_failures_2008-01-01_2011-12-31",
+   "sha256": "7e709f05d0c96469dc3996d4bbfd0eda540fbc936c4e01e1fb6978b194ef302e",
+   "source": "fdic",
+   "knowledge_time": "2026-11-29T16:05:50Z"
+  },
+  {
+   "dataset": "study_b_features_20071231",
+   "sha256": "8f87123316af1fc23f13f585c2b32b02be042dea5c99b93cf654409f9b86cdb3",
+   "source": "fdic",
+   "knowledge_time": "2026-11-29T16:03:26Z"
+  },
+  {
+   "dataset": "study_b_features_20091231",
+   "sha256": "6cfb88e9a320b592729b04ebb88f5a0ed02d9e4a8e76a898beb5bfb7107ae4bc",
+   "source": "fdic",
+   "knowledge_time": "2026-11-29T16:03:26Z"
+  }
+ ],
+ "results": {
+  "metrics": {
+   "auc_test_base": 0.8919611638361639,
+   "auc_test_plus_n1": 0.9377872127872128,
+   "auc_diff": 0.045826048951048914
+  },
+  "meta": {
+   "verdict": "supported"
+  }
+ },
+ "artifacts": [
+  {
+   "name": "result",
+   "path": "result.json"
+  }
+ ],
+ "started_at": "2026-11-29T16:05:54Z",
+ "finished_at": "2026-11-29T16:05:54Z"
+}

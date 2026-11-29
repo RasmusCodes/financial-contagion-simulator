@@ -1,4 +1,28 @@
 {
+ "fdic_failures_2008-01-01_2011-12-31": {
+  "bytes": 42134,
+  "kind": "raw",
+  "license": "FDIC BankFind Suite API - U.S. government data, public domain",
+  "notes": "427 failures",
+  "path": "data/raw/fdic/failures_2008-01-01_2011-12-31.csv",
+  "redistributable": true,
+  "retrieved_at_utc": "2026-11-29T16:05:50Z",
+  "sha256": "7e709f05d0c96469dc3996d4bbfd0eda540fbc936c4e01e1fb6978b194ef302e",
+  "source": "fdic",
+  "url": "https://banks.data.fdic.gov/api/failures"
+ },
+ "fdic_failures_2023-01-01_2023-12-31": {
+  "bytes": 551,
+  "kind": "raw",
+  "license": "FDIC BankFind Suite API - U.S. government data, public domain",
+  "notes": "5 failures",
+  "path": "data/raw/fdic/failures_2023-01-01_2023-12-31.csv",
+  "redistributable": true,
+  "retrieved_at_utc": "2026-11-29T16:05:46Z",
+  "sha256": "062dfb8d7f88226f847ae24940c55deb4e0de31f438826d7dace36de71f7e8d2",
+  "source": "fdic",
+  "url": "https://banks.data.fdic.gov/api/failures"
+ },
  "fdic_financials_20061231": {
   "bytes": 3602788,
   "kind": "raw",
@@ -59,6 +83,18 @@
   "source": "fdic",
   "url": "https://banks.data.fdic.gov/api/financials?filters=REPDTE:20181231"
  },
+ "fdic_financials_20190331": {
+  "bytes": 2335213,
+  "kind": "raw",
+  "license": "FDIC BankFind Suite API - U.S. government data, public domain",
+  "notes": "5428 institutions; amounts in USD millions (API thousands / 1000)",
+  "path": "data/raw/fdic/financials_20190331.csv",
+  "redistributable": true,
+  "retrieved_at_utc": "2026-11-29T16:04:14Z",
+  "sha256": "b01e94ded6f0321fce951fc9f2003ddd7aae5b007b77a6c8339e8befe41c8809",
+  "source": "fdic",
+  "url": "https://banks.data.fdic.gov/api/financials?filters=REPDTE:20190331"
+ },
  "fdic_financials_20221231": {
   "bytes": 2087870,
   "kind": "raw",
@@ -70,6 +106,18 @@
   "sha256": "d3bbd1ff0ec8242a1d65f50e6dcb5e639015799fbb6344e1166cd163a40a4a81",
   "source": "fdic",
   "url": "https://banks.data.fdic.gov/api/financials?filters=REPDTE:20221231"
+ },
+ "fdic_financials_20230331": {
+  "bytes": 2069531,
+  "kind": "raw",
+  "license": "FDIC BankFind Suite API - U.S. government data, public domain",
+  "notes": "4740 institutions; amounts in USD millions (API thousands / 1000)",
+  "path": "data/raw/fdic/financials_20230331.csv",
+  "redistributable": true,
+  "retrieved_at_utc": "2026-11-29T16:04:10Z",
+  "sha256": "5c0d51a7f57bcfc91bc3a99914d0b86338d510f7123b948aa2b70edca8157a14",
+  "source": "fdic",
+  "url": "https://banks.data.fdic.gov/api/financials?filters=REPDTE:20230331"
  },
  "study_a_features_20181231": {
   "bytes": 244825,

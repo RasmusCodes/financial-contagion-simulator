@@ -155,3 +155,14 @@ downloaded:
 8. Study B: banks with a missing feature (e.g. no lagged assets) are dropped; every ratio is winsorised at
    the TRAIN sample's 1st and 99th percentiles, applied unchanged to the test sample; a 1e-6 ridge term
    guards the logit against separation.
+
+### Changes after outcome data was downloaded
+
+1. (2026-11-29, Study A) The first run returned NaN for A1: banks with non-positive book equity have an
+   infinite GLT indirect vulnerability, and one infinite value turned every z-score into NaN. Infinite
+   feature values are now treated as missing, which is the pre-registered rule for missing features
+   (14 banks dropped: n = 963 instead of 977). No other change; A2 and A3 moved only because the sample
+   is the same for all three tests.
+2. (2026-11-29, Study B) Added an exploratory analysis, labelled as such in the results: baseline + the
+   GLT *direct* loss / equity (no spillover) versus baseline + N1, to see whether B1's gain comes from the
+   network spillover or from the non-linear loss-to-capital form. It does not change B1.

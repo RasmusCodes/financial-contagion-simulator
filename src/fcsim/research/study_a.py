@@ -24,6 +24,10 @@ def build_sample(feat_date: str, out_date: str) -> pd.DataFrame:
     o = fdic.load_financials(out_date)[["CERT", "DEP", "DEPUNA"]].rename(columns={"DEP": "DEP_out",
                                                                                 "DEPUNA": "DEPUNA_out"})
     d = f.merge(o, on="CERT", how="left")
+    # banks with non-positive equity have infinite leverage-based measures: treat as missing (pre-registered
+    # missing-feature rule; see Deviations)
+    num = d.select_dtypes("number").columns
+    d[num] = d[num].replace([np.inf, -np.inf], np.nan)
     d["g"] = d["DEP_out"] / d["DEP"] - 1
     d["g_uninsured"] = np.where(d["DEPUNA"] > 0, d["DEPUNA_out"] / d["DEPUNA"] - 1, np.nan)
     d["filed_outcome"] = d["DEP_out"].notna()
@@ -55,8 +59,10 @@ def secondary(d: pd.DataFrame) -> dict:
     y = -s["g"].to_numpy()
     comp = stats.bootstrap_spearman_diff(s["M1_run_fragility"].to_numpy(), s["uninsured_share"].to_numpy(), y,
                                          n_boot=2000, seed=0)
-    single = {c: stats.spearman(s[c].to_numpy() * FRAGILE_SIGN.get(c, 1), y)
-              for c in B + list(N.values()) + ["M1_run_fragility"]}
+    single = {}
+    for c in B + list(N.values()) + ["M1_run_fragility"]:
+        ok = s[c].notna().to_numpy()
+        single[c] = stats.spearman(s[c].to_numpy()[ok] * FRAGILE_SIGN.get(c, 1), y[ok])
     return {"m1_vs_uninsured": comp, "spearman_with_outflow": single, "n": int(len(s))}
 
 

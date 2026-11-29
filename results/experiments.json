@@ -1,0 +1,28 @@
+{
+ "experiments": {
+  "FCS-A-us-banks-2023": {
+   "commit": "0edeb5392a4fbdd7f61d9317d81cd27e1986477b",
+   "created_at_utc": "2026-11-29T16:05:50Z",
+   "kind": "historical-preregistered",
+   "model_version": "fcsim-engine-1.0",
+   "path": "results/FCS-A-us-banks-2023/result.json",
+   "preregistered": true,
+   "question": "Do fire-sale vulnerability, portfolio-overlap centrality or interbank DebtRank (2022Q4) predict 2023Q1 deposit outflows beyond balance-sheet ratios?",
+   "title": "Did network position predict which US banks were hit in 2023?",
+   "verdict": "not supported (A1-A3)"
+  },
+  "FCS-B-us-banks-2008": {
+   "commit": "0edeb5392a4fbdd7f61d9317d81cd27e1986477b",
+   "created_at_utc": "2026-11-29T16:05:54Z",
+   "kind": "historical-preregistered",
+   "model_version": "fcsim-engine-1.0",
+   "path": "results/FCS-B-us-banks-2008/result.json",
+   "preregistered": true,
+   "question": "Does GLT indirect vulnerability raise the out-of-sample AUC of a balance-sheet failure logit (train 2007Q4 -> 2008-09 failures, test 2009Q4 -> 2010-11 failures)?",
+   "title": "Did fire-sale vulnerability add to failure prediction in 2008-2011?",
+   "verdict": "supported"
+  }
+ },
+ "schema": "fcsim.experiment-index/1",
+ "updated_at_utc": "2026-11-29T16:05:54Z"
+}

@@ -1,0 +1,384 @@
+{
+ "schema": "fcsim.experiment-result/1",
+ "experiment_id": "FCS-A-us-banks-2023",
+ "title": "Did network position predict which US banks were hit in 2023?",
+ "kind": "historical-preregistered",
+ "question": "Do fire-sale vulnerability, portfolio-overlap centrality or interbank DebtRank (2022Q4) predict 2023Q1 deposit outflows beyond balance-sheet ratios?",
+ "preregistered": true,
+ "verdict": "not supported (A1-A3)",
+ "created_at_utc": "2026-11-29T16:05:50Z",
+ "model_version": "fcsim-engine-1.0",
+ "package_version": "1.0.0",
+ "code": {
+  "commit": "0edeb5392a4fbdd7f61d9317d81cd27e1986477b",
+  "dirty": true
+ },
+ "data": [
+  {
+   "dataset": "fdic_financials_20221231",
+   "sha256": "d3bbd1ff0ec8242a1d65f50e6dcb5e639015799fbb6344e1166cd163a40a4a81",
+   "retrieved_at_utc": "2026-11-28T20:18:42Z",
+   "source": "fdic",
+   "url": "https://banks.data.fdic.gov/api/financials?filters=REPDTE:20221231"
+  },
+  {
+   "dataset": "fdic_financials_20230331",
+   "sha256": "5c0d51a7f57bcfc91bc3a99914d0b86338d510f7123b948aa2b70edca8157a14",
+   "retrieved_at_utc": "2026-11-29T16:04:10Z",
+   "source": "fdic",
+   "url": "https://banks.data.fdic.gov/api/financials?filters=REPDTE:20230331"
+  },
+  {
+   "dataset": "fdic_financials_20181231",
+   "sha256": "56555c860f127271570985862ae677a97bdb74d60e0b68ec50c53efab53b7920",
+   "retrieved_at_utc": "2026-11-28T20:18:53Z",
+   "source": "fdic",
+   "url": "https://banks.data.fdic.gov/api/financials?filters=REPDTE:20181231"
+  },
+  {
+   "dataset": "fdic_financials_20190331",
+   "sha256": "b01e94ded6f0321fce951fc9f2003ddd7aae5b007b77a6c8339e8befe41c8809",
+   "retrieved_at_utc": "2026-11-29T16:04:14Z",
+   "source": "fdic",
+   "url": "https://banks.data.fdic.gov/api/financials?filters=REPDTE:20190331"
+  },
+  {
+   "dataset": "fdic_failures_2023-01-01_2023-12-31",
+   "sha256": "062dfb8d7f88226f847ae24940c55deb4e0de31f438826d7dace36de71f7e8d2",
+   "retrieved_at_utc": "2026-11-29T16:05:46Z",
+   "source": "fdic",
+   "url": "https://banks.data.fdic.gov/api/failures"
+  },
+  {
+   "dataset": "study_a_features_20221231",
+   "sha256": "b5d36be3cd66ae753a080d2b27bb3cbaf4d7c8d905b6d2ee69a73f26db620462",
+   "retrieved_at_utc": "2026-11-29T16:03:23Z",
+   "source": "fdic",
+   "url": ""
+  },
+  {
+   "dataset": "study_a_features_20181231",
+   "sha256": "dfbbff55e6ef2f620c999ded3b073f0d12db332cd000b8629271045029b80818",
+   "retrieved_at_utc": "2026-11-29T16:03:26Z",
+   "source": "fdic",
+   "url": ""
+  }
+ ],
+ "params": {
+  "min_assets_musd": 1000,
+  "price_impact_per_dollar": 1e-13,
+  "run_share": 0.5,
+  "merger_filter_abs_growth": 0.5
+ },
+ "seed": null,
+ "tables": [
+  "bank_sample.csv",
+  "failed_bank_ranks.csv",
+  "failed_banks_2023.csv"
+ ],
+ "result": {
+  "main": {
+   "n": 963,
+   "baseline": {
+    "const": {
+     "coef": 0.007702177193060273,
+     "se": 0.002165510268715833,
+     "t": 3.5567493280129923,
+     "p_two_sided": 0.0003938755071091766
+    },
+    "log_assets": {
+     "coef": -0.002039592754318373,
+     "se": 0.003038092080432111,
+     "t": -0.6713400056091386,
+     "p_two_sided": 0.5021659626293581
+    },
+    "uninsured_share": {
+     "coef": -0.005498367773345047,
+     "se": 0.0027574799039170135,
+     "t": -1.993982899216995,
+     "p_two_sided": 0.046437326694323676
+    },
+    "unrealized_sec_loss_ta": {
+     "coef": -0.01202189790112194,
+     "se": 0.004759593469866722,
+     "t": -2.5258245220381346,
+     "p_two_sided": 0.01170312292923979
+    },
+    "equity_ta": {
+     "coef": -0.006350261386700434,
+     "se": 0.012398918769253175,
+     "t": -0.5121625123029119,
+     "p_two_sided": 0.6086554481562391
+    },
+    "cash_ta": {
+     "coef": -0.009511300026377425,
+     "se": 0.0041642486100174885,
+     "t": -2.284037510031727,
+     "p_two_sided": 0.022587622642774922
+    },
+    "_r2": 0.055151736911199234,
+    "_n": 963
+   },
+   "tests": {
+    "A1": {
+     "feature": "N1_glt_iv",
+     "coef": -0.000991167587528639,
+     "se_hc3": 0.005087492388572928,
+     "t": -0.19482438730619261,
+     "p_one_sided": 0.42278591221402373,
+     "delta_r2": 0.00018896220946473807,
+     "r2": 0.05534069912066397,
+     "p_holm": 1.0,
+     "supported": false
+    },
+    "A2": {
+     "feature": "N2_overlap_centrality",
+     "coef": -0.0007768412981123445,
+     "se_hc3": 0.001970349882840091,
+     "t": -0.39426566057018975,
+     "p_one_sided": 0.3467364220217179,
+     "delta_r2": 8.979863907154773e-05,
+     "r2": 0.05524153555027078,
+     "p_holm": 1.0,
+     "supported": false
+    },
+    "A3": {
+     "feature": "N3_interbank_debtrank",
+     "coef": 0.0006395033624372299,
+     "se_hc3": 0.0021278523399186435,
+     "t": 0.3005393515518472,
+     "p_one_sided": 0.6180844357379938,
+     "delta_r2": 8.206176737457493e-05,
+     "r2": 0.05523379867857381,
+     "p_holm": 1.0,
+     "supported": false
+    }
+   }
+  },
+  "uninsured_outcome": {
+   "n": 840,
+   "baseline": {
+    "const": {
+     "coef": -0.05542942718938579,
+     "se": 0.00471256150828674,
+     "t": -11.76205914594784,
+     "p_two_sided": 1.1655374732801145e-29
+    },
+    "log_assets": {
+     "coef": -0.006661521451449555,
+     "se": 0.004640629129977423,
+     "t": -1.4354780924891457,
+     "p_two_sided": 0.1515258320198991
+    },
+    "uninsured_share": {
+     "coef": -0.01584572687843008,
+     "se": 0.005271926552074111,
+     "t": -3.0056805082377265,
+     "p_two_sided": 0.002729274566237893
+    },
+    "unrealized_sec_loss_ta": {
+     "coef": -0.003812590626167115,
+     "se": 0.004539315530012809,
+     "t": -0.839904298557619,
+     "p_two_sided": 0.40120275049412985
+    },
+    "equity_ta": {
+     "coef": 0.003669228373113177,
+     "se": 0.004038369231552289,
+     "t": 0.9085916028789623,
+     "p_two_sided": 0.36382821626362866
+    },
+    "cash_ta": {
+     "coef": -0.0007414692093584033,
+     "se": 0.005283779374690797,
+     "t": -0.14032932807717646,
+     "p_two_sided": 0.8884336767188562
+    },
+    "_r2": 0.02016555654785057,
+    "_n": 840
+   },
+   "tests": {
+    "A1": {
+     "feature": "N1_glt_iv",
+     "coef": 0.002299420075506012,
+     "se_hc3": 0.012428800356636856,
+     "t": 0.1850074029291286,
+     "p_one_sided": 0.5733658684179808,
+     "delta_r2": 0.00024239684235216608,
+     "r2": 0.020407953390202738,
+     "p_holm": 1.0,
+     "supported": false
+    },
+    "A2": {
+     "feature": "N2_overlap_centrality",
+     "coef": 0.0090245265514646,
+     "se_hc3": 0.0030822705059714724,
+     "t": 2.9278827195669,
+     "p_one_sided": 0.9982471232386454,
+     "delta_r2": 0.0028539705038211904,
+     "r2": 0.023019527051671762,
+     "p_holm": 1.0,
+     "supported": false
+    },
+    "A3": {
+     "feature": "N3_interbank_debtrank",
+     "coef": 0.00537902286879738,
+     "se_hc3": 0.0033306180978539155,
+     "t": 1.6150224104839144,
+     "p_one_sided": 0.946657740840007,
+     "delta_r2": 0.0013708295671177595,
+     "r2": 0.02153638611496833,
+     "p_holm": 1.0,
+     "supported": false
+    }
+   }
+  },
+  "placebo": {
+   "n": 758,
+   "baseline": {
+    "const": {
+     "coef": 0.022355826426970177,
+     "se": 0.0020982411906776016,
+     "t": 10.654555122783874,
+     "p_two_sided": 8.767097902639485e-25
+    },
+    "log_assets": {
+     "coef": -0.0007949779630498411,
+     "se": 0.002482668201700358,
+     "t": -0.3202111190312775,
+     "p_two_sided": 0.7488972451706454
+    },
+    "uninsured_share": {
+     "coef": -0.0027492012879449306,
+     "se": 0.0030204663389477486,
+     "t": -0.9101910034536853,
+     "p_two_sided": 0.36301342805142817
+    },
+    "unrealized_sec_loss_ta": {
+     "coef": -0.002657719759300717,
+     "se": 0.0022885378208108826,
+     "t": -1.161317822730596,
+     "p_two_sided": 0.2458811599636546
+    },
+    "equity_ta": {
+     "coef": 2.8231276295178002e-05,
+     "se": 0.0025583200766393067,
+     "t": 0.011035083746152488,
+     "p_two_sided": 0.9911983825376948
+    },
+    "cash_ta": {
+     "coef": -0.005869192820658884,
+     "se": 0.008454978022320054,
+     "t": -0.6941700859736087,
+     "p_two_sided": 0.4877899342461983
+    },
+    "_r2": 0.017448931396326417,
+    "_n": 758
+   },
+   "tests": {
+    "A1": {
+     "feature": "N1_glt_iv",
+     "coef": 0.0032340232226576167,
+     "se_hc3": 0.004068171032872663,
+     "t": 0.7949575365748504,
+     "p_one_sided": 0.7865553201552811,
+     "delta_r2": 0.0012615732921771317,
+     "r2": 0.01871050468850355,
+     "p_holm": 0.9133259854862845,
+     "supported": false
+    },
+    "A2": {
+     "feature": "N2_overlap_centrality",
+     "coef": -0.0027571383674759743,
+     "se_hc3": 0.002085855823807298,
+     "t": -1.321825955565514,
+     "p_one_sided": 0.09331430087315053,
+     "delta_r2": 0.001537174526772267,
+     "r2": 0.018986105923098684,
+     "p_holm": 0.2799429026194516,
+     "supported": false
+    },
+    "A3": {
+     "feature": "N3_interbank_debtrank",
+     "coef": -0.000384896651856094,
+     "se_hc3": 0.0035350222628900644,
+     "t": -0.108880969689119,
+     "p_one_sided": 0.45666299274314226,
+     "delta_r2": 4.063611971771852e-05,
+     "r2": 0.017489567516044136,
+     "p_holm": 0.9133259854862845,
+     "supported": false
+    }
+   }
+  },
+  "secondary": {
+   "m1_vs_uninsured": {
+    "diff": -0.0658369337157174,
+    "lo": -0.16040048017885103,
+    "hi": 0.02330867617821556,
+    "p_one_sided_le0": 0.923
+   },
+   "spearman_with_outflow": {
+    "log_assets": 0.044422283268468546,
+    "uninsured_share": 0.13022983178247594,
+    "unrealized_sec_loss_ta": 0.16824070577307526,
+    "equity_ta": 0.05000596639623029,
+    "cash_ta": -0.10638884991431713,
+    "N1_glt_iv": 0.03914966151752129,
+    "N2_overlap_centrality": 0.07370594785363574,
+    "N3_interbank_debtrank": 0.10705169496143302,
+    "M1_run_fragility": 0.06439289806675853
+   },
+   "n": 977
+  },
+  "failures": {
+   "n_failed_in_sample": 3,
+   "auc": {
+    "log_assets": {
+     "auc": 0.9805890227576974,
+     "p_perm": 0.00024993751562109475
+    },
+    "uninsured_share": {
+     "auc": 0.9882154882154882,
+     "p_perm": 0.00024993751562109475
+    },
+    "unrealized_sec_loss_ta": {
+     "auc": 0.7563587684069611,
+     "p_perm": 0.06448387903024244
+    },
+    "equity_ta": {
+     "auc": 0.7473226238286479,
+     "p_perm": 0.07648087978005498
+    },
+    "cash_ta": {
+     "auc": 0.45481927710843373,
+     "p_perm": 0.5971007248187953
+    },
+    "N1_glt_iv": {
+     "auc": 0.854570166496772,
+     "p_perm": 0.012496875781054736
+    },
+    "N2_overlap_centrality": {
+     "auc": 0.9829317269076305,
+     "p_perm": 0.00024993751562109475
+    },
+    "N3_interbank_debtrank": {
+     "auc": 0.7143574297188755,
+     "p_perm": 0.07398150462384404
+    },
+    "M1_run_fragility": {
+     "auc": 0.9046184738955824,
+     "p_perm": 0.003749062734316421
+    }
+   }
+  },
+  "headline_metrics": {
+   "A1_t": -0.19482438730619261,
+   "A2_t": -0.39426566057018975,
+   "A3_t": 0.3005393515518472,
+   "A1_p_holm": 1.0,
+   "A2_p_holm": 1.0,
+   "A3_p_holm": 1.0
+  }
+ }
+}

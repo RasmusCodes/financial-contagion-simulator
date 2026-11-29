@@ -1,0 +1,143 @@
+{
+ "schema": "fcsim.experiment-result/1",
+ "experiment_id": "FCS-B-us-banks-2008",
+ "title": "Did fire-sale vulnerability add to failure prediction in 2008-2011?",
+ "kind": "historical-preregistered",
+ "question": "Does GLT indirect vulnerability raise the out-of-sample AUC of a balance-sheet failure logit (train 2007Q4 -> 2008-09 failures, test 2009Q4 -> 2010-11 failures)?",
+ "preregistered": true,
+ "verdict": "supported",
+ "created_at_utc": "2026-11-29T16:05:54Z",
+ "model_version": "fcsim-engine-1.0",
+ "package_version": "1.0.0",
+ "code": {
+  "commit": "0edeb5392a4fbdd7f61d9317d81cd27e1986477b",
+  "dirty": true
+ },
+ "data": [
+  {
+   "dataset": "fdic_financials_20071231",
+   "sha256": "f6217b12bf6bdc19f1e3f62fb63d9d05085b9f991ee7c7058dd9230524132f29",
+   "retrieved_at_utc": "2026-11-28T20:19:05Z",
+   "source": "fdic",
+   "url": "https://banks.data.fdic.gov/api/financials?filters=REPDTE:20071231"
+  },
+  {
+   "dataset": "fdic_financials_20091231",
+   "sha256": "b9da68564c33565813443167c5ef4bc09bcb3e5f415b6e158f555ef24747124b",
+   "retrieved_at_utc": "2026-11-28T20:19:25Z",
+   "source": "fdic",
+   "url": "https://banks.data.fdic.gov/api/financials?filters=REPDTE:20091231"
+  },
+  {
+   "dataset": "fdic_failures_2008-01-01_2011-12-31",
+   "sha256": "7e709f05d0c96469dc3996d4bbfd0eda540fbc936c4e01e1fb6978b194ef302e",
+   "retrieved_at_utc": "2026-11-29T16:05:50Z",
+   "source": "fdic",
+   "url": "https://banks.data.fdic.gov/api/failures"
+  },
+  {
+   "dataset": "study_b_features_20071231",
+   "sha256": "8f87123316af1fc23f13f585c2b32b02be042dea5c99b93cf654409f9b86cdb3",
+   "retrieved_at_utc": "2026-11-29T16:03:26Z",
+   "source": "fdic",
+   "url": ""
+  },
+  {
+   "dataset": "study_b_features_20091231",
+   "sha256": "6cfb88e9a320b592729b04ebb88f5a0ed02d9e4a8e76a898beb5bfb7107ae4bc",
+   "retrieved_at_utc": "2026-11-29T16:03:26Z",
+   "source": "fdic",
+   "url": ""
+  }
+ ],
+ "params": {
+  "min_assets_musd": 100,
+  "class_shocks": "fixed (pre-registered)"
+ },
+ "seed": null,
+ "tables": [],
+ "result": {
+  "n_train": 5061,
+  "fail_train": 148,
+  "n_test": 5123,
+  "fail_test": 195,
+  "baseline": {
+   "coef": {
+    "const": -4.50606123405547,
+    "log_assets": 0.5768467920506755,
+    "equity_ta": -0.5596166375581861,
+    "constr_loans": 0.9280676863243341,
+    "cre_mf_loans": -0.019258974263787355,
+    "brokered_share": 0.3325062166309401,
+    "asset_growth_1y": -0.03779429343094894
+   },
+   "auc_train": 0.864321628773084,
+   "auc_test": 0.8919611638361639
+  },
+  "baseline_plus_N1": {
+   "coef": {
+    "const": -4.583407964290027,
+    "log_assets": 0.5810832581313162,
+    "equity_ta": -0.16120788010186451,
+    "constr_loans": 1.0597560228163758,
+    "cre_mf_loans": 0.10586590169724912,
+    "brokered_share": 0.3254712966540293,
+    "asset_growth_1y": -0.02704413634182304,
+    "N1_glt_iv": 0.47414292139418057
+   },
+   "auc_train": 0.8687252793196208,
+   "auc_test": 0.9377872127872128
+  },
+  "B1": {
+   "auc_new": 0.9377872127872128,
+   "auc_base": 0.8919611638361639,
+   "diff": 0.045826048951048914,
+   "lo": 0.037204226563547084,
+   "hi": 0.05539398133656783,
+   "p_one_sided_le0": 0.0,
+   "n_boot": 2000,
+   "supported": true
+  },
+  "n1_alone_auc_test": 0.9248267357642358,
+  "exploratory": {
+   "note": "exploratory, not pre-registered",
+   "n_test": 5123,
+   "baseline": {
+    "auc_test": 0.8919611638361639
+   },
+   "baseline_plus_direct": {
+    "auc_test": 0.9362814269064269
+   },
+   "baseline_plus_N1": {
+    "auc_test": 0.9377872127872128
+   },
+   "baseline_plus_direct_plus_N1": {
+    "auc_test": 0.9420402514152514
+   },
+   "direct_vs_baseline": {
+    "auc_new": 0.9362814269064269,
+    "auc_base": 0.8919611638361639,
+    "diff": 0.044320263070263044,
+    "lo": 0.0355754708668691,
+    "hi": 0.05398888222715608,
+    "p_one_sided_le0": 0.0,
+    "n_boot": 1000
+   },
+   "N1_beyond_direct": {
+    "auc_new": 0.9420402514152514,
+    "auc_base": 0.9362814269064269,
+    "diff": 0.005758824508824478,
+    "lo": 0.00407265917468066,
+    "hi": 0.00742191479688618,
+    "p_one_sided_le0": 0.0,
+    "n_boot": 1000
+   },
+   "corr_N1_direct_test": 0.8436951994656791
+  },
+  "headline_metrics": {
+   "auc_test_base": 0.8919611638361639,
+   "auc_test_plus_n1": 0.9377872127872128,
+   "auc_diff": 0.045826048951048914
+  }
+ }
+}
