@@ -1,0 +1,179 @@
+# Entities of the industrial and AI-infrastructure networks.
+# ticker: SEC-listed ticker (CIK looked up in SEC's company_tickers.json); id: node id when not listed.
+# kind: company | bank | nonbank_financial | fund | government. networks: which example networks include it.
+# aliases: names searched for in other companies' filings (case-sensitive, whole words).
+# sec: false for entities without SEC filings (attributes then come only from cited public sources).
+
+networks:
+  semis: Semiconductor supply chain
+  ai_infra: AI infrastructure
+  datacenters: Data centers and their power supply
+  aerospace: Aerospace
+  industrial: Industrial equipment
+  energy: Energy infrastructure
+
+entities:
+  # ---------------------------------------------------------------- semiconductors
+  - {ticker: NVDA, name: NVIDIA, sector: semiconductors, networks: [semis, ai_infra], aliases: [NVIDIA, Nvidia]}
+  - {ticker: AMD, name: Advanced Micro Devices, sector: semiconductors, networks: [semis, ai_infra], aliases: [AMD, Advanced Micro Devices]}
+  - {ticker: AVGO, name: Broadcom, sector: semiconductors, networks: [semis, ai_infra], aliases: [Broadcom]}
+  - {ticker: MRVL, name: Marvell Technology, sector: semiconductors, networks: [semis, ai_infra], aliases: [Marvell]}
+  - {ticker: QCOM, name: Qualcomm, sector: semiconductors, networks: [semis], aliases: [Qualcomm, QUALCOMM]}
+  - {ticker: INTC, name: Intel, sector: semiconductors, networks: [semis], aliases: [Intel]}
+  - {ticker: MU, name: Micron Technology, sector: semiconductors, networks: [semis, ai_infra], aliases: [Micron]}
+  - {ticker: TSM, name: Taiwan Semiconductor Manufacturing, sector: semiconductors, networks: [semis, ai_infra], aliases: [TSMC, Taiwan Semiconductor Manufacturing]}
+  - {ticker: ASML, name: ASML Holding, sector: semiconductor equipment, networks: [semis], aliases: [ASML]}
+  - {ticker: AMAT, name: Applied Materials, sector: semiconductor equipment, networks: [semis], aliases: [Applied Materials]}
+  - {ticker: LRCX, name: Lam Research, sector: semiconductor equipment, networks: [semis], aliases: [Lam Research]}
+  - {ticker: KLAC, name: KLA, sector: semiconductor equipment, networks: [semis], aliases: [KLA Corporation]}
+  - {ticker: TER, name: Teradyne, sector: semiconductor equipment, networks: [semis], aliases: [Teradyne]}
+  - {ticker: ENTG, name: Entegris, sector: semiconductor materials, networks: [semis], aliases: [Entegris]}
+  - {ticker: AMKR, name: Amkor Technology, sector: semiconductors, networks: [semis], aliases: [Amkor]}
+  - {ticker: ASX, name: ASE Technology, sector: semiconductors, networks: [semis], aliases: [ASE Technology, Advanced Semiconductor Engineering]}
+  - {ticker: UMC, name: United Microelectronics, sector: semiconductors, networks: [semis], aliases: [United Microelectronics, UMC]}
+  - {ticker: GFS, name: GlobalFoundries, sector: semiconductors, networks: [semis], aliases: [GlobalFoundries, GLOBALFOUNDRIES]}
+  - {ticker: TXN, name: Texas Instruments, sector: semiconductors, networks: [semis], aliases: [Texas Instruments]}
+  - {ticker: ADI, name: Analog Devices, sector: semiconductors, networks: [semis], aliases: [Analog Devices]}
+  - {ticker: MCHP, name: Microchip Technology, sector: semiconductors, networks: [semis], aliases: [Microchip Technology]}
+  - {ticker: ON, name: onsemi, sector: semiconductors, networks: [semis], aliases: [onsemi, ON Semiconductor]}
+  - {ticker: NXPI, name: NXP Semiconductors, sector: semiconductors, networks: [semis], aliases: [NXP]}
+  - {ticker: STM, name: STMicroelectronics, sector: semiconductors, networks: [semis], aliases: [STMicroelectronics]}
+  - {ticker: SWKS, name: Skyworks Solutions, sector: semiconductors, networks: [semis], aliases: [Skyworks]}
+  - {ticker: QRVO, name: Qorvo, sector: semiconductors, networks: [semis], aliases: [Qorvo]}
+  - {ticker: CRUS, name: Cirrus Logic, sector: semiconductors, networks: [semis], aliases: [Cirrus Logic]}
+  - {ticker: WOLF, name: Wolfspeed, sector: semiconductors, networks: [semis], aliases: [Wolfspeed]}
+  - {ticker: ARM, name: Arm Holdings, sector: semiconductors, networks: [semis], aliases: [Arm Holdings, Arm Limited]}
+  - {id: SAMSUNG, name: Samsung Electronics, kind: company, sector: semiconductors, networks: [semis, ai_infra], sec: false, aliases: [Samsung]}
+  - {id: SKHYNIX, name: SK hynix, kind: company, sector: semiconductors, networks: [semis, ai_infra], sec: false, aliases: [SK hynix, SK Hynix, Hynix]}
+  - {id: TEL, name: Tokyo Electron, kind: company, sector: semiconductor equipment, networks: [semis], sec: false, aliases: [Tokyo Electron]}
+  - {id: FOXCONN, name: Hon Hai Precision (Foxconn), kind: company, sector: electronics manufacturing, networks: [semis, ai_infra], sec: false, aliases: [Foxconn, Hon Hai]}
+  - {ticker: AAPL, name: Apple, sector: consumer electronics, networks: [semis], aliases: [Apple]}
+  - {ticker: GM, name: General Motors, sector: automotive, networks: [semis, industrial], aliases: [General Motors]}
+  - {ticker: F, name: Ford Motor, sector: automotive, networks: [semis, industrial], aliases: [Ford Motor]}
+  - {ticker: TSLA, name: Tesla, sector: automotive, networks: [semis, energy], aliases: [Tesla]}
+  # ---------------------------------------------------------------- AI infrastructure
+  - {ticker: SMCI, name: Super Micro Computer, sector: servers, networks: [ai_infra], aliases: [Super Micro, Supermicro]}
+  - {ticker: DELL, name: Dell Technologies, sector: servers, networks: [ai_infra], aliases: [Dell]}
+  - {ticker: HPE, name: Hewlett Packard Enterprise, sector: servers, networks: [ai_infra], aliases: [Hewlett Packard Enterprise]}
+  - {ticker: ANET, name: Arista Networks, sector: networking, networks: [ai_infra], aliases: [Arista]}
+  - {ticker: CSCO, name: Cisco Systems, sector: networking, networks: [ai_infra], aliases: [Cisco]}
+  - {ticker: CLS, name: Celestica, sector: electronics manufacturing, networks: [ai_infra], aliases: [Celestica]}
+  - {ticker: JBL, name: Jabil, sector: electronics manufacturing, networks: [ai_infra], aliases: [Jabil]}
+  - {ticker: FLEX, name: Flex, sector: electronics manufacturing, networks: [ai_infra], aliases: [Flex Ltd]}
+  - {ticker: COHR, name: Coherent, sector: optical components, networks: [ai_infra], aliases: [Coherent Corp]}
+  - {ticker: LITE, name: Lumentum, sector: optical components, networks: [ai_infra], aliases: [Lumentum]}
+  - {ticker: AAOI, name: Applied Optoelectronics, sector: optical components, networks: [ai_infra], aliases: [Applied Optoelectronics]}
+  - {ticker: CRDO, name: Credo Technology, sector: semiconductors, networks: [ai_infra], aliases: [Credo Technology]}
+  - {ticker: ALAB, name: Astera Labs, sector: semiconductors, networks: [ai_infra], aliases: [Astera Labs]}
+  - {ticker: CIEN, name: Ciena, sector: networking, networks: [ai_infra], aliases: [Ciena]}
+  - {ticker: MSFT, name: Microsoft, sector: cloud, networks: [ai_infra, datacenters], aliases: [Microsoft]}
+  - {ticker: AMZN, name: Amazon, sector: cloud, networks: [ai_infra, datacenters], aliases: [Amazon, Amazon Web Services, AWS]}
+  - {ticker: GOOGL, name: Alphabet, sector: cloud, networks: [ai_infra, datacenters], aliases: [Alphabet, Google]}
+  - {ticker: META, name: Meta Platforms, sector: cloud, networks: [ai_infra, datacenters], aliases: [Meta Platforms, Meta]}
+  - {ticker: ORCL, name: Oracle, sector: cloud, networks: [ai_infra, datacenters], aliases: [Oracle]}
+  - {ticker: CRWV, name: CoreWeave, sector: neocloud, networks: [ai_infra, datacenters], aliases: [CoreWeave]}
+  - {ticker: NBIS, name: Nebius Group, sector: neocloud, networks: [ai_infra, datacenters], aliases: [Nebius]}
+  - {ticker: IREN, name: IREN, sector: neocloud, networks: [ai_infra, datacenters], aliases: [IREN Limited, IREN]}
+  - {id: OPENAI, name: OpenAI, kind: company, sector: AI lab, networks: [ai_infra], sec: false, aliases: [OpenAI]}
+  - {id: ANTHROPIC, name: Anthropic, kind: company, sector: AI lab, networks: [ai_infra], sec: false, aliases: [Anthropic]}
+  - {id: XAI, name: xAI, kind: company, sector: AI lab, networks: [ai_infra], sec: false, aliases: [xAI]}
+  - {id: FLUIDSTACK, name: Fluidstack, kind: company, sector: neocloud, networks: [ai_infra, datacenters], sec: false, aliases: [Fluidstack, FluidStack]}
+  - {id: CRUSOE, name: Crusoe, kind: company, sector: neocloud, networks: [ai_infra, datacenters], sec: false, aliases: [Crusoe]}
+  - {id: LAMBDA, name: Lambda, kind: company, sector: neocloud, networks: [ai_infra], sec: false, aliases: [Lambda Labs]}
+  # ---------------------------------------------------------------- data centers and power
+  - {ticker: EQIX, name: Equinix, sector: data center REIT, networks: [datacenters], aliases: [Equinix]}
+  - {ticker: DLR, name: Digital Realty, sector: data center REIT, networks: [datacenters], aliases: [Digital Realty]}
+  - {ticker: APLD, name: Applied Digital, sector: data center developer, networks: [datacenters, ai_infra], aliases: [Applied Digital]}
+  - {ticker: CIFR, name: Cipher Mining, sector: data center developer, networks: [datacenters], aliases: [Cipher Mining, Cipher]}
+  - {ticker: HUT, name: Hut 8, sector: data center developer, networks: [datacenters], aliases: [Hut 8]}
+  - {ticker: GLXY, name: Galaxy Digital, sector: data center developer, networks: [datacenters], aliases: [Galaxy Digital]}
+  - {ticker: CORZ, name: Core Scientific, sector: data center developer, networks: [datacenters, ai_infra], aliases: [Core Scientific]}
+  - {ticker: WULF, name: TeraWulf, sector: data center developer, networks: [datacenters], aliases: [TeraWulf]}
+  - {ticker: VRT, name: Vertiv, sector: power and cooling, networks: [datacenters], aliases: [Vertiv]}
+  - {ticker: ETN, name: Eaton, sector: electrical equipment, networks: [datacenters, energy], aliases: [Eaton]}
+  - {ticker: GEV, name: GE Vernova, sector: power equipment, networks: [datacenters, energy], aliases: [GE Vernova]}
+  - {ticker: BE, name: Bloom Energy, sector: power equipment, networks: [datacenters, energy], aliases: [Bloom Energy]}
+  - {ticker: CAT, name: Caterpillar, sector: machinery, networks: [industrial, datacenters], aliases: [Caterpillar]}
+  - {ticker: CMI, name: Cummins, sector: machinery, networks: [industrial, datacenters], aliases: [Cummins]}
+  - {ticker: POWL, name: Powell Industries, sector: electrical equipment, networks: [datacenters, energy], aliases: [Powell Industries]}
+  - {ticker: MOD, name: Modine, sector: cooling, networks: [datacenters], aliases: [Modine]}
+  - {ticker: NVT, name: nVent, sector: electrical equipment, networks: [datacenters], aliases: [nVent]}
+  - {ticker: HUBB, name: Hubbell, sector: electrical equipment, networks: [datacenters, energy], aliases: [Hubbell]}
+  - {ticker: CEG, name: Constellation Energy, sector: utility, networks: [datacenters, energy], aliases: [Constellation Energy, Constellation]}
+  - {ticker: VST, name: Vistra, sector: utility, networks: [datacenters, energy], aliases: [Vistra]}
+  - {ticker: TLN, name: Talen Energy, sector: utility, networks: [datacenters, energy], aliases: [Talen]}
+  - {ticker: NRG, name: NRG Energy, sector: utility, networks: [energy], aliases: [NRG Energy]}
+  - {ticker: D, name: Dominion Energy, sector: utility, networks: [datacenters, energy], aliases: [Dominion Energy]}
+  - {ticker: AEP, name: American Electric Power, sector: utility, networks: [datacenters, energy], aliases: [American Electric Power]}
+  - {ticker: SO, name: Southern Company, sector: utility, networks: [energy], aliases: [Southern Company]}
+  - {ticker: ETR, name: Entergy, sector: utility, networks: [datacenters, energy], aliases: [Entergy]}
+  - {ticker: NEE, name: NextEra Energy, sector: utility, networks: [energy], aliases: [NextEra]}
+  - {ticker: DUK, name: Duke Energy, sector: utility, networks: [energy], aliases: [Duke Energy]}
+  # ---------------------------------------------------------------- aerospace
+  - {ticker: BA, name: Boeing, sector: aerospace, networks: [aerospace], aliases: [Boeing]}
+  - {id: AIRBUS, name: Airbus, kind: company, sector: aerospace, networks: [aerospace], sec: false, aliases: [Airbus]}
+  - {ticker: SPR, name: Spirit AeroSystems, sector: aerostructures, networks: [aerospace], aliases: [Spirit AeroSystems, Spirit]}
+  - {ticker: GE, name: GE Aerospace, sector: aircraft engines, networks: [aerospace], aliases: [GE Aerospace, General Electric]}
+  - {ticker: RTX, name: RTX, sector: aerospace and defense, networks: [aerospace], aliases: [RTX, Raytheon, Pratt & Whitney, Collins Aerospace]}
+  - {ticker: HWM, name: Howmet Aerospace, sector: aerospace components, networks: [aerospace], aliases: [Howmet]}
+  - {ticker: HXL, name: Hexcel, sector: aerospace materials, networks: [aerospace], aliases: [Hexcel]}
+  - {ticker: TDG, name: TransDigm, sector: aerospace components, networks: [aerospace], aliases: [TransDigm]}
+  - {ticker: HEI, name: HEICO, sector: aerospace components, networks: [aerospace], aliases: [HEICO]}
+  - {ticker: WWD, name: Woodward, sector: aerospace components, networks: [aerospace], aliases: [Woodward]}
+  - {ticker: DCO, name: Ducommun, sector: aerostructures, networks: [aerospace], aliases: [Ducommun]}
+  - {ticker: ATI, name: ATI, sector: specialty materials, networks: [aerospace], aliases: [ATI Inc]}
+  - {ticker: CRS, name: Carpenter Technology, sector: specialty materials, networks: [aerospace], aliases: [Carpenter Technology]}
+  - {ticker: DAL, name: Delta Air Lines, sector: airline, networks: [aerospace], aliases: [Delta Air Lines]}
+  - {ticker: UAL, name: United Airlines, sector: airline, networks: [aerospace], aliases: [United Airlines]}
+  - {ticker: AAL, name: American Airlines, sector: airline, networks: [aerospace], aliases: [American Airlines]}
+  - {ticker: LUV, name: Southwest Airlines, sector: airline, networks: [aerospace], aliases: [Southwest Airlines]}
+  - {ticker: ALK, name: Alaska Air, sector: airline, networks: [aerospace], aliases: [Alaska Airlines, Alaska Air]}
+  - {ticker: AER, name: AerCap, sector: aircraft lessor, networks: [aerospace], aliases: [AerCap]}
+  - {ticker: AL, name: Air Lease, sector: aircraft lessor, networks: [aerospace], aliases: [Air Lease]}
+  - {ticker: FTAI, name: FTAI Aviation, sector: aircraft engines aftermarket, networks: [aerospace], aliases: [FTAI]}
+  - {id: SAFRAN, name: Safran, kind: company, sector: aircraft engines, networks: [aerospace], sec: false, aliases: [Safran, CFM International]}
+  # ---------------------------------------------------------------- industrial equipment
+  - {ticker: DE, name: Deere, sector: machinery, networks: [industrial], aliases: [Deere, John Deere]}
+  - {ticker: PCAR, name: PACCAR, sector: machinery, networks: [industrial], aliases: [PACCAR]}
+  - {ticker: PH, name: Parker-Hannifin, sector: machinery, networks: [industrial, aerospace], aliases: [Parker-Hannifin, Parker Hannifin]}
+  - {ticker: EMR, name: Emerson Electric, sector: automation, networks: [industrial], aliases: [Emerson]}
+  - {ticker: ROK, name: Rockwell Automation, sector: automation, networks: [industrial], aliases: [Rockwell Automation]}
+  - {ticker: HON, name: Honeywell, sector: industrial conglomerate, networks: [industrial, aerospace], aliases: [Honeywell]}
+  - {ticker: ITW, name: Illinois Tool Works, sector: machinery, networks: [industrial], aliases: [Illinois Tool Works]}
+  - {ticker: URI, name: United Rentals, sector: equipment rental, networks: [industrial], aliases: [United Rentals]}
+  - {ticker: ALSN, name: Allison Transmission, sector: machinery, networks: [industrial], aliases: [Allison Transmission]}
+  - {ticker: TKR, name: Timken, sector: machinery, networks: [industrial], aliases: [Timken]}
+  - {ticker: CNH, name: CNH Industrial, sector: machinery, networks: [industrial], aliases: [CNH Industrial, CNH]}
+  - {ticker: AGCO, name: AGCO, sector: machinery, networks: [industrial], aliases: [AGCO]}
+  - {ticker: OSK, name: Oshkosh, sector: machinery, networks: [industrial], aliases: [Oshkosh]}
+  - {ticker: NUE, name: Nucor, sector: steel, networks: [industrial], aliases: [Nucor]}
+  - {ticker: STLD, name: Steel Dynamics, sector: steel, networks: [industrial], aliases: [Steel Dynamics]}
+  - {ticker: CLF, name: Cleveland-Cliffs, sector: steel, networks: [industrial, semis], aliases: [Cleveland-Cliffs]}
+  # ---------------------------------------------------------------- energy infrastructure
+  - {ticker: FSLR, name: First Solar, sector: solar, networks: [energy], aliases: [First Solar]}
+  - {ticker: ENPH, name: Enphase Energy, sector: solar, networks: [energy], aliases: [Enphase]}
+  - {ticker: FLNC, name: Fluence Energy, sector: storage, networks: [energy], aliases: [Fluence]}
+  - {ticker: PWR, name: Quanta Services, sector: grid contractor, networks: [energy, datacenters], aliases: [Quanta Services]}
+  - {ticker: MTZ, name: MasTec, sector: grid contractor, networks: [energy], aliases: [MasTec]}
+  - {ticker: KMI, name: Kinder Morgan, sector: pipelines, networks: [energy], aliases: [Kinder Morgan]}
+  - {ticker: WMB, name: Williams Companies, sector: pipelines, networks: [energy], aliases: [Williams Companies]}
+  - {ticker: LNG, name: Cheniere Energy, sector: LNG, networks: [energy], aliases: [Cheniere]}
+  - {ticker: EQT, name: EQT, sector: natural gas, networks: [energy], aliases: [EQT Corporation]}
+  - {ticker: CCJ, name: Cameco, sector: uranium, networks: [energy], aliases: [Cameco]}
+  # ---------------------------------------------------------------- lenders, funds, governments
+  - {ticker: JPM, name: JPMorgan Chase, kind: bank, sector: bank, networks: [ai_infra, datacenters, aerospace, industrial, energy, semis], aliases: [JPMorgan, JPMorgan Chase]}
+  - {ticker: BAC, name: Bank of America, kind: bank, sector: bank, networks: [ai_infra, datacenters, aerospace, industrial, energy, semis], aliases: [Bank of America]}
+  - {ticker: C, name: Citigroup, kind: bank, sector: bank, networks: [ai_infra, datacenters, aerospace, industrial, energy, semis], aliases: [Citibank, Citigroup]}
+  - {ticker: WFC, name: Wells Fargo, kind: bank, sector: bank, networks: [ai_infra, datacenters, aerospace, industrial, energy, semis], aliases: [Wells Fargo]}
+  - {ticker: GS, name: Goldman Sachs, kind: bank, sector: bank, networks: [ai_infra, datacenters, aerospace, industrial, energy, semis], aliases: [Goldman Sachs]}
+  - {ticker: MS, name: Morgan Stanley, kind: bank, sector: bank, networks: [ai_infra, datacenters, aerospace, industrial, energy, semis], aliases: [Morgan Stanley]}
+  - {ticker: MUFG, name: Mitsubishi UFJ Financial Group, kind: bank, sector: bank, networks: [ai_infra, datacenters, aerospace, industrial, energy, semis], aliases: [MUFG]}
+  - {ticker: SMFG, name: Sumitomo Mitsui Financial Group, kind: bank, sector: bank, networks: [ai_infra, datacenters, aerospace, industrial, energy, semis], aliases: [Sumitomo Mitsui, SMBC]}
+  - {ticker: MFG, name: Mizuho Financial Group, kind: bank, sector: bank, networks: [ai_infra, datacenters, aerospace, industrial, energy, semis], aliases: [Mizuho]}
+  - {ticker: BCS, name: Barclays, kind: bank, sector: bank, networks: [ai_infra, datacenters, aerospace, industrial, energy, semis], aliases: [Barclays]}
+  - {ticker: BX, name: Blackstone, kind: nonbank_financial, sector: private credit, networks: [ai_infra, datacenters], aliases: [Blackstone]}
+  - {ticker: APO, name: Apollo Global Management, kind: nonbank_financial, sector: private credit, networks: [ai_infra, datacenters], aliases: [Apollo]}
+  - {ticker: OWL, name: Blue Owl Capital, kind: nonbank_financial, sector: private credit, networks: [ai_infra, datacenters], aliases: [Blue Owl]}
+  - {ticker: KKR, name: KKR, kind: nonbank_financial, sector: private credit, networks: [ai_infra, datacenters], aliases: [KKR]}
+  - {id: MAGNETAR, name: Magnetar Capital, kind: nonbank_financial, sector: private credit, networks: [ai_infra], sec: false, aliases: [Magnetar]}
+  - {id: USGOV, name: U.S. Government, kind: government, sector: government, networks: [aerospace, semis, energy, industrial], sec: false, aliases: [U.S. Government, United States government, U.S. government, Department of Defense, U.S. Department of Commerce]}

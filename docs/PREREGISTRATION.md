@@ -169,6 +169,24 @@ downloaded:
 12. Exploratory (not pre-registered): the same metrics with the banking systems' reported capital (BIS
     series K, available from 2013Q4) instead of kappa x claims.
 
+### Study C clarifications (written before any CRSP return was pulled)
+
+13. Customer identification: WRDS's "Supply Chain with IDs" table (wrdsapps.seglink) already links every
+    Compustat customer-segment record to the customer's gvkey, so it replaces the planned name matching.
+    The hand check is kept: 50 random links (reported customer name vs. linked company name) are read and
+    the error rate reported.
+14. Bankruptcy dates: candidate filers come from EDGAR full-text search for "Item 1.03" in 8-K filings and
+    are confirmed with the item codes of the filing in the company's EDGAR submission history; the first
+    Item 1.03 filing of an episode is the event (later ones within 365 days are the same episode).
+15. Sample window: 8-K Item 1.03 exists from 2004-08-23 and CRSP daily data end on 2024-12-31, so events
+    run from 2004-08-23 to 2024-11-29 (room for day +20).
+16. "Last fiscal year ending before the filing": the supplier's latest Compustat fiscal year end before the
+    event must be the source date of a segment record naming the customer (7 days of tolerance), and that
+    year must end within 15 months of the event. Dependence = sales to the customer / the supplier's sales
+    that year (C2 uses pairs with the amount disclosed). Returns: CRSP daily, market-adjusted with the
+    value-weighted index; day 0 = first trading day on or after the 8-K filing date; the supplier's return
+    series must start by day -250 and run to day +20 (missing days count as zero abnormal return).
+
 ### Changes after outcome data was downloaded
 
 1. (2026-11-29, Study A) The first run returned NaN for A1: banks with non-positive book equity have an

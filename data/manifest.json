@@ -155,6 +155,30 @@
   "source": "fdic",
   "url": "https://banks.data.fdic.gov/api/financials?filters=REPDTE:20230331"
  },
+ "sec_company_tickers": {
+  "bytes": 868950,
+  "kind": "raw",
+  "license": "SEC EDGAR filings - U.S. government public records",
+  "notes": "",
+  "path": "data/raw/sec/company_tickers.json",
+  "redistributable": true,
+  "retrieved_at_utc": "2026-11-29T16:14:30Z",
+  "sha256": "017d47919c840c32476fb731791980ae34026017a71c214f9fe9c529583a2ed7",
+  "source": "sec",
+  "url": "https://www.sec.gov/files/company_tickers.json"
+ },
+ "sec_evidence_summary": {
+  "bytes": 411,
+  "kind": "derived",
+  "license": "SEC EDGAR filings - U.S. government public records",
+  "notes": "3 registrants",
+  "path": "data/processed/sec_evidence/_summary.csv",
+  "redistributable": true,
+  "retrieved_at_utc": "2026-11-29T16:14:08Z",
+  "sha256": "e24f5847417dc1472f129f0843f4e7b685e6dc00750df5db2ce0feff3a35b14b",
+  "source": "sec",
+  "url": ""
+ },
  "study_a_features_20181231": {
   "bytes": 244825,
   "kind": "derived",
