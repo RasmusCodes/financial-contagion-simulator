@@ -1,4 +1,7 @@
 * text=auto eol=lf
+# Files whose sha256 is recorded in data/manifest.json or results/: keep bytes exactly as written.
+data/** -text
+results/** -text
 *.png binary
 *.parquet binary
 *.zip binary

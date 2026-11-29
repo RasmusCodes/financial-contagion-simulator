@@ -40,6 +40,11 @@ class GLTResult:
 
 def glt(assets: np.ndarray, equity: np.ndarray, M: np.ndarray, F: np.ndarray, ell: np.ndarray,
         debt: np.ndarray | None = None) -> GLTResult:
+    with np.errstate(divide="ignore", invalid="ignore"):
+        return _glt(assets, equity, M, F, ell, debt)
+
+
+def _glt(assets, equity, M, F, ell, debt) -> GLTResult:
     a = np.asarray(assets, float)
     e = np.asarray(equity, float)
     M = np.asarray(M, float)

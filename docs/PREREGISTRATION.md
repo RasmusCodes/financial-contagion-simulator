@@ -129,4 +129,29 @@ Quarter-to-quarter dependence is handled by a block bootstrap over years.
 
 ## Deviations
 
-(none yet)
+### Clarifications fixed before any outcome data (committed with the feature and analysis code)
+
+These fill in details the text above left open. They were written into fcsim.data.us_banks and
+fcsim.research.study_a / study_b and committed before the 2023, 2019 and 2008-2011 outcome files were
+downloaded:
+
+1. GLT portfolio weights must sum to one, so a tenth class, "cash and other assets" (total assets minus the
+   nine classes), is added with zero shock and zero price impact.
+2. Asset classes from Call Report fields: Treasury and agency = SCUS - SCMTGBK (SCUS includes agency MBS),
+   MBS = SCMTGBK, municipal = SCMUNI, other securities = the rest of SC; loans from the RC-C categories.
+3. Class shocks for 2023 (2018 for the placebo): each repricing bucket is revalued as a par bond bought at
+   the start-of-year Treasury par yield and marked at the end-of-year yield (representative maturities
+   0.125 / 0.625 / 2 / 4 / 9 / 20 years; mortgage buckets beyond 5 years use 7 years for prepayment; CMOs
+   2 and 6 years). One system-wide shock per class: non-mortgage securities, MBS, 1-4 family loans and
+   all other loans. Resulting 2022 shocks: -11.2%, -14.6%, -13.8%, -5.5%.
+4. N2: the similarity network has a zero diagonal.
+5. N3: interbank assets = balances due from US depository institutions + fed funds and reverse repos
+   sold; liabilities = fed funds and repos purchased, rescaled to the same total (much of both faces
+   non-banks).
+6. M1: after cash, AFS and HTM securities (at fair value) any remaining need is met by borrowing at no
+   further loss; selling any HTM security books the whole HTM unrealised loss (tainting under ASC 320).
+7. Study A regressions drop banks with a missing feature; one-sided p-values use the t distribution with
+   n - k degrees of freedom.
+8. Study B: banks with a missing feature (e.g. no lagged assets) are dropped; every ratio is winsorised at
+   the TRAIN sample's 1st and 99th percentiles, applied unchanged to the test sample; a 1e-6 ridge term
+   guards the logit against separation.
