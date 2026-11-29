@@ -1,0 +1,108 @@
+{
+ "schema": "fcsim.experiment-result/1",
+ "experiment_id": "FCS-D-bis-reconstruction",
+ "title": "How wrong are reconstructed interbank networks? (BIS CBS 2005-2026)",
+ "kind": "historical-preregistered",
+ "question": "With only each banking system's total interbank claims and liabilities, do maximum-entropy, minimum-density and fitness reconstructions mis-state contagion relative to the true BIS network?",
+ "preregistered": true,
+ "verdict": "supported: D1, D2, D4",
+ "created_at_utc": "2026-11-29T16:09:51Z",
+ "model_version": "fcsim-engine-1.0",
+ "package_version": "1.0.0",
+ "code": {
+  "commit": "5154c1aba92c238793d119e587b6cb960fce313c",
+  "dirty": true
+ },
+ "data": [
+  {
+   "dataset": "bis_cbs_claims_on_banks",
+   "sha256": "d92f4d5b07026b5e9c36ec03e5cfc9375f8f8e855939241d2448215b1c92eeeb",
+   "retrieved_at_utc": "2026-11-29T16:08:14Z",
+   "source": "bis",
+   "url": "https://stats.bis.org/api/v1/data/WS_CBS_PUB/.../all?format=csv&startPeriod=2005-Q1"
+  },
+  {
+   "dataset": "bis_cbs_capital",
+   "sha256": "6d007ab6682fc3ac55c532b5bafb7ab7f76367ed03cc2cef4392ff94e361f2e8",
+   "retrieved_at_utc": "2026-11-29T16:08:14Z",
+   "source": "bis",
+   "url": "https://stats.bis.org/api/v1/data/WS_CBS_PUB/.../all?format=csv&startPeriod=2005-Q1"
+  },
+  {
+   "dataset": "bis_cbs_total_assets",
+   "sha256": "066b7b79c99e3bfe514d23ffbe0c8dde85fbd8eb5d4af27243efdf025e01da50",
+   "retrieved_at_utc": "2026-11-29T16:08:14Z",
+   "source": "bis",
+   "url": "https://stats.bis.org/api/v1/data/WS_CBS_PUB/.../all?format=csv&startPeriod=2005-Q1"
+  }
+ ],
+ "params": {
+  "kappa": 0.5,
+  "fe_samples": 100,
+  "lgd": 1.0
+ },
+ "seed": null,
+ "tables": [
+  "quarters.csv"
+ ],
+ "result": {
+  "summary": {
+   "n_quarters": 86,
+   "first": "2005-Q1",
+   "last": "2026-Q2",
+   "D1_ME_underestimates": {
+    "sign_test": {
+     "n_nonzero": 86,
+     "k": 86,
+     "p": 1.2924697071141057e-26
+    },
+    "block_bootstrap": {
+     "mean": -0.1960862609802418,
+     "lo": -0.23931076047114652,
+     "hi": -0.15708884595504868,
+     "p_le0": 1.0,
+     "p_ge0": 0.0
+    },
+    "supported": true
+   },
+   "D2_MD_overestimates": {
+    "sign_test": {
+     "n_nonzero": 86,
+     "k": 86,
+     "p": 1.2924697071141057e-26
+    },
+    "block_bootstrap": {
+     "mean": 4.39678751196364,
+     "lo": 4.098977375651025,
+     "hi": 4.6987360341864015,
+     "p_le0": 0.0,
+     "p_ge0": 1.0
+    },
+    "supported": true
+   },
+   "D3_FE_beats_ME": {
+    "block_bootstrap": {
+     "mean": 0.0178487489816028,
+     "lo": 0.014020068717286137,
+     "hi": 0.02219195056149983,
+     "p_le0": 0.0,
+     "p_ge0": 1.0
+    },
+    "share_quarters_FE_better": 0.0,
+    "supported": false
+   },
+   "D4_ME_ranking": {
+    "share_spearman_ge_0.8": 1.0,
+    "median_spearman": 0.9912087912087912,
+    "mean_top5_overlap": 0.9837209302325582,
+    "supported": true
+   }
+  },
+  "headline_metrics": {
+   "me_mean_defaults_bias": -0.1960862609802418,
+   "md_mean_defaults_bias": 4.39678751196364,
+   "fe_minus_me_debtrank_mae": 0.0178487489816028,
+   "me_share_spearman_ge_08": 1.0
+  }
+ }
+}

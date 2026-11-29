@@ -156,6 +156,19 @@ downloaded:
    the TRAIN sample's 1st and 99th percentiles, applied unchanged to the test sample; a 1e-6 ridge term
    guards the logit against separation.
 
+### Study D clarifications (written after the BIS download, before any reconstruction was computed)
+
+9. Network: reporting countries that also appear as counterparties in that quarter (18 in 2005Q1, 24 in
+   2026Q2); X[i, j] = claims of country i's domestic banks on banks resident in j, guarantor basis.
+10. DebtRank uses Lambda = X / capital (capital = kappa x total claims on the network, kappa = 0.5) and
+    value weights proportional to capital; the original (propagate-once) variant.
+11. D1/D2: sign test over quarters (ties dropped) plus a block bootstrap over calendar years for the mean
+    difference; D3: block-bootstrap interval of the mean paired difference in MAE; D4 is read as "Spearman
+    correlation between ME and true DebtRank across all nodes >= 0.8 in at least 80% of quarters", with the
+    overlap of the top-5 sets reported alongside.
+12. Exploratory (not pre-registered): the same metrics with the banking systems' reported capital (BIS
+    series K, available from 2013Q4) instead of kappa x claims.
+
 ### Changes after outcome data was downloaded
 
 1. (2026-11-29, Study A) The first run returned NaN for A1: banks with non-positive book equity have an

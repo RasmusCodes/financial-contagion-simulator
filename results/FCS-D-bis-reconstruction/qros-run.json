@@ -1,0 +1,71 @@
+{
+ "schema": "qros.run-manifest/1",
+ "project": "financial-contagion-simulator",
+ "experiment": {
+  "name": "FCS-D-bis-reconstruction",
+  "family": "historical-preregistered",
+  "model": "fcsim",
+  "model_version": "fcsim-engine-1.0",
+  "tags": [
+   "historical-preregistered"
+  ],
+  "notes": "How wrong are reconstructed interbank networks? (BIS CBS 2005-2026)"
+ },
+ "code": {
+  "repo": "https://github.com/RasmusCodes/financial-contagion-simulator",
+  "language": "python",
+  "commit": "5154c1aba92c238793d119e587b6cb960fce313c",
+  "dirty": true,
+  "command": "python scripts/run_study_d.py",
+  "cwd": "."
+ },
+ "params": {
+  "kappa": 0.5,
+  "fe_samples": 100,
+  "lgd": 1.0
+ },
+ "seed": null,
+ "data": [
+  {
+   "dataset": "bis_cbs_claims_on_banks",
+   "sha256": "d92f4d5b07026b5e9c36ec03e5cfc9375f8f8e855939241d2448215b1c92eeeb",
+   "source": "bis",
+   "knowledge_time": "2026-11-29T16:08:14Z"
+  },
+  {
+   "dataset": "bis_cbs_capital",
+   "sha256": "6d007ab6682fc3ac55c532b5bafb7ab7f76367ed03cc2cef4392ff94e361f2e8",
+   "source": "bis",
+   "knowledge_time": "2026-11-29T16:08:14Z"
+  },
+  {
+   "dataset": "bis_cbs_total_assets",
+   "sha256": "066b7b79c99e3bfe514d23ffbe0c8dde85fbd8eb5d4af27243efdf025e01da50",
+   "source": "bis",
+   "knowledge_time": "2026-11-29T16:08:14Z"
+  }
+ ],
+ "results": {
+  "metrics": {
+   "me_mean_defaults_bias": -0.1960862609802418,
+   "md_mean_defaults_bias": 4.39678751196364,
+   "fe_minus_me_debtrank_mae": 0.0178487489816028,
+   "me_share_spearman_ge_08": 1.0
+  },
+  "meta": {
+   "verdict": "supported: D1, D2, D4"
+  }
+ },
+ "artifacts": [
+  {
+   "name": "result",
+   "path": "result.json"
+  },
+  {
+   "name": "quarters.csv",
+   "path": "quarters.csv"
+  }
+ ],
+ "started_at": "2026-11-29T16:09:51Z",
+ "finished_at": "2026-11-29T16:09:52Z"
+}
