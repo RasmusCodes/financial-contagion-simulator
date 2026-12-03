@@ -57,6 +57,7 @@ def write_experiment(experiment_id: str, *, title: str, kind: str, question: str
                      preregistered: bool = False, holdout: dict | None = None, seed: int | None = None,
                      command: str = "") -> Path:
     """Write result.json + CSV tables + qros manifest; update the experiment index."""
+    code = git_commit()   # before writing anything: this experiment's own outputs must not mark the tree dirty
     out = RESULTS / experiment_id
     out.mkdir(parents=True, exist_ok=True)
     started = utc_now()
@@ -69,7 +70,7 @@ def write_experiment(experiment_id: str, *, title: str, kind: str, question: str
         "schema": "fcsim.experiment-result/1",
         "experiment_id": experiment_id, "title": title, "kind": kind, "question": question,
         "preregistered": preregistered, "verdict": verdict, "created_at_utc": started,
-        "model_version": MODEL_VERSION, "package_version": __version__, "code": git_commit(),
+        "model_version": MODEL_VERSION, "package_version": __version__, "code": code,
         "data": [ref(d) for d in (data or [])], "params": params or {}, "seed": seed,
         "tables": files, "result": result,
     }

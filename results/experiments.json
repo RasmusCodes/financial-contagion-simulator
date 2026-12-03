@@ -89,8 +89,8 @@
    "verdict": "analytic and Monte Carlo agree inside the window; rare total collapses beyond it"
   },
   "FCS-S2-network-structure": {
-   "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
-   "created_at_utc": "2026-11-29T16:19:57Z",
+   "commit": "48f13bff7b9b726f8086df4c0d064a88b9a519d8",
+   "created_at_utc": "2026-12-03T12:13:50Z",
    "kind": "synthetic",
    "model_version": "fcsim-engine-1.0",
    "path": "results/FCS-S2-network-structure/result.json",
@@ -123,5 +123,5 @@
   }
  },
  "schema": "fcsim.experiment-index/1",
- "updated_at_utc": "2026-12-03T00:58:13Z"
+ "updated_at_utc": "2026-12-03T12:13:50Z"
 }

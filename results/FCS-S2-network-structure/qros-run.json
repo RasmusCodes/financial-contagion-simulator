@@ -14,8 +14,8 @@
  "code": {
   "repo": "https://github.com/RasmusCodes/financial-contagion-simulator",
   "language": "python",
-  "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
-  "dirty": false,
+  "commit": "48f13bff7b9b726f8086df4c0d064a88b9a519d8",
+  "dirty": true,
   "command": "python scripts/run_synthetic.py --only s2",
   "cwd": "."
  },
@@ -46,6 +46,6 @@
    "path": "structures.csv"
   }
  ],
- "started_at": "2026-11-29T16:19:57Z",
- "finished_at": "2026-11-29T16:19:57Z"
+ "started_at": "2026-12-03T12:13:50Z",
+ "finished_at": "2026-12-03T12:13:50Z"
 }
