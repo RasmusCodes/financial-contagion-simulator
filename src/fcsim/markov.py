@@ -199,7 +199,31 @@ def sqrtm_denman_beavers(A: np.ndarray, tol: float = 1e-14, max_iter: int = 100)
         if np.abs(Y_new - Y).max() < tol:
             return Y_new
         Y = Y_new
-    return Y
+    # With an eigenvalue on the negative real axis there is no real principal square root and the iteration
+    # wanders; returning its last iterate would give machine-dependent noise, so fail loudly instead.
+    raise ValueError("Denman-Beavers did not converge: the matrix has no real principal square root "
+                     "(eigenvalue on the closed negative real axis?)")
+
+
+def reflect_negative_eigenvalues(A: np.ndarray, tol: float = 1e-12) -> tuple[np.ndarray, int]:
+    """A' = V diag(lambda') V^-1 with every eigenvalue on the negative real axis replaced by its absolute value.
+
+    For a matrix with real eigenvectors, log A' = Re(log A): the principal logarithm of a negative eigenvalue is
+    ln|lambda| + i*pi, and dropping the imaginary part leaves ln|lambda|. This is the usual first step when a
+    multi-year rating matrix is not embeddable (a negative eigenvalue means no real generator reproduces it).
+    Returns (A', number of eigenvalues reflected); A is returned unchanged when there is nothing to reflect.
+    """
+    A = np.asarray(A, float)
+    w, V = np.linalg.eig(A)
+    neg = (np.abs(w.imag) <= tol) & (w.real <= 0)
+    if not neg.any():
+        return A, 0
+    w2 = w.astype(complex)
+    w2[neg] = np.abs(w.real[neg])
+    A2 = V @ np.diag(w2) @ np.linalg.inv(V)
+    if np.abs(A2.imag).max() > 1e-9:
+        raise ValueError("complex eigenvectors for a negative eigenvalue: Re(log A) is not log of a real matrix")
+    return A2.real, int(neg.sum())
 
 
 def logm_iss(A: np.ndarray, target: float = 0.25) -> np.ndarray:
@@ -219,8 +243,12 @@ def logm_iss(A: np.ndarray, target: float = 0.25) -> np.ndarray:
 
 
 def annualise_transition(P_h: np.ndarray, years: float) -> np.ndarray:
-    """One-year matrix implied by an h-year matrix: exp(G) with G = IRW-regularised log(P_h) / h."""
-    G = logm_iss(P_h) / years
+    """One-year matrix implied by an h-year matrix: exp(G) with G = IRW-regularised Re(log P_h) / h.
+
+    Negative real eigenvalues (non-embeddable cohort matrices) are reflected first, so the logarithm is the real
+    part of the principal logarithm; then negative off-diagonal rates are zeroed (Israel, Rosenthal & Wei)."""
+    A, _ = reflect_negative_eigenvalues(P_h)
+    G = logm_iss(A) / years
     n = G.shape[0]
     for i in range(n):
         off = [j for j in range(n) if j != i]
@@ -285,5 +313,6 @@ def binomial_weights(M: int, p: float) -> np.ndarray:
 
 __all__ = ["validate_stochastic", "matrix_power", "stationary_distribution", "communicating_classes",
            "AbsorbingChain", "absorbing_chain", "expm", "logm_series", "sqrtm_denman_beavers", "logm_iss",
+           "reflect_negative_eigenvalues",
            "annualise_transition", "generator_from_transition", "validate_generator",
            "cumulative_default_probabilities", "binomial_weights", "comb"]

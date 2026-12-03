@@ -19,6 +19,9 @@ dist/
 # Local-only outputs built from licensed rows
 /results/private/
 
+# Record of files copied into the website by scripts/sync_website.py
+/.website-sync.json
+
 # Editors / OS
 .vscode/
 .idea/

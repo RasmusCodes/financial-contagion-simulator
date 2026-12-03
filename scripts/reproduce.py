@@ -5,7 +5,8 @@
 
 Stored results are never touched: each runner script is executed with FCSIM_RESULTS_DIR pointing at a temporary
 folder, and the `result` block of every experiment it writes is compared with results/<id>/result.json (floats to
-a relative tolerance of 1e-9). The data manifest is restored afterwards, so re-running does not rewrite the
+a relative tolerance of 1e-9). Fields that only the rerun has (metrics added to the code after the stored run) are
+listed separately; they do not change any stored number. The data manifest is restored afterwards, so re-running does not rewrite the
 recorded retrieval times; a changed dataset hash is reported as a failure. Needs the downloaded data (and the WRDS
 cache for Study C and the Revere coverage numbers). Writes results/reproduction.json.
 """
@@ -15,6 +16,7 @@ import argparse
 import json
 import math
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -38,14 +40,20 @@ RUNNERS = [  # (script and arguments, experiments it writes)
 VOLATILE = {"note"}  # free-text fields that may be reworded without changing a number
 
 
-def first_difference(a, b, path="result", rel=1e-9, abs_=1e-12):
+def first_difference(a, b, path="result", rel=1e-9, abs_=1e-12, added=None):
+    """First stored value the rerun does not reproduce. Fields that only the rerun has (metrics added to the code
+    after the stored run) are collected in `added` instead: they do not change any stored number."""
     if isinstance(a, dict) and isinstance(b, dict):
         for k in sorted(set(a) | set(b)):
             if k in VOLATILE:
                 continue
-            if k not in a or k not in b:
-                return f"{path}.{k}: only in {'stored' if k in a else 'rerun'}"
-            d = first_difference(a[k], b[k], f"{path}.{k}", rel, abs_)
+            if k not in a:
+                if added is not None:
+                    added.add(re.sub(r"\[\d+\]", "[]", f"{path}.{k}"))
+                continue
+            if k not in b:
+                return f"{path}.{k}: only in stored"
+            d = first_difference(a[k], b[k], f"{path}.{k}", rel, abs_, added)
             if d:
                 return d
         return None
@@ -53,7 +61,7 @@ def first_difference(a, b, path="result", rel=1e-9, abs_=1e-12):
         if len(a) != len(b):
             return f"{path}: length {len(a)} vs {len(b)}"
         for i, (x, y) in enumerate(zip(a, b)):
-            d = first_difference(x, y, f"{path}[{i}]", rel, abs_)
+            d = first_difference(x, y, f"{path}[{i}]", rel, abs_, added)
             if d:
                 return d
         return None
@@ -92,10 +100,16 @@ def main() -> None:
                     if proc.returncode != 0 or not new.exists():
                         entry.update(status="not reproduced", error=(proc.stderr or proc.stdout).strip().splitlines()[-3:])
                     else:
-                        diff = first_difference(stored["result"], json.loads(new.read_text(encoding="utf-8"))["result"])
-                        entry.update(status="identical" if diff is None else "different", first_difference=diff)
+                        added: set[str] = set()
+                        diff = first_difference(stored["result"], json.loads(new.read_text(encoding="utf-8"))["result"],
+                                                added=added)
+                        entry.update(status="identical" if diff is None else "different", first_difference=diff,
+                                     fields_added_by_current_code=sorted(added))
                     report["experiments"][eid] = entry
-                    print(f"  {eid:<42} {entry['status']}" + (f"  ({entry.get('first_difference')})" if entry.get("first_difference") else ""), flush=True)
+                    note = entry.get("first_difference") or (
+                        "current code adds " + ", ".join(entry["fields_added_by_current_code"])
+                        if entry.get("fields_added_by_current_code") else "")
+                    print(f"  {eid:<42} {entry['status']}" + (f"  ({note})" if note else ""), flush=True)
     finally:
         changed = []
         after = json.loads(manifest.read_text(encoding="utf-8"))

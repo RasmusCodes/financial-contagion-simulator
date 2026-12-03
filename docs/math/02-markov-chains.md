@@ -71,8 +71,14 @@ matrix is close to $I$, apply the series, and multiply by $2^s$. The result may 
    is not enough to estimate rare transitions.
 2. The ten-year cohort (2015-2025) has a **negative eigenvalue** (no CCC/C issuer was still CCC/C after ten
    years). A matrix with a negative real eigenvalue has no real logarithm, so *no* valid one-year generator
-   reproduces it — the embedding problem in its plainest form. The regularised generator reproduces the
-   cohort's ten-year default rates to within about 3 percentage points (largest gap: BB).
+   reproduces it — the embedding problem in its plainest form. It also breaks the square-root step: the
+   Denman-Beavers iteration has no real principal root to converge to and wanders (in an early version its last
+   iterate was returned, which gave different answers on different machines; it now raises an error). The fix
+   is to take the real part of the principal logarithm, $\mathrm{Re}\log P = V\,\mathrm{diag}(\ln|\lambda_k|)\,V^{-1}$
+   for real eigenvectors: reflect the negative eigenvalue to $|\lambda|$, then take the logarithm as above and
+   apply the IRW fix (`fcsim.markov.reflect_negative_eigenvalues`, `annualise_transition`). The regularised
+   generator reproduces the cohort's ten-year default rates to within 2.6 percentage points (largest gap: BB),
+   the same as `scipy.linalg.logm` followed by the real part.
 
 ## 2.4 An exactly solvable contagion chain
 

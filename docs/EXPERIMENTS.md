@@ -42,7 +42,10 @@ downloaded are listed in `docs/PREREGISTRATION.md` ("Changes after outcome data 
 1. **S&P transition matrices.** The 2025 one-year cohort matrix makes AAA look absorbing (every AAA issuer in
    the cohort kept its rating), so "AAA never defaults" is an artefact of one year's sample. The ten-year cohort
    matrix has a negative eigenvalue, so no Markov generator produces it exactly; annualising it needs the
-   regularised generator (tests assert both facts instead of hiding them).
+   regularised generator (tests assert both facts instead of hiding them). The first CI run then failed on
+   Python 3.13 only: with that negative eigenvalue the Denman-Beavers square root never converged and its last
+   iterate differed from machine to machine. The logarithm now uses the real part of the principal logarithm
+   (negative eigenvalue reflected), matches SciPy, and the iteration raises instead of returning noise.
 2. **Gai-Kapadia analytic vs Monte Carlo.** The first comparison disagreed because the simulation used "loss >
    capital" and the theory "≥"; with the same convention they agree inside the window (S1).
 3. **Study A, first run.** A1 came back NaN: banks with non-positive equity have infinite fire-sale

@@ -71,8 +71,18 @@ def test_sp_annualised_ten_year_cohort_is_an_absorbing_chain():
     cum = markov.cumulative_default_probabilities(P1, d, [1, 3, 10])
     assert np.all(np.diff(cum, axis=1) >= -1e-12)
     # The 10-year default probabilities implied by the annualised chain stay close to the cohort's own
-    # column; the gap (largest for BB, ~3 points) is the price of the IRW fix that makes the generator valid.
+    # column; the gap (largest for BB, 2.6 points) is the price of the fixes that make the generator valid.
     assert np.allclose(markov.matrix_power(P1, 10)[:-1, d], P10[:-1, d], atol=0.05)
+    # Same answer as SciPy's principal logarithm with its imaginary part dropped, then the same IRW fix.
+    import scipy.linalg as sla
+    G = np.real(sla.logm(P10)) / 10.0
+    for i in range(G.shape[0]):
+        off = [j for j in range(G.shape[0]) if j != i]
+        row = G[i, off]
+        row[row < 0] = 0.0
+        G[i, off] = row
+        G[i, i] = -row.sum()
+    assert np.allclose(P1, sla.expm(G), atol=1e-8)
     # Why a fix is needed at all: no CCC/C issuer stays CCC/C for ten years, which gives the cohort matrix a
     # negative eigenvalue. A matrix with a negative real eigenvalue has no real logarithm, so no valid
     # one-year generator reproduces it exactly (the embedding problem, here in its plainest form).

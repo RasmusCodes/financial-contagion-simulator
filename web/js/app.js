@@ -14,6 +14,10 @@ import { mathView } from "./views/mathlab.js";
 import { researchView } from "./views/research.js";
 import { dataView } from "./views/data.js";
 
+// Cache buster: the website loads app.js?v=<content hash>; data files get the same tag so an update never mixes
+// new code with cached data (scripts/sync_website.py stamps the module imports the same way).
+const VERSION = new URL(import.meta.url).searchParams.get("v") || "";
+
 const TABS = [
   ["overview", "Overview", overviewView], ["network", "Network", networkView], ["simulate", "Simulate", simulateView],
   ["montecarlo", "Monte Carlo", montecarloView], ["compare", "Interventions", compareView],
@@ -33,7 +37,9 @@ class Store {
   on(ev, fn) { (this.listeners[ev] ||= []).push(fn); }
   emit(ev, data) { for (const fn of this.listeners[ev] || []) fn(data); }
   async json(path) {
-    if (!this.cache.has(path)) this.cache.set(path, fetch(new URL(path, this.base)).then((r) => {
+    const url = new URL(path, this.base);
+    if (VERSION) url.searchParams.set("v", VERSION);
+    if (!this.cache.has(path)) this.cache.set(path, fetch(url).then((r) => {
       if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
       return r.json();
     }));

@@ -19,7 +19,31 @@
   .page { max-width: 1220px; margin: 0 auto; padding: 18px 16px 40px; }
   .page > p { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
   .page a { color: var(--accent); }
+  /* Embedded in the project page (iframe, ?embed=1): no outer padding or links, the page sizes the frame. */
+  html.embed body { background: transparent; }
+  html.embed .page { max-width: none; padding: 0; }
+  html.embed .page > p { display: none; }
 </style>
+<script>
+  // Runs before first paint: embed mode and the parent page's theme (same origin only).
+  (function () {
+    var embed = new URLSearchParams(location.search).get("embed") === "1" && window.parent !== window;
+    if (!embed) return;
+    document.documentElement.classList.add("embed");
+    window.addEventListener("message", function (ev) {
+      if (ev.origin !== location.origin || ev.source !== window.parent) return;
+      var d = ev.data || {};
+      if (d.type === "theme" && (d.theme === "light" || d.theme === "dark")) document.documentElement.setAttribute("data-theme", d.theme);
+    });
+    var last = 0;
+    function post() {
+      var h = Math.ceil(document.documentElement.scrollHeight);
+      if (Math.abs(h - last) > 2) { last = h; window.parent.postMessage({ type: "cs-height", height: h }, location.origin); }
+    }
+    window.addEventListener("load", post);
+    document.addEventListener("DOMContentLoaded", function () { new ResizeObserver(post).observe(document.body); });
+  })();
+</script>
 </head>
 <body>
 <div class="page">
