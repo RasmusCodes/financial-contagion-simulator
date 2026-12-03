@@ -6,12 +6,12 @@
  "question": "With identical balance sheets, how do ER, scale-free, core-periphery, small-world, ring and complete networks differ in contagion?",
  "preregistered": false,
  "verdict": "see rows",
- "created_at_utc": "2026-12-03T12:13:50Z",
+ "created_at_utc": "2026-12-03T12:14:17Z",
  "model_version": "fcsim-engine-1.0",
  "package_version": "1.0.0",
  "code": {
-  "commit": "48f13bff7b9b726f8086df4c0d064a88b9a519d8",
-  "dirty": true
+  "commit": "b434bd1c7b6c80cc7b111d5d2aee21341675e2db",
+  "dirty": false
  },
  "data": [],
  "params": {
