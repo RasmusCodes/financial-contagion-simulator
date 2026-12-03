@@ -30,8 +30,10 @@ The latest check is in `results/reproduction.json`.
 
 The `code` field of each result records the commit it ran from and whether tracked files differed (`dirty`).
 Most results were computed while other files were being edited (data downloads alone rewrite the tracked
-`data/manifest.json`), so `dirty` is true for ten of the eleven. The reproduction check is what ties them to a
-clean commit.
+`data/manifest.json`), so `dirty` is true for most of them. The reproduction check is what ties them to a clean
+commit: on 2026-12-03, from commit d8314fa with a clean tree, all eleven experiments reproduced exactly (every
+stored number, 501 seconds in total, no dataset hash changed). S2 had first been stored by older code without
+one metric; it was re-run from a clean commit, and every number it had before came out identical.
 
 ## Failures, corrections and dead ends
 

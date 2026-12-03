@@ -1,0 +1,143 @@
+{
+ "schema": "fcsim.reproduction/1",
+ "checked_at_utc": "2026-12-03T12:14:31Z",
+ "code": {
+  "commit": "d8314fa8f63f5a161e9121eef4faba48ead276cb",
+  "dirty": false
+ },
+ "experiments": {
+  "FCS-S1-gai-kapadia-window": {
+   "runner": "scripts/run_synthetic.py",
+   "seconds": 83.1,
+   "stored_created_at_utc": "2026-11-29T16:23:10Z",
+   "stored_code": {
+    "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+    "dirty": true
+   },
+   "status": "identical",
+   "first_difference": null,
+   "fields_added_by_current_code": []
+  },
+  "FCS-S2-network-structure": {
+   "runner": "scripts/run_synthetic.py",
+   "seconds": 83.1,
+   "stored_created_at_utc": "2026-12-03T12:14:17Z",
+   "stored_code": {
+    "commit": "b434bd1c7b6c80cc7b111d5d2aee21341675e2db",
+    "dirty": false
+   },
+   "status": "identical",
+   "first_difference": null,
+   "fields_added_by_current_code": []
+  },
+  "FCS-S3-centrality-predicts-contagion": {
+   "runner": "scripts/run_synthetic.py",
+   "seconds": 83.1,
+   "stored_created_at_utc": "2026-11-29T16:23:42Z",
+   "stored_code": {
+    "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+    "dirty": true
+   },
+   "status": "identical",
+   "first_difference": null,
+   "fields_added_by_current_code": []
+  },
+  "FCS-S4-interventions": {
+   "runner": "scripts/run_synthetic.py",
+   "seconds": 83.1,
+   "stored_created_at_utc": "2026-11-29T16:20:39Z",
+   "stored_code": {
+    "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+    "dirty": true
+   },
+   "status": "identical",
+   "first_difference": null,
+   "fields_added_by_current_code": []
+  },
+  "FCS-I-industrial-systemic": {
+   "runner": "scripts/run_industrial_research.py",
+   "seconds": 35.6,
+   "stored_created_at_utc": "2026-12-03T00:56:39Z",
+   "stored_code": {
+    "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+    "dirty": true
+   },
+   "status": "identical",
+   "first_difference": null,
+   "fields_added_by_current_code": []
+  },
+  "FCS-I-industrial-missing-links": {
+   "runner": "scripts/run_industrial_research.py",
+   "seconds": 35.6,
+   "stored_created_at_utc": "2026-12-03T00:58:13Z",
+   "stored_code": {
+    "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+    "dirty": true
+   },
+   "status": "identical",
+   "first_difference": null,
+   "fields_added_by_current_code": []
+  },
+  "FCS-D-bis-reconstruction": {
+   "runner": "scripts/run_study_d.py",
+   "seconds": 37.1,
+   "stored_created_at_utc": "2026-11-29T16:09:51Z",
+   "stored_code": {
+    "commit": "5154c1aba92c238793d119e587b6cb960fce313c",
+    "dirty": true
+   },
+   "status": "identical",
+   "first_difference": null,
+   "fields_added_by_current_code": []
+  },
+  "FCS-D-bis-reconstruction-real-capital": {
+   "runner": "scripts/run_study_d.py",
+   "seconds": 37.1,
+   "stored_created_at_utc": "2026-11-29T16:10:18Z",
+   "stored_code": {
+    "commit": "5154c1aba92c238793d119e587b6cb960fce313c",
+    "dirty": true
+   },
+   "status": "identical",
+   "first_difference": null,
+   "fields_added_by_current_code": []
+  },
+  "FCS-A-us-banks-2023": {
+   "runner": "scripts/run_bank_studies.py",
+   "seconds": 9.5,
+   "stored_created_at_utc": "2026-11-29T16:05:50Z",
+   "stored_code": {
+    "commit": "0edeb5392a4fbdd7f61d9317d81cd27e1986477b",
+    "dirty": true
+   },
+   "status": "identical",
+   "first_difference": null,
+   "fields_added_by_current_code": []
+  },
+  "FCS-B-us-banks-2008": {
+   "runner": "scripts/run_bank_studies.py",
+   "seconds": 9.5,
+   "stored_created_at_utc": "2026-11-29T16:05:54Z",
+   "stored_code": {
+    "commit": "0edeb5392a4fbdd7f61d9317d81cd27e1986477b",
+    "dirty": true
+   },
+   "status": "identical",
+   "first_difference": null,
+   "fields_added_by_current_code": []
+  },
+  "FCS-C-supplier-contagion": {
+   "runner": "scripts/run_study_c.py",
+   "seconds": 4.6,
+   "stored_created_at_utc": "2026-11-29T16:21:36Z",
+   "stored_code": {
+    "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+    "dirty": true
+   },
+   "status": "identical",
+   "first_difference": null,
+   "fields_added_by_current_code": []
+  }
+ },
+ "datasets_with_changed_hash": []
+}
