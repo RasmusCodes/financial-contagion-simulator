@@ -1,0 +1,163 @@
+{
+ "id": "HON",
+ "name": "Honeywell",
+ "cik": 773840,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000773840-26-000013",
+  "filingDate": "2026-02-17",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "hon-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 73681000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000773840-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "equity": {
+   "value": 13904000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000773840-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "revenue": {
+   "value": 36529000000.0,
+   "end": "2011-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000930413-12-000976",
+   "form": "10-K",
+   "filed": "2012-02-17"
+  },
+  "cost_of_revenue": {
+   "value": 23613000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000773840-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "operating_income": {
+   "value": 8127000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000773840-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "cash": {
+   "value": 12487000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000773840-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "short_term_investments": {
+   "value": 443000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000773840-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "long_term_debt": {
+   "value": 29046000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0000773840-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "current_debt": {
+   "value": 5893000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermBorrowings",
+   "accession": "0000773840-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "inventory": {
+   "value": 6162000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000773840-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "receivables": {
+   "value": 7621000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000773840-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "current_liabilities": {
+   "value": 23414000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000773840-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "364-Day Credit Agreement, dated as of March 17, 2025, among Honeywell International Inc., the banks, financial institutions and other institutional lenders party thereto, Bank of America, N.A., as administrative agent, and JPMorgan Chase Bank, N.A. and Wells Fargo Bank, National Association, as syndication agents, and the documentation agents named therein (incorporated by reference to Exhibit 10.1 to Honeywell's Form 8-K filed March 17, 2025)",
+    "Delayed Draw Term Loan Agreement, dated as of May 7, 2025, among Honeywell International Inc., Bank of America, N.A., as administrative agent, and the syndication agents and documentation agents named therein in such capacity and as the initial lenders (incorporated by reference to Exhibit 10.1 to Honeywell's Form 8-K filed May 8, 2025)",
+    "Amended and Restated Five-Year Credit Agreement, dated as of March 18, 2024, among Honeywell International Inc., the banks, financial institutions, and other institutional lenders parties thereto, Bank of America, N.A., as administrative agent, Bank of America, N.A., as swing line agent, and JPMorgan Chase Bank, N.A. and Wells Fargo Bank, National Association, as syndication agents (incorporated by reference to Exhibit 10.2 to Honeywell's Form 8-K filed March 19, 2024)",
+    "Fixed Rate Term Loan Credit Agreement, dated as of August 12, 2024, among Honeywell International Inc., the banks, financial institutions, and other institutional lenders parties thereto and Bank of America, N.A., as administrative agent (incorporated by reference to Exhibit 10.1 to Honeywell's Form 8-K filed August 12, 2024)"
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "364-Day Credit Agreement, dated as of March 17, 2025, among Honeywell International Inc., the banks, financial institutions and other institutional lenders party thereto, Bank of America, N.A., as administrative agent, and JPMorgan Chase Bank, N.A. and Wells Fargo Bank, National Association, as syndication agents, and the documentation agents named therein (incorporated by reference to Exhibit 10.1 to Honeywell's Form 8-K filed March 17, 2025)",
+    "Amended and Restated Five-Year Credit Agreement, dated as of March 18, 2024, among Honeywell International Inc., the banks, financial institutions, and other institutional lenders parties thereto, Bank of America, N.A., as administrative agent, Bank of America, N.A., as swing line agent, and JPMorgan Chase Bank, N.A. and Wells Fargo Bank, National Association, as syndication agents (incorporated by reference to Exhibit 10.2 to Honeywell's Form 8-K filed March 19, 2024)"
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Aerospace Technologies1 is a leading global supplier of products, software, and services for aircrafts that it sells to original equipment manufacturers (OEM) and other customers in a variety of end markets including commercial air transport, business aviation, airlines, aircraft operators, defense and space primes, and the U.S. government.",
+    "Such risks include, but are not limited to, adverse effects on macroeconomic conditions, including inflation and consumer spending; cybersecurity incidents and other disruptions to our information technology (IT) infrastructure or that of our customers and suppliers, including disruptions at our cloud computing, server, systems, and other third party IT service providers; adverse changes in international trade policies and relations; our ability to implement and execute our business strategy, particularly in Eastern Europe and surrounding regions; disruptions in global supply chains; energy shortages; terrorist activities targeting U.S. government contractors and/or critical infrastructure; our exposure to foreign currency fluctuations; and constraints, volatility, or disruption in the capital markets.",
+    "In addition, current or future global economic uncertainty, including inflation and high interest rates, supply chain and labor disruptions, tariffs and other trade barriers and restrictions, unemployment rates, banking instability, any U.S. government shutdown, any downgrades in the U.S. government's sovereign credit rating, public health crises, volatile financial markets, geopolitical instability and regional conflicts, and potential recession may affect the financial stability of our key suppliers or their access to financing, which may in turn affect their ability to perform their obligations to us.",
+    "As a supplier to the U.S. government, we are subject to unique risks, such as the right of the U.S. government to terminate contracts for convenience and to conduct audits and investigations of our operations and performance.",
+    "U.S. government contracts are subject to termination by the government, either for the convenience of the government or for our failure to perform consistent with the terms of the applicable contract.",
+    "Our contracts with the U.S. government are also subject to government audits that may recommend downward price adjustments and other changes."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "364-Day Credit Agreement, dated as of March 17, 2025, among Honeywell International Inc., the banks, financial institutions and other institutional lenders party thereto, Bank of America, N.A., as administrative agent, and JPMorgan Chase Bank, N.A. and Wells Fargo Bank, National Association, as syndication agents, and the documentation agents named therein (incorporated by reference to Exhibit 10.1 to Honeywell's Form 8-K filed March 17, 2025)",
+    "Amended and Restated Five-Year Credit Agreement, dated as of March 18, 2024, among Honeywell International Inc., the banks, financial institutions, and other institutional lenders parties thereto, Bank of America, N.A., as administrative agent, Bank of America, N.A., as swing line agent, and JPMorgan Chase Bank, N.A. and Wells Fargo Bank, National Association, as syndication agents (incorporated by reference to Exhibit 10.2 to Honeywell's Form 8-K filed March 19, 2024)"
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000013/hon-20251231.htm"
+}

@@ -1,0 +1,128 @@
+{
+ "id": "STLD",
+ "name": "Steel Dynamics",
+ "cik": 1022671,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001104659-26-021395",
+  "filingDate": "2026-02-27",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "stld-20251231x10k.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 16419780000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001104659-26-021395",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "equity": {
+   "value": 8957182000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001104659-26-021395",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "revenue": {
+   "value": 22260774000.0,
+   "end": "2022-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001558370-23-002303",
+   "form": "10-K",
+   "filed": "2023-02-28"
+  },
+  "cost_of_revenue": {
+   "value": 15784398000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001104659-26-021395",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "operating_income": {
+   "value": 1475986000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001104659-26-021395",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "cash": {
+   "value": 769878000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001104659-26-021395",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "short_term_investments": {
+   "value": 0.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001104659-26-021395",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "long_term_debt": {
+   "value": 4176508000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001104659-26-021395",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "current_debt": {
+   "value": 34655000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001104659-26-021395",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "inventory": {
+   "value": 3738516000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001104659-26-021395",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "receivables": {
+   "value": 1976282000.0,
+   "end": "2022-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001558370-23-002303",
+   "form": "10-K",
+   "filed": "2023-02-28"
+  },
+  "current_liabilities": {
+   "value": 2122254000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001104659-26-021395",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  }
+ },
+ "concentrations": [],
+ "candidates": [],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1022671/000110465926021395/stld-20251231x10k.htm"
+}

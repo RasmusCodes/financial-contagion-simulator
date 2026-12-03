@@ -1,0 +1,378 @@
+{
+ "id": "NVDA",
+ "name": "NVIDIA",
+ "cik": 1045810,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001045810-26-000021",
+  "filingDate": "2026-02-25",
+  "reportDate": "2026-01-25",
+  "primaryDocument": "nvda-20260125.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 206803000000.0,
+   "end": "2026-01-25",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001045810-26-000021",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "equity": {
+   "value": 157293000000.0,
+   "end": "2026-01-25",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001045810-26-000021",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "revenue": {
+   "value": 215938000000.0,
+   "end": "2026-01-25",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001045810-26-000021",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "cost_of_revenue": {
+   "value": 62475000000.0,
+   "end": "2026-01-25",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001045810-26-000021",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "operating_income": {
+   "value": 130387000000.0,
+   "end": "2026-01-25",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001045810-26-000021",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "cash": {
+   "value": 10605000000.0,
+   "end": "2026-01-25",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001045810-26-000021",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "short_term_investments": {
+   "value": 34621000000.0,
+   "end": "2025-01-26",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0001045810-25-000023",
+   "form": "10-K",
+   "filed": "2025-02-26"
+  },
+  "long_term_debt": {
+   "value": 7469000000.0,
+   "end": "2026-01-25",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001045810-26-000021",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "current_debt": {
+   "value": 999000000.0,
+   "end": "2026-01-25",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001045810-26-000021",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "inventory": {
+   "value": 21403000000.0,
+   "end": "2026-01-25",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001045810-26-000021",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "receivables": {
+   "value": 38466000000.0,
+   "end": "2026-01-25",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001045810-26-000021",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "current_liabilities": {
+   "value": 32163000000.0,
+   "end": "2026-01-25",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001045810-26-000021",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.25,
+   "end": "2026-01-25",
+   "customer": "nvda:CustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.18,
+   "end": "2026-01-25",
+   "customer": "nvda:CustomerTwoMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.13,
+   "end": "2026-01-25",
+   "customer": "nvda:CustomerThreeMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.17,
+   "end": "2025-01-26",
+   "customer": "nvda:CustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.16,
+   "end": "2025-01-26",
+   "customer": "nvda:CustomerTwoMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.76,
+   "end": "2026-01-25",
+   "customer": "nvda:UnitedStatesAndEuropeBasedEndCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TW"
+   }
+  },
+  {
+   "value": 0.31,
+   "end": "2026-01-25",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:NonUsMember"
+   }
+  },
+  {
+   "value": 0.41000000000000003,
+   "end": "2025-01-26",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:NonUsMember"
+   }
+  },
+  {
+   "value": 0.48,
+   "end": "2024-01-28",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:NonUsMember"
+   }
+  },
+  {
+   "value": 0.22,
+   "end": "2026-01-25",
+   "customer": "nvda:CustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "nvda:ComputeAndNetworkingSegmentMember"
+   }
+  },
+  {
+   "value": 0.14,
+   "end": "2026-01-25",
+   "customer": "nvda:CustomerTwoMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "nvda:ComputeAndNetworkingSegmentMember"
+   }
+  },
+  {
+   "value": 0.12,
+   "end": "2025-01-26",
+   "customer": "nvda:CustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "nvda:ComputeAndNetworkingSegmentMember"
+   }
+  },
+  {
+   "value": 0.11,
+   "end": "2025-01-26",
+   "customer": "nvda:CustomerTwoMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "nvda:ComputeAndNetworkingSegmentMember"
+   }
+  },
+  {
+   "value": 0.13,
+   "end": "2024-01-28",
+   "customer": "nvda:CustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "nvda:ComputeAndNetworkingSegmentMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AMD",
+   "sentences": [
+    "\u2022suppliers and licensors of hardware and software for discrete and integrated GPUs, custom chips and other accelerated computing solutions, including solutions offered for AI, such as Advanced Micro Devices, Inc., or AMD, Huawei Technologies Co.",
+    "\u2022suppliers of hardware and software for SoC products that are used in servers or embedded into automobiles, autonomous machines, and gaming devices, such as Ambarella, Inc., AMD, Broadcom, Intel, Qualcomm Incorporated, Renesas Electronics Corporation, and Samsung, or companies with internal teams designing SoC products for their own products and services, such as Tesla, Inc.; and"
+   ]
+  },
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "\u2022suppliers of Arm-based CPUs and companies that incorporate hardware and software for CPUs as part of their internal solutions or platforms, such as Amazon, Huawei, and Microsoft;"
+   ]
+  },
+  {
+   "counterparty": "AVGO",
+   "sentences": [
+    "\u2022suppliers of hardware and software for SoC products that are used in servers or embedded into automobiles, autonomous machines, and gaming devices, such as Ambarella, Inc., AMD, Broadcom, Intel, Qualcomm Incorporated, Renesas Electronics Corporation, and Samsung, or companies with internal teams designing SoC products for their own products and services, such as Tesla, Inc.; and"
+   ]
+  },
+  {
+   "counterparty": "FOXCONN",
+   "sentences": [
+    "We engage with independent subcontractors and contract manufacturers such as Hon Hai Precision Industry Co., Ltd., Wistron Corporation, and Fabrinet to perform assembly, testing and packaging of our final products."
+   ]
+  },
+  {
+   "counterparty": "INTC",
+   "sentences": [
+    "\u2022suppliers of hardware and software for SoC products that are used in servers or embedded into automobiles, autonomous machines, and gaming devices, such as Ambarella, Inc., AMD, Broadcom, Intel, Qualcomm Incorporated, Renesas Electronics Corporation, and Samsung, or companies with internal teams designing SoC products for their own products and services, such as Tesla, Inc.; and",
+    "The change in Other income, net, compared to fiscal year 2025, was primarily driven by unrealized gains in non-marketable and publicly-held equity securities, including gains from our previously announced investment in Intel\u2019s common stock."
+   ]
+  },
+  {
+   "counterparty": "MSFT",
+   "sentences": [
+    "\u2022suppliers of Arm-based CPUs and companies that incorporate hardware and software for CPUs as part of their internal solutions or platforms, such as Amazon, Huawei, and Microsoft;",
+    "\u2022Delaware law, provisions in our governing documents and our agreement with Microsoft could delay or prevent a change in control.",
+    "Delaware law and our certificate of incorporation, bylaws and agreement with Microsoft could delay or prevent a change in control.",
+    "Under our agreement with Microsoft for the Xbox, if someone makes an offer to purchase at least 30% of our outstanding common stock, Microsoft may have first and last rights of refusal to purchase the stock."
+   ]
+  },
+  {
+   "counterparty": "OPENAI",
+   "sentences": [
+    "We are finalizing an investment and partnership agreement with OpenAI.",
+    "There is no assurance that we will enter into an investment and partnership agreement with OpenAI or that a transaction will be completed."
+   ]
+  },
+  {
+   "counterparty": "QCOM",
+   "sentences": [
+    "\u2022suppliers of hardware and software for SoC products that are used in servers or embedded into automobiles, autonomous machines, and gaming devices, such as Ambarella, Inc., AMD, Broadcom, Intel, Qualcomm Incorporated, Renesas Electronics Corporation, and Samsung, or companies with internal teams designing SoC products for their own products and services, such as Tesla, Inc.; and"
+   ]
+  },
+  {
+   "counterparty": "SAMSUNG",
+   "sentences": [
+    "We utilize foundries, such as Taiwan Semiconductor Manufacturing Company Limited, or TSMC, and Samsung Electronics Co., Ltd., or Samsung, to produce our semiconductor wafers.",
+    "\u2022suppliers of hardware and software for SoC products that are used in servers or embedded into automobiles, autonomous machines, and gaming devices, such as Ambarella, Inc., AMD, Broadcom, Intel, Qualcomm Incorporated, Renesas Electronics Corporation, and Samsung, or companies with internal teams designing SoC products for their own products and services, such as Tesla, Inc.; and"
+   ]
+  },
+  {
+   "counterparty": "TSLA",
+   "sentences": [
+    "\u2022suppliers of hardware and software for SoC products that are used in servers or embedded into automobiles, autonomous machines, and gaming devices, such as Ambarella, Inc., AMD, Broadcom, Intel, Qualcomm Incorporated, Renesas Electronics Corporation, and Samsung, or companies with internal teams designing SoC products for their own products and services, such as Tesla, Inc.; and"
+   ]
+  },
+  {
+   "counterparty": "TSM",
+   "sentences": [
+    "We utilize foundries, such as Taiwan Semiconductor Manufacturing Company Limited, or TSMC, and Samsung Electronics Co., Ltd., or Samsung, to produce our semiconductor wafers."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue, all of which were primarily attributable to the Compute & Networking segment.",
+  "Direct Customers \u2013 For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue, all of which were primarily attributable to the Compute & Networking segment.",
+  "For fiscal year 2025, sales to one direct customer represented 12% of total revenue and sales to two direct customers each represented 11% of total revenue, all of which were primarily attributable to the Compute & Networking segment.",
+  "For fiscal year 2024, sales to one direct customer represented 13% of total revenue, and were primarily attributable to the Compute & Networking segment.",
+  "Revenue from sales to customers headquartered outside of the United States accounted for 31% and 41% of total revenue for fiscal years 2026 and 2025, respectively.",
+  "Three direct customers accounted for 25%, 18%, and 13% of our accounts receivable balance as of January 25, 2026.",
+  "Two direct customers accounted for 17% and 16% of our accounts receivable balance as of January 26, 2025.",
+  "Revenue from sales to customers headquartered outside of the United States accounted for 31%, 41%, and 48% of total revenue for fiscal years 2026, 2025, and 2024, respectively.",
+  "Direct Customers \u2013 For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue, all of which were primarily attributable to the Compute & Networking segment.",
+  "For fiscal year 2025, sales to one direct customer represented 12% of total revenue and sales to two direct customers each represented 11% of total revenue, all of which were primarily attributable to the Compute & Networking segment.",
+  "For fiscal year 2024, sales to one direct customer represented 13% of total revenue, and were primarily attributable to the Compute & Networking segment."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001045810-26-000069",
+   "filingDate": "2026-08-17",
+   "items": "1.01,2.03,7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm",
+   "candidates": [
+    {
+     "counterparty": "OPENAI",
+     "sentences": [
+      "Pursuant to the Agreements, OpenAI is the tenant; however, in the event of (i) OpenAI\u2019s insolvency resulting in a default under a lease, or (ii) OpenAI\u2019s failure to make payments under a lease (each a \u201cTrigger Event\u201d), NVIDIA will pay an amount generally equal to any shortfall between the guaranteed minimum value of a lease (as set forth in the Agreements) and amounts recovered through a replacement lease or sale.",
+      "NVIDIA\u2019s obligations under an Agreement will terminate upon the earliest to occur of (i) the 20th anniversary of the commencement of the applicable lease, (ii) the termination of the applicable lease by OpenAI in accordance with its terms, (iii) OpenAI achieving a satisfactory credit rating, and (iv) other customary termination events."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-275783",
+   "filingDate": "2026-06-18",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312526275783/d48176d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "In connection with the issuance of the Notes, the Company entered into an Underwriting Agreement dated as of June 15, 2026 (the \u201cUnderwriting Agreement\u201d) with Goldman Sachs & Co.",
+      "Underwriting Agreement, dated as of June 15, 2026, by and among the Company and Goldman Sachs & Co."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+}

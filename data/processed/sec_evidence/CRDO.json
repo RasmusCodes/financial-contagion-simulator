@@ -1,0 +1,239 @@
+{
+ "id": "CRDO",
+ "name": "Credo Technology",
+ "cik": 1807794,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-26-043303",
+  "filingDate": "2026-06-15",
+  "reportDate": "2026-05-02",
+  "primaryDocument": "crdo-20260502.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 2295619000.0,
+   "end": "2026-05-02",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-043303",
+   "form": "10-K",
+   "filed": "2026-06-15"
+  },
+  "equity": {
+   "value": 2063612000.0,
+   "end": "2026-05-02",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-26-043303",
+   "form": "10-K",
+   "filed": "2026-06-15"
+  },
+  "revenue": {
+   "value": 1335116000.0,
+   "end": "2026-05-02",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001628280-26-043303",
+   "form": "10-K",
+   "filed": "2026-06-15"
+  },
+  "cost_of_revenue": {
+   "value": 426767000.0,
+   "end": "2026-05-02",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001628280-26-043303",
+   "form": "10-K",
+   "filed": "2026-06-15"
+  },
+  "operating_income": {
+   "value": 445005000.0,
+   "end": "2026-05-02",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-26-043303",
+   "form": "10-K",
+   "filed": "2026-06-15"
+  },
+  "cash": {
+   "value": 1164952000.0,
+   "end": "2026-05-02",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001628280-26-043303",
+   "form": "10-K",
+   "filed": "2026-06-15"
+  },
+  "short_term_investments": {
+   "value": 278334000.0,
+   "end": "2026-05-02",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001628280-26-043303",
+   "form": "10-K",
+   "filed": "2026-06-15"
+  },
+  "long_term_debt": null,
+  "current_debt": null,
+  "inventory": {
+   "value": 250831000.0,
+   "end": "2026-05-02",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001628280-26-043303",
+   "form": "10-K",
+   "filed": "2026-06-15"
+  },
+  "receivables": {
+   "value": 233377000.0,
+   "end": "2026-05-02",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001628280-26-043303",
+   "form": "10-K",
+   "filed": "2026-06-15"
+  },
+  "current_liabilities": {
+   "value": 197091000.0,
+   "end": "2026-05-02",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001628280-26-043303",
+   "form": "10-K",
+   "filed": "2026-06-15"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.53,
+   "end": "2026-05-02",
+   "customer": "crdo:CustomerAMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.86,
+   "end": "2025-05-03",
+   "customer": "crdo:CustomerAMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.2,
+   "end": "2026-05-02",
+   "customer": "crdo:CustomerBMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.19,
+   "end": "2026-05-02",
+   "customer": "crdo:CustomerCMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.49,
+   "end": "2026-05-02",
+   "customer": "crdo:CustomerAMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.67,
+   "end": "2025-05-03",
+   "customer": "crdo:CustomerAMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.39,
+   "end": "2024-04-27",
+   "customer": "crdo:CustomerAMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.32,
+   "end": "2026-05-02",
+   "customer": "crdo:CustomerBMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.15,
+   "end": "2024-04-27",
+   "customer": "crdo:CustomerCMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AMKR",
+   "sentences": [
+    "\u2022Package, Assembly and Testing: Upon the completion of processing at the foundry, we use third-party contractors for packaging, assembly and testing, including Amkor Technology Inc.",
+    "We also use third-party contract manufacturers for a significant majority of our assembly and test operations, including Amkor, ASE, KYEC and Sigurd for our IC products, and BizLink for our AEC products."
+   ]
+  },
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "The Company accounts for the warrant issued to Amazon.com NV Investment Holdings LLC as an equity instrument, based on the specific terms of the warrant agreement.",
+    "During fiscal year 2022, the Company issued a warrant to Amazon.com NV Investment Holdings LLC (Holder) to purchase an aggregate of up to 4.1 million of our ordinary shares at an exercise price of $10.74 per share (the Customer Warrant).",
+    "Warrant, dated December 28, 2021, issued to Amazon.com NV Investment Holdings LLC"
+   ]
+  },
+  {
+   "counterparty": "GS",
+   "sentences": [
+    "In October 2025, the Company entered into an equity distribution agreement with Goldman Sachs & Co."
+   ]
+  },
+  {
+   "counterparty": "TSM",
+   "sentences": [
+    "In fiscal year 2026, we exclusively used Taiwan Semiconductor Manufacturing Company Limited (TSMC) for semiconductor wafer production.",
+    "We generally do not maintain long-term supply contracts with TSMC or other third-party manufacturers or suppliers, and any disruption in our supply of products or materials, including",
+    "Except for our agreement with BizLink for the manufacture of certain AEC products, we do not maintain long-term supply contracts with TSMC or generally with any of our third-party contract manufacturers or other suppliers.",
+    "None of TSMC, BizLink or our third-party manufacturers or other suppliers have provided contractual assurances to us that adequate capacity will be available to us to meet our anticipated future demand for our solutions.",
+    "If we inaccurately forecast demand for our products, we may be unable to obtain adequate and cost-effective foundry or assembly capacity from TSMC or our other third-party manufacturers or suppliers to meet our customers\u2019 delivery requirements, or we may accumulate excess inventories.",
+    "Moreover, even if we accurately forecast demand for our products, we cannot be sure that TSMC or our other third-party manufacturers or suppliers will allocate sufficient capacity to satisfy our requirements."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "In fiscal 2026, sales to our top 10 customers accounted for approximately 90% of our total revenue.",
+  "In fiscal 2026, we had two customers that accounted for 10% or more of our total revenue.",
+  "In addition, in fiscal 2026, sales to our top 10 customers accounted for approximately 90% of our total revenue."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001628280-25-044360",
+   "filingDate": "2025-10-07",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828025044360/crdo-20251006.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "On October 6, 2025, Credo Technology Group Holding Ltd, a Cayman Islands exempted company (the \u201cCompany\u201d), entered into an equity distribution agreement (the \u201cEquity Distribution Agreement\u201d) with Goldman Sachs & Co.",
+      "Equity Distribution Agreement, dated October 6, 2025 between Credo Technology Group Holding Ltd. and Goldman Sachs & Co."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm"
+}

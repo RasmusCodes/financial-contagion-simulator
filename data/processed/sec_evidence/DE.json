@@ -1,0 +1,142 @@
+{
+ "id": "DE",
+ "name": "Deere",
+ "cik": 315189,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001104659-25-122321",
+  "filingDate": "2025-12-18",
+  "reportDate": "2025-11-02",
+  "primaryDocument": "de-20251102x10k.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 105996000000.0,
+   "end": "2025-11-02",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001104659-25-122321",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "equity": {
+   "value": 25950000000.0,
+   "end": "2025-11-02",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001104659-25-122321",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "revenue": {
+   "value": 45684000000.0,
+   "end": "2025-11-02",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001104659-25-122321",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 9039000000.0,
+   "end": "2024-10-27",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001558370-24-016169",
+   "form": "10-K",
+   "filed": "2024-12-12"
+  },
+  "cash": {
+   "value": 8276000000.0,
+   "end": "2025-11-02",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001104659-25-122321",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 32888000000.0,
+   "end": "2021-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001558370-21-016864",
+   "form": "10-K",
+   "filed": "2021-12-16"
+  },
+  "current_debt": {
+   "value": 13796000000.0,
+   "end": "2025-11-02",
+   "unit": "USD",
+   "tag": "us-gaap:DebtCurrent",
+   "accession": "0001104659-25-122321",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "inventory": {
+   "value": 7406000000.0,
+   "end": "2025-11-02",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001104659-25-122321",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "receivables": null,
+  "current_liabilities": null
+ },
+ "concentrations": [
+  {
+   "value": 0.48,
+   "end": "2025-11-02",
+   "customer": "",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "de:SegmentGeographicalUnitedStatesAndCanadaMember"
+   }
+  },
+  {
+   "value": 0.89,
+   "end": "2025-11-02",
+   "customer": "",
+   "benchmark": "de:FinancingReceivablesMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "de:SegmentGeographicalUnitedStatesAndCanadaMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "2028 Credit Agreement, dated March 24, 2025, among the registrant John Deere Capital Corporation, John Deere Bank S.A., various financial institutions, JPMorgan Chase Bank, N.A., as Administrative Agent, Bank of America, N.A., and Citibank, N.A., as Co-Syndication Agents, and J.P.",
+    "2030 Credit Agreement, dated March 24, 2025, among the registrant, John Deere Capital Corporation, John Deere Bank, S.A., various financial institutions, JPMorgan Chase Bank, N.A., as Administrative Agent, Bank of America, N.A., and Citibank, N.A., as Co-Syndication Agents, and J.P.",
+    "364-Day Credit Agreement, dated March 24, 2025, among the registrant, John Deere Capital Corporation, John Deere Bank S.A., various financial institutions, JPMorgan Chase Bank, N.A., as Administrative Agent, Bank of America, N.A., and Citibank, N.A., as Co-Syndication Agents, and J.P."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "2028 Credit Agreement, dated March 24, 2025, among the registrant John Deere Capital Corporation, John Deere Bank S.A., various financial institutions, JPMorgan Chase Bank, N.A., as Administrative Agent, Bank of America, N.A., and Citibank, N.A., as Co-Syndication Agents, and J.P.",
+    "2030 Credit Agreement, dated March 24, 2025, among the registrant, John Deere Capital Corporation, John Deere Bank, S.A., various financial institutions, JPMorgan Chase Bank, N.A., as Administrative Agent, Bank of America, N.A., and Citibank, N.A., as Co-Syndication Agents, and J.P.",
+    "364-Day Credit Agreement, dated March 24, 2025, among the registrant, John Deere Capital Corporation, John Deere Bank S.A., various financial institutions, JPMorgan Chase Bank, N.A., as Administrative Agent, Bank of America, N.A., and Citibank, N.A., as Co-Syndication Agents, and J.P."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "2028 Credit Agreement, dated March 24, 2025, among the registrant John Deere Capital Corporation, John Deere Bank S.A., various financial institutions, JPMorgan Chase Bank, N.A., as Administrative Agent, Bank of America, N.A., and Citibank, N.A., as Co-Syndication Agents, and J.P.",
+    "2030 Credit Agreement, dated March 24, 2025, among the registrant, John Deere Capital Corporation, John Deere Bank, S.A., various financial institutions, JPMorgan Chase Bank, N.A., as Administrative Agent, Bank of America, N.A., and Citibank, N.A., as Co-Syndication Agents, and J.P.",
+    "364-Day Credit Agreement, dated March 24, 2025, among the registrant, John Deere Capital Corporation, John Deere Bank S.A., various financial institutions, JPMorgan Chase Bank, N.A., as Administrative Agent, Bank of America, N.A., and Citibank, N.A., as Co-Syndication Agents, and J.P."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm"
+}

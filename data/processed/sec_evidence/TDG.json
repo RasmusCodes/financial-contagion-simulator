@@ -1,0 +1,159 @@
+{
+ "id": "TDG",
+ "name": "TransDigm",
+ "cik": 1260221,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001260221-26-000077",
+  "filingDate": "2026-11-10",
+  "reportDate": "2026-09-30",
+  "primaryDocument": "tdg-20260930.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 28014000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001260221-26-000077",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "equity": {
+   "value": -10000000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001260221-26-000077",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "revenue": {
+   "value": 10557000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001260221-26-000077",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "cost_of_revenue": {
+   "value": 4303000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001260221-26-000077",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "operating_income": {
+   "value": 4811000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001260221-26-000077",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "cash": {
+   "value": 2279000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001260221-26-000077",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 19384000000.0,
+   "end": "2020-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001260221-20-000099",
+   "form": "10-K",
+   "filed": "2020-11-12"
+  },
+  "current_debt": {
+   "value": 147000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001260221-26-000077",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "inventory": {
+   "value": 2713000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001260221-26-000077",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "receivables": {
+   "value": 2054000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001260221-26-000077",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "current_liabilities": {
+   "value": 2638000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001260221-26-000077",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "AIRBUS",
+   "sentences": [
+    "Our sales to manufacturers of large commercial aircraft, such as Boeing, Airbus, and related OEM suppliers, as well as manufacturers of business jets have historically experienced periodic downturns."
+   ]
+  },
+  {
+   "counterparty": "BA",
+   "sentences": [
+    "Our sales to manufacturers of large commercial aircraft, such as Boeing, Airbus, and related OEM suppliers, as well as manufacturers of business jets have historically experienced periodic downturns."
+   ]
+  },
+  {
+   "counterparty": "GS",
+   "sentences": [
+    "Amendment No. 10, Loan Modification Agreement and Refinancing Facility Agreement, dated December 14, 2022, to the Second Amended and Restated Credit Agreement, dated June 4, 2014, among TransDigm Inc., TransDigm Group Incorporated, each subsidiary of TransDigm Inc. party thereto, the lenders party thereto, and Goldman Sachs Bank USA, as administrative agent and collateral agent (as successor to Credit Suisse AG) for the lenders",
+    "Amendment No. 11, Loan Modification Agreement and Refinancing Facility Agreement, dated February 24, 2023, to the Second Amended and Restated Credit Agreement, dated June 4, 2014, among TransDigm Inc., TransDigm Group Incorporated, each subsidiary of TransDigm Inc. party thereto, the lenders party thereto, and Goldman Sachs Bank USA, as administrative agent and collateral agent for the lenders**",
+    "Amendment No. 12 to the Second Amended and Restated Credit Agreement, dated June 16, 2023, to the Second Amended and Restated Credit Agreement, dated June 4, 2014, among TransDigm Inc., TransDigm Group Incorporated, each subsidiary of TransDigm Inc. party thereto, the lenders party thereto, and Goldman Sachs Bank USA, as administrative agent and collateral agent for the lenders**",
+    "Amendment No. 13 and Incremental Term Loan Assumption Agreement, dated November 28, 2023, to the Second Amended and Restated Credit Agreement, dated June 4, 2014, among TransDigm Inc., TransDigm Group Incorporated, each subsidiary of TransDigm Inc. party thereto, the lenders party thereto, and Goldman Sachs Bank USA, as administrative agent and collateral agent for the lenders**",
+    "Amendment No. 14 and Incremental Revolving Credit Assumption Agreement, dated February 27, 2024, to the Second Amended and Restated Credit Agreement, dated June 4, 2014, among TransDigm Inc., TransDigm Group Incorporated, each subsidiary of TransDigm Inc. party thereto, the lenders party thereto, and Goldman Sachs Bank USA, as administrative agent and collateral agent for the lenders**",
+    "Amendment No. 15, Loan Modification Agreement and Refinancing Facility Agreement, dated March 22, 2024, relating to the Second Amended and Restated Credit Agreement, dated June 4, 2014, among TransDigm Inc., TransDigm Group Incorporated, each subsidiary of TransDigm Inc. party thereto, the lenders party thereto, and Goldman Sachs Bank USA, as administrative agent and collateral agent for the lenders and Amendment, dated March 22, 2024, relating to the Guarantee and Collateral Agreement, dated June 23, 2006, among TransDigm Inc., TransDigm Group Incorporated, each subsidiary of TransDigm Inc. party thereto, the lenders party thereto, and Goldman Sachs Bank USA, as administrative agent and collateral agent for the lenders**"
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "Fifteenth Amendment to the Receivables Purchase Agreement dated as of July 25, 2023, among TransDigm Receivables LLC, TransDigm Inc., PNC Bank, National Association, as a Committed Purchaser, as Purchaser Agent for its Purchaser Group and as Administrator, and Wells Fargo Bank, National Association, as a Committed Purchaser and as Purchaser Agent for its Purchaser Group**",
+    "Sixteenth Amendment to the Receivables Purchase Agreement dated as of May 28, 2024, among TransDigm Receivables LLC, TransDigm Inc., PNC Bank, National Association, as a Committed Purchaser, as Purchaser Agent for its Purchaser Group and as Administrator, and Wells Fargo Bank, National Association, as a Committed Purchaser and as Purchaser Agent for its Purchaser Group**",
+    "Seventeenth Amendment to the Receivables Purchase Agreement dated as of July 12, 2024, among TransDigm Receivables LLC, TransDigm Inc., PNC Bank, National Association, as a Committed Purchaser, as Purchaser Agent for its Purchaser Group and as Administrator, and Wells Fargo Bank, National Association, as a Committed Purchaser and as Purchaser Agent for its Purchaser Group**",
+    "Eighteenth Amendment to the Receivables Purchase Agreement dated as of July 11, 2025, among TransDigm Receivables LLC, TransDigm Inc., PNC Bank, National Association, as a Committed Purchaser, as Purchaser Agent for its Purchaser Group and as Administrator, and Wells Fargo Bank, National Association, as a Committed Purchaser and as Purchaser Agent for its Purchaser Group**",
+    "Twentieth Amendment to the Receivables Purchase Agreement dated as of July 10, 2026, among TransDigm Receivables LLC, TransDigm Inc., PNC Bank, National Association, as a Committed Purchaser, as Purchaser Agent for its Purchaser Group and as Administrator, and Wells Fargo Bank, National Association, as a Committed Purchaser and as Purchaser Agent for its Purchaser Group**"
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Our top ten customers for fiscal year 2026 accounted for approximately 45% of our net sales, up from 40% in fiscal 2025.",
+  "None of our customers individually accounted for greater than 10% of our net sales for fiscal year 2026.",
+  "Our top ten customers for fiscal year 2026 accounted for approximately 45% of our net sales.",
+  "In fiscal 2026, 2025 and 2024, no customer individually accounted for 10% or more of the Company\u2019s net sales."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000077/tdg-20260930.htm"
+}

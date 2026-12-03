@@ -1,0 +1,77 @@
+{
+ "schema": "qros.run-manifest/1",
+ "project": "financial-contagion-simulator",
+ "experiment": {
+  "name": "FCS-S4-interventions",
+  "family": "synthetic",
+  "model": "fcsim",
+  "model_version": "fcsim-engine-1.0",
+  "tags": [
+   "synthetic"
+  ],
+  "notes": "Which interventions reduce cascades? (equal budgets)"
+ },
+ "code": {
+  "repo": "https://github.com/RasmusCodes/financial-contagion-simulator",
+  "language": "python",
+  "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+  "dirty": true,
+  "command": "python scripts/run_synthetic.py --only s4",
+  "cwd": "."
+ },
+ "params": {
+  "structures": [
+   "erdos_renyi",
+   "scale_free",
+   "core_periphery"
+  ],
+  "n": 100,
+  "budget": 0.25,
+  "k": 10
+ },
+ "seed": 21,
+ "data": [],
+ "results": {
+  "metrics": {
+   "erdos_renyi:baseline": 0.0,
+   "erdos_renyi:capital_uniform": -5.2355,
+   "erdos_renyi:capital_targeted_debtrank": -2.995,
+   "erdos_renyi:capital_targeted_size": -0.90575,
+   "erdos_renyi:capital_targeted_eigenvector": -4.65175,
+   "erdos_renyi:capital_by_exposure": -5.2355,
+   "erdos_renyi:exposure_cap_25pct_capital": -43.21875,
+   "erdos_renyi:compression_bilateral_netting": -0.68775,
+   "scale_free:baseline": 0.0,
+   "scale_free:capital_uniform": -7.069,
+   "scale_free:capital_targeted_debtrank": -1.93025,
+   "scale_free:capital_targeted_size": -0.5045,
+   "scale_free:capital_targeted_eigenvector": -12.0455,
+   "scale_free:capital_by_exposure": -7.334,
+   "scale_free:exposure_cap_25pct_capital": -31.5815,
+   "scale_free:compression_bilateral_netting": -0.914,
+   "core_periphery:baseline": 0.0,
+   "core_periphery:capital_uniform": -4.48625,
+   "core_periphery:capital_targeted_debtrank": -6.41425,
+   "core_periphery:capital_targeted_size": -6.41425,
+   "core_periphery:capital_targeted_eigenvector": -6.41425,
+   "core_periphery:capital_by_exposure": -4.52225,
+   "core_periphery:exposure_cap_25pct_capital": -10.34975,
+   "core_periphery:compression_bilateral_netting": -5.5745
+  },
+  "meta": {
+   "verdict": "see rows"
+  }
+ },
+ "artifacts": [
+  {
+   "name": "result",
+   "path": "result.json"
+  },
+  {
+   "name": "interventions.csv",
+   "path": "interventions.csv"
+  }
+ ],
+ "started_at": "2026-11-29T16:20:39Z",
+ "finished_at": "2026-11-29T16:20:40Z"
+}

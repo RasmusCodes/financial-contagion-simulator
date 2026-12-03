@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/RasmusCodes/financial-contagion-simulator/schemas/importance-result.schema.json",
+  "title": "fcsim.importance-result/1",
+  "description": "Systemic importance: the cascade after each node's default, for every node (fcsim.networks.payload.importance; CLI `fcsim importance`; API GET /api/v1/networks/{id}/importance). Rows sorted by impact_mean_rel_loss, largest first; null for nodes that cannot default.",
+  "type": "object",
+  "required": ["schema", "run_id", "created_at_utc", "model_version", "network", "params", "nodes", "definitions"],
+  "properties": {
+    "schema": {"const": "fcsim.importance-result/1"},
+    "run_id": {"type": "string", "pattern": "^importance-[0-9a-f]{16}$"},
+    "result_type": {"const": "simulation"},
+    "network": {"type": "object", "required": ["id", "sha256"]},
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "kind", "impact_equity_loss_pct", "impact_defaults", "impact_mean_rel_loss", "impact_max_rel_loss", "vulnerability"],
+        "properties": {
+          "impact_equity_loss_pct": {"type": ["number", "null"]},
+          "impact_defaults": {"type": ["number", "null"]},
+          "impact_mean_rel_loss": {"type": ["number", "null"]},
+          "impact_max_rel_loss": {"type": ["number", "null"]},
+          "vulnerability": {"type": ["number", "null"]}
+        }
+      }
+    },
+    "definitions": {"type": "object", "additionalProperties": {"type": "string"}}
+  }
+}

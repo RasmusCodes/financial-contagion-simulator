@@ -1,0 +1,193 @@
+{
+ "id": "NXPI",
+ "name": "NXP Semiconductors",
+ "cik": 1413447,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001413447-26-000008",
+  "filingDate": "2026-02-19",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "nxpi-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 26560000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001413447-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "equity": {
+   "value": 10056000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001413447-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "revenue": {
+   "value": 12269000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001413447-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "cost_of_revenue": {
+   "value": 5553000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001413447-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "operating_income": {
+   "value": 3047000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001413447-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "cash": {
+   "value": 3267000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001413447-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 10972000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001413447-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "current_debt": {
+   "value": 1250000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001413447-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "inventory": {
+   "value": 2577000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001413447-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "receivables": {
+   "value": 1055000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001413447-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "current_liabilities": {
+   "value": 3881000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001413447-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.23,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "nxpi:DistributorsConcentrationRiskMember",
+   "other_dims": {
+    "CounterpartyNameAxis": "nxpi:DistributorAMember"
+   }
+  },
+  {
+   "value": 0.22,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "nxpi:DistributorsConcentrationRiskMember",
+   "other_dims": {
+    "CounterpartyNameAxis": "nxpi:DistributorAMember"
+   }
+  },
+  {
+   "value": 0.21,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "nxpi:DistributorsConcentrationRiskMember",
+   "other_dims": {
+    "CounterpartyNameAxis": "nxpi:DistributorAMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AAPL",
+   "sentences": [
+    "Our 10 largest end customers, some of whom are supplied by distributors, in alphabetical order, are Apple, Aptiv, Aumovio, Bosch, Denso, Harman Auto, Hyundai, LGE Automotive, Samsung and Visteon."
+   ]
+  },
+  {
+   "counterparty": "BCS",
+   "sentences": [
+    "Amended and Restated Revolving Credit Agreement, dated as of August 26, 2022, among NXP B.V., NXP Funding LLC, the several lenders from time to time parties thereto, and Barclays Bank PLC, as administrative agent (incorporated by reference to Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K of NXP Semiconductors N.V. filed on August 29, 2022)",
+    "Amended and Restated Guaranty Agreement, dated as of August 26, 2022, among NXP Semiconductors N.V., NXP USA, Inc. and Barclays Bank PLC, as administrative agent (incorporated by reference to Exhibit 10.2 to the Company\u2019s Current Report on Form 8-K of NXP Semiconductors N.V. filed on August 29, 2022)"
+   ]
+  },
+  {
+   "counterparty": "SAMSUNG",
+   "sentences": [
+    "Our 10 largest end customers, some of whom are supplied by distributors, in alphabetical order, are Apple, Aptiv, Aumovio, Bosch, Denso, Harman Auto, Hyundai, LGE Automotive, Samsung and Visteon."
+   ]
+  },
+  {
+   "counterparty": "STM",
+   "sentences": [
+    "On July 24, 2025, NXP reached a definitive agreement with STMicroelectronics International N.V., under which NXP will sell the business for an amount up to $950 million in cash, including $900 million at closing and up to an additional $50 million subject to the achievement of technical milestones."
+   ]
+  },
+  {
+   "counterparty": "TSM",
+   "sentences": [
+    "For example, we currently participate in a joint venture with Taiwan Semiconductor Manufacturing Company Limited (\u201cTSMC\u201d) called Systems on Silicon Manufacturing Company Pte.",
+    "(\u201cVSMC\u201d), and a joint venture with TSMC, Robert Bosch Gmbh and Infineon Technologies AG called European Semiconductor Manufacturing Company (\u201cESMC\u201d) to create capability for our future manufacturing requirements.",
+    "As of February 19, 2026, the Company operates owned manufacturing facilities primarily in the United States, Netherlands, Malaysia, China, Thailand and Taiwan, as well as in Singapore (SSMC) together with our joint venture partner TSMC.",
+    "Under the terms of our joint venture agreement with TSMC, a portion of this cash can be distributed by way of a dividend to us, but 38.8% of the dividend will be paid to our joint venture partner.",
+    "Ltd., Koninklijke Philips Electronics N.V. and Taiwan Semiconductor Manufacturing Company Ltd."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "No other distributor accounted for greater than 10% of our revenue.",
+  "No direct customer accounted for more than 10% of our revenue in 2025 or 2024.",
+  "One of our distributors accounted for 23% of our revenue in 2025, 22% in 2024 and 21% in 2023.",
+  "No other distributor accounted for greater than 10% of our revenue for 2025, 2024 or 2023.",
+  "No direct customers accounted for more than 10% of our revenue for 2025, 2024 or 2023."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000008/nxpi-20251231.htm"
+}

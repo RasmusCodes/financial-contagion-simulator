@@ -1,0 +1,232 @@
+{
+ "id": "MUFG",
+ "name": "Mitsubishi UFJ Financial Group",
+ "cik": 67088,
+ "annual": {
+  "form": "20-F",
+  "accession": "0001628280-26-047095",
+  "filingDate": "2026-07-06",
+  "reportDate": "2026-03-31",
+  "primaryDocument": "mufg-20260331.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 425581652000000.0,
+   "end": "2026-03-31",
+   "unit": "JPY",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-047095",
+   "form": "20-F",
+   "filed": "2026-07-06"
+  },
+  "equity": {
+   "value": 19573133000000.0,
+   "end": "2026-03-31",
+   "unit": "JPY",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-26-047095",
+   "form": "20-F",
+   "filed": "2026-07-06"
+  },
+  "revenue": {
+   "value": 11867264000000.0,
+   "end": "2026-03-31",
+   "unit": "JPY",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001628280-26-047095",
+   "form": "20-F",
+   "filed": "2026-07-06"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 2365400000000.0,
+   "end": "2026-03-31",
+   "unit": "JPY",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-26-047095",
+   "form": "20-F",
+   "filed": "2026-07-06"
+  },
+  "cash": {
+   "value": 2433800000000.0,
+   "end": "2022-12-01",
+   "unit": "JPY",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000067088-25-000011",
+   "form": "20-F",
+   "filed": "2025-07-07"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 12593062000000.0,
+   "end": "2012-03-31",
+   "unit": "JPY",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001193125-12-309692",
+   "form": "20-F",
+   "filed": "2012-07-23"
+  },
+  "current_debt": {
+   "value": 6731073000000.0,
+   "end": "2019-03-31",
+   "unit": "JPY",
+   "tag": "us-gaap:ShortTermBorrowings",
+   "accession": "0001193125-19-191525",
+   "form": "20-F",
+   "filed": "2019-07-10"
+  },
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": null
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "In addition, with our current investment in Morgan Stanley, we have neither a controlling interest in, nor control over the business operations of, Morgan Stanley.",
+    "Furthermore, although we do not control Morgan Stanley, given the magnitude of our investment, if Morgan Stanley encounters financial or other business difficulties due to adverse changes in the economy, regulatory environment or other factors, we may suffer a financial loss on our investment or damage to our reputation.",
+    "We apply equity method accounting to our investment in Morgan Stanley in our consolidated financial statements.",
+    "In addition, fluctuations in Morgan Stanley\u2019s stock price or in our equity ownership interest in Morgan Stanley may cause us to recognize losses on our investment in Morgan Stanley.",
+    "On October 13, 2008, we formed a global strategic alliance with Morgan Stanley and, as part of the alliance, made an equity investment in Morgan Stanley in the form of convertible and non-convertible preferred stock, and subsequently appointed a representative to Morgan Stanley\u2019s board of directors.",
+    "On May 1, 2010, we and Morgan Stanley integrated our securities and investment banking businesses in Japan into two joint venture securities companies, one of which is Mitsubishi UFJ Morgan Stanley Securities."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "For the fiscal years ended March 31, 2024, 2025 and 2026, the MUFG Group\u2019s Held-to-maturity debt securities were guaranteed by Japanese or U.S. government entities or agencies and had a long history of no credit losses or were rated investment grade."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "6-K",
+   "accession": "0001193125-26-280186",
+   "filingDate": "2026-06-24",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/67088/000119312526280186/d99388d6k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "in Morgan Stanley, if Morgan Stanley\u2019s financial condition or results of operations deteriorate, we may incur substantial losses on our investment.",
+      "Accordingly, Morgan Stanley is our affiliated company accounted for under the equity method."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001193125-25-146111",
+   "filingDate": "2025-06-25",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/67088/000119312525146111/d88641d6k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "Morgan Stanley, if Morgan Stanley\u2019s financial condition or results of operations deteriorate, we may incur substantial losses on our investment.",
+      "Accordingly, Morgan Stanley is our affiliated company accounted for under the equity method."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001193125-25-131068",
+   "filingDate": "2025-05-30",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/67088/000119312525131068/d50908d6k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "Morgan Stanley, if Morgan Stanley\u2019s financial condition or results of operations deteriorate, we may incur substantial losses on our investment.",
+      "Accordingly, Morgan Stanley is our affiliated company accounted for under the equity method."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001193125-24-268350",
+   "filingDate": "2024-12-02",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/67088/000119312524268350/d877964d6k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "MSCO CUSTOMER SECURITIER (Standing Proxy: Morgan Stanley MUFG Securities Co., Ltd.)"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001193125-24-167410",
+   "filingDate": "2024-06-25",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/67088/000119312524167410/d769888d6k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "Morgan Stanley, if Morgan Stanley\u2019s financial condition or results of operations deteriorate, we may incur substantial losses on our investment.",
+      "Accordingly, Morgan Stanley is our affiliated company accounted for under the equity method.",
+      "comprehensive income of associates accounted for using equity method related to Morgan Stanley included in other comprehensive income is 406,491 million yen."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001193125-24-138821",
+   "filingDate": "2024-05-15",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/67088/000119312524138821/d834230d6k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "Morgan Stanley is 106,161 million yen, losses on change in equity related to Morgan Stanley is 22,058 million yen, and share of other comprehensive income of associates accounted for using equity method related to Morgan Stanley included"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001193125-24-034771",
+   "filingDate": "2024-02-14",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/67088/000119312524034771/d25865d6k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "associates accounted for using equity method related to Morgan Stanley included in other comprehensive income is 204,599 million."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001193125-24-023372",
+   "filingDate": "2024-02-05",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/67088/000119312524023372/d754923d6k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "Stanley is 99,295 million, losses on change in equity related to Morgan Stanley is 22,058 million, and share of other comprehensive income of associates accounted for using equity method related to Morgan Stanley included in other comprehensive"
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/67088/000162828026047095/mufg-20260331.htm"
+}

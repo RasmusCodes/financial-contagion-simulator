@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/RasmusCodes/financial-contagion-simulator/schemas/network.schema.json",
+  "title": "fcsim.web-network/1",
+  "description": "An exported network: display data (nodes, edges with evidence), the engine inputs in the order both engines use, default parameters and scenario presets. Written by fcsim.networks.web_export.export; read by the browser terminal, the CLI and the API. Money in millions of the network currency.",
+  "type": "object",
+  "required": ["schema", "id", "title", "as_of", "currency", "generated_at_utc", "model_version", "package_version",
+               "summary", "nodes", "edges", "agents", "engine", "params", "presets"],
+  "properties": {
+    "schema": {"const": "fcsim.web-network/1"},
+    "id": {"type": "string"},
+    "title": {"type": "string"},
+    "description": {"type": "string"},
+    "as_of": {"type": "string"},
+    "currency": {"type": "string"},
+    "generated_at_utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"},
+    "model_version": {"type": "string"},
+    "package_version": {"type": "string"},
+    "summary": {"type": "object", "required": ["nodes", "edges"]},
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "kind", "x", "y"],
+        "properties": {
+          "id": {"type": "string"},
+          "name": {"type": "string"},
+          "kind": {"type": "string", "description": "bank, company, fund, government, asset_class, ..."},
+          "sector": {"type": "string"},
+          "country": {"type": "string"},
+          "x": {"type": "number", "minimum": 0, "maximum": 1},
+          "y": {"type": "number", "minimum": 0, "maximum": 1},
+          "attrs": {"type": ["object", "null"], "description": "balance-sheet and shock attributes (equity, total_assets, pd, rate_sensitivity, ...)"},
+          "attr_sources": {"type": ["object", "null"], "description": "where each attribute came from (XBRL concept, FDIC field, assumption)"}
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["s", "t", "type", "ver"],
+        "properties": {
+          "s": {"type": "integer", "minimum": 0, "description": "index of the source node"},
+          "t": {"type": "integer", "minimum": 0, "description": "index of the target node"},
+          "type": {"type": "string", "description": "relationship type (loan, bond, supply, customer, equity_holding, ...; see fcsim.graph.network.EDGE_TYPES)"},
+          "ver": {"enum": ["filed_quantified", "filed_named", "filed_anonymized", "official_statistics", "company_release",
+                           "press_reported", "derived", "hypothetical"]},
+          "amount": {"type": ["number", "null"]},
+          "share_s": {"type": ["number", "null"]},
+          "share_t": {"type": ["number", "null"]},
+          "as_of": {"type": "string"},
+          "attrs": {"type": "object"},
+          "src": {"type": "array", "items": {"type": "object"}, "description": "evidence: filing URL, form, date, quote"}
+        }
+      }
+    },
+    "agents": {"type": "array", "items": {"type": "integer", "minimum": 0}, "description": "node index of each engine agent (asset classes are not agents)"},
+    "engine": {
+      "type": "object",
+      "required": ["ids", "names", "kind", "equity", "total_assets", "liquid", "revenue", "margin", "runnable", "no_default",
+                   "default_capacity", "inventory_weeks", "A", "F", "S", "C", "Dm", "H", "holdings", "depth", "asset_names"],
+      "properties": {
+        "ids": {"type": "array", "items": {"type": "string"}},
+        "names": {"type": "array", "items": {"type": "string"}},
+        "kind": {"type": "array", "items": {"type": "string"}},
+        "equity": {"$ref": "#/$defs/numOrNull", "description": "null = unknown or unlimited (cannot default endogenously)"},
+        "total_assets": {"$ref": "#/$defs/numOrNull"},
+        "liquid": {"$ref": "#/$defs/numOrNull"},
+        "revenue": {"$ref": "#/$defs/numOrNull"},
+        "margin": {"$ref": "#/$defs/numOrNull"},
+        "runnable": {"$ref": "#/$defs/numOrNull"},
+        "no_default": {"type": "array", "items": {"type": "boolean"}},
+        "immune": {"type": "array", "items": {"type": "boolean"}, "description": "can never be in default (governments)"},
+        "unknown_equity": {"type": "array", "items": {"type": "string"}},
+        "default_capacity": {"$ref": "#/$defs/numOrNull"},
+        "inventory_weeks": {"$ref": "#/$defs/numOrNull"},
+        "A": {"$ref": "#/$defs/triplets", "description": "credit: A[i,j] = exposure of i to j"},
+        "F": {"$ref": "#/$defs/triplets", "description": "funding: F[i,j] = funding i receives from j"},
+        "S": {"$ref": "#/$defs/triplets", "description": "supply: S[i,j] = share of i's inputs from j"},
+        "C": {"$ref": "#/$defs/triplets", "description": "criticality of the input i gets from j (0-1)"},
+        "Dm": {"$ref": "#/$defs/triplets", "description": "demand: Dm[i,j] = share of i's revenue from j"},
+        "H": {"$ref": "#/$defs/triplets", "description": "equity: H[i,j] = value of i's stake in j"},
+        "holdings": {"$ref": "#/$defs/triplets", "description": "holdings[i,k] = value of asset class k held by i"},
+        "depth": {"$ref": "#/$defs/numOrNull", "description": "market depth of each asset class (price impact = sales / depth)"},
+        "asset_names": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "params": {"type": "object", "required": ["lgd", "channels"], "properties": {"channels": {"type": "array", "items": {"enum": ["credit", "funding", "supply", "demand", "equity", "fire_sale"]}}}},
+    "presets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["label", "shocks"],
+        "properties": {"label": {"type": "string"}, "shocks": {"type": "array", "items": {"type": "object", "required": ["type"]}}, "params": {"type": "object"}}
+      }
+    },
+    "notes": {"type": "array", "items": {"type": "string"}},
+    "provenance": {}
+  },
+  "$defs": {
+    "numOrNull": {"type": "array", "items": {"type": ["number", "null"]}},
+    "triplets": {"type": "array", "items": {"type": "array", "prefixItems": [{"type": "integer", "minimum": 0}, {"type": "integer", "minimum": 0}, {"type": "number"}], "minItems": 3, "maxItems": 3}}
+  }
+}

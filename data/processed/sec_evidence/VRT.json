@@ -1,0 +1,283 @@
+{
+ "id": "VRT",
+ "name": "Vertiv",
+ "cik": 1674101,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001674101-26-000008",
+  "filingDate": "2026-02-13",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "vrt-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 12212400000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001674101-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "equity": {
+   "value": 3941300000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001674101-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "revenue": {
+   "value": 0.0,
+   "end": "2019-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001104659-20-032055",
+   "form": "10-K",
+   "filed": "2020-03-12"
+  },
+  "cost_of_revenue": {
+   "value": 6514700000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001674101-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "operating_income": {
+   "value": 1829700000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001674101-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "cash": {
+   "value": 1728400000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001674101-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 2892100000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001674101-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "current_debt": {
+   "value": 20900000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001674101-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "inventory": {
+   "value": 1456500000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001674101-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "receivables": {
+   "value": 3109000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001674101-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "current_liabilities": {
+   "value": 4407000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001674101-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Term Loan Credit Agreement, dated as of March 2, 2020, by and among Vertiv Intermediate Holding II Corporation, Vertiv Group Corporation, as borrower, the lenders party thereto and Citibank, N.A., as administrative agent (incorporated by reference to Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K, filed with the SEC on March 3, 2020).",
+    "Amendment No. 1 to Term Loan Credit Agreement, dated as of March 10, 2021, by and among Vertiv Group Corporation, as borrower, Vertiv Intermediate Holding II Corporation and certain other affiliates of Vertiv Group Corporation, as guarantors, the lenders party thereto and Citibank, N.A., as administrative agent (incorporated by reference to Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K, filed with the SEC on March 10, 2021).",
+    "Amendment No. 2 to Term Loan Credit Agreement, dated as of June 22, 2023, by and among Vertiv Group Corporation, as borrower, Vertiv Intermediate Holding II Corporation and certain other affiliates of Vertiv Group Corporation, as guarantors, the lenders party thereto and Citibank, N.A., as administrative agent (incorporated by reference to Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K, filed with the SEC on June 23, 2023).",
+    "Amendment No. 3 to Term Loan Credit Agreement, dated as of December 13, 2023, by and among Vertiv Group Corporation, as borrower, Vertiv Intermediate Holding II Corporation and certain other affiliates of Vertiv Group Corporation, as guarantors, the lenders party thereto and Citibank, N.A., as administrative agent.",
+    "Amendment No. 4 to Term Loan Credit Agreement, dated as of June 13, 2024, by and among Vertiv Group Corporation, as borrower, Vertiv Intermediate Holding II Corporation and certain other affiliates of Vertiv Group Corporation, as guarantors, the lenders party thereto and Citibank, N.A., as administrative agent (incorporated by reference to Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K, filed with the SEC on June 13, 2024).",
+    "Amendment No. 5 to Term Loan Credit Agreement, dated as of December 13, 2024, by and among Vertiv Group Corporation, as borrower, Vertiv Intermediate Holding II Corporation and certain other affiliates of Vertiv Group Corporation, as guarantors, the lenders party thereto and Citibank, N.A., as administrative agent (incorporated by reference to Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K, filed with the SEC on December 13, 2024)."
+   ]
+  },
+  {
+   "counterparty": "ETN",
+   "sentences": [
+    "Across our three geographic segments, we encounter two principal types of competitors: niche players (e.g., Delta Electronics, Inc., Stulz GmbH, Johnson Controls International PLC, and Socomec Holding SA) and large-scale global competitors (e.g., Schneider Electric, S.E., Eaton Corporation Plc, Legrand SA, and Huawei Investment & Holding Co., Ltd.) We believe we differentiate ourselves through: (i) application expertise and customer collaboration to envision and build future-ready infrastructure;",
+    "These competitors may have comparatively greater financial, technical and marketing resources available to them and would include Schneider Electric, S.E., Eaton Corporation Plc, Legrand SA, and Huawei Investment & Holding Co., Ltd, each of which has a large, global presence and compete directly in the markets in which we operate."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Revolving Credit Agreement, dated as of November 30, 2016, by and among Vertiv Intermediate Holding II Corporation (f/k/a Cortes NP Intermediate Holding II Corporation), Vertiv Group Corporation (f/k/a Cortes NP Acquisition Corporation), as lead borrower, the other borrowers party thereto, the lenders party thereto, JPMorgan Chase Bank, N.A., as administrative agent, and the collateral agents party thereto (incorporated by reference to Exhibit 10.19 to the Company\u2019s Current Report on Form 8-K, filed with the SEC on February 7, 2020).",
+    "Amendment No. 1 to Revolving Credit Agreement, dated as of September 28, 2018, by and among Vertiv Group Corporation, as lead borrower, the other borrowers party thereto, the lenders party thereto, JPMorgan Chase Bank, N.A., as administrative agent, and the other persons party thereto (incorporated by reference to Exhibit 10.20 to the Company\u2019s Current Report on Form 8-K, filed with the SEC on February 7, 2020).",
+    "Amendment No. 2 to Revolving Credit Agreement, dated as of October 19, 2018, by and among Vertiv Intermediate Holding II Corporation, Vertiv Group Corporation, as lead borrower, the other borrowers party thereto, the lenders party thereto, and JPMorgan Chase Bank, N.A., as administrative agent (incorporated by reference to Exhibit 10.21 to the Company\u2019s Current Report on Form 8-K, filed with the SEC on February 7, 2020).",
+    "Amendment No. 3 to Revolving Credit Agreement, dated as of February 15, 2019, by and among Vertiv Intermediate Holding II Corporation, Vertiv Group Corporation, as lead borrower, the other borrowers party thereto, the other credit parties party thereto, the lenders party thereto, JPMorgan Chase Bank, N.A., as administrative agent, and the other persons party thereto (incorporated by reference to Exhibit 10.22 to the Company\u2019s Current Report on Form 8-K, filed with the SEC on February 7, 2020).",
+    "Amendment No. 4 to Revolving Credit Agreement, dated as of January 14, 2020, by and among Vertiv Intermediate Holding II Corporation, Vertiv Group Corporation, as lead borrower, the other borrowers party thereto, the lenders party thereto, JPMorgan Chase Bank, N.A., as administrative agent, and the other persons party thereto (incorporated by reference to Exhibit 10.23 to the Company\u2019s Current Report on Form 8-K, filed with the SEC on February 7, 2020).",
+    "Amendment No. 5 to Revolving Credit Agreement, dated as of March 2, 2020, by and among Vertiv Intermediate Holding II Corporation, Vertiv Group Corporation, as lead borrower, the other borrowers party thereto, the lenders party thereto, JPMorgan Chase Bank, N.A., as administrative agent, and the other persons party thereto (incorporated by reference to Exhibit 10.2 to the Company\u2019s Current Report on Form 8-K, filed with the SEC on March 3, 2020)."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Violations may result in penalties, including fines, debarments from export and import privileges, and loss of authorizations or certifications needed to conduct aspects of our international business, and may harm our ability to enter into contracts with our customers and suppliers who have contracts with the U.S. government."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-088484",
+   "filingDate": "2026-03-03",
+   "items": "1.01,1.02,2.03,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674101/000119312526088484/d105148d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "The Company used the net proceeds from the sale of Notes, together with cash on hand, to repay in full all outstanding indebtedness under its Term Loan Credit Agreement, dated as of March 2, 2020 (as amended, the \u201cTerm Loan Credit Agreement\u201d), among Vertiv Group Corporation, as borrower, the guarantors party thereto, the lenders party thereto, and Citibank, N.A., as administrative agent and collateral agent.",
+      "In connection with the Offering, on February 23, 2026, the Company entered into an Underwriting Agreement (the \u201cUnderwriting Agreement\u201d) with BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated February 23, 2026, among Vertiv Holdings Co and BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "In connection with the Offering, on February 23, 2026, the Company entered into an Underwriting Agreement (the \u201cUnderwriting Agreement\u201d) with BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated February 23, 2026, among Vertiv Holdings Co and BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "On March 3, 2026 (the \u201cClosing Date\u201d), the Company, as borrower, entered into a credit agreement (the \u201cNew Revolving Credit Facility\u201d), with the lenders party thereto and JPMorgan Chase Bank, N.A., as administrative agent.",
+      "Credit Agreement, dated as of March 3, 2026, among Vertiv Holdings Co, the lenders and issuing banks party thereto and JPMorgan Chase Bank, N.A., as administrative agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001628280-25-044836",
+   "filingDate": "2025-10-14",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828025044836/vrt-20251013.htm",
+   "candidates": [
+    {
+     "counterparty": "GE",
+     "sentences": [
+      "He began his career at General Electric, where he served several roles throughout his career from 2005 to 2019, and eventually became Executive Director and CFO of global supply chain and engineering in 2017, where he served until its sale to Wabtec in 2019."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-178982",
+   "filingDate": "2025-08-12",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674101/000119312525178982/d25970d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On August 12, 2025, Vertiv Group Corporation, a Delaware corporation (the \u201cBorrower\u201d) and an indirect wholly-owned subsidiary of Vertiv Holdings Co (the \u201cCompany\u201d), Vertiv Intermediate Holding II Corporation, a Delaware corporation (\u201cHoldings\u201d) and the direct parent of the Borrower, as a guarantor, and certain subsidiaries of the Borrower party thereto as guarantors entered into an Amendment No. 6 to Term Loan Credit Agreement (the \u201cAmendment\u201d) with Citibank, N.A., as administrative agent (in such capacity, the \u201cAdministrative Agent\u201d) and the lenders party thereto.",
+      "Amendment No. 6 to Term Loan Credit Agreement, dated as of August 12, 2025, by and among Vertiv Group Corporation, as borrower, Vertiv Intermediate Holding II Corporation and certain other affiliates of Vertiv Group Corporation, as guarantors, the lenders party thereto and Citibank, N.A., as administrative agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-278680",
+   "filingDate": "2024-12-13",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674101/000119312524278680/d863923d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On December 13, 2024, Vertiv Group Corporation, a Delaware corporation (the \u201cBorrower\u201d) and an indirect wholly-owned subsidiary of Vertiv Holdings Co (the \u201cCompany\u201d), Vertiv Intermediate Holding II Corporation, a Delaware corporation (\u201cHoldings\u201d) and the direct parent of the Borrower, as a guarantor, and certain subsidiaries of the Borrower party thereto as guarantors entered into an Amendment No. 5 to Term Loan Credit Agreement (the \u201cAmendment\u201d) with Citibank, N.A., as administrative agent (in such capacity, the \u201cAdministrative Agent\u201d) and the lenders party thereto.",
+      "Amendment No. 5 to Term Loan Credit Agreement, dated as of December 13, 2024, by and among Vertiv Group Corporation, as borrower, Vertiv Intermediate Holding II Corporation and certain other affiliates of Vertiv Group Corporation, as guarantors, the lenders party thereto and Citibank, N.A., as administrative agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-256070",
+   "filingDate": "2024-11-12",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674101/000119312524256070/d901217d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "On November 12, 2024, Vertiv Group Corporation, a Delaware corporation (the \u201cLead Borrower\u201d), Vertiv Intermediate Holding II Corporation, a Delaware corporation and the direct parent of the Lead Borrower, as a guarantor, and certain subsidiaries of the Lead Borrower party thereto as guarantors or borrowers, as applicable (the \u201cCredit Parties\u201d), each indirect wholly owned subsidiaries of Vertiv Holdings Co (the \u201cCompany\u201d and together with its subsidiaries, \u201cwe\u201d or \u201cour\u201d), entered into Amendment No. 9 to the Revolving Credit Agreement (the \u201cNinth Amendment\u201d), with JPMorgan Chase Bank, N.A., as Administrative Agent and the lenders and other persons party thereto.",
+      "Amendment No. 9 to the Revolving Credit Agreement, dated as of November 12, 2024, by and among Vertiv Intermediate Holding II Corporation, Vertiv Group Corporation, certain other affiliates of Vertiv Group Corporation, as borrowers and guarantors party thereto, JPMorgan Chase Bank, N.A., as administrative agent and the lenders party thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-160352",
+   "filingDate": "2024-06-13",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674101/000119312524160352/d937211d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On June 13, 2024, Vertiv Group Corporation, a Delaware corporation (the \u201cBorrower\u201d) and an indirect wholly-owned subsidiary of Vertiv Holdings Co (the \u201cCompany\u201d), Vertiv Intermediate Holding II Corporation, a Delaware corporation (\u201cHoldings\u201d) and the direct parent of the Borrower, as a guarantor, and certain subsidiaries of the Borrower party thereto as guarantors entered into an Amendment No. 4 to Term Loan Credit Agreement (the \u201cAmendment\u201d) with Citibank, N.A., as administrative agent (in such capacity, the \u201cAdministrative Agent\u201d) and the lenders party thereto.",
+      "Amendment No. 4 to Term Loan Credit Agreement, dated as of June 13, 2024, by and among Vertiv Group Corporation, as borrower, Vertiv Intermediate Holding II Corporation and certain other affiliates of Vertiv Group Corporation, as guarantors, the lenders party thereto and Citibank, N.A., as administrative agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-038556",
+   "filingDate": "2024-02-16",
+   "items": "1.01,2.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674101/000119312524038556/d595876d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "On February 16, 2024, Vertiv Group Corporation, a Delaware corporation (the \u201cLead Borrower\u201d), Vertiv Intermediate Holding II Corporation, a Delaware corporation and the direct parent of the Lead Borrower, as a guarantor, and certain subsidiaries of the Lead Borrower party thereto as guarantors or borrowers, as applicable (the \u201cCredit Parties\u201d), each indirect wholly owned subsidiaries of Vertiv Holdings Co (the \u201cCompany\u201d and together with its subsidiaries, \u201cwe\u201d or \u201cour\u201d), entered into Amendment No. 8 to the Revolving Credit Agreement (the \u201cEighth Amendment\u201d), with JPMorgan Chase Bank, N.A., as Administrative Agent and the lenders and other persons party thereto.",
+      "Amendment No. 8 to the Revolving Credit Agreement, dated as of February 16, 2024, by and among Vertiv Intermediate Holding II Corporation, Vertiv Group Corporation, certain other affiliates of Vertiv Group Corporation, as borrowers and guarantors party thereto, JPMorgan Chase Bank, N.A., as administrative agent and the lenders party thereto."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm"
+}

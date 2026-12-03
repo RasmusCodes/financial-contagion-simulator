@@ -1,0 +1,434 @@
+{
+ "schema": "fcsim.experiment-result/1",
+ "experiment_id": "FCS-I-industrial-systemic",
+ "title": "Who is systemically important in the industrial networks?",
+ "kind": "descriptive",
+ "question": "Which companies' defaults cause the largest losses to others, and is the ranking robust to parameters the filings do not disclose?",
+ "preregistered": false,
+ "verdict": "descriptive",
+ "created_at_utc": "2026-12-03T00:56:39Z",
+ "model_version": "fcsim-engine-1.0",
+ "package_version": "1.0.0",
+ "code": {
+  "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+  "dirty": true
+ },
+ "data": [
+  {
+   "dataset": "curated_relationships",
+   "sha256": "269a68d98a2bf79050606837adac48e112b25a84ec7a98d82892a2d4b2cce180",
+   "retrieved_at_utc": "2026-12-01T06:19:44Z",
+   "source": "sec",
+   "url": ""
+  },
+  {
+   "dataset": "sec_evidence_summary",
+   "sha256": "ad9b4be3b247d803f462eb8f6ad07beb9f196478308380f17cb4fd1d39810615",
+   "retrieved_at_utc": "2026-12-01T01:09:23Z",
+   "source": "sec",
+   "url": ""
+  }
+ ],
+ "params": {
+  "grid": {
+   "lgd": [
+    0.4,
+    0.6,
+    0.8
+   ],
+   "horizon_years": [
+    0.25,
+    0.5
+   ],
+   "default_input_share": [
+    0.05,
+    0.15
+   ],
+   "default_criticality": [
+    0.3,
+    0.7
+   ]
+  }
+ },
+ "seed": null,
+ "tables": [
+  "networks.csv",
+  "top_nodes.csv"
+ ],
+ "result": {
+  "networks": {
+   "aerospace": {
+    "title": "Aerospace",
+    "nodes": 38,
+    "edges": 63,
+    "defaultable_nodes": 37,
+    "top": [
+     {
+      "id": "FTAI:CUSTOMER_A",
+      "name": "Unnamed customer A of FTAI Aviation",
+      "impact": 0.003906379519072082
+     },
+     {
+      "id": "FTAI:CUSTOMER_B",
+      "name": "Unnamed customer B of FTAI Aviation",
+      "impact": 0.0030049073223631386
+     },
+     {
+      "id": "AIRBUS",
+      "name": "Airbus",
+      "impact": 0.0020490507002929198
+     },
+     {
+      "id": "BA",
+      "name": "Boeing",
+      "impact": 0.0014795779534448276
+     },
+     {
+      "id": "RTX",
+      "name": "RTX",
+      "impact": 0.0007875136717437833
+     },
+     {
+      "id": "GE",
+      "name": "GE Aerospace",
+      "impact": 0.0006375043724041562
+     },
+     {
+      "id": "NOC",
+      "name": "Northrop Grumman",
+      "impact": 0.00025122388925566267
+     },
+     {
+      "id": "LMT",
+      "name": "Lockheed Martin",
+      "impact": 0.00018192074739203606
+     },
+     {
+      "id": "VSAT",
+      "name": "Viasat",
+      "impact": 0.0001732578546590842
+     },
+     {
+      "id": "ATI",
+      "name": "ATI",
+      "impact": 9.152466884149121e-05
+     }
+    ],
+    "rank_stability": 0.9808114035087719,
+    "rank_stability_min": 0.9517543859649122,
+    "mean_impact": 0.00034374547900902316,
+    "max_impact": 0.003906379519072082,
+    "share_nodes_with_impact": 0.39473684210526316
+   },
+   "ai_infra": {
+    "title": "AI infrastructure",
+    "nodes": 83,
+    "edges": 135,
+    "defaultable_nodes": 83,
+    "top": [
+     {
+      "id": "OPENAI",
+      "name": "OpenAI",
+      "impact": 0.011301563191192375
+     },
+     {
+      "id": "META",
+      "name": "Meta Platforms",
+      "impact": 0.008415028650713688
+     },
+     {
+      "id": "IREN",
+      "name": "IREN",
+      "impact": 0.008054990686151571
+     },
+     {
+      "id": "MSFT",
+      "name": "Microsoft",
+      "impact": 0.00726970676600464
+     },
+     {
+      "id": "JBL:CUSTOMER_A",
+      "name": "Unnamed customer A of Jabil",
+      "impact": 0.0058944014811166115
+     },
+     {
+      "id": "NVDA",
+      "name": "NVIDIA",
+      "impact": 0.004198204564307215
+     },
+     {
+      "id": "CLS:CUSTOMER_A",
+      "name": "Unnamed customer A of Celestica",
+      "impact": 0.0036646134747536628
+     },
+     {
+      "id": "BAC",
+      "name": "Bank of America",
+      "impact": 0.0017970639647122127
+     },
+     {
+      "id": "CLS:CUSTOMER_B",
+      "name": "Unnamed customer B of Celestica",
+      "impact": 0.0016032683952047274
+     },
+     {
+      "id": "CLS:CUSTOMER_C",
+      "name": "Unnamed customer C of Celestica",
+      "impact": 0.0013742300530326255
+     }
+    ],
+    "rank_stability": 0.9487280563439503,
+    "rank_stability_min": 0.8719646799116997,
+    "mean_impact": 0.000838162908856871,
+    "max_impact": 0.011301563191192375,
+    "share_nodes_with_impact": 0.7349397590361446
+   },
+   "datacenters": {
+    "title": "Data centers and their power supply",
+    "nodes": 55,
+    "edges": 93,
+    "defaultable_nodes": 55,
+    "top": [
+     {
+      "id": "META",
+      "name": "Meta Platforms",
+      "impact": 0.008860573061345094
+     },
+     {
+      "id": "FLUIDSTACK",
+      "name": "Fluidstack",
+      "impact": 0.008709767682901078
+     },
+     {
+      "id": "IREN",
+      "name": "IREN",
+      "impact": 0.0077319705222166305
+     },
+     {
+      "id": "MSFT",
+      "name": "Microsoft",
+      "impact": 0.0070597472182951935
+     },
+     {
+      "id": "JPM",
+      "name": "JPMorgan Chase",
+      "impact": 0.0035641012568368505
+     },
+     {
+      "id": "WFC",
+      "name": "Wells Fargo",
+      "impact": 0.0034464205121772003
+     },
+     {
+      "id": "BE:CUSTOMER_A",
+      "name": "Unnamed customer A of Bloom Energy",
+      "impact": 0.0026504229473933182
+     },
+     {
+      "id": "AEP",
+      "name": "American Electric Power",
+      "impact": 0.0023134332501360713
+     },
+     {
+      "id": "BE:CUSTOMER_B",
+      "name": "Unnamed customer B of Bloom Energy",
+      "impact": 0.0008012906585142583
+     },
+     {
+      "id": "BAC",
+      "name": "Bank of America",
+      "impact": 0.0007423755764179968
+     }
+    ],
+    "rank_stability": 0.9380390664637238,
+    "rank_stability_min": 0.8386605783866058,
+    "mean_impact": 0.0009088610720111145,
+    "max_impact": 0.008860573061345094,
+    "share_nodes_with_impact": 0.6545454545454545
+   },
+   "energy": {
+    "title": "Energy infrastructure",
+    "nodes": 39,
+    "edges": 49,
+    "defaultable_nodes": 39,
+    "top": [
+     {
+      "id": "JPM",
+      "name": "JPMorgan Chase",
+      "impact": 0.005266771415335707
+     },
+     {
+      "id": "BE:CUSTOMER_A",
+      "name": "Unnamed customer A of Bloom Energy",
+      "impact": 0.0033319602767230287
+     },
+     {
+      "id": "ENPH:CUSTOMER_A",
+      "name": "Unnamed customer A of Enphase Energy",
+      "impact": 0.0018211669947886318
+     },
+     {
+      "id": "SMFG",
+      "name": "Sumitomo Mitsui Financial Group",
+      "impact": 0.0017104078427478638
+     },
+     {
+      "id": "WFC",
+      "name": "Wells Fargo",
+      "impact": 0.001674750273644185
+     },
+     {
+      "id": "MFG",
+      "name": "Mizuho Financial Group",
+      "impact": 0.0015830655229621547
+     },
+     {
+      "id": "T",
+      "name": "AT&T",
+      "impact": 0.0014061243555995267
+     },
+     {
+      "id": "BE:CUSTOMER_B",
+      "name": "Unnamed customer B of Bloom Energy",
+      "impact": 0.0010073368278464962
+     },
+     {
+      "id": "BAC",
+      "name": "Bank of America",
+      "impact": 0.0009388867584109957
+     },
+     {
+      "id": "BE:CUSTOMER_C",
+      "name": "Unnamed customer C of Bloom Energy",
+      "impact": 0.000929849379550612
+     }
+    ],
+    "rank_stability": 0.9634353741496599,
+    "rank_stability_min": 0.9251700680272109,
+    "mean_impact": 0.0005538427144591567,
+    "max_impact": 0.005266771415335707,
+    "share_nodes_with_impact": 0.5384615384615384
+   },
+   "industrial": {
+    "title": "Industrial equipment",
+    "nodes": 25,
+    "edges": 28,
+    "defaultable_nodes": 25,
+    "top": [
+     {
+      "id": "BAC",
+      "name": "Bank of America",
+      "impact": 0.0027794840294840272
+     },
+     {
+      "id": "PCAR",
+      "name": "PACCAR",
+      "impact": 0.00258739844464767
+     },
+     {
+      "id": "DAIMLER",
+      "name": "Daimler Truck",
+      "impact": 0.001546595472028684
+     },
+     {
+      "id": "TRATON",
+      "name": "Traton",
+      "impact": 0.0008592197066826027
+     },
+     {
+      "id": "CMI",
+      "name": "Cummins",
+      "impact": 0.00011586281976718698
+     },
+     {
+      "id": "ROK",
+      "name": "Rockwell Automation",
+      "impact": 0.00011242109163578086
+     },
+     {
+      "id": "ALSN",
+      "name": "Allison Transmission",
+      "impact": 8.843392218519683e-06
+     }
+    ],
+    "rank_stability": 0.9931972789115645,
+    "rank_stability_min": 0.9727891156462586,
+    "mean_impact": 0.0003203929982585789,
+    "max_impact": 0.0027794840294840272,
+    "share_nodes_with_impact": 0.28
+   },
+   "semis": {
+    "title": "Semiconductor supply chain",
+    "nodes": 71,
+    "edges": 84,
+    "defaultable_nodes": 71,
+    "top": [
+     {
+      "id": "QCOM:CUSTOMER_A",
+      "name": "Unnamed customer A of Qualcomm",
+      "impact": 0.006326565109560727
+     },
+     {
+      "id": "QCOM:CUSTOMER_B",
+      "name": "Unnamed customer B of Qualcomm",
+      "impact": 0.005751422826873394
+     },
+     {
+      "id": "AAPL",
+      "name": "Apple",
+      "impact": 0.005019080413502428
+     },
+     {
+      "id": "KLAC:CUSTOMER_A",
+      "name": "Unnamed customer A of KLA",
+      "impact": 0.0014093702509827357
+     },
+     {
+      "id": "NVDA:CUSTOMER_A",
+      "name": "Unnamed customer A of NVIDIA",
+      "impact": 0.001123227172788984
+     },
+     {
+      "id": "WOLF:CUSTOMER_B",
+      "name": "Unnamed customer B of Wolfspeed",
+      "impact": 0.0009322880629589147
+     },
+     {
+      "id": "NXPI:CUSTOMER_A",
+      "name": "Unnamed customer A of NXP Semiconductors",
+      "impact": 0.0009261190372201614
+     },
+     {
+      "id": "INTC",
+      "name": "Intel",
+      "impact": 0.0008365213160688719
+     },
+     {
+      "id": "TER:CUSTOMER_A",
+      "name": "Unnamed customer A of Teradyne",
+      "impact": 0.0008136688459768044
+     },
+     {
+      "id": "NVDA:CUSTOMER_B",
+      "name": "Unnamed customer B of NVIDIA",
+      "impact": 0.0007147809281384422
+     }
+    ],
+    "rank_stability": 0.9767033302780325,
+    "rank_stability_min": 0.9450045829514208,
+    "mean_impact": 0.0004262037918229672,
+    "max_impact": 0.006326565109560727,
+    "share_nodes_with_impact": 0.647887323943662
+   }
+  },
+  "summary_text": "Impact of a single node's default on everyone else's equity, under base parameters, with the mean Kendall tau of the ranking across a 24-point grid of undisclosed parameters. Aerospace: Unnamed customer A of FTAI Aviation (0.4%), Unnamed customer B of FTAI Aviation (0.3%), Airbus (0.2%); rank stability tau 0.98 | AI infrastructure: OpenAI (1.1%), Meta Platforms (0.8%), IREN (0.8%); rank stability tau 0.95 | Data centers and their power supply: Meta Platforms (0.9%), Fluidstack (0.9%), IREN (0.8%); rank stability tau 0.94 | Energy infrastructure: JPMorgan Chase (0.5%), Unnamed customer A of Bloom Energy (0.3%), Unnamed customer A of Enphase Energy (0.2%); rank stability tau 0.96 | Industrial equipment: Bank of America (0.3%), PACCAR (0.3%), Daimler Truck (0.2%); rank stability tau 0.99 | Semiconductor supply chain: Unnamed customer A of Qualcomm (0.6%), Unnamed customer B of Qualcomm (0.6%), Apple (0.5%); rank stability tau 0.98",
+  "headline_metrics": {
+   "aerospace_rank_stability": 0.9808114035087719,
+   "ai_infra_rank_stability": 0.9487280563439503,
+   "datacenters_rank_stability": 0.9380390664637238,
+   "energy_rank_stability": 0.9634353741496599,
+   "industrial_rank_stability": 0.9931972789115645,
+   "semis_rank_stability": 0.9767033302780325
+  }
+ }
+}

@@ -1,0 +1,331 @@
+{
+ "id": "HUBB",
+ "name": "Hubbell",
+ "cik": 48898,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-26-007500",
+  "filingDate": "2026-02-12",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "hubb-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 8228800000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-007500",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "equity": {
+   "value": 3847900000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-26-007500",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "revenue": {
+   "value": 5844600000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001628280-26-007500",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "cost_of_revenue": {
+   "value": 3780500000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001628280-26-007500",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "operating_income": {
+   "value": 1208800000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-26-007500",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "cash": {
+   "value": 482500000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001628280-26-007500",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "short_term_investments": {
+   "value": 15400000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001628280-26-007500",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "long_term_debt": {
+   "value": 2036300000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001628280-26-007500",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "current_debt": {
+   "value": 15000000.0,
+   "end": "2023-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001628280-25-005311",
+   "form": "10-K",
+   "filed": "2025-02-13"
+  },
+  "inventory": {
+   "value": 1083800000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001628280-26-007500",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 1508700000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001628280-26-007500",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.42,
+   "end": "2025-12-31",
+   "customer": "hubb:TopTenCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.07,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:NonUsMember"
+   }
+  },
+  {
+   "value": 0.08,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:NonUsMember"
+   }
+  },
+  {
+   "value": 0.08,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:NonUsMember"
+   }
+  },
+  {
+   "value": 0.33,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CA"
+   }
+  },
+  {
+   "value": 0.24,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:GB"
+   }
+  },
+  {
+   "value": 0.19,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:BR"
+   }
+  },
+  {
+   "value": 0.09,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:AssetsTotalMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:NonUsMember"
+   }
+  },
+  {
+   "value": 0.1,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:AssetsTotalMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:NonUsMember"
+   }
+  },
+  {
+   "value": 0.1,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:AssetsTotalMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:NonUsMember"
+   }
+  },
+  {
+   "value": 0.21,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:AssetsTotalMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:GB"
+   }
+  },
+  {
+   "value": 0.18,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:AssetsTotalMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:BR"
+   }
+  },
+  {
+   "value": 0.14,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:AssetsTotalMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:ES"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "On September 29, 2025, the Company entered into a Term Loan Agreement (the \"2025 Term Loan Agreement\") with a syndicate of lenders and JPMorgan Chase Bank, N.A., as administrative agent.",
+    "On March 25, 2025, the Company, as borrower, and each foreign subsidiary borrower from time to time party thereto (collectively, the \u201cForeign Subsidiary Borrowers\u201d) entered into a five-year credit agreement with a syndicate of lenders and JPMorgan Chase Bank, N.A., as administrative agent, that provides for a $1.0 billion committed unsecured revolving credit facility (the \u201cRevolving Credit Agreement\u201d).",
+    "Credit Agreement dated as of January 31, 2018, among Hubbell Incorporated, Hubbell Power Holdings S.\u00e0 r.l., Harvey Hubbell Holdings S.\u00e0 r.l., the Lenders party hereto, the Issuing Banks party hereto and JPMorgan Chase Bank, N.A., as Administrative Agent",
+    "Credit Agreement, dated as of March 25, 2025, by and among Hubbell Incorporated, each foreign subsidiary borrower from time to time party thereto, the lenders from time to time party thereto and JPMorgan Chase Bank, N.A. as Administrative Agent",
+    "Term Loan Agreement, dated as of September 29, 2025, by and among Hubbell Incorporated, the Lenders party thereto and JPMorgan Chase Bank, N.A. as Administrative Agent"
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "In prior years, the U.S. government has announced and, in some cases, implemented new approaches to trade policy, including renegotiating, or potentially terminating, certain existing bilateral or multi-lateral trade agreements, such as the North American Free Trade Agreement (\u201cNAFTA\u201d), which was replaced by the U.S.-Mexico-Canada Agreement on July 1, 2020, and is currently up for review in 2026, as well as implementing the imposition of additional tariffs on certain foreign goods, including finished products and raw materials such as steel and aluminum."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-227142",
+   "filingDate": "2026-05-15",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/48898/000119312526227142/d147999d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "On May 15, 2026, Hubbell, as borrower, entered into a Term Loan Agreement (the \u201cTerm Loan Agreement\u201d) with a syndicate of lenders and JPMorgan Chase Bank, N.A., as administrative agent.",
+      "Term Loan Agreement, dated as of May 15, 2026, by and among Hubbell Incorporated, the Lenders party thereto and JPMorgan Chase Bank, N.A. as Administrative Agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-204099",
+   "filingDate": "2026-05-04",
+   "items": "1.01,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/48898/000119312526204099/d133302d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "On May 1, 2026, in connection with its entry into the Agreement, Hubbell Incorporated entered into a commitment letter (the \u201cCommitment Letter\u201d), with JPMorgan Chase Bank, N.A."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-226831",
+   "filingDate": "2025-10-01",
+   "items": "1.01,2.03,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/48898/000119312525226831/d20947d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "On September 29, 2025, Hubbell, as borrower, entered into a Term Loan Agreement (the \u201cTerm Loan Agreement\u201d) with a syndicate of lenders and JPMorgan Chase Bank, N.A., as administrative agent.",
+      "Term Loan Agreement, dated as of September 29, 2025, by and among Hubbell Incorporated, the Lenders party thereto and JPMorgan Chase Bank, N.A. as Administrative Agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-064096",
+   "filingDate": "2025-03-26",
+   "items": "1.01,1.02,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/48898/000119312525064096/d942784d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "On March 25, 2025, Hubbell Incorporated (the \u201cCompany\u201d), as borrower, and each foreign subsidiary borrower from time to time party thereto (collectively, the \u201cForeign Subsidiary Borrowers\u201d and, together with the Company, the \u201cBorrowers\u201d) entered into a five-year credit agreement with a syndicate of lenders and JPMorgan Chase Bank, N.A., as administrative agent, that provides for a $1.0 billion committed unsecured revolving credit facility (the \u201cRevolving Credit Agreement\u201d).",
+      "In connection with entry into the Revolving Credit Agreement, on March 25, 2025, the Company terminated all commitments under the Company\u2019s existing Credit Agreement, dated as of March 12, 2021, by and among the Company and its subsidiaries Hubbell Power Holdings S.\u00e0 r.l. and Harvey Hubbell Holdings S.\u00e0 r.l., the lenders party thereto from time to time and JPMorgan Chase Bank, N.A. as Administrative Agent, as amended, restated, supplemented or otherwise modified prior to the effective date of the Revolving Credit Agreement.",
+      "Credit Agreement, dated as of March 25, 2025, by and among Hubbell Incorporated, each foreign subsidiary borrower from time to time party thereto, the lenders from time to time party thereto and JPMorgan Chase Bank, N.A. as Administrative Agent."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/48898/000162828026007500/hubb-20251231.htm"
+}

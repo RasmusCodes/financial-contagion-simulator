@@ -1,0 +1,134 @@
+{
+ "id": "EMR",
+ "name": "Emerson Electric",
+ "cik": 32604,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000032604-26-000054",
+  "filingDate": "2026-11-09",
+  "reportDate": "2026-09-30",
+  "primaryDocument": "emr-20260930.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 41814000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000032604-26-000054",
+   "form": "10-K",
+   "filed": "2026-11-09"
+  },
+  "equity": {
+   "value": 20740000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000032604-26-000054",
+   "form": "10-K",
+   "filed": "2026-11-09"
+  },
+  "revenue": {
+   "value": 24412000000.0,
+   "end": "2012-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000032604-12-000012",
+   "form": "10-K",
+   "filed": "2012-11-20"
+  },
+  "cost_of_revenue": {
+   "value": 8854000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000032604-26-000054",
+   "form": "10-K",
+   "filed": "2026-11-09"
+  },
+  "operating_income": null,
+  "cash": {
+   "value": 2354000000.0,
+   "end": "2021-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000032604-22-000041",
+   "form": "10-K",
+   "filed": "2022-11-14"
+  },
+  "short_term_investments": {
+   "value": 99000000.0,
+   "end": "2016-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000032604-16-000105",
+   "form": "10-K",
+   "filed": "2016-11-16"
+  },
+  "long_term_debt": {
+   "value": 7508000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000032604-26-000054",
+   "form": "10-K",
+   "filed": "2026-11-09"
+  },
+  "current_debt": {
+   "value": 766000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000032604-26-000054",
+   "form": "10-K",
+   "filed": "2026-11-09"
+  },
+  "inventory": {
+   "value": 2432000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000032604-26-000054",
+   "form": "10-K",
+   "filed": "2026-11-09"
+  },
+  "receivables": {
+   "value": 3317000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000032604-26-000054",
+   "form": "10-K",
+   "filed": "2026-11-09"
+  },
+  "current_liabilities": {
+   "value": 10118000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000032604-26-000054",
+   "form": "10-K",
+   "filed": "2026-11-09"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BX",
+   "sentences": [
+    "\u2022On May 31, 2023, the Company completed the sale of a majority stake in its Climate Technologies business to private equity funds managed by Blackstone.",
+    "On May 31, 2023, the Company completed the sale of a majority stake in its Climate Technologies business to private equity funds managed by Blackstone."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "4(b) Agreement of Resignation, Appointment and Acceptance dated as of April 26, 2019 by and among Emerson Electric Co., Computershare Trust Company, N.A., as successor to Wells Fargo Bank, National Association, as successor trustee, and The Bank of New York Mellon Trust Company, N.A., as resigning trustee, incorporated by reference to the Company's Form 8-K dated May 15, 2019, filed on May 17, 2019, File No. 1-278, Exhibit 4.4."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/32604/000003260426000054/emr-20260930.htm"
+}

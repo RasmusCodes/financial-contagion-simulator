@@ -1,0 +1,215 @@
+{
+ "id": "AAL",
+ "name": "American Airlines",
+ "cik": 6201,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000006201-26-000014",
+  "filingDate": "2026-02-18",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "aal-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 61774000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000006201-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "equity": {
+   "value": -3727000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000006201-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "revenue": {
+   "value": 54633000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0000006201-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 1467000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000006201-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "cash": {
+   "value": 1140000000.0,
+   "end": "2013-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000006201-14-000004",
+   "form": "10-K",
+   "filed": "2014-02-28"
+  },
+  "short_term_investments": {
+   "value": 4771000000.0,
+   "end": "2017-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000006201-18-000009",
+   "form": "10-K",
+   "filed": "2018-02-21"
+  },
+  "long_term_debt": {
+   "value": 6735000000.0,
+   "end": "2012-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000006201-13-000023",
+   "form": "10-K",
+   "filed": "2013-02-20"
+  },
+  "current_debt": {
+   "value": 3641000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000006201-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "inventory": null,
+  "receivables": {
+   "value": 2075000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000006201-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "current_liabilities": {
+   "value": 24492000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000006201-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.86,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:WorkforceSubjectToCollectiveBargainingArrangementsMember",
+   "risk_type": "us-gaap:UnionizedEmployeesConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.15,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:WorkforceSubjectToCollectiveBargainingArrangementsExpiringWithinOneYearMember",
+   "risk_type": "us-gaap:UnionizedEmployeesConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.87,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:WorkforceSubjectToCollectiveBargainingArrangementsMember",
+   "risk_type": "us-gaap:UnionizedEmployeesConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "aal:AmericanAirlinesIncMember"
+   }
+  },
+  {
+   "value": 0.01,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:WorkforceSubjectToCollectiveBargainingArrangementsExpiringWithinOneYearMember",
+   "risk_type": "us-gaap:UnionizedEmployeesConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "aal:AmericanAirlinesIncMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AIRBUS",
+   "sentences": [
+    "We also announced over 20 new routes for customers to explore in 2026, including our first trans-Atlantic route to be flown by the Airbus A321XLR from New York to Edinburgh, Scotland.",
+    "For example, all of our mainline aircraft were manufactured by either Airbus or Boeing and all of our regional aircraft were manufactured by either Bombardier or Embraer.",
+    "During 2025, American accepted delivery of 40 mainline aircraft including 23 Boeing 737-8 MAX, 11 Boeing 787-9, five Airbus A321XLR and one Airbus A321neo and returned one leased mainline aircraft.",
+    "(3)In 2024, we entered into a sales agreement for certain Airbus A330 aircraft, resulting in a $42 million gain.",
+    "(2)In 2024, we entered into a sales agreement for certain Airbus A330 aircraft, resulting in a $42 million gain.",
+    "(2)In 2024, American entered into a sales agreement for certain Airbus A330 aircraft, resulting in a $42 million gain."
+   ]
+  },
+  {
+   "counterparty": "ALK",
+   "sentences": [
+    "We also have established strategic alliances with Alaska Airlines and Qatar Airways that deliver to our customers an improved network offering and enhanced loyalty program reciprocity, among other benefits.",
+    "As a result, American and Alaska Airlines, in partnership with Breakthrough Energy Ventures and other oneworld carriers, led the launch of a new investment fund that seeks to accelerate the global development of long-term, lower emissions aviation fuel solutions designed to be cost effective and scalable."
+   ]
+  },
+  {
+   "counterparty": "BA",
+   "sentences": [
+    "For example, all of our mainline aircraft were manufactured by either Airbus or Boeing and all of our regional aircraft were manufactured by either Bombardier or Embraer.",
+    "During 2025, American accepted delivery of 40 mainline aircraft including 23 Boeing 737-8 MAX, 11 Boeing 787-9, five Airbus A321XLR and one Airbus A321neo and returned one leased mainline aircraft.",
+    "Our principal investing activities in 2025 included $3.8 billion of capital expenditures, which primarily related to the purchase of 23 Boeing 737 MAX aircraft, 12 Embraer E175 aircraft, eight Bombardier CRJ900 aircraft, six Boeing 787-9 aircraft, five Airbus A321XLR aircraft, two Boeing 737-800 aircraft lease repurchases, one Airbus A321neo aircraft, one Airbus A320 aircraft lease repurchase and eight aircraft engines.",
+    "Our principal investing activities in 2024 included $2.7 billion of capital expenditures, which primarily related to the purchase of 16 Embraer E175 aircraft, six Boeing 737 MAX aircraft, four Airbus A321neo aircraft, four Boeing 737-800 aircraft lease repurchases, two Bombardier CRJ900 aircraft, one Airbus A320 aircraft lease repurchase, 48 aircraft engines and aircraft purchase deposits.",
+    "American\u2019s principal investing activities in 2025 included $3.7 billion of capital expenditures, which primarily related to the purchase of 23 Boeing 737 MAX aircraft, 12 Embraer E175 aircraft, eight Bombardier CRJ900 aircraft, six Boeing 787-9 aircraft, five Airbus A321XLR aircraft, two Boeing 737-800 aircraft lease repurchases, one Airbus A321neo aircraft, one Airbus A320 aircraft lease repurchase and eight aircraft engines.",
+    "American\u2019s principal investing activities in 2024 included $2.6 billion of capital expenditures, which primarily related to the purchase of 16 Embraer E175 aircraft, six Boeing 737 MAX aircraft, four Airbus A321neo aircraft, four Boeing 737-800 aircraft lease repurchases, two Bombardier CRJ900 aircraft, one Airbus A320 aircraft lease repurchase, 48 aircraft engines and aircraft purchase deposits."
+   ]
+  },
+  {
+   "counterparty": "BCS",
+   "sentences": [
+    "Fourth Amendment to Amended and Restated Credit and Guaranty Agreement, dated as of May 15, 2018, amending the Amended and Restated Credit and Guaranty Agreement, dated as of May 21, 2015, among American Airlines, Inc., American Airlines Group Inc., the lenders from time to time party thereto, Deutsche Bank AG New York Branch, as administrative agent, and Barclays Bank PLC, as designated replacement term lender (incorporated by reference to Exhibit 10.3 to AAG\u2019s Quarterly Report on Form 10-Q for the quarter ended June 30, 2018 (Commission File No. 1-8400)).",
+    "Fifth Amendment to Amended and Restated Credit and Guaranty Agreement, dated as of December 10, 2018, amending the Amended and Restated Credit and Guaranty Agreement, dated as of May 21, 2015, among American Airlines, Inc., American Airlines Group Inc., the lenders from time to time party thereto, Deutsche Bank AG New York Branch, as administrative agent, and Barclays Bank PLC, as designated replacement term lender (incorporated by reference to Exhibit 10.31 to AGG\u2019s Annual Report on Form 10-K for the year ended December 31, 2023 (Commission File No. 1-8500)).**",
+    "Sixth Amendment to Amended and Restated Credit and Guaranty Agreement, dated as of November 8, 2019, amending the Amended and Restated Credit and Guaranty Agreement, dated as of May 21, 2015, among American Airlines, Inc., American Airlines Group Inc., the lenders from time to time party thereto, Deutsche Bank AG New York Branch, as administrative agent, and Barclays Bank PLC, as designated replacement term lender (incorporated by reference to Exhibit 10.17 to AAG\u2019s Annual Report on Form 10-K for the year ended December 31, 2019 (Commission File No. 1-8400)).**",
+    "Seventh Amendment to Amended and Restated Credit and Guaranty Agreement, dated as of February 15, 2023, amending the Amended and Restated Credit and Guaranty Agreement, dated as of May 21, 2015, among American Airlines, Inc., American Airlines Group Inc., the lenders from time to time party thereto and Barclays Bank PLC, as administrative agent (incorporated by reference to Exhibit 10.1 to AAG\u2019s Quarterly Report on Form 10-Q for the quarter ended September 30, 2024 (Commission File No. 1-8400)).**",
+    "Eighth Amendment to Amended and Restated Credit and Guaranty Agreement, dated as of March 13, 2023, amending the Amended and Restated Credit and Guaranty Agreement, dated as of May 21, 2015, among American Airlines, Inc., American Airlines Group Inc., the lenders from time to time party thereto and Barclays Bank PLC, as administrative agent (incorporated by reference to Exhibit 10.2 to AAG\u2019s Quarterly Report on Form 10-Q for the quarter ended September 30, 2024 (Commission File No. 1-8400)).**",
+    "Ninth Amendment to Amended and Restated Credit and Guaranty Agreement, dated as of June 4, 2024, amending the Amended and Restated Credit and Guaranty Agreement, dated as of May 21, 2015, among American Airlines, Inc., American Airlines Group Inc., the lenders from time to time party thereto and Barclays Bank PLC, as administrative agent (incorporated by reference to Exhibit 10.1 to AAG\u2019s Quarterly Report on Form 10-Q for the quarter ended June 30, 2024 (Commission File No. 1-8400)).**"
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Our most significant mileage credit partner agreement is our co-branded credit card agreement with Citibank N.A.",
+    "American\u2019s most significant mileage credit partner agreement is its co-branded credit card agreement with Citibank N.A.",
+    "Intercreditor Agreement (2017-1), dated as of January 13, 2017, among Wilmington Trust Company, as Trustee of the American Airlines Pass Through Trust 2017-1AA, as Trustee of the American Airlines Pass Through Trust 2017-1A and as Trustee of the American Airlines Pass Through Trust 2017-1B, Citibank N.A., as Class AA Liquidity Provider, Class A Liquidity Provider and Class B Liquidity Provider, and Wilmington Trust Company, as Subordination Agent (incorporated by reference to Exhibit 4.5 to American\u2019s Current Report on Form 8-K filed on January 17, 2017 (Commission File No. 1-02691)).",
+    "Revolving Credit Agreement (2017-1AA), dated as of January 13, 2017, between Wilmington Trust Company, as Subordination Agent, as agent and trustee for the trustee of the American Airlines Pass Through Trust 2017-1AA, as Borrower, and Citibank N.A., as Liquidity Provider (incorporated by reference to Exhibit 4.18 to American\u2019s Current Report on Form 8-K filed on January 17, 2017 (Commission File No. 1-02691)).",
+    "Revolving Credit Agreement (2017-1A), dated as of January 13, 2017, between Wilmington Trust Company, as Subordination Agent, as agent and trustee for the trustee of the American Airlines Pass Through Trust 2017-1A, as Borrower, and Citibank N.A., as Liquidity Provider (incorporated by reference to Exhibit 4.19 to American\u2019s Current Report on Form 8-K filed on January 17, 2017 (Commission File No. 1-02691)).",
+    "Revolving Credit Agreement (2017-1B), dated as of January 13, 2017, between Wilmington Trust Company, as Subordination Agent, as agent and trustee for the trustee of the American Airlines Pass Through Trust 2017-1B, as Borrower, and Citibank N.A., as Liquidity Provider (incorporated by reference to Exhibit 4.20 to American\u2019s Current Report on Form 8-K filed on January 17, 2017 (Commission File No. 1-02691))."
+   ]
+  },
+  {
+   "counterparty": "SMFG",
+   "sentences": [
+    "Deposit Agreement (Class A), dated as of November 12, 2025, between Wilmington Trust, National Association, as Escrow Agent, and Sumitomo Mitsui Banking Corporation, acting through its New York Branch, as Depositary (incorporated by reference to Exhibit 4.5 to American\u2019s Current Report on Form 8-K filed on November 13, 2025 (Commission File No. 001-02691)).",
+    "Deposit Agreement (Class B), dated as of November 12, 2025, between Wilmington Trust, National Association, as Escrow Agent, and Sumitomo Mitsui Banking Corporation, acting through its New York Branch, as Depositary (incorporated by reference to Exhibit 4.6 to American\u2019s Current Report on Form 8-K filed on November 13, 2025 (Commission File No. 001-02691))."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Additionally, certain products and services we purchase, including certain of our aircraft and related parts, are sourced from suppliers located outside the U.S., and the imposition of new tariffs, or any increase in existing tariffs, by the U.S. government in respect of the importation of such products could materially increase the amounts we pay for them.",
+    "At this time, the costs of complying with our future obligations under CORSIA are uncertain, primarily due to significant uncertainty with respect to the status of the U.S. government implementation of CORSIA requirements, the future growth of covered GHG emissions, the supply and price of eligible carbon credits and the future development of the market for eligible renewable fuels."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000014/aal-20251231.htm"
+}

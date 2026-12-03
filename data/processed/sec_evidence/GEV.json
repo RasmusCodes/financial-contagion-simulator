@@ -1,0 +1,154 @@
+{
+ "id": "GEV",
+ "name": "GE Vernova",
+ "cik": 1996810,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001996810-26-000015",
+  "filingDate": "2026-01-29",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "gev-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 63016000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001996810-26-000015",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "equity": {
+   "value": 11178000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001996810-26-000015",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "revenue": {
+   "value": 38068000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001996810-26-000015",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "cost_of_revenue": {
+   "value": 30533000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001996810-26-000015",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "operating_income": {
+   "value": 1388000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001996810-26-000015",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "cash": null,
+  "short_term_investments": null,
+  "long_term_debt": null,
+  "current_debt": {
+   "value": 63000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermBorrowings",
+   "accession": "0001996810-26-000015",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "inventory": {
+   "value": 10429000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001996810-26-000015",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 40972000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001996810-26-000015",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "GE",
+   "sentences": [
+    "We trace our beginnings to the Edison General Electric Company, a manufacturer of electric lighting fixtures, sockets, and other electric",
+    "2.1 Separation and Distribution Agreement, dated April 1, 2024, by and between General Electric Company and GE Vernova Inc.",
+    "10.3 Transition Services Agreement, dated April 1, 2024, by and between General Electric Company and GE Vernova Inc.",
+    "10.4 Tax Matters Agreement, dated April 1, 2024, by and between General Electric Company and GE Vernova Inc.",
+    "10.5 Employee Matters Agreement, dated April 1, 2024, by and between General Electric Company and GE Vernova Inc.",
+    "10.6 Trademark License Agreement, dated March 31, 2024, by and between General Electric Company and GE Infrastructure Technology"
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "from time to time party thereto and JPMorgan Chase Bank, N.A., as administrative agent (incorporated by reference to Exhibit 10.1 of the"
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001140361-26-003735",
+   "filingDate": "2026-02-04",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000114036126003735/ef20064707_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Underwriting Agreement, dated as of February 2, 2026, among GE Vernova Inc. and Citigroup Global Markets Inc., J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-084048",
+   "filingDate": "2024-04-02",
+   "items": "1.01,2.03,3.03,5.01,5.02,5.03,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000119312524084048/d807682d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GE",
+     "sentences": [
+      "Separation and Distribution Agreement, dated April 1, 2024, by and between General Electric Company and GE Vernova Inc.",
+      "Transition Services Agreement, dated April 1, 2024, by and between General Electric Company and GE Vernova Inc.",
+      "Tax Matters Agreement, dated April 1, 2024, by and between General Electric Company and GE Vernova Inc.",
+      "Employee Matters Agreement, dated April 1, 2024, by and between General Electric Company and GE Vernova Inc."
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "On April 2, 2024, in connection with the closing of the Spin-Off, the Company closed $6.0 billion of credit facilities consisting of (i) a five-year unsecured revolving credit facility in an aggregate committed amount of $3.0 billion (the \u201cRevolving Credit Facility\u201d) provided pursuant to a credit agreement, dated as of March 26, 2024, among the Company, GE Albany Funding Unlimited Company and GE Funding Operations Co., Inc., as borrowers, the lenders from time to time party thereto and JPMorgan Chase Bank, N.A., as administrative agent and (ii) a standby letter of credit and bank guarantee facility in an aggregate committed amount of $3.0 billion (the \u201cTrade Finance Facility\u201d and, together with the Revolving Credit Facility, the \u201cCredit Facilities\u201d) provided pursuant to a standby letter of credit and bank guarantee agreement among the Company, the issuing banks from time to time party thereto and HSBC Bank USA, National Association, as administrative agent."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm"
+}

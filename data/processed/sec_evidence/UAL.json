@@ -1,0 +1,146 @@
+{
+ "id": "UAL",
+ "name": "United Airlines",
+ "cik": 100517,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000100517-26-000023",
+  "filingDate": "2026-02-12",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "ual-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 76448000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000100517-26-000023",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "equity": {
+   "value": 15282000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000100517-26-000023",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "revenue": {
+   "value": 37736000000.0,
+   "end": "2017-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001193125-18-054235",
+   "form": "10-K",
+   "filed": "2018-02-22"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 4713000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000100517-26-000023",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "cash": {
+   "value": 5942000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000100517-26-000023",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "short_term_investments": {
+   "value": 6298000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000100517-26-000023",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "long_term_debt": {
+   "value": 17170000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000100517-26-000023",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "current_debt": {
+   "value": 4096000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000100517-26-000023",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "inventory": {
+   "value": 7000000.0,
+   "end": "2015-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001193125-18-054235",
+   "form": "10-K",
+   "filed": "2018-02-22"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 26133000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000100517-26-000023",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "AIRBUS",
+   "sentences": [
+    "In addition, United also has 63 leases of Boeing 737 MAX, Boeing 787 and Airbus A321neo aircraft under various sale-leaseback transactions.",
+    "Amended and Restated A350-900 Purchase Agreement, dated as of September 1, 2017, including letter agreements related thereto, between Airbus S.A.S. and United Airlines, Inc.",
+    "Amendment No. 1, dated as of July 18, 2019, to the Amended and Restated A350-900 Purchase Agreement, dated as of September 1, 2017, including letter agreements related thereto, between Airbus S.A.S. and United Airlines, Inc.",
+    "Amendment No. 2, dated as of December 3, 2019, to the Amended and Restated A350-900 Purchase Agreement, dated as of September 1, 2017, including letter agreements related thereto, between Airbus S.A.S. and United Airlines, Inc.",
+    "Amendment No. 3, dated as of December 8, 2022, to the Amended and Restated A350-900 Purchase Agreement, dated as of September 1, 2017, including letter agreements related thereto, between Airbus S.A.S. and United Airlines, Inc.",
+    "Amendment No. 4, effective as of September 29, 2023, to the Amended and Restated A350-900 Purchase Agreement, dated as of September 1, 2017, including letter agreements related thereto, between Airbus S.A.S. and United Airlines, Inc., (filed as Exhibit 10.36 to UAL's Form 10-Q for the quarter ended September 30, 2023 and incorporated herein by reference)"
+   ]
+  },
+  {
+   "counterparty": "BA",
+   "sentences": [
+    "\u2022$1.4 billion through the issuance of equipment notes (the \"2024 Equipment Notes\") secured by 48 Boeing aircraft delivered new from the manufacturer from October 2010 to December 2023; and",
+    "In addition, United also has 63 leases of Boeing 737 MAX, Boeing 787 and Airbus A321neo aircraft under various sale-leaseback transactions.",
+    "Aircraft General Terms Agreement, dated as of October 10, 1997, by and among Continental Airlines, Inc. and The Boeing Company (filed as Exhibit 10.2 to UAL's Form 10-Q for the quarter ended September 30, 2023 and incorporated herein by reference)",
+    "Supplemental Agreement No. 1 to Purchase Agreement No. 03776, dated as of June 17, 2013, between The Boeing Company and United Continental Holdings, Inc.",
+    "Supplemental Agreement No. 2 to Purchase Agreement No. 03776, dated as of January 14, 2015, between The Boeing Company and United Airlines, Inc.",
+    "Supplemental Agreement No. 3 to Purchase Agreement No. 03776, dated as of May 26, 2015, between The Boeing Company and United Airlines, Inc."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "United has an agreement with JPMorgan Chase Bank, N.A.",
+    "Other operating revenue increased $362 million, or 10.4%, in 2025 as compared to 2024, primarily due to an increase in mileage revenue from non-airline partners, including credit card spending with our co-branded credit card partner, JPMorgan Chase Bank, N.A., as well as increases in the purchases of United Club memberships.",
+    "United's most significant contract to sell MileagePlus miles is with its co-branded credit card partner JPMorgan Chase Bank USA, N.A.",
+    "Term Loan Credit and Guaranty Agreement, dated as of April 21, 2021, among United Airlines, Inc., United Airlines Holdings, Inc., each of the several banks and other financial institutions or entities from time to time party thereto, as lenders, JPMorgan Chase Bank, N.A., as administrative agent, and Wilmington Trust, National Association, as collateral trustee (filed as Exhibit 10.1 to UAL's Form 8-K filed April 22, 2021 and incorporated herein by reference)",
+    "Amendment No. 2 to Term Loan Credit and Guaranty Agreement, dated as of February 22, 2024, among United Airlines, Inc., United Airlines Holdings, Inc., and JPMorgan Chase Bank, N.A., as fronting lender and replacement lender and as administrative agent (filed as Exhibit 10.2 to UAL's Form 8-K filed February 22, 2024 and incorporated herein by reference)",
+    "Amendment No. 3 to Term Loan Credit and Guaranty Agreement, dated as of November 1, 2024, among United Airlines, Inc., United Airlines Holdings, Inc., and JPMorgan Chase Bank, N.A., as fronting lender and as administrative agent"
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000023/ual-20251231.htm"
+}

@@ -1,0 +1,99 @@
+{
+ "id": "BAC",
+ "name": "Bank of America",
+ "cik": 70858,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000070858-26-000157",
+  "filingDate": "2026-02-25",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "bac-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 3411738000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000070858-26-000157",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "equity": {
+   "value": 303243000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000070858-26-000157",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "revenue": {
+   "value": 113097000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000070858-26-000157",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "cost_of_revenue": null,
+  "operating_income": null,
+  "cash": {
+   "value": 161560000000.0,
+   "end": "2019-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000070858-20-000011",
+   "form": "10-K",
+   "filed": "2020-02-19"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 317816000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0000070858-26-000157",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "current_debt": {
+   "value": 45999000000.0,
+   "end": "2013-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermBorrowings",
+   "accession": "0000070858-14-000012",
+   "form": "10-K",
+   "filed": "2014-02-25"
+  },
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": null
+ },
+ "concentrations": [
+  {
+   "value": 0.1,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:StockholdersEquityTotalMember",
+   "risk_type": "bac:InvestmentConcentrationRiskMember",
+   "other_dims": {
+    "CounterpartyNameAxis": "bac:FannieMaeMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "We limit the composition of high-quality, liquid, unencumbered securities to U.S. government securities, U.S. agency securities, U.S. agency mortgage-backed securities and other investment-grade securities, and a select group of non-U.S. government securities.",
+    "This category generally includes U.S. government and agency mortgage-backed (MBS) and asset-backed securities (ABS), corporate debt securities, derivative contracts, certain loans and LHFS."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm"
+}

@@ -1,0 +1,343 @@
+{
+ "id": "ON",
+ "name": "onsemi",
+ "cik": 1097864,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001097864-26-000006",
+  "filingDate": "2026-02-09",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "on-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 12524100000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001097864-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "equity": {
+   "value": 7673300000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001097864-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "revenue": {
+   "value": 5878300000.0,
+   "end": "2018-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001193125-19-045025",
+   "form": "10-K",
+   "filed": "2019-02-20"
+  },
+  "cost_of_revenue": {
+   "value": 4011500000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001097864-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "operating_income": {
+   "value": 84200000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001097864-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "cash": {
+   "value": 2147600000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001097864-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "short_term_investments": {
+   "value": 400000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001097864-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "long_term_debt": {
+   "value": 2980500000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001097864-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "current_debt": {
+   "value": 0.0,
+   "end": "2024-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001628280-25-004557",
+   "form": "10-K",
+   "filed": "2025-02-10"
+  },
+  "inventory": {
+   "value": 1989600000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001097864-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 1287700000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001097864-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.11,
+   "end": "2025-12-31",
+   "customer": "on:OneCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.1,
+   "end": "2024-12-31",
+   "customer": "on:OneCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.1,
+   "end": "2025-12-31",
+   "customer": "on:OneCustomerMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.13,
+   "end": "2024-12-31",
+   "customer": "on:OneCustomerMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.99,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "us-gaap:ProductMember"
+   }
+  },
+  {
+   "value": 0.99,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "us-gaap:ProductMember"
+   }
+  },
+  {
+   "value": 0.97,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "us-gaap:ProductMember"
+   }
+  },
+  {
+   "value": 0.01,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "on:ManufacturingServicesAndProductDevelopmentAgreementsMember"
+   }
+  },
+  {
+   "value": 0.01,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "on:ManufacturingServicesAndProductDevelopmentAgreementsMember"
+   }
+  },
+  {
+   "value": 0.03,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "on:ManufacturingServicesAndProductDevelopmentAgreementsMember"
+   }
+  },
+  {
+   "value": 0.78,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "on:OperatingLeaseRightOfUseAssetBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.67,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "on:OperatingLeaseRightOfUseAssetBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.14,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "on:OperatingLeaseRightOfUseAssetBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaMember"
+   }
+  },
+  {
+   "value": 0.24,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "on:OperatingLeaseRightOfUseAssetBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaMember"
+   }
+  },
+  {
+   "value": 0.08,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "on:OperatingLeaseRightOfUseAssetBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:EuropeMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Credit Agreement, dated as of June 22, 2023, by and among ON Semiconductor Corporation, as borrower, the several lenders party thereto, JPMorgan Chase Bank, N.A., as administrative agent, JPMorgan Chase Bank, N.A., Bank of America, N.A., Barclays Bank PLC, BMO Capital Markets, Corp., BNP Paribas Securities Corp., Citibank, N.A., Credit Agricole Corporate and Investment Bank, Deutsche Bank Securities, Inc., Goldman Sachs Bank USA, HSBC Securities (USA) N.A., Morgan Stanley Senior Funding, Inc., MUFG Bank, LTD, PNC Bank, National Association and Sumitomo Mitsui Banking Corporation, as joint lead arrangers and joint bookrunners and BMO Capital Markets, as sustainability structuring agent (incorporated by reference to Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K dated June 26, 2023)"
+   ]
+  },
+  {
+   "counterparty": "BCS",
+   "sentences": [
+    "Credit Agreement, dated as of June 22, 2023, by and among ON Semiconductor Corporation, as borrower, the several lenders party thereto, JPMorgan Chase Bank, N.A., as administrative agent, JPMorgan Chase Bank, N.A., Bank of America, N.A., Barclays Bank PLC, BMO Capital Markets, Corp., BNP Paribas Securities Corp., Citibank, N.A., Credit Agricole Corporate and Investment Bank, Deutsche Bank Securities, Inc., Goldman Sachs Bank USA, HSBC Securities (USA) N.A., Morgan Stanley Senior Funding, Inc., MUFG Bank, LTD, PNC Bank, National Association and Sumitomo Mitsui Banking Corporation, as joint lead arrangers and joint bookrunners and BMO Capital Markets, as sustainability structuring agent (incorporated by reference to Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K dated June 26, 2023)"
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Credit Agreement, dated as of June 22, 2023, by and among ON Semiconductor Corporation, as borrower, the several lenders party thereto, JPMorgan Chase Bank, N.A., as administrative agent, JPMorgan Chase Bank, N.A., Bank of America, N.A., Barclays Bank PLC, BMO Capital Markets, Corp., BNP Paribas Securities Corp., Citibank, N.A., Credit Agricole Corporate and Investment Bank, Deutsche Bank Securities, Inc., Goldman Sachs Bank USA, HSBC Securities (USA) N.A., Morgan Stanley Senior Funding, Inc., MUFG Bank, LTD, PNC Bank, National Association and Sumitomo Mitsui Banking Corporation, as joint lead arrangers and joint bookrunners and BMO Capital Markets, as sustainability structuring agent (incorporated by reference to Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K dated June 26, 2023)"
+   ]
+  },
+  {
+   "counterparty": "GS",
+   "sentences": [
+    "Credit Agreement, dated as of June 22, 2023, by and among ON Semiconductor Corporation, as borrower, the several lenders party thereto, JPMorgan Chase Bank, N.A., as administrative agent, JPMorgan Chase Bank, N.A., Bank of America, N.A., Barclays Bank PLC, BMO Capital Markets, Corp., BNP Paribas Securities Corp., Citibank, N.A., Credit Agricole Corporate and Investment Bank, Deutsche Bank Securities, Inc., Goldman Sachs Bank USA, HSBC Securities (USA) N.A., Morgan Stanley Senior Funding, Inc., MUFG Bank, LTD, PNC Bank, National Association and Sumitomo Mitsui Banking Corporation, as joint lead arrangers and joint bookrunners and BMO Capital Markets, as sustainability structuring agent (incorporated by reference to Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K dated June 26, 2023)"
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Credit Agreement, dated as of June 22, 2023, by and among ON Semiconductor Corporation, as borrower, the several lenders party thereto, JPMorgan Chase Bank, N.A., as administrative agent, JPMorgan Chase Bank, N.A., Bank of America, N.A., Barclays Bank PLC, BMO Capital Markets, Corp., BNP Paribas Securities Corp., Citibank, N.A., Credit Agricole Corporate and Investment Bank, Deutsche Bank Securities, Inc., Goldman Sachs Bank USA, HSBC Securities (USA) N.A., Morgan Stanley Senior Funding, Inc., MUFG Bank, LTD, PNC Bank, National Association and Sumitomo Mitsui Banking Corporation, as joint lead arrangers and joint bookrunners and BMO Capital Markets, as sustainability structuring agent (incorporated by reference to Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K dated June 26, 2023)",
+    "Guarantee Agreement, dated as of June 22, 2023, among the signatories thereto, as grantors, in favor of JPMorgan Chase Bank, N.A., as administrative agent (incorporated by reference to Exhibit 10.2 to the Company\u2019s Current Report on Form 8-K dated June 26, 2023)",
+    "Security Agreement, dated as of June 22, 2023, among ON Semiconductor Corporation and the other signatories thereto in favor of JPMorgan Chase Bank, N.A., as administrative agent (incorporated by reference to Exhibit 10.3 to the Company\u2019s Current Report on Form 8-K dated June 26, 2023)"
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "Credit Agreement, dated as of June 22, 2023, by and among ON Semiconductor Corporation, as borrower, the several lenders party thereto, JPMorgan Chase Bank, N.A., as administrative agent, JPMorgan Chase Bank, N.A., Bank of America, N.A., Barclays Bank PLC, BMO Capital Markets, Corp., BNP Paribas Securities Corp., Citibank, N.A., Credit Agricole Corporate and Investment Bank, Deutsche Bank Securities, Inc., Goldman Sachs Bank USA, HSBC Securities (USA) N.A., Morgan Stanley Senior Funding, Inc., MUFG Bank, LTD, PNC Bank, National Association and Sumitomo Mitsui Banking Corporation, as joint lead arrangers and joint bookrunners and BMO Capital Markets, as sustainability structuring agent (incorporated by reference to Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K dated June 26, 2023)"
+   ]
+  },
+  {
+   "counterparty": "MUFG",
+   "sentences": [
+    "Credit Agreement, dated as of June 22, 2023, by and among ON Semiconductor Corporation, as borrower, the several lenders party thereto, JPMorgan Chase Bank, N.A., as administrative agent, JPMorgan Chase Bank, N.A., Bank of America, N.A., Barclays Bank PLC, BMO Capital Markets, Corp., BNP Paribas Securities Corp., Citibank, N.A., Credit Agricole Corporate and Investment Bank, Deutsche Bank Securities, Inc., Goldman Sachs Bank USA, HSBC Securities (USA) N.A., Morgan Stanley Senior Funding, Inc., MUFG Bank, LTD, PNC Bank, National Association and Sumitomo Mitsui Banking Corporation, as joint lead arrangers and joint bookrunners and BMO Capital Markets, as sustainability structuring agent (incorporated by reference to Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K dated June 26, 2023)"
+   ]
+  },
+  {
+   "counterparty": "SAMSUNG",
+   "sentences": [
+    "Competitors for certain of ISG's products and solutions include: Sony Semiconductor Manufacturing Corporation, Samsung Electronics Co., Ltd., and Omnivision Technologies Inc.",
+    "Under a 1999 asset purchase agreement pursuant to which Fairchild purchased the power device business of Samsung, Samsung agreed to indemnify Fairchild in an amount up to $150.0 million for remediation costs and other liabilities related to historical contamination at Samsung\u2019s Bucheon, South Korea operations."
+   ]
+  },
+  {
+   "counterparty": "SMFG",
+   "sentences": [
+    "Credit Agreement, dated as of June 22, 2023, by and among ON Semiconductor Corporation, as borrower, the several lenders party thereto, JPMorgan Chase Bank, N.A., as administrative agent, JPMorgan Chase Bank, N.A., Bank of America, N.A., Barclays Bank PLC, BMO Capital Markets, Corp., BNP Paribas Securities Corp., Citibank, N.A., Credit Agricole Corporate and Investment Bank, Deutsche Bank Securities, Inc., Goldman Sachs Bank USA, HSBC Securities (USA) N.A., Morgan Stanley Senior Funding, Inc., MUFG Bank, LTD, PNC Bank, National Association and Sumitomo Mitsui Banking Corporation, as joint lead arrangers and joint bookrunners and BMO Capital Markets, as sustainability structuring agent (incorporated by reference to Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K dated June 26, 2023)"
+   ]
+  },
+  {
+   "counterparty": "SWKS",
+   "sentences": [
+    "Stock Purchase Agreement, dated as of December 9, 2024, by and between United Silicon Carbide, Inc., Qorvo US, Inc., Semiconductor Components Industries, LLC and solely for the purposes of Article V and Section 6.15 thereto, ON Semiconductor Corporation (incorporated by reference to Exhibit 2.1 to the Company\u2019s Current Report on Form 8-K filed with the Commission on December 10, 2024)"
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "A determination by the United States government or any foreign government that we have failed to comply with trade or export regulations can result in penalties, including fines, administrative, civil or criminal penalties or other liabilities, seizure of products, or, in the extreme case, denial of export privileges or suspension or debarment from government contracts, which could have a material adverse effect on our sales, business and results of operations."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Sales to distributors accounted for approximately 54%, 53% and 52% of our revenue in 2025, 2024 and 2023, respectively.",
+  "We had one distributor whose revenue accounted for approximately 11% and 10% of the total revenue for the years ended December 31, 2025 and 2024, respectively.",
+  "There were no distributors whose revenue accounted for more than 10% of total revenue for the year ended December 31, 2023.",
+  "Sales to direct customers accounted for approximately 46%, 47% and 48% of our revenue in 2025, 2024 and 2023, respectively.",
+  "We had one customer, a distributor, whose revenue accounted for approximately 11% and 10% of the total revenue for the years ended 2025 and 2024, respectively, across all reportable segments.",
+  "We had one customer, a distributor, whose revenue accounted for approximately 11% and 10% of the total revenue for the years ended December 31, 2025 and 2024, respectively, with sales across all reportable segments.",
+  "We had one customer, a distributor, whose revenue accounted for approximately 10% of our total revenue for the year ended December 31, 2024, with sales across all reportable segments.",
+  "The Company had one customer, a distributor, whose revenue accounted for approximately 11% and 10% of total revenue for the years ended December 31, 2025 and 2024, respectively, with sales across all reportable segments.",
+  "One customer, a distributor, accounted for approximately 10% and 13% of the Company's accounts receivable balance as of December 31, 2025 and 2024, respectively."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1097864/000109786426000006/on-20251231.htm"
+}

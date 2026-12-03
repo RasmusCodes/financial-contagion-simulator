@@ -1,0 +1,281 @@
+{
+ "id": "COHR",
+ "name": "Coherent",
+ "cik": 820318,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000820318-26-000020",
+  "filingDate": "2026-08-14",
+  "reportDate": "2026-06-30",
+  "primaryDocument": "iivi-20260630.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 18299852000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000820318-26-000020",
+   "form": "10-K",
+   "filed": "2026-08-14"
+  },
+  "equity": {
+   "value": 10903495000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000820318-26-000020",
+   "form": "10-K",
+   "filed": "2026-08-14"
+  },
+  "revenue": {
+   "value": 1158794000.0,
+   "end": "2018-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001564590-18-022409",
+   "form": "10-K",
+   "filed": "2018-08-28"
+  },
+  "cost_of_revenue": {
+   "value": 4449141000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000820318-26-000020",
+   "form": "10-K",
+   "filed": "2026-08-14"
+  },
+  "operating_income": {
+   "value": 96121000.0,
+   "end": "2024-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000820318-24-000016",
+   "form": "10-K",
+   "filed": "2024-08-16"
+  },
+  "cash": {
+   "value": 1162018000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000820318-26-000020",
+   "form": "10-K",
+   "filed": "2026-08-14"
+  },
+  "short_term_investments": {
+   "value": 825000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000820318-26-000020",
+   "form": "10-K",
+   "filed": "2026-08-14"
+  },
+  "long_term_debt": {
+   "value": 3214308000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000820318-26-000020",
+   "form": "10-K",
+   "filed": "2026-08-14"
+  },
+  "current_debt": {
+   "value": 7916000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000820318-26-000020",
+   "form": "10-K",
+   "filed": "2026-08-14"
+  },
+  "inventory": {
+   "value": 2581043000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000820318-26-000020",
+   "form": "10-K",
+   "filed": "2026-08-14"
+  },
+  "receivables": {
+   "value": 1343278000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000820318-26-000020",
+   "form": "10-K",
+   "filed": "2026-08-14"
+  },
+  "current_liabilities": {
+   "value": 2853929000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000820318-26-000020",
+   "form": "10-K",
+   "filed": "2026-08-14"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.2,
+   "end": "2026-06-30",
+   "customer": "iivi:MajorCustomerOneMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.1,
+   "end": "2025-06-30",
+   "customer": "iivi:MajorCustomerTwoMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.1,
+   "end": "2024-06-30",
+   "customer": "iivi:MajorCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2026-06-30",
+   "customer": "iivi:MajorCustomerTwoMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2025-06-30",
+   "customer": "iivi:MajorCustomerOneMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Credit Agreement, dated as of July 1, 2022, by and among II-VI Incorporated, the lenders and other parties from time to time party thereto and JPMorgan Chase Bank, N.A., as administrative agent",
+    "Amendment No. 1 to Credit Agreement, dated as of March 31, 2023, by and among Coherent Corp., JPMorgan Chase Bank, N.A., as administrative agent and collateral agent, and the lenders party thereto",
+    "Amendment No. 2 to Credit Agreement, dated April 2, 2024, among Coherent Corp., JPMorgan Chase Bank, N.A., as administrative agent, the lenders party thereto and the other parties party thereto",
+    "Amendment No. 3 to Credit Agreement, dated January 2, 2025, among Coherent Corp., JPMorgan Chase Bank, N.A., as administrative agent, the lenders party thereto and the other parties party thereto"
+   ]
+  },
+  {
+   "counterparty": "MU",
+   "sentences": [
+    "CHIPS and Science Act and in securing a major incentive package from the state of New York for Micron\u2019s planned $100 billion semiconductor manufacturing facility in the Syracuse area."
+   ]
+  },
+  {
+   "counterparty": "NVDA",
+   "sentences": [
+    "Coherent is a leading supplier of optical transceivers for AI datacenter and networking applications, offering a comprehensive, protocol-agnostic portfolio supporting Ethernet, InfiniBand, NVIDIA NVLink, and other AI networking architectures.",
+    "During fiscal 2026, we announced the expansion of our Sherman, Texas, manufacturing facility, entered into a strategic multi-year supply agreement with NVIDIA for advanced lasers and optical networking products supporting next-generation AI infrastructure, and received a $50 million preliminary memorandum of terms under the CHIPS and Science Act to support the Sherman expansion.",
+    "On March 2, 2026, the Company entered into a multi-year strategic agreement with NVIDIA to advance the development of advanced optics technologies, including manufacturing capacity and research and development, to enable next-generation AI infrastructure.",
+    "The non-exclusive agreement includes a multi-billion-dollar purchase commitment with NVIDIA, as well as future access and capacity rights for advanced laser and optical networking products.",
+    "Separately, on March 2, 2026, NVIDIA made a $2 billion investment in the Company, through the purchase of shares of the Company\u2019s Common Stock in a private placement.",
+    "On March 2, 2026, NVIDIA made a $2 billion investment in the Company through the purchase of shares of the Company\u2019s Common Stock."
+   ]
+  },
+  {
+   "counterparty": "RTX",
+   "sentences": [
+    "Before that, he held senior executive positions as Deputy President at Raytheon Naval Power and Vice President, Operations and Supply Chain, at Raytheon Technologies."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "In addition, our research and development contracts with agencies of the U.S. government present a risk that project-specific technology could be disclosed to competitors as contract reporting requirements are fulfilled."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "A small number of customers have consistently accounted for a significant portion of our revenues, with two customers each contributing more than 10% of total revenues in fiscal 2026.",
+  "One major customer accounted for 20%, 10%, and 10% of consolidated revenue during fiscal 2026, 2025 and 2024, respectively.",
+  "A second major customer accounted for 12% of consolidated revenue during fiscal 2026.",
+  "A third major customer accounted for 12% of consolidated revenue during fiscal 2025."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-084366",
+   "filingDate": "2026-03-02",
+   "items": "3.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526084366/d42735d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "NVDA",
+     "sentences": [
+      "(\u201cCoherent\u201d or the \u201cCompany\u201d) entered into a Securities Purchase Agreement (the \u201cPurchase Agreement\u201d) with NVIDIA Corporation (\u201cNVIDIA\u201d), and Coherent completed the issuance and sale of 7,788,161 shares of the Company\u2019s common stock, no par value (the \u201cShares\u201d), pursuant to the Purchase Agreement, at a price of $256.80 per share for an aggregate purchase price of $2 billion in cash.",
+      "NVIDIA\u2019s investment will support research and development initiatives, future capacity expansion, and operational capabilities, as Coherent expands its U.S.-based manufacturing footprint.",
+      "The Company\u2019s press release, dated March 2, 2026, announcing the private placement contemplated by the Purchase Agreement and a collaboration between Coherent and NVIDIA under which NVIDIA has access to five additional Coherent product families related to co-packaged optics, enabling next-generation AI infrastructure is furnished as Exhibit 99.1 to this Current Report on Form 8-K.",
+      "These forward-looking statements include, but are not limited to, the following statements: the expansion of the supply relationship between the Company and NVIDIA and other statements that are not historical facts."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-220656",
+   "filingDate": "2025-09-26",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312525220656/d854664d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into that certain Refinancing Amendment, Incremental Assumption Agreement and Amendment No. 4 (\u201cAmendment No. 4\u201d) with JPMorgan Chase Bank, N.A., as administrative agent (the \u201cAgent\u201d), and the lenders and other parties thereto, which amended the Credit Agreement, dated as of July 1, 2022 (as previously amended, supplemented or modified, the \u201cCredit Agreement\u201d), between the Company, the Agent, and the lenders and other parties thereto.",
+      "Amendment No. 4, dated as of September 26, 2025, among Coherent Corp., JPMorgan Chase Bank, N.A., as administrative agent, the lenders party thereto, and the other parties party thereto.",
+      "Amendment No. 5, dated as of September 26, 2025, among Coherent Corp., JPMorgan Chase Bank, N.A., as administrative agent, the lenders party thereto, and the other parties party thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-002808",
+   "filingDate": "2025-01-07",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312525002808/d891952d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into that certain Amendment No. 3 (the \u201cAmendment\u201d) with the lenders and other parties thereto and JPMorgan Chase Bank, N.A., as administrative agent (the \u201cAgent\u201d), amending that certain Credit Agreement, dated as of July 1, 2022 (as previously amended, supplemented or modified, the \u201cCredit Agreement\u201d, and as amended by the Amendment, the \u201cAmended Credit Agreement\u201d), by and among the Company, the lenders and other parties thereto and the Agent.",
+      "Amendment No. 3 , dated as of January 2, 2025, among Coherent Corp., JPMorgan Chase Bank, N.A., as administrative agent, the lenders party thereto and the other parties party thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-085009",
+   "filingDate": "2024-04-03",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312524085009/d794721d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into that certain Amendment No. 2 to Credit Agreement (the \u201cAmendment\u201d) with the lenders and other parties thereto and JPMorgan Chase Bank, N.A., as administrative agent (the \u201cAgent\u201d), amending that certain Credit Agreement, dated as of July 1, 2022 (as previously amended, supplemented or modified, the \u201cCredit Agreement\u201d, and as amended by the Amendment, the \u201cAmended Credit Agreement\u201d), by and among the Company, the lenders and other parties thereto and the Agent.",
+      "Amendment No. 2 to Credit Agreement, dated April 2, 2024, among Coherent Corp., JPMorgan Chase Bank, N.A., as administrative agent, the lenders party thereto and the other parties party thereto."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm"
+}

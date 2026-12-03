@@ -1,0 +1,138 @@
+{
+ "id": "UMC",
+ "name": "United Microelectronics",
+ "cik": 1033767,
+ "annual": {
+  "form": "20-F",
+  "accession": "0001193125-26-193757",
+  "filingDate": "2026-04-30",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "d91630d20f.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 560168955000.0,
+   "end": "2024-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:Assets",
+   "accession": "0001193125-25-092142",
+   "form": "20-F",
+   "filed": "2025-04-24"
+  },
+  "equity": {
+   "value": 365450098000.0,
+   "end": "2024-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:EquityAttributableToOwnersOfParent",
+   "accession": "0001193125-25-092142",
+   "form": "20-F",
+   "filed": "2025-04-24"
+  },
+  "revenue": {
+   "value": 232302584000.0,
+   "end": "2024-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:Revenue",
+   "accession": "0001193125-25-092142",
+   "form": "20-F",
+   "filed": "2025-04-24"
+  },
+  "cost_of_revenue": {
+   "value": 156648504000.0,
+   "end": "2024-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:CostOfSales",
+   "accession": "0001193125-25-092142",
+   "form": "20-F",
+   "filed": "2025-04-24"
+  },
+  "operating_income": {
+   "value": 51612570000.0,
+   "end": "2024-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:ProfitLossFromOperatingActivities",
+   "accession": "0001193125-25-092142",
+   "form": "20-F",
+   "filed": "2025-04-24"
+  },
+  "cash": {
+   "value": 105000226000.0,
+   "end": "2024-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:CashAndCashEquivalents",
+   "accession": "0001193125-25-092142",
+   "form": "20-F",
+   "filed": "2025-04-24"
+  },
+  "short_term_investments": null,
+  "long_term_debt": null,
+  "current_debt": null,
+  "inventory": {
+   "value": 35782464000.0,
+   "end": "2024-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:Inventories",
+   "accession": "0001193125-25-092142",
+   "form": "20-F",
+   "filed": "2025-04-24"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 77399343000.0,
+   "end": "2024-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:CurrentLiabilities",
+   "accession": "0001193125-25-092142",
+   "form": "20-F",
+   "filed": "2025-04-24"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "INTC",
+   "sentences": [
+    "Our agreement with Intel subject us to additional risks, and we may not be able to succeed or generate sufficient revenue or profit as we anticipated under the Intel agreement.",
+    "The Collaboration combines Intel\u2019s established U.S. manufacturing capacity and our extensive foundry experience on mature nodes to enable an expanded process portfolio, and we currently expect production of 12nm products in 2027.",
+    "Our primary customers, in terms of our sales revenues, include premier integrated device manufacturers, such as Texas Instruments and Intel, plus leading fabless design companies, such as MediaTek, Realtek and Novatek.",
+    "The Collaboration agreements provide for the combination of Intel\u2019s at-scale U.S. manufacturing capacity and our extensive foundry experience on mature nodes, enabling an expanded process portfolio.",
+    "The Collaboration provides for a long-term agreement between UMC and Intel.",
+    "In January 2024, we entered into a collaboration with Intel Corporation to jointly develop a new 12nm semiconductor process platform that combines Intel\u2019s at-scale U.S. manufacturing capacity and our extensive foundry experience on mature nodes, with U.S.-based 12nm production expected to begin in 2027."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "The ADSs are issued under the Deposit Agreement, dated as of October 21, 2009, as amended, supplemented or modified from time to time, among United Microelectronics, JPMorgan Chase Bank, N.A. and the holders and beneficial owners from time to time of American Depositary Receipts issued thereunder.",
+    "As of March 31, 2026, 748,914,080 common shares were registered in the name of a nominee of JPMorgan Chase & Co., the depositary under the deposit agreement.",
+    "In 2025, pursuant to the terms of the deposit agreement, we received reimbursement of US$2.5 million from JPMorgan Chase & Co., the depositary for our ADR program.",
+    "Amended and Restated Deposit Agreement by and among the Company, JPMorgan Chase Bank, N.A., as depositary, and the Holders and Beneficial Owners of American Depositary Shares evidenced by American Depositary Receipts issued thereunder dated as of October 21, 2009(1)",
+    "Form of Amendment No. 1 to the Amended and Restated Deposit Agreement among the Company, JPMorgan Chase Bank, N.A., as depositary, and the Holders and Beneficial Owners of American Depositary Shares evidenced by American Depositary Receipts issued thereunder (2)",
+    "Form of Amendment No. 2 to the Amended and Restated Deposit Agreement among the Company, JPMorgan Chase Bank, N.A., as depositary, and the Holders and Beneficial Owners of American Depositary Shares evidenced by American Depositary Receipts issued thereunder(3)"
+   ]
+  },
+  {
+   "counterparty": "TXN",
+   "sentences": [
+    "Our primary customers, in terms of our sales revenues, include premier integrated device manufacturers, such as Texas Instruments and Intel, plus leading fabless design companies, such as MediaTek, Realtek and Novatek.",
+    "Our customers include industry leaders such as MediaTek, Realtek, Novatek and Texas Instruments.",
+    "Hu worked at Texas Instruments for 18 years in roles including advanced CMOS R&D and external technology development and manufacturing."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "It should be noted that the U.S. government may also impose tariffs targeting the imports of semiconductors from Taiwan, including those manufactured by us.",
+    "In particular, while we are listed under the new BIS rule as an approved OSAT company, the new due diligence requirements and controls on semiconductors could significantly increase our compliance costs, restrict the customers we may be able to serve, and we may be investigated, fined or penalized by the U.S. government for potential violations, which would in turn negatively affect our business and operations.",
+    "Under the Trump Administration, the U.S. government may enact new and more restrictive export control regulations that may reduce our ability to ship and sell products to certain customers in China and Asia and increase our cost to implement additional measures to comply with such new regulations."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "In 2025, our company\u2019s top ten customers accounted for 57.0% of our operating revenues.",
+  "Our top ten customers accounted for approximately 57.0% of our operating revenues in 2025."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1033767/000119312526193757/d91630d20f.htm"
+}

@@ -1,0 +1,220 @@
+{
+ "id": "ETN",
+ "name": "Eaton",
+ "cik": 1551182,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001551182-26-000007",
+  "filingDate": "2026-02-26",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "etn-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 41251000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001551182-26-000007",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "equity": {
+   "value": 19425000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001551182-26-000007",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "revenue": {
+   "value": 0.0,
+   "end": "2016-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001551182-17-000014",
+   "form": "10-K",
+   "filed": "2017-02-22"
+  },
+  "cost_of_revenue": {
+   "value": 17131000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001551182-26-000007",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "operating_income": {
+   "value": 3675000000.0,
+   "end": "2019-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001551182-20-000050",
+   "form": "10-K",
+   "filed": "2020-02-26"
+  },
+  "cash": {
+   "value": 622000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001551182-26-000007",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "short_term_investments": {
+   "value": 181000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001551182-26-000007",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "long_term_debt": {
+   "value": 8024000000.0,
+   "end": "2014-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001551182-15-000007",
+   "form": "10-K",
+   "filed": "2015-02-26"
+  },
+  "current_debt": {
+   "value": 1000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermBorrowings",
+   "accession": "0001551182-26-000007",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "inventory": {
+   "value": 4721000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001551182-26-000007",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 9370000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001551182-26-000007",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Five-Year Revolving Credit Agreement, dated as of September 29, 2025, among Eaton Corporation, the Other Borrowers and Guarantors from time to time party thereto, the Banks from time to time party thereto, Citibank, N.A., as Administrative Agent, Citibank, N.A., JPMorgan Chase Bank, N.A., and BofA Securities, Inc., as Joint Lead Arrangers and Joint Bookrunners, JPMorgan Chase Bank, N.A., as Syndication Agent, and Bank of America, N.A. as Documentation Agent - Incorporated by reference to Exhibit 10.1 to the Current Report on Form 8-K filed on September 29, 2025"
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Five-Year Revolving Credit Agreement, dated as of September 29, 2025, among Eaton Corporation, the Other Borrowers and Guarantors from time to time party thereto, the Banks from time to time party thereto, Citibank, N.A., as Administrative Agent, Citibank, N.A., JPMorgan Chase Bank, N.A., and BofA Securities, Inc., as Joint Lead Arrangers and Joint Bookrunners, JPMorgan Chase Bank, N.A., as Syndication Agent, and Bank of America, N.A. as Documentation Agent - Incorporated by reference to Exhibit 10.1 to the Current Report on Form 8-K filed on September 29, 2025",
+    "Commitment Increase Agreement, dated as of February 6, 2026, among Eaton Corporation, the Other Borrowers and Guarantors from time to time party thereto, the Banks from time to time party thereto, and Citibank, N.A., as Administrative Agent - Incorporated by reference to Exhibit 10.1 to the Current Report on Form 8-K filed on February 6, 2026",
+    "Term Credit Agreement, dated as of February 6, 2026, Eaton Corporation, the Other Borrowers and Guarantors from time to time party thereto, the Banks from time to time party thereto, Citibank, N.A., and Morgan Stanley Senior Funding, Inc. as Joint Lead Arrangers and Joint Bookrunners - Incorporated by reference to Exhibit 10.2 to the Current Report on Form 8-K filed on February 6, 2026"
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Five-Year Revolving Credit Agreement, dated as of September 29, 2025, among Eaton Corporation, the Other Borrowers and Guarantors from time to time party thereto, the Banks from time to time party thereto, Citibank, N.A., as Administrative Agent, Citibank, N.A., JPMorgan Chase Bank, N.A., and BofA Securities, Inc., as Joint Lead Arrangers and Joint Bookrunners, JPMorgan Chase Bank, N.A., as Syndication Agent, and Bank of America, N.A. as Documentation Agent - Incorporated by reference to Exhibit 10.1 to the Current Report on Form 8-K filed on September 29, 2025"
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "Term Credit Agreement, dated as of February 6, 2026, Eaton Corporation, the Other Borrowers and Guarantors from time to time party thereto, the Banks from time to time party thereto, Citibank, N.A., and Morgan Stanley Senior Funding, Inc. as Joint Lead Arrangers and Joint Bookrunners - Incorporated by reference to Exhibit 10.2 to the Current Report on Form 8-K filed on February 6, 2026"
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Doing business with the U.S. government subjects us to risks such as dependence on the level of government spending and compliance with and changes in governmental acquisition regulations and other requirements.",
+    "Contracts relating to the sale of products to the U.S. government parties may impose terms or provisions that are not typical in commercially negotiated transactions and, in some instances, could impose added costs on our business."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "No single customer represented greater than 10% of net sales in 2025, 2024 or 2023, respectively."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001140361-26-008836",
+   "filingDate": "2026-03-10",
+   "items": "1.02,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036126008836/ef20067414_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "certain subsidiaries of the Company as guarantors, certain banks party thereto as lenders, and Citibank N.A., as administrative agent for the lenders."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-26-004227",
+   "filingDate": "2026-02-06",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036126004227/ef20064951_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(\u201cCitibank\u201d), as administrative agent for the lenders.",
+      "The Term Credit Agreement requires the Eligible Borrowers to ratably pay Citibank, for the account of each lender, a ticking fee, as set forth in Annex A to the Term Credit",
+      "thereto, and Citibank, N.A., as Administrative Agent, Citibank, N.A.",
+      "Citibank, N.A., as Administrative Agent, Sole Lead Arranger, and Sole Bookrunner."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-25-036514",
+   "filingDate": "2025-09-29",
+   "items": "1.01,1.02,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036125036514/ef20056153_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "N.A., as Administrative Agent, Citibank, N.A., JPMorgan Chase Bank, N.A., and BofA Securities, Inc., as Joint Lead Arrangers and Joint Bookrunners, JPMorgan Chase Bank, N.A., as Syndication Agent, and Bank of America, N.A. as Documentation"
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(\u201cCitibank\u201d), as administrative agent for the lenders.",
+      "supersedes the existing revolving credit facility entered into by Eaton Corporation with Citibank as administrative agent on October 3, 2022 (the \u201cExisting 5-Year Facility\u201d).",
+      "Revolving Credit Agreement, dated as of September 30, 2024, among Eaton Corporation, the guarantors from time to time party thereto, the several lenders from time to time parties thereto, Citibank, N.A., as Administrative Agent, Citibank, N.A.,",
+      "Revolving Credit Agreement, dated as of September 29, 2025, among Eaton Corporation, the Other Borrowers and Guarantors from time to time party thereto, the Banks from time to time party thereto, Citibank,"
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "N.A., as Administrative Agent, Citibank, N.A., JPMorgan Chase Bank, N.A., and BofA Securities, Inc., as Joint Lead Arrangers and Joint Bookrunners, JPMorgan Chase Bank, N.A., as Syndication Agent, and Bank of America, N.A. as Documentation"
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+}

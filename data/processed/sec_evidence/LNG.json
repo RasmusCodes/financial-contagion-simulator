@@ -1,0 +1,178 @@
+{
+ "id": "LNG",
+ "name": "Cheniere Energy",
+ "cik": 3570,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000003570-26-000005",
+  "filingDate": "2026-02-26",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "lng-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 47882000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000003570-26-000005",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "equity": {
+   "value": 7915000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000003570-26-000005",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "revenue": {
+   "value": 19976000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000003570-26-000005",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "cost_of_revenue": {
+   "value": 4597000000.0,
+   "end": "2018-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000003570-19-000030",
+   "form": "10-K",
+   "filed": "2019-02-26"
+  },
+  "operating_income": {
+   "value": 9112000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000003570-26-000005",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "cash": {
+   "value": 1099000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000003570-26-000005",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 22507000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000003570-26-000005",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "current_debt": {
+   "value": 306000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000003570-26-000005",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "inventory": {
+   "value": 524000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000003570-26-000005",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "receivables": {
+   "value": 1237000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000003570-26-000005",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "current_liabilities": {
+   "value": 3916000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000003570-26-000005",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.15,
+   "end": "2025-12-31",
+   "customer": "lng:MajorCustomerMember",
+   "benchmark": "lng:AccountsReceivableAndContractAssetsMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.21,
+   "end": "2024-12-31",
+   "customer": "lng:MajorCustomerMember",
+   "benchmark": "lng:AccountsReceivableAndContractAssetsMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BX",
+   "sentences": [
+    "Investors\u2019 and Registration Rights Agreement, dated as of July 31, 2012, by and among the Company, Cheniere Energy Partners GP, LLC, CQP, Cheniere Class B Units Holdings, LLC, Blackstone CQP Holdco LP and the other investors party thereto from time to time"
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Third Amended and Restated Accounts Agreement, among SPL, certain subsidiaries of SPL, Soci\u00e9t\u00e9 G\u00e9n\u00e9rale, as the Common Security Trustee, and Citibank, N.A. as the Accounts Bank"
+   ]
+  },
+  {
+   "counterparty": "MFG",
+   "sentences": [
+    "Second Amended and Restated Common Security and Account Agreement, dated June 15, 2022, among CCH, CCP, Corpus Christi Pipeline GP, LLC, CCL, the Senior Creditor Group Representatives, Soci\u00e9t\u00e9 G\u00e9n\u00e9rale as the Intercreditor Agent, Soci\u00e9t\u00e9 G\u00e9n\u00e9rale as Security Trustee and Mizuho Bank, Ltd as the Account Bank"
+   ]
+  },
+  {
+   "counterparty": "MUFG",
+   "sentences": [
+    "Third Amended and Restated Revolving Credit Agreement, dated as of August 1, 2025, among the Company, Various Lenders and Issuing Banks, MUFG Bank, Ltd., as Coordinating Lead Arranger, the Joint Lead Arrangers party thereto, Sumitomo Mitsui Banking Corporation, as Sustainability Advisor, and Soci\u00e9t\u00e9 G\u00e9n\u00e9rale, as Administrative Agent",
+    "Credit and Guaranty Agreement, dated as of June 23, 2023, among CQP, as borrower, certain subsidiaries of CQP, as Subsidiary Guarantors, the lenders from time to time party thereto, Soci\u00e9t\u00e9 G\u00e9n\u00e9rale, Natixis, Sumitomo Mitsui Banking Corporation, The Bank of Nova Scotia, and Wells Fargo Bank, as Issuing Banks, MUFG Bank, LTD as Administrative Agent and Coordinating Lead Arranger, and certain arrangers and other participants"
+   ]
+  },
+  {
+   "counterparty": "SMFG",
+   "sentences": [
+    "Third Amended and Restated Revolving Credit Agreement, dated as of August 1, 2025, among the Company, Various Lenders and Issuing Banks, MUFG Bank, Ltd., as Coordinating Lead Arranger, the Joint Lead Arrangers party thereto, Sumitomo Mitsui Banking Corporation, as Sustainability Advisor, and Soci\u00e9t\u00e9 G\u00e9n\u00e9rale, as Administrative Agent",
+    "Credit and Guaranty Agreement, dated as of June 23, 2023, among CQP, as borrower, certain subsidiaries of CQP, as Subsidiary Guarantors, the lenders from time to time party thereto, Soci\u00e9t\u00e9 G\u00e9n\u00e9rale, Natixis, Sumitomo Mitsui Banking Corporation, The Bank of Nova Scotia, and Wells Fargo Bank, as Issuing Banks, MUFG Bank, LTD as Administrative Agent and Coordinating Lead Arranger, and certain arrangers and other participants"
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "Credit and Guaranty Agreement, dated as of June 23, 2023, among CQP, as borrower, certain subsidiaries of CQP, as Subsidiary Guarantors, the lenders from time to time party thereto, Soci\u00e9t\u00e9 G\u00e9n\u00e9rale, Natixis, Sumitomo Mitsui Banking Corporation, The Bank of Nova Scotia, and Wells Fargo Bank, as Issuing Banks, MUFG Bank, LTD as Administrative Agent and Coordinating Lead Arranger, and certain arrangers and other participants"
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "We attribute revenues to the country in which the party to the applicable agreement has its principal place of business, with foreign countries that individually accounted for 10% or more of total revenues from contracts with external customers shown separately from the remaining countries."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000005/lng-20251231.htm"
+}

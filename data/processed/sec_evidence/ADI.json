@@ -1,0 +1,220 @@
+{
+ "id": "ADI",
+ "name": "Analog Devices",
+ "cik": 6281,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000006281-26-000089",
+  "filingDate": "2026-11-24",
+  "reportDate": "2026-10-31",
+  "primaryDocument": "adi-20261031.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 51526674000.0,
+   "end": "2026-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000006281-26-000089",
+   "form": "10-K",
+   "filed": "2026-11-24"
+  },
+  "equity": {
+   "value": 33908669000.0,
+   "end": "2026-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000006281-26-000089",
+   "form": "10-K",
+   "filed": "2026-11-24"
+  },
+  "revenue": {
+   "value": 6200942000.0,
+   "end": "2018-11-03",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000006281-18-000126",
+   "form": "10-K",
+   "filed": "2018-11-27"
+  },
+  "cost_of_revenue": {
+   "value": 4954009000.0,
+   "end": "2026-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000006281-26-000089",
+   "form": "10-K",
+   "filed": "2026-11-24"
+  },
+  "operating_income": {
+   "value": 5858189000.0,
+   "end": "2026-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000006281-26-000089",
+   "form": "10-K",
+   "filed": "2026-11-24"
+  },
+  "cash": {
+   "value": 4898454000.0,
+   "end": "2026-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000006281-26-000089",
+   "form": "10-K",
+   "filed": "2026-11-24"
+  },
+  "short_term_investments": {
+   "value": 299711000.0,
+   "end": "2026-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000006281-26-000089",
+   "form": "10-K",
+   "filed": "2026-11-24"
+  },
+  "long_term_debt": {
+   "value": 9743889000.0,
+   "end": "2026-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000006281-26-000089",
+   "form": "10-K",
+   "filed": "2026-11-24"
+  },
+  "current_debt": {
+   "value": 1343021000.0,
+   "end": "2026-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000006281-26-000089",
+   "form": "10-K",
+   "filed": "2026-11-24"
+  },
+  "inventory": {
+   "value": 2083908000.0,
+   "end": "2026-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000006281-26-000089",
+   "form": "10-K",
+   "filed": "2026-11-24"
+  },
+  "receivables": {
+   "value": 2598878000.0,
+   "end": "2026-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000006281-26-000089",
+   "form": "10-K",
+   "filed": "2026-11-24"
+  },
+  "current_liabilities": {
+   "value": 5655096000.0,
+   "end": "2026-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000006281-26-000089",
+   "form": "10-K",
+   "filed": "2026-11-24"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.25,
+   "end": "2026-10-31",
+   "customer": "adi:Distributor1Member",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.24,
+   "end": "2025-11-01",
+   "customer": "adi:Distributor1Member",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.24,
+   "end": "2024-11-02",
+   "customer": "adi:Distributor1Member",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.17,
+   "end": "2026-10-31",
+   "customer": "adi:Distributor2Member",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.13,
+   "end": "2025-11-01",
+   "customer": "adi:Distributor2Member",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2024-11-02",
+   "customer": "adi:Distributor2Member",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2024-11-02",
+   "customer": "adi:Distributor3Member",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Our Fourth Amended and Restated Credit Agreement entered into in April 2025 and our Credit Agreement entered into in July 2026, each with Bank of America N.A. as administrative agent and the other banks identified therein as lenders, provide for a five-year and a 364-day unsecured revolving credit facility, respectively, each in an aggregate principal amount not to exceed $3.0 billion, subject to certain terms and conditions.",
+    "On April 11, 2025, the Company entered into a Fourth Amended and Restated Credit Agreement with Bank of America, N.A. as administrative agent and the other banks identified therein as lenders (the Revolving Credit Agreement).",
+    "On July 2, 2026, the Company entered into a Credit Agreement (the 364-Day Revolving Credit Agreement) with Bank of America, N.A. as administrative agent and the other banks identified therein as lenders.",
+    "The 364-Day Revolving Credit Agreement is in addition to the Fourth Amended and Restated Credit Agreement, dated as of April 11, 2025, with Bank of America, N.A. as administrative agent and the other banks identified therein as lenders.",
+    "Fourth Amended and Restated Credit Agreement, dated as of April 11, 2025, among Analog Devices, Inc., as Borrower, Bank of America, N.A. as Administrative Agent, Swing Line Lender and L/C Issuer, and each lender from time to time party thereto, filed as exhibit 10.1 to the Company\u2019s Current Report on Form 8-K as filed with the Commission on April 11, 2025 and incorporated herein by reference.",
+    "Credit Agreement, dated as of July 2, 2026, among Analog Devices, Inc., as Borrower, Bank of America, N.A., as Administrative Agent, and each lender from time to time party thereto, filed as exhibit 10.1 to the Company\u2019s Current Report on Form 8-K as filed with the Commission on July 2, 2026 and incorporated herein by reference."
+   ]
+  },
+  {
+   "counterparty": "TSM",
+   "sentences": [
+    "We currently source more than half of our wafer requirements annually from third-party wafer fabrication foundries, such as Taiwan Semiconductor Manufacturing Company (TSMC) and others, and the remainder is sourced internally.",
+    "We currently source more than half of our wafer requirements annually from third-party wafer foundries, including Taiwan Semiconductor Manufacturing Company (TSMC) and others.",
+    "Geopolitical events, including tensions across the Taiwan Strait, could disrupt TSMC\u2019s operations, which would adversely affect our ability to manufacture certain products and as a result, could adversely affect our business and results of operations.",
+    "Additionally, more than half of the Company\u2019s purchases of external wafer and foundry services are from a limited number of suppliers, such as Taiwan Semiconductor Manufacturing Company (TSMC) and others."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "\u2022sanctions imposed by the U.S. government or by the governments in countries in which we do business, which could adversely impact our business by preventing us from performing existing contracts, recognizing revenue, pursuing new business opportunities or receiving payment for products already supplied to customers;",
+    "The U.S. government has also initiated numerous investigations under Section 232 of the Trade Expansion Act of 1962, including a Department of Commerce investigation into the national security impacts of imported semiconductors and semiconductor manufacturing equipment.",
+    "Additionally, our U.S. government contracts and subcontracts may be funded in increments over a number of government budget periods and typically can be terminated by the government for its convenience.",
+    "Some of our revenue is derived from contracts with agencies of the United States government and subcontracts with its prime contractors.",
+    "including the Federal Acquisition Regulation, which govern the allowability of costs incurred by us in the performance of United States government contracts.",
+    "Additionally, the United States government is entitled after final payment on certain negotiated contracts to examine all of our cost records with respect to such contracts and to seek a downward adjustment to the price of the contract if it determines that we failed to furnish complete, accurate and current cost or pricing data in connection with the negotiation of the price of the contract."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Sales to third-party distributors accounted for approximately 57% of our revenue in the year ended October 31, 2026, and two distributors accounted for approximately 25% and 17% of our revenue, respectively.",
+  "No other customer accounted for greater than 10% of total revenue in any period presented."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm"
+}

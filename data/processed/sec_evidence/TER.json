@@ -1,0 +1,154 @@
+{
+ "id": "TER",
+ "name": "Teradyne",
+ "cik": 97210,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001193125-26-059002",
+  "filingDate": "2026-02-19",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "ter-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 4183599000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001193125-26-059002",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "equity": {
+   "value": 2795752000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001193125-26-059002",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "revenue": {
+   "value": 3190024000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001193125-26-059002",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "cost_of_revenue": {
+   "value": 880408000.0,
+   "end": "2018-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001193125-19-059974",
+   "form": "10-K",
+   "filed": "2019-03-01"
+  },
+  "operating_income": {
+   "value": 650051000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001193125-26-059002",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "cash": {
+   "value": 293751000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001193125-26-059002",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "short_term_investments": {
+   "value": 586882000.0,
+   "end": "2013-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0001193125-14-077218",
+   "form": "10-K",
+   "filed": "2014-02-28"
+  },
+  "long_term_debt": {
+   "value": 171059000.0,
+   "end": "2012-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001193125-14-077218",
+   "form": "10-K",
+   "filed": "2014-02-28"
+  },
+  "current_debt": {
+   "value": 186663000.0,
+   "end": "2013-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001193125-15-067671",
+   "form": "10-K",
+   "filed": "2015-02-27"
+  },
+  "inventory": {
+   "value": 379552000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001193125-26-059002",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "receivables": {
+   "value": 786913000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001193125-26-059002",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "current_liabilities": {
+   "value": 1115207000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001193125-26-059002",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "ROK",
+   "sentences": [
+    "Competitors in our Robotics segment include manufacturers of traditional industrial robots such as KUKA Robotics Corporation, ABB, FANUC, Staubli and Yaskawa Electric Corporation, companies with emerging collaborative robot offerings such as Techman, Doosan, Jaka, and AUBO Robotics, and manufacturers of autonomous mobile robots in the material handling space such as Omron, Rockwell Automation, Junion, HikRobot, Agilox, and KION."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "The U.S. government from time to time has issued export restrictions that prohibit U.S. companies from exporting U.S. manufactured products, foreign manufactured products with more than 25% controlled U.S. content, foreign made product which was produced using U.S. technology, as well as U.S. origin technology."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "In each of the years, 2025, 2024 and 2023, our five largest direct customers in aggregate accounted for 44%, 36%, and 32% of our consolidated revenues, respectively.",
+  "The additional direct customer, a customer of our Semiconductor Test segment, accounted for 19% of consolidated revenues including certain revenues specified by other customers.",
+  "In 2023, one customer of our Semiconductor Test segment, accounted for approximately 10% of our consolidated revenues.",
+  "In each of the years, 2025, 2024 and 2023, our five largest direct customers in aggregate accounted for 44%, 36% and 32% of consolidated revenues, respectively.",
+  "The additional direct customer accounted for 19% of consolidated revenues including certain revenues specified by our 10% specifiers.",
+  "In 2025 and 2024, our five largest direct customers in aggregate accounted for 44% and 36% of our consolidated revenues, respectively.",
+  "As of December 31, 2025, two customers primarily of our Semiconductor Test segment accounted for approximately 22% and 20%, respectively, of our accounts receivable balance.",
+  "As of December 31, 2024, two customers of our Semiconductor Test segment each accounted for 10% of our accounts receivable balance.",
+  "As of December 31, 2025, two customers of primarily our Semiconductor Test segment accounted for approximately 22% and 20%, respectively, of our accounts receivable balance.",
+  "As of December 31, 2024, two customers of our Semiconductor Test segment each accounted for 10% of our accounts receivable balance.",
+  "The additional direct customer, a customer of our Semiconductor Test segment,\u202faccounted for 19% of consolidated revenues including certain revenues\u202fspecified by other customers.",
+  "In 2023, one customer of our Semiconductor Test segment accounted for approximately 10% of consolidated revenues."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526059002/ter-20251231.htm"
+}

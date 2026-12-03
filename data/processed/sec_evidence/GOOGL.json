@@ -1,0 +1,338 @@
+{
+ "id": "GOOGL",
+ "name": "Alphabet",
+ "cik": 1652044,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001652044-26-000018",
+  "filingDate": "2026-02-05",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "goog-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 595281000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001652044-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  },
+  "equity": {
+   "value": 415265000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001652044-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  },
+  "revenue": {
+   "value": 402836000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001652044-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  },
+  "cost_of_revenue": {
+   "value": 162535000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001652044-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  },
+  "operating_income": {
+   "value": 129039000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001652044-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  },
+  "cash": {
+   "value": 30708000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001652044-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  },
+  "short_term_investments": {
+   "value": 96135000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0001652044-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  },
+  "long_term_debt": {
+   "value": 46547000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001652044-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  },
+  "current_debt": {
+   "value": 1996000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001652044-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  },
+  "inventory": {
+   "value": 2670000000.0,
+   "end": "2022-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001652044-23-000016",
+   "form": "10-K",
+   "filed": "2023-02-03"
+  },
+  "receivables": {
+   "value": 62886000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001652044-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  },
+  "current_liabilities": {
+   "value": 102745000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001652044-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.47000000000000003,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.49,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.48,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.3,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:EMEAMember"
+   }
+  },
+  {
+   "value": 0.29,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:EMEAMember"
+   }
+  },
+  {
+   "value": 0.29,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:EMEAMember"
+   }
+  },
+  {
+   "value": 0.17,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaPacificMember"
+   }
+  },
+  {
+   "value": 0.16,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaPacificMember"
+   }
+  },
+  {
+   "value": 0.17,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaPacificMember"
+   }
+  },
+  {
+   "value": 0.06,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "goog:AmericasExcludingUnitedStatesMember"
+   }
+  },
+  {
+   "value": 0.06,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "goog:AmericasExcludingUnitedStatesMember"
+   }
+  },
+  {
+   "value": 0.06,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "goog:AmericasExcludingUnitedStatesMember"
+   }
+  },
+  {
+   "value": 0.0,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "goog:RevenueByGeographicLocationAndTypeMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "goog:OtherRevenueHedgingGainLossMember"
+   }
+  },
+  {
+   "value": 0.0,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "goog:RevenueByGeographicLocationAndTypeMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "goog:OtherRevenueHedgingGainLossMember"
+   }
+  },
+  {
+   "value": 0.0,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "goog:RevenueByGeographicLocationAndTypeMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "goog:OtherRevenueHedgingGainLossMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [],
+ "concentration_sentences": [
+  "No individual customer or groups of affiliated customers represented more than 10% of our revenues in 2023, 2024, or 2025."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-259830",
+   "filingDate": "2026-06-05",
+   "items": "1.01,3.03,5.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526259830/d36818d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "(\u201cAlphabet\u201d or the \u201cCompany\u201d) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-257724",
+   "filingDate": "2026-06-04",
+   "items": "1.01,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526257724/d83560d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "(\u201cAlphabet\u201d or the \u201cCompany\u201d) entered into an equity distribution agreement (the \u201cEquity Distribution Agreement\u201d) with Goldman Sachs & Co.",
+      "On June 2, 2026, the Company entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Goldman Sachs & Co.",
+      "Equity Distribution Agreement, dated June 1, 2026 between Alphabet and Goldman Sachs & Co."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+}

@@ -1,0 +1,273 @@
+{
+ "id": "ANET",
+ "name": "Arista Networks",
+ "cik": 1596532,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001596532-26-000013",
+  "filingDate": "2026-02-17",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "anet-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 19448600000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001596532-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "equity": {
+   "value": 12370500000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001596532-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "revenue": {
+   "value": 9005700000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001596532-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "cost_of_revenue": {
+   "value": 406051000.0,
+   "end": "2016-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001596532-17-000019",
+   "form": "10-K",
+   "filed": "2017-02-17"
+  },
+  "operating_income": {
+   "value": 3856100000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001596532-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "cash": {
+   "value": 1963900000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001596532-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "short_term_investments": {
+   "value": 8779100000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+   "accession": "0001596532-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "long_term_debt": {
+   "value": 0.0,
+   "end": "2013-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001596532-15-000011",
+   "form": "10-K",
+   "filed": "2015-05-15"
+  },
+  "current_debt": {
+   "value": 98793000.0,
+   "end": "2013-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001596532-15-000011",
+   "form": "10-K",
+   "filed": "2015-05-15"
+  },
+  "inventory": {
+   "value": 2247100000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001596532-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "receivables": {
+   "value": 1886900000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001596532-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "current_liabilities": {
+   "value": 5376500000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001596532-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.16,
+   "end": "2025-12-31",
+   "customer": "anet:ResellerAMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.15,
+   "end": "2024-12-31",
+   "customer": "anet:ResellerAMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.21,
+   "end": "2023-12-31",
+   "customer": "anet:ResellerAMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.26,
+   "end": "2025-12-31",
+   "customer": "anet:ResellerBMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.2,
+   "end": "2024-12-31",
+   "customer": "anet:ResellerBMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.18,
+   "end": "2023-12-31",
+   "customer": "anet:ResellerBMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.52,
+   "end": "2025-12-31",
+   "customer": "anet:ResellerAMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.5,
+   "end": "2024-12-31",
+   "customer": "anet:ResellerBMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AVGO",
+   "sentences": [
+    "Our product development efforts also depend upon continued collaboration with our key suppliers, such as Broadcom.",
+    "Our product development efforts are also dependent upon the success of our continued collaboration with our key merchant silicon vendors such as Broadcom.",
+    "For example, Cisco acquired Acacia Communications, Broadcom acquired Brocade Communications and VMware, Dell acquired Force10 Networks, Hewlett Packard Enterprise acquired Juniper Networks, and Nvidia has made significant investment in several AI Neoclouds."
+   ]
+  },
+  {
+   "counterparty": "CSCO",
+   "sentences": [
+    "For example, Cisco acquired Acacia Communications, Broadcom acquired Brocade Communications and VMware, Dell acquired Force10 Networks, Hewlett Packard Enterprise acquired Juniper Networks, and Nvidia has made significant investment in several AI Neoclouds."
+   ]
+  },
+  {
+   "counterparty": "DELL",
+   "sentences": [
+    "For example, Cisco acquired Acacia Communications, Broadcom acquired Brocade Communications and VMware, Dell acquired Force10 Networks, Hewlett Packard Enterprise acquired Juniper Networks, and Nvidia has made significant investment in several AI Neoclouds."
+   ]
+  },
+  {
+   "counterparty": "FOXCONN",
+   "sentences": [
+    "Our primary manufacturing partners are Jabil Inc., Sanmina Corporation and Foxconn Hon Hai."
+   ]
+  },
+  {
+   "counterparty": "HPE",
+   "sentences": [
+    "For example, Cisco acquired Acacia Communications, Broadcom acquired Brocade Communications and VMware, Dell acquired Force10 Networks, Hewlett Packard Enterprise acquired Juniper Networks, and Nvidia has made significant investment in several AI Neoclouds."
+   ]
+  },
+  {
+   "counterparty": "JBL",
+   "sentences": [
+    "Our primary manufacturing partners are Jabil Inc., Sanmina Corporation and Foxconn Hon Hai."
+   ]
+  },
+  {
+   "counterparty": "NVDA",
+   "sentences": [
+    "For example, Cisco acquired Acacia Communications, Broadcom acquired Brocade Communications and VMware, Dell acquired Force10 Networks, Hewlett Packard Enterprise acquired Juniper Networks, and Nvidia has made significant investment in several AI Neoclouds."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "For example, since 2018, the U.S. government has enacted various tariffs on products from China under Section 301 trade authorities, including on communications equipment products and components manufactured and imported from China.",
+    "The U.S. government may require certain products that it purchases to be manufactured in, or may require that products it purchases contain a certain threshold of \u201cdomestic origin\u201d components from, the U.S. and other relatively high-cost manufacturing locations, and we may not manufacture all products in locations that meet these requirements.",
+    "Over the past several years, the U.S. government has enacted a series of enhanced international trade restrictions affecting China and other countries which have included additional export controls and sanctions, import regulations and foreign investment regulations.",
+    "The U.S. government also expanded the scope of restrictions on the development or production of advanced ICs and certain semiconductor manufacturing equipment, and the restrictions on supercomputing, though certain U.S. export controls have been partially relaxed pursuant to the bilateral trade negotiations between the U.S. and China since May 2025.",
+    "Given the relatively fluid regulatory environment in China and the United States, there is uncertainty with how the U.S. government or foreign governments will act in response to changes in tariffs, trade policies, and foreign investment laws and regulations, which could directly and adversely impact our financial results and results of operations.",
+    "Additionally, the U.S. government continues to expand controls enacted in October 2022 restricting the ability to export, reexport and transfer certain products and technology related to semiconductors, semiconductor manufacturing, and supercomputing."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Two of our customers accounted for more than 10% of our sales for the year ended December 31, 2025.",
+  "Sales to these two customers represented 26% and 16% of our total revenue for the year ended December 31, 2025, respectively.",
+  "For example, sales to one end customer represented 16%, 15%, and 21% of our total revenue, and sales to the other end customer represented 26%, 20%, and 18% of our total revenue for the years ended December 31, 2025, 2024, and 2023, respectively.",
+  "Two of our customers accounted for more than 10% of our total revenue in each of the last three years.",
+  "Sales to one end customer represented 16%, 15%, and 21% of our total revenue, and sales to the other end customer represented 26%, 20%, and 18% of our total revenue for the years ended December 31, 2025, 2024, and 2023, respectively.",
+  "There were two end customers who represented more than 10% of our total revenue for the years ended 2025, 2024 and 2023.",
+  "Sales to one end customer represented 16%, 15% and 21% of our total revenue, and sales to the other end customer represented 26%, 20% and 18% of our total revenue for the years ended December 31, 2025, 2024 and 2023, respectively."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001596532-25-000077",
+   "filingDate": "2025-03-17",
+   "items": "5.02,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000077/anet-20250314.htm",
+   "candidates": [
+    {
+     "counterparty": "INTC",
+     "sentences": [
+      "Lavender, age 64, serves as the Chief Technology Officer for Intel Corporation, a semiconductor manufacturing company, since November 2023."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm"
+}

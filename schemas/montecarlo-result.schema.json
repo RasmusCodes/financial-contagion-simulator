@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/RasmusCodes/financial-contagion-simulator/schemas/montecarlo-result.schema.json",
+  "title": "fcsim.montecarlo-result/1",
+  "description": "Monte Carlo of correlated fundamental defaults (Gaussian factor copula) followed by the cascade on every path (fcsim.networks.payload.monte_carlo; CLI `fcsim montecarlo`; API POST /api/v1/montecarlo). Same generator as the browser: the same seed reproduces the same paths.",
+  "type": "object",
+  "required": ["schema", "run_id", "created_at_utc", "model_version", "package_version", "result_type", "network", "request", "params", "summary", "nodes"],
+  "properties": {
+    "schema": {"const": "fcsim.montecarlo-result/1"},
+    "run_id": {"type": "string", "pattern": "^montecarlo-[0-9a-f]{16}$"},
+    "created_at_utc": {"type": "string"},
+    "model_version": {"type": "string"},
+    "package_version": {"type": "string"},
+    "result_type": {"const": "simulation"},
+    "network": {"type": "object", "required": ["id", "sha256"]},
+    "request": {
+      "type": "object",
+      "required": ["config"],
+      "properties": {
+        "config": {
+          "type": "object",
+          "required": ["n_paths", "seed", "mode", "rho_global", "rho_sector", "pd_default", "asset_vol_default", "systemic_threshold"],
+          "properties": {"n_paths": {"type": "integer", "minimum": 1}, "seed": {"type": "integer"}, "mode": {"enum": ["pd", "asset"]}}
+        }
+      }
+    },
+    "params": {"type": "object"},
+    "extra_capital": {"type": "number"},
+    "summary": {
+      "type": "object",
+      "required": ["n_paths", "mean_defaults", "mean_contagion_defaults", "mean_equity_loss_pct", "p_any_contagion", "p_systemic_event",
+                   "loss_q95", "loss_q99", "expected_shortfall_95", "p_cascade_at_least", "contagion_multiplier"],
+      "properties": {
+        "mean_equity_loss_pct": {"$ref": "#/$defs/meanCI"},
+        "mean_defaults": {"$ref": "#/$defs/meanCI"},
+        "mean_contagion_defaults": {"$ref": "#/$defs/meanCI"},
+        "p_any_contagion": {"$ref": "#/$defs/proportion"},
+        "p_systemic_event": {"$ref": "#/$defs/proportion"},
+        "p_cascade_at_least": {"type": "object", "additionalProperties": {"$ref": "#/$defs/proportion"}}
+      }
+    },
+    "nodes": {"type": "array", "items": {"type": "object", "required": ["id", "p_default", "p_fundamental"],
+                                          "properties": {"p_default": {"type": "number", "minimum": 0, "maximum": 1}, "p_fundamental": {"type": "number", "minimum": 0, "maximum": 1}}}},
+    "paths": {"type": "object", "description": "present when include_paths was requested",
+              "properties": {"n_defaults": {"type": "array"}, "fundamental_defaults": {"type": "array"}, "contagion_defaults": {"type": "array"}, "equity_loss_pct": {"type": "array"}}}
+  },
+  "$defs": {
+    "meanCI": {"type": "object", "required": ["mean", "se", "lo", "hi"], "description": "mean with normal 95% interval (mean +- 1.96 se)"},
+    "proportion": {"type": "object", "required": ["p", "ci"], "properties": {"p": {"type": "number", "minimum": 0, "maximum": 1}, "ci": {"type": "array", "minItems": 2, "maxItems": 2}}, "description": "share of paths with a 95% Wilson interval"}
+  }
+}

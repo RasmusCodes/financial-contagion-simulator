@@ -1,0 +1,138 @@
+{
+ "id": "CLF",
+ "name": "Cleveland-Cliffs",
+ "cik": 764065,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000764065-26-000025",
+  "filingDate": "2026-02-09",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "clf-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 20012000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000764065-26-000025",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "equity": {
+   "value": 6116000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000764065-26-000025",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "revenue": {
+   "value": 18610000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000764065-26-000025",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "cost_of_revenue": {
+   "value": 19470000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000764065-26-000025",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "operating_income": {
+   "value": -1579000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000764065-26-000025",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "cash": {
+   "value": 57000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000764065-26-000025",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 7253000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000764065-26-000025",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "current_debt": {
+   "value": 34000000.0,
+   "end": "2020-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000764065-22-000037",
+   "form": "10-K",
+   "filed": "2022-02-11"
+  },
+  "inventory": {
+   "value": 4772000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000764065-26-000025",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "receivables": {
+   "value": 1442000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000764065-26-000025",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "current_liabilities": {
+   "value": 3302000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000764065-26-000025",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Asset-Based Revolving Credit Agreement, dated as of March 13, 2020, among Cleveland-Cliffs Inc., the lenders party thereto from time to time and Bank of America, N.A., as administrative agent, as amended as of March 27, 2020, December 9, 2020, December 17, 2021, June 9, 2023, July 31, 2024, and September 13, 2024, and as may be further amended from time to time",
+    "Asset-Based Revolving Credit Agreement, dated as of March 13, 2020, among Cleveland-Cliffs Inc., the lenders party thereto from time to time and Bank of America, N.A., as administrative agent (filed as Exhibit 10.1 to Cliffs\u2019 Form 10-Q for the period ended March 31, 2020 and incorporated herein by reference).",
+    "First Amendment to Asset-Based Revolving Credit Agreement, dated as of March 27, 2020, among Cleveland-Cliffs Inc., the lenders party thereto from time to time and Bank of America, N.A., as administrative agent (filed as Exhibit 10.2 to Cliffs\u2019 Form 10-Q for the period ended March 31, 2020 and incorporated herein by reference).",
+    "Second Amendment to Asset-Based Revolving Credit Agreement, dated as of December 9, 2020, among Cleveland-Cliffs Inc., the lenders party thereto from time to time and Bank of America, N.A., as administrative agent (filed as Exhibit 10.42 to Cliffs\u2019 Form 10-K for the period ended December 31, 2020 and incorporated herein by reference).",
+    "Third Amendment to Asset-Based Revolving Credit Agreement, dated as of December 17, 2021, among Cleveland-Cliffs Inc., the lenders party thereto from time to time and Bank of America, N.A., as administrative agent (filed as Exhibit 10.1 to Cliffs\u2019 Form 8-K on December 23, 2021 and incorporated herein by reference).",
+    "Fourth Amendment to Asset-Based Revolving Credit Agreement, dated as of June 9, 2023, among Cleveland-Cliffs Inc., the lenders party thereto from time to time and Bank of America, N.A., as administrative agent (filed as Exhibit 10.3 to Cliffs\u2019 Form 10-Q for the period ended June 30, 2023 and incorporated herein by reference)."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "However, it is difficult to predict the implications of changes in trade policy and, therefore, whether the USMCA (including any revisions or extensions of the USMCA that may be implemented in connection with the mandatory joint review process beginning in 2026), or any termination of the USMCA, or other new or renegotiated trade agreements, treaties, laws, regulations or policies that may be implemented by the U.S. government, or otherwise, will have a beneficial or detrimental impact on our business and our customers\u2019 and suppliers\u2019 businesses."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000025/clf-20251231.htm"
+}

@@ -1,0 +1,190 @@
+{
+ "id": "MU",
+ "name": "Micron Technology",
+ "cik": 723125,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000723125-26-000023",
+  "filingDate": "2026-10-09",
+  "reportDate": "2026-09-03",
+  "primaryDocument": "mu-20260903.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 195888000000.0,
+   "end": "2026-09-03",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000723125-26-000023",
+   "form": "10-K",
+   "filed": "2026-10-09"
+  },
+  "equity": {
+   "value": 138378000000.0,
+   "end": "2026-09-03",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000723125-26-000023",
+   "form": "10-K",
+   "filed": "2026-10-09"
+  },
+  "revenue": {
+   "value": 30391000000.0,
+   "end": "2018-08-30",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000723125-18-000092",
+   "form": "10-K",
+   "filed": "2018-10-15"
+  },
+  "cost_of_revenue": {
+   "value": 25684000000.0,
+   "end": "2026-09-03",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000723125-26-000023",
+   "form": "10-K",
+   "filed": "2026-10-09"
+  },
+  "operating_income": {
+   "value": 99340000000.0,
+   "end": "2026-09-03",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000723125-26-000023",
+   "form": "10-K",
+   "filed": "2026-10-09"
+  },
+  "cash": {
+   "value": 38364000000.0,
+   "end": "2026-09-03",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000723125-26-000023",
+   "form": "10-K",
+   "filed": "2026-10-09"
+  },
+  "short_term_investments": {
+   "value": 5070000000.0,
+   "end": "2026-09-03",
+   "unit": "USD",
+   "tag": "us-gaap:AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+   "accession": "0000723125-26-000023",
+   "form": "10-K",
+   "filed": "2026-10-09"
+  },
+  "long_term_debt": {
+   "value": 3038000000.0,
+   "end": "2012-08-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000723125-12-000156",
+   "form": "10-K",
+   "filed": "2012-10-29"
+  },
+  "current_debt": {
+   "value": 224000000.0,
+   "end": "2012-08-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000723125-12-000156",
+   "form": "10-K",
+   "filed": "2012-10-29"
+  },
+  "inventory": {
+   "value": 10372000000.0,
+   "end": "2026-09-03",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000723125-26-000023",
+   "form": "10-K",
+   "filed": "2026-10-09"
+  },
+  "receivables": {
+   "value": 31793000000.0,
+   "end": "2026-09-03",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000723125-26-000023",
+   "form": "10-K",
+   "filed": "2026-10-09"
+  },
+  "current_liabilities": {
+   "value": 27482000000.0,
+   "end": "2026-09-03",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000723125-26-000023",
+   "form": "10-K",
+   "filed": "2026-10-09"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.17,
+   "end": "2025-08-28",
+   "customer": "mu:UndisclosedCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.1,
+   "end": "2024-08-29",
+   "customer": "mu:UndisclosedCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "SAMSUNG",
+   "sentences": [
+    "Cal. against Micron, Samsung Electronics Co., Ltd. and one of its subsidiaries, and SK hynix Inc. and one of its subsidiaries, on behalf of a putative class of purchasers of DRAM products, alleging that the defendants conspired to restrict the supply of, and fix prices for, DRAM products in violation of the Sherman Act and various state antitrust and consumer protection laws, for a period beginning October 26, 2022."
+   ]
+  },
+  {
+   "counterparty": "SKHYNIX",
+   "sentences": [
+    "Cal. against Micron, Samsung Electronics Co., Ltd. and one of its subsidiaries, and SK hynix Inc. and one of its subsidiaries, on behalf of a putative class of purchasers of DRAM products, alleging that the defendants conspired to restrict the supply of, and fix prices for, DRAM products in violation of the Sherman Act and various state antitrust and consumer protection laws, for a period beginning October 26, 2022."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "In addition, the U.S. government has in the past and continues to restrict U.S. firms, including us, from selling products and software to certain of our customers and may in the future impose similar restrictions on one or more of our significant customers."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "No customer accounted for 10% or more of total revenue in 2026."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001104659-25-004879",
+   "filingDate": "2025-01-21",
+   "items": "1.01,1.02,2.03,5.02,5.07,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465925004879/tm253757d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "by and among the Company, Wells Fargo Bank, National Association, as Administrative Agent, Wells Fargo Securities, LLC, Mizuho Bank, Ltd.,",
+      "and among the Company, Wells Fargo Bank, National Association, as Administrative Agent, Wells Fargo Securities, LLC, Mizuho Bank, Ltd.,"
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "by and among the Company, Wells Fargo Bank, National Association, as Administrative Agent, Wells Fargo Securities, LLC, Mizuho Bank, Ltd.,",
+      "and among the Company, Wells Fargo Bank, National Association, as Administrative Agent, Wells Fargo Securities, LLC, Mizuho Bank, Ltd.,"
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+}

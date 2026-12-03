@@ -1,0 +1,320 @@
+{
+ "id": "BCS",
+ "name": "Barclays",
+ "cik": 312069,
+ "annual": {
+  "form": "20-F",
+  "accession": "0000312069-26-000004",
+  "filingDate": "2026-02-10",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "bcs-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 1544165000000.0,
+   "end": "2025-12-31",
+   "unit": "GBP",
+   "tag": "ifrs-full:Assets",
+   "accession": "0000312069-26-000004",
+   "form": "20-F",
+   "filed": "2026-02-10"
+  },
+  "equity": {
+   "value": 77784000000.0,
+   "end": "2025-12-31",
+   "unit": "GBP",
+   "tag": "ifrs-full:EquityAttributableToOwnersOfParent",
+   "accession": "0000312069-26-000004",
+   "form": "20-F",
+   "filed": "2026-02-10"
+  },
+  "revenue": null,
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 22593000000.0,
+   "end": "2021-12-31",
+   "unit": "GBP",
+   "tag": "ifrs-full:ProfitLossFromOperatingActivities",
+   "accession": "0000312069-22-000059",
+   "form": "20-F",
+   "filed": "2022-02-23"
+  },
+  "cash": {
+   "value": 256463000000.0,
+   "end": "2025-12-31",
+   "unit": "GBP",
+   "tag": "ifrs-full:CashAndCashEquivalents",
+   "accession": "0000312069-26-000004",
+   "form": "20-F",
+   "filed": "2026-02-10"
+  },
+  "short_term_investments": null,
+  "long_term_debt": null,
+  "current_debt": null,
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": null
+ },
+ "concentrations": [],
+ "candidates": [],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "6-K",
+   "accession": "0001654954-26-006964",
+   "filingDate": "2026-07-29",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495426006964/a2429o.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "The Company has entered into an agreement with Citigroup Global"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001654954-26-000814",
+   "filingDate": "2026-02-02",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495426000814/jan2026.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "of the individual purchases of ordinary shares made by Citigroup"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001654954-26-000006",
+   "filingDate": "2026-01-02",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495426000006/a4407n.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "of the individual purchases of ordinary shares made by Citigroup"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001654954-25-013572",
+   "filingDate": "2025-12-01",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495425013572/a1dec25.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "of the individual purchases of ordinary shares made by Citigroup"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001654954-25-013470",
+   "filingDate": "2025-11-28",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495425013470/a1780j.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "of the individual purchases of ordinary shares made by Citigroup"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001654954-25-012466",
+   "filingDate": "2025-11-03",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495425012466/barclaysplc-oct.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "of the individual purchases of ordinary shares made by Citigroup"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001654954-25-012076",
+   "filingDate": "2025-10-23",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495425012076/a4632e.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "The Company has entered into an agreement with Citigroup Global"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001654954-25-011361",
+   "filingDate": "2025-10-02",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495425011361/barclaysplc-sep.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "of the individual purchases of ordinary shares made by Citigroup"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001654954-25-010245",
+   "filingDate": "2025-09-02",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495425010245/barclaysplc-aug.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "of the individual purchases of ordinary shares made by Citigroup"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001654954-25-008822",
+   "filingDate": "2025-08-01",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495425008822/julybatch.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "of the individual purchases of ordinary shares made by Citigroup"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001654954-25-008634",
+   "filingDate": "2025-07-30",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495425008634/a0746t.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "The Company has entered into an agreement with Citigroup Global"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001654954-25-000009",
+   "filingDate": "2025-01-02",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495425000009/barclaysplc-batchfilingde.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "of the individual purchases of ordinary shares made by Citigroup"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001654954-24-015084",
+   "filingDate": "2024-12-02",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495424015084/barclaysplcbatchfiling-no.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "of the individual purchases of ordinary shares made by Citigroup"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001654954-24-013570",
+   "filingDate": "2024-11-01",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495424013570/barclaysplc-oct2024.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "of the individual purchases of ordinary shares made by Citigroup"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001654954-24-012585",
+   "filingDate": "2024-10-01",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495424012585/barclaysplc-sept.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "of the individual purchases of ordinary shares made by Citigroup"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001654954-24-011411",
+   "filingDate": "2024-09-03",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495424011411/augustbatch.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "of the individual purchases of ordinary shares made by Citigroup"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001654954-24-009912",
+   "filingDate": "2024-08-05",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495424009912/a1489z.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "The Company has entered into an agreement with Citigroup Global"
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/312069/000031206926000004/bcs-20251231.htm"
+}

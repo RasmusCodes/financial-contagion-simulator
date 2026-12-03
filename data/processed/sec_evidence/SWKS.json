@@ -1,0 +1,226 @@
+{
+ "id": "SWKS",
+ "name": "Skyworks Solutions",
+ "cik": 4127,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000004127-26-000055",
+  "filingDate": "2026-11-10",
+  "reportDate": "2026-10-02",
+  "primaryDocument": "swks-20261002.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 9436800000.0,
+   "end": "2026-10-02",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000004127-26-000055",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "equity": {
+   "value": 5715700000.0,
+   "end": "2026-10-02",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000004127-26-000055",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "revenue": {
+   "value": 3959600000.0,
+   "end": "2026-10-02",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000004127-26-000055",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "cost_of_revenue": {
+   "value": 2344700000.0,
+   "end": "2026-10-02",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000004127-26-000055",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "operating_income": {
+   "value": 216700000.0,
+   "end": "2026-10-02",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000004127-26-000055",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "cash": {
+   "value": 2606100000.0,
+   "end": "2026-10-02",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000004127-26-000055",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "short_term_investments": {
+   "value": 0.0,
+   "end": "2026-10-02",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0000004127-26-000055",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "long_term_debt": {
+   "value": 2472800000.0,
+   "end": "2026-10-02",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0000004127-26-000055",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "current_debt": {
+   "value": 0.0,
+   "end": "2026-10-02",
+   "unit": "USD",
+   "tag": "us-gaap:DebtCurrent",
+   "accession": "0000004127-26-000055",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "inventory": {
+   "value": 1070000000.0,
+   "end": "2026-10-02",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000004127-26-000055",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 934600000.0,
+   "end": "2026-10-02",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000004127-26-000055",
+   "form": "10-K",
+   "filed": "2026-11-10"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.61,
+   "end": "2026-10-02",
+   "customer": "swks:CompanyMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.67,
+   "end": "2025-10-03",
+   "customer": "swks:CompanyMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.6900000000000001,
+   "end": "2024-09-27",
+   "customer": "swks:CompanyMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AAPL",
+   "sentences": [
+    "In each of the fiscal years ended October 2, 2026 (\u201cfiscal 2026\u201d), October 3, 2025 (\u201cfiscal 2025\u201d), and September 27, 2024 (\u201cfiscal 2024\u201d), Apple, through sales to multiple distributors and contract manufacturers for multiple applications including smartphones, tablets, desktop and notebook computers, watches, and other devices, constituted more than ten percent of our net revenue.",
+    "During fiscal 2026, fiscal 2025, and fiscal 2024, Apple, through sales to multiple distributors and contract manufacturers for multiple applications including smartphones, tablets, desktop and notebook computers, watches, and other devices, in the aggregate accounted for 61%, 67%, and 69% of the Company\u2019s net revenue, respectively."
+   ]
+  },
+  {
+   "counterparty": "ADI",
+   "sentences": [
+    "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+    "We compete with international and United States semiconductor manufacturers of all sizes in terms of resources and market share, including, but not limited to, Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, and Texas Instruments."
+   ]
+  },
+  {
+   "counterparty": "AVGO",
+   "sentences": [
+    "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+    "We compete with international and United States semiconductor manufacturers of all sizes in terms of resources and market share, including, but not limited to, Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, and Texas Instruments."
+   ]
+  },
+  {
+   "counterparty": "CRUS",
+   "sentences": [
+    "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+    "We compete with international and United States semiconductor manufacturers of all sizes in terms of resources and market share, including, but not limited to, Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, and Texas Instruments."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Additionally, on May 21, 2021, the Company entered into a revolving credit agreement with various financial institutions, as lenders, and JPMorgan Chase Bank, N.A., as administrative agent, providing for a $750 million revolving credit facility (the \u201cRevolving Credit Facility\u201d), which was amended in November 2025 to extend its maturity date to November 18, 2030.",
+    "Revolving Credit Agreement, dated as of May 21, 2021, among the Company, the Borrowing Subsidiaries party thereto, the lenders party thereto and JPMorgan Chase Bank, N.A., as the administrative agent",
+    "First Amendment, dated as of March 6, 2023, among the Company, the borrowing subsidiaries party thereto, the lenders party thereto and JPMorgan Chase Bank, N.A., as the administrative agent, amending the Revolving Credit Agreement",
+    "Second Amendment, dated as of November 18, 2025, among the Company, the borrowing subsidiaries thereto and JPMorgan Chase Bank, N.A. as administrative agent, to the Revolving Credit Agreement"
+   ]
+  },
+  {
+   "counterparty": "NXPI",
+   "sentences": [
+    "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+    "We compete with international and United States semiconductor manufacturers of all sizes in terms of resources and market share, including, but not limited to, Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, and Texas Instruments."
+   ]
+  },
+  {
+   "counterparty": "QCOM",
+   "sentences": [
+    "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+    "We compete with international and United States semiconductor manufacturers of all sizes in terms of resources and market share, including, but not limited to, Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, and Texas Instruments."
+   ]
+  },
+  {
+   "counterparty": "QRVO",
+   "sentences": [
+    "(\u201cQorvo\u201d), bringing together complementary product and technology portfolios, engineering capabilities, and manufacturing operations while expanding our ability to provide integrated, system-level solutions across mobile and a broad range of diversified markets, including physical AI and connected edge, defense and aerospace, data center and networking, and automotive.",
+    "Through organic growth and strategic acquisitions, including the Qorvo combination, we are seeking to expand our technology platform, addressable markets, revenue base, and customer set.",
+    "In these markets, we leverage our scale, intellectual property, engineering breadth, manufacturing capabilities, and worldwide distribution network to serve our now approximately 7,000 customers following the Qorvo combination.",
+    "controls sufficient to satisfy these requirements, including during the continued integration of Qorvo\u2019s business and systems, could result in delayed awards, lost contracts, reduced revenue, compliance issues or reputational harm.",
+    "We also expect to evaluate and further consolidate the combined manufacturing footprint of Skyworks following the combination with Qorvo.",
+    "\u2022avoiding business disruptions, preserving customer and other important relationships of Qorvo and attracting new business and operational relationships;"
+   ]
+  },
+  {
+   "counterparty": "TXN",
+   "sentences": [
+    "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+    "We compete with international and United States semiconductor manufacturers of all sizes in terms of resources and market share, including, but not limited to, Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, and Texas Instruments."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "\u2022We face risks of a loss of revenue if contracts with the U.S. government or defense and aerospace contractors are canceled or delayed or if defense spending is reduced.",
+    "We face risks of a loss of revenue if contracts with the U.S. government or defense and aerospace contractors are canceled or delayed or if defense spending is reduced.",
+    "In August 2022, the U.S. government enacted the CHIPS and Science Act, which provides funding for manufacturing grants and research investments and established an investment tax credit for certain qualified investments in U.S. semiconductor manufacturing facilities."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "As of October 2, 2026, three customers represented 75% of our aggregate gross accounts receivable.",
+  "During fiscal 2026, fiscal 2025, and fiscal 2024, Apple, through sales to multiple distributors and contract manufacturers for multiple applications including smartphones, tablets, desktop and notebook computers, watches, and other devices, in the aggregate accounted for 61%, 67%, and 69% of the Company\u2019s net revenue, respectively."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm"
+}

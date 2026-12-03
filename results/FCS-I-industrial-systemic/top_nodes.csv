@@ -1,0 +1,58 @@
+network,rank,id,name,impact
+aerospace,1,FTAI:CUSTOMER_A,Unnamed customer A of FTAI Aviation,0.003906379519072082
+aerospace,2,FTAI:CUSTOMER_B,Unnamed customer B of FTAI Aviation,0.0030049073223631386
+aerospace,3,AIRBUS,Airbus,0.0020490507002929198
+aerospace,4,BA,Boeing,0.0014795779534448276
+aerospace,5,RTX,RTX,0.0007875136717437833
+aerospace,6,GE,GE Aerospace,0.0006375043724041562
+aerospace,7,NOC,Northrop Grumman,0.00025122388925566267
+aerospace,8,LMT,Lockheed Martin,0.00018192074739203606
+aerospace,9,VSAT,Viasat,0.0001732578546590842
+aerospace,10,ATI,ATI,9.152466884149121e-05
+ai_infra,1,OPENAI,OpenAI,0.011301563191192375
+ai_infra,2,META,Meta Platforms,0.008415028650713688
+ai_infra,3,IREN,IREN,0.008054990686151571
+ai_infra,4,MSFT,Microsoft,0.00726970676600464
+ai_infra,5,JBL:CUSTOMER_A,Unnamed customer A of Jabil,0.0058944014811166115
+ai_infra,6,NVDA,NVIDIA,0.004198204564307215
+ai_infra,7,CLS:CUSTOMER_A,Unnamed customer A of Celestica,0.0036646134747536628
+ai_infra,8,BAC,Bank of America,0.0017970639647122127
+ai_infra,9,CLS:CUSTOMER_B,Unnamed customer B of Celestica,0.0016032683952047274
+ai_infra,10,CLS:CUSTOMER_C,Unnamed customer C of Celestica,0.0013742300530326255
+datacenters,1,META,Meta Platforms,0.008860573061345094
+datacenters,2,FLUIDSTACK,Fluidstack,0.008709767682901078
+datacenters,3,IREN,IREN,0.0077319705222166305
+datacenters,4,MSFT,Microsoft,0.0070597472182951935
+datacenters,5,JPM,JPMorgan Chase,0.0035641012568368505
+datacenters,6,WFC,Wells Fargo,0.0034464205121772003
+datacenters,7,BE:CUSTOMER_A,Unnamed customer A of Bloom Energy,0.0026504229473933182
+datacenters,8,AEP,American Electric Power,0.0023134332501360713
+datacenters,9,BE:CUSTOMER_B,Unnamed customer B of Bloom Energy,0.0008012906585142583
+datacenters,10,BAC,Bank of America,0.0007423755764179968
+energy,1,JPM,JPMorgan Chase,0.005266771415335707
+energy,2,BE:CUSTOMER_A,Unnamed customer A of Bloom Energy,0.0033319602767230287
+energy,3,ENPH:CUSTOMER_A,Unnamed customer A of Enphase Energy,0.0018211669947886318
+energy,4,SMFG,Sumitomo Mitsui Financial Group,0.0017104078427478638
+energy,5,WFC,Wells Fargo,0.001674750273644185
+energy,6,MFG,Mizuho Financial Group,0.0015830655229621547
+energy,7,T,AT&T,0.0014061243555995267
+energy,8,BE:CUSTOMER_B,Unnamed customer B of Bloom Energy,0.0010073368278464962
+energy,9,BAC,Bank of America,0.0009388867584109957
+energy,10,BE:CUSTOMER_C,Unnamed customer C of Bloom Energy,0.000929849379550612
+industrial,1,BAC,Bank of America,0.0027794840294840272
+industrial,2,PCAR,PACCAR,0.00258739844464767
+industrial,3,DAIMLER,Daimler Truck,0.001546595472028684
+industrial,4,TRATON,Traton,0.0008592197066826027
+industrial,5,CMI,Cummins,0.00011586281976718698
+industrial,6,ROK,Rockwell Automation,0.00011242109163578086
+industrial,7,ALSN,Allison Transmission,8.843392218519683e-06
+semis,1,QCOM:CUSTOMER_A,Unnamed customer A of Qualcomm,0.006326565109560727
+semis,2,QCOM:CUSTOMER_B,Unnamed customer B of Qualcomm,0.005751422826873394
+semis,3,AAPL,Apple,0.005019080413502428
+semis,4,KLAC:CUSTOMER_A,Unnamed customer A of KLA,0.0014093702509827357
+semis,5,NVDA:CUSTOMER_A,Unnamed customer A of NVIDIA,0.001123227172788984
+semis,6,WOLF:CUSTOMER_B,Unnamed customer B of Wolfspeed,0.0009322880629589147
+semis,7,NXPI:CUSTOMER_A,Unnamed customer A of NXP Semiconductors,0.0009261190372201614
+semis,8,INTC,Intel,0.0008365213160688719
+semis,9,TER:CUSTOMER_A,Unnamed customer A of Teradyne,0.0008136688459768044
+semis,10,NVDA:CUSTOMER_B,Unnamed customer B of NVIDIA,0.0007147809281384422

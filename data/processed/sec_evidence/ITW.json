@@ -1,0 +1,168 @@
+{
+ "id": "ITW",
+ "name": "Illinois Tool Works",
+ "cik": 49826,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000049826-26-000008",
+  "filingDate": "2026-02-13",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "itw-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 16148000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000049826-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "equity": {
+   "value": 3226000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+   "accession": "0000049826-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "revenue": {
+   "value": 14768000000.0,
+   "end": "2018-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000049826-19-000021",
+   "form": "10-K",
+   "filed": "2019-02-15"
+  },
+  "cost_of_revenue": {
+   "value": 7556000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0000049826-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "operating_income": {
+   "value": 4216000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000049826-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "cash": {
+   "value": 851000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000049826-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 6683000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000049826-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "current_debt": {
+   "value": 999000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000049826-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "inventory": {
+   "value": 1659000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000049826-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 5126000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000049826-26-000008",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.4,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:NetAssetsGeographicAreaMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.44,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:NetAssetsGeographicAreaMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.16,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:NetAssetsGeographicAreaMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.16,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:NetAssetsGeographicAreaMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Credit Agreement dated as of October 21, 2022 among Illinois Tool Works Inc., JPMorgan Chase Bank, N.A., as Agent, Citibank, N.A., as Syndication Agent, and a syndicate of lenders, filed as Exhibit 10(a) to the Company's Current Report on Form 8-K filed on October 26, 2022 (Commission File No. 1-4797) and incorporated herein by reference."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Credit Agreement dated as of October 21, 2022 among Illinois Tool Works Inc., JPMorgan Chase Bank, N.A., as Agent, Citibank, N.A., as Syndication Agent, and a syndicate of lenders, filed as Exhibit 10(a) to the Company's Current Report on Form 8-K filed on October 26, 2022 (Commission File No. 1-4797) and incorporated herein by reference."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "No single customer accounted for more than 5% of consolidated revenues for the twelve months ended December 31, 2025, 2024 or 2023."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/49826/000004982626000008/itw-20251231.htm"
+}

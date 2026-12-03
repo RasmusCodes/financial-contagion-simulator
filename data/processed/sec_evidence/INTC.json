@@ -1,0 +1,342 @@
+{
+ "id": "INTC",
+ "name": "Intel",
+ "cik": 50863,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000050863-26-000011",
+  "filingDate": "2026-01-23",
+  "reportDate": "2025-12-27",
+  "primaryDocument": "intc-20251227.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 211429000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000050863-26-000011",
+   "form": "10-K",
+   "filed": "2026-01-23"
+  },
+  "equity": {
+   "value": 114281000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000050863-26-000011",
+   "form": "10-K",
+   "filed": "2026-01-23"
+  },
+  "revenue": {
+   "value": 52853000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0000050863-26-000011",
+   "form": "10-K",
+   "filed": "2026-01-23"
+  },
+  "cost_of_revenue": {
+   "value": 34478000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000050863-26-000011",
+   "form": "10-K",
+   "filed": "2026-01-23"
+  },
+  "operating_income": {
+   "value": -2214000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000050863-26-000011",
+   "form": "10-K",
+   "filed": "2026-01-23"
+  },
+  "cash": {
+   "value": 14265000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000050863-26-000011",
+   "form": "10-K",
+   "filed": "2026-01-23"
+  },
+  "short_term_investments": {
+   "value": 23151000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+   "accession": "0000050863-26-000011",
+   "form": "10-K",
+   "filed": "2026-01-23"
+  },
+  "long_term_debt": {
+   "value": 44086000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000050863-26-000011",
+   "form": "10-K",
+   "filed": "2026-01-23"
+  },
+  "current_debt": {
+   "value": 2499000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000050863-26-000011",
+   "form": "10-K",
+   "filed": "2026-01-23"
+  },
+  "inventory": {
+   "value": 11618000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000050863-26-000011",
+   "form": "10-K",
+   "filed": "2026-01-23"
+  },
+  "receivables": {
+   "value": 3839000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000050863-26-000011",
+   "form": "10-K",
+   "filed": "2026-01-23"
+  },
+  "current_liabilities": {
+   "value": 31575000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000050863-26-000011",
+   "form": "10-K",
+   "filed": "2026-01-23"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.47000000000000003,
+   "end": "2025-12-27",
+   "customer": "intc:ThreeLargestCustomersMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.19,
+   "end": "2025-12-27",
+   "customer": "intc:DellIncMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.19,
+   "end": "2024-12-28",
+   "customer": "intc:DellIncMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.19,
+   "end": "2023-12-30",
+   "customer": "intc:DellIncMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2025-12-27",
+   "customer": "intc:LenovoGroupLimitedMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.14,
+   "end": "2024-12-28",
+   "customer": "intc:LenovoGroupLimitedMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2023-12-30",
+   "customer": "intc:LenovoGroupLimitedMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2025-12-27",
+   "customer": "intc:HPInc.Member",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2024-12-28",
+   "customer": "intc:HPInc.Member",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.1,
+   "end": "2023-12-30",
+   "customer": "intc:HPInc.Member",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.43,
+   "end": "2025-12-27",
+   "customer": "intc:ThreeLargestCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.45,
+   "end": "2024-12-28",
+   "customer": "intc:ThreeLargestCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.4,
+   "end": "2023-12-30",
+   "customer": "intc:ThreeLargestCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "ALAB",
+   "sentences": [
+    "In 2024, we recognized net gains on equity investments of $242 million, primarily due to $460 million of net gains related to our marketable equity investment portfolio, the majority of which related to the sale of our interest in Astera Labs and was included within realized gains (losses) on sales of equity investments, net."
+   ]
+  },
+  {
+   "counterparty": "AMD",
+   "sentences": [
+    "Since April 2024, EireOg Innovations Ltd. has filed eleven separate complaints in the Eastern and Western Districts of Texas against Intel and AMD customers alleging that various products with Intel and AMD CPUs infringe numerous patents.",
+    "Settlement Agreement Between Advanced Micro Devices, Inc. and Intel Corporation, dated November 11, 2009"
+   ]
+  },
+  {
+   "counterparty": "APO",
+   "sentences": [
+    "To support our capital investments in recent years, we pursued alternative financing arrangements including our 2022 joint investment with Brookfield in the manufacturing expansion of our Arizona campus and our 2024 joint investment with Apollo related to Fab 34 in Ireland.",
+    "To support our capital investments, we have pursued alternative financing arrangements, such as our 2022 joint investment with Brookfield in the manufacturing expansion of our Arizona campus, and our 2024 joint investment with Apollo related to Fab 34 in Ireland, and may enter into similar arrangements in the future.",
+    "Our Ireland SCIP agreement with Apollo contains construction-related liquidated damage provisions that meet the definition of an embedded derivative that is not clearly and closely related to the relevant host contract, thus requiring bifurcation and separate accounting as a derivative liability.In 2024, we assessed the probability of paying damages to Apollo and recognized a loss of $755 million within interest and other, net from the change in fair value of the liquidated damage provisions recognized within other accrued liabilities for $179 million and other long-term liabilities for $576 million as of December 27, 2025 ($755 million in other long-term liabilities as of December 28, 2024)."
+   ]
+  },
+  {
+   "counterparty": "ASML",
+   "sentences": [
+    "In some cases, however, we are reliant upon sole-source providers, such as with the EUV lithography tools manufactured by ASML that are required for leading-edge process technologies, or providers that are substantially concentrated in a single country, such as with certain rare earth minerals critical to the functioning of a range of technology products and processes where China is the primary source of global supply.",
+    "(ASML) is currently the sole supplier of EUV lithography tools that we are deploying in our Intel 4, Intel 3, Intel 18A and planned future leading-edge manufacturing process nodes."
+   ]
+  },
+  {
+   "counterparty": "CMI",
+   "sentences": [
+    "Before joining Eaton in 2020, she was Senior Vice President, Chief Legal Officer, and Corporate Secretary at Meritor Inc., a manufacturer of powertrain solutions for commercial vehicles, later acquired by Cummins Inc."
+   ]
+  },
+  {
+   "counterparty": "ETN",
+   "sentences": [
+    "Before joining Eaton in 2020, she was Senior Vice President, Chief Legal Officer, and Corporate Secretary at Meritor Inc., a manufacturer of powertrain solutions for commercial vehicles, later acquired by Cummins Inc."
+   ]
+  },
+  {
+   "counterparty": "GFS",
+   "sentences": [
+    "Other Intel Foundry competitors include GlobalFoundries, UMC and SMIC, which primarily focus on mature process technologies."
+   ]
+  },
+  {
+   "counterparty": "MU",
+   "sentences": [
+    "Prior to joining Intel, he worked at Micron Technology, Inc., a semiconductor manufacturing company, for 23 years, from October 2008 to August 2024, where he held several senior leadership positions, most recently as the Senior Vice President of Technology Development."
+   ]
+  },
+  {
+   "counterparty": "NVDA",
+   "sentences": [
+    "\u25aaon September 15, 2025, we entered into an agreement with NVIDIA to issue and sell to NVIDIA 215 million shares of our common stock at $23.28 per share for an aggregate cash purchase price of $5.0 billion.",
+    "On September 15, 2025, we entered into an agreement to issue and sell 215 million shares of our common stock to NVIDIA at a price of $23.28 per share, representing an aggregate cash purchase price of $5.0 billion.",
+    "Patent Cross License Agreement between NVIDIA Corporation and Intel Corporation, dated January 10, 2011"
+   ]
+  },
+  {
+   "counterparty": "SAMSUNG",
+   "sentences": [
+    "Most of our competitors rely on third-party foundries, such as TSMC or Samsung, for the manufacture and assembly and test of their semiconductor components and products.",
+    "As we pursue our strategy to establish Intel Foundry as a major provider of foundry capacity to manufacture semiconductors for others, we face intense competition from well-established competitors such as TSMC, Samsung, Global Foundries, UMC and SMIC.",
+    "There are few foundries capable of producing the leading-edge and near-leading-edge nodes needed for our products \u2013 currently only TSMC and Samsung."
+   ]
+  },
+  {
+   "counterparty": "SKHYNIX",
+   "sentences": [
+    "We sold our NAND memory technology and manufacturing business to SK hynix, which we deconsolidated upon closing the first phase of the transaction on December 29, 2021.",
+    "In connection with the second closing, we collected the outstanding receivable and entered into a final release and settlement agreement with SK hynix primarily related to certain penalties and contingencies associated with the manufacturing and sale agreement between us and SK hynix."
+   ]
+  },
+  {
+   "counterparty": "TSM",
+   "sentences": [
+    "In such event, we would expect, over time, to shift manufacturing to third-party foundries, particularly TSMC, as we develop products for nodes beyond Intel 18A and its derivative node, Intel 18A-P.",
+    "Our primary competitor in leading-edge semiconductor process technology is TSMC, which holds a leading position in manufacturing at scale for the most advanced nodes.",
+    "In recent years, however, we have also strategically utilized third-party foundry manufacturing capacity, including at one of our key foundry competitors, TSMC, for various tiles or an entire product where advantageous for cost, performance, schedule or other considerations.",
+    "We expect to continue to use TSMC and other third-party foundry suppliers for various key tiles in a number of current and future products.",
+    "Most of our competitors rely on third-party foundries, such as TSMC or Samsung, for the manufacture and assembly and test of their semiconductor components and products.",
+    "As we pursue our strategy to establish Intel Foundry as a major provider of foundry capacity to manufacture semiconductors for others, we face intense competition from well-established competitors such as TSMC, Samsung, Global Foundries, UMC and SMIC."
+   ]
+  },
+  {
+   "counterparty": "UMC",
+   "sentences": [
+    "Other Intel Foundry competitors include GlobalFoundries, UMC and SMIC, which primarily focus on mature process technologies.",
+    "In 2024, we announced a strategic collaboration with UMC to develop a 12 nm process platform that expands our mature\u2011node process portfolio and strengthens our U.S.-based manufacturing foundry capabilities, with production expected to begin in 2027.",
+    "As we pursue our strategy to establish Intel Foundry as a major provider of foundry capacity to manufacture semiconductors for others, we face intense competition from well-established competitors such as TSMC, Samsung, Global Foundries, UMC and SMIC."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Potential customers include traditional fabless semiconductor companies in the computing, smartphone, cloud services, automotive, communications, aerospace and defense markets, as well as hyperscalers and the U.S. government.",
+    "\u25aawe issued into escrow 159 million shares of our common stock, to be released to the U.S. government on a $20.00 per share basis as we receive the $3.2 billion of disbursements contemplated by our existing agreement and related performance obligations with the U.S. government under the CHIPS Act's Secure Enclave program.",
+    "Our transactions with the U.S. government during the third quarter of 2025, including the equity issuances and the amendment to our commercial CHIPS Act agreement, are complex and subject to a number of risks and uncertainties:",
+    "Department of Commerce, or DOC, is contractually bound under the agreement, no other agency or branch of the U.S. government has made commitments to support, refrain from challenging or otherwise impeding the transaction.",
+    "The issuance of shares of common stock to the U.S. government at a discount to the current market price is dilutive to existing stockholders, and stockholders may suffer significant additional dilution if the conditions to the warrant are triggered and the warrant is exercised.",
+    "Government Agreement, the Federal Government of the United States of America (U.S. government) agreed to make disbursements to us consisting of (1) the acceleration of certain disbursements under an amendment to our November 2024 Direct Funding Agreement (DFA) under the CHIPS and Science Act of 2022 (CHIPS Act) with the DOC in the amount of $5.7 billion and (2) $3.2 billion of disbursements in respect of our existing agreement with the U.S. government under the CHIPS Act Secure Enclave program (Secure Enclave) to be made as we perform on our commitments pursuant to the terms and conditions of Secure Enclave."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "For information on customers who accounted for greater than 10% of our consolidated net revenue, see \"Note 3: Operating Segments\" within Notes to Consolidated Financial Statements.",
+  "Collectively, our three largest customers accounted for 43% of our net revenue in 2025, 45% of our net revenue in 2024 and 40% of our net revenue in 2023."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+}

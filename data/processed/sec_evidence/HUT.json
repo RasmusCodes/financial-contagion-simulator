@@ -1,0 +1,176 @@
+{
+ "id": "HUT",
+ "name": "Hut 8",
+ "cik": 1964789,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001104659-26-019392",
+  "filingDate": "2026-02-25",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "hut-20251231x10k.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 2753720000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001104659-26-019392",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "equity": {
+   "value": 1421925000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001104659-26-019392",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "revenue": {
+   "value": 235118000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001104659-26-019392",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "cost_of_revenue": {
+   "value": 107774000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001104659-26-019392",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "operating_income": {
+   "value": -321994000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001104659-26-019392",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "cash": {
+   "value": 44914000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001104659-26-019392",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 235620000.0,
+   "end": "2024-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001558370-25-001996",
+   "form": "10-K",
+   "filed": "2025-03-03"
+  },
+  "current_debt": {
+   "value": 64965000.0,
+   "end": "2024-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001558370-25-001996",
+   "form": "10-K",
+   "filed": "2025-03-03"
+  },
+  "inventory": null,
+  "receivables": {
+   "value": 31122000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001104659-26-019392",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "current_liabilities": {
+   "value": 375583000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001104659-26-019392",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 1.0,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "FLUIDSTACK",
+   "sentences": [
+    "We are advancing scaled AI infrastructure development at our River Bend campus in Louisiana, where Fluidstack is expected to serve as tenant and Google is expected to provide a financial backstop that covers the lease payments and related pass-through obligations for the 15-year base lease term.",
+    "As part of the partnership, we entered into a 15-year, triple-net lease with Fluidstack for 245 MW of AI data center IT capacity at our River Bend campus (\u201cRiver Bend\u201d) in Louisiana.",
+    "The agreement grants Fluidstack a Right of First Offer for up to an additional 1,000 MW of IT capacity at future expansion phases of campus, subject to the expansion of power at the site.",
+    "Under our lease agreement with Fluidstack, we are required to build and deliver a data center with 245 MW IT capacity in phases with initial delivery targeted for Q2 2027."
+   ]
+  },
+  {
+   "counterparty": "GOOGL",
+   "sentences": [
+    "We are advancing scaled AI infrastructure development at our River Bend campus in Louisiana, where Fluidstack is expected to serve as tenant and Google is expected to provide a financial backstop that covers the lease payments and related pass-through obligations for the 15-year base lease term.",
+    "The lease has a base contract value of approximately $7.0 billion, with the potential to increase to $17.7 billion through renewal options, and is supported by a financial backstop from Google, which covers the lease payments and related pass-through obligations for the initial 15-year base term of the lease."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-111154",
+   "filingDate": "2026-09-28",
+   "items": "1.01,2.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926111154/tm2625691d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "Credit Agreement, dated as of September 24, 2026, among Hut 8 Corp., as borrower, each issuing bank and lender party thereto from time to time, and JPMorgan Chase Bank, N.A., as administrative agent and as collateral agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-25-122052",
+   "filingDate": "2025-12-17",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465925122052/hut-20251217x8k.htm",
+   "candidates": [
+    {
+     "counterparty": "FLUIDSTACK",
+     "sentences": [
+      "On December 17, 2025, Hut 8 Corp., a Delaware corporation (the \u201cCompany\u201d), issued a press release (the \u201cPress Release\u201d) announcing that it entered into a 15-year lease agreement with a subsidiary of Fluidstack Ltd.",
+      "(\u201cFluidstack\u201d) for 245 megawatts of IT capacity at the Company\u2019s River Bend data center campus in Louisiana, along with certain related transactions, including a financial backstop provided by Google LLC for all rent and certain other financial obligations under the lease agreement (the \u201cTransactions\u201d)."
+     ]
+    },
+    {
+     "counterparty": "GOOGL",
+     "sentences": [
+      "(\u201cFluidstack\u201d) for 245 megawatts of IT capacity at the Company\u2019s River Bend data center campus in Louisiana, along with certain related transactions, including a financial backstop provided by Google LLC for all rent and certain other financial obligations under the lease agreement (the \u201cTransactions\u201d)."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926019392/hut-20251231x10k.htm"
+}

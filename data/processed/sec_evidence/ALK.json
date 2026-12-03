@@ -1,0 +1,154 @@
+{
+ "id": "ALK",
+ "name": "Alaska Air",
+ "cik": 766421,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000766421-26-000010",
+  "filingDate": "2026-02-12",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "alk-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 20361000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000766421-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "equity": {
+   "value": 4118000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000766421-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "revenue": {
+   "value": 10426000000.0,
+   "end": "2023-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000766421-24-000012",
+   "form": "10-K",
+   "filed": "2024-02-14"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 303000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000766421-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "cash": {
+   "value": 627000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000766421-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "short_term_investments": {
+   "value": 1274000000.0,
+   "end": "2024-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0000766421-25-000009",
+   "form": "10-K",
+   "filed": "2025-02-14"
+  },
+  "long_term_debt": {
+   "value": 4769000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000766421-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "current_debt": {
+   "value": 540000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000766421-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "inventory": {
+   "value": 203000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000766421-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 6589000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000766421-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "AIRBUS",
+   "sentences": [
+    "Airbus A320 Family Purchase Agreement between Airbus S.A.S. and Hawaiian Airlines, Inc.",
+    "Amendment No. 1 to Airbus A320 Family Purchase Agreement between Airbus S.A.S. and Hawaiian Airlines, Inc.",
+    "Amendment No. 2 to Airbus A320 Family Purchase Agreement between Airbus S.A.S. and Hawaiian Airlines, Inc."
+   ]
+  },
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "We also provide cargo services to Amazon.com, Inc (Amazon) under an Air Transportation Services Agreement (ATSA).",
+    "Economic Fuel - best estimate of the cash cost of fuel, net of the impact of our fuel-hedging program and excluding operations under the Air Transportation Service Agreement (ATSA) with Amazon",
+    "On a pro forma basis, Cargo and other revenue increased $89 million, or 19%, primarily driven by increased revenue under the ATSA with Amazon following the addition of the four remaining contracted A330-300F aircraft to our cargo fleet in 2025.",
+    "Receivables primarily consist of amounts due from credit card processors for the sale of passenger tickets, from affinity card partners and from other partners for the purchase of points under the Company's loyalty program, from Amazon for reimbursable expenses under the ATSA, and from taxing authorities for certain tax receivables.",
+    "Air Transportation Services Agreement, dated as of October 20, 2022, by and between Hawaiian Airlines, Inc. and Amazon.com Services LLC"
+   ]
+  },
+  {
+   "counterparty": "BA",
+   "sentences": [
+    "Boeing has communicated that certain B737 and B787 aircraft are expected to be delivered later than the contracted delivery timing.",
+    "In 2025, Alaska executed an amendment to its purchase agreement with Boeing to purchase 53 incremental B737-10 aircraft scheduled for delivery between 2032 and 2035, and exercised 52 B737-10 option aircraft scheduled for delivery between 2028 and 2032.",
+    "Additionally, Alaska entered into a supplemental agreement with Boeing to exercise five (5) B787 option aircraft scheduled for delivery between 2031 and 2032.",
+    "Aircraft General Terms Agreement, dated June 15, 2005, between the Boeing Company and Alaska Airlines, Inc.",
+    "Purchase Agreement No. 3866 between The Boeing Company and Alaska Airlines, Inc.",
+    "Supplemental Agreement No. 1 to Purchase Agreement No. 3866 between the Boeing Company and Alaska Airlines, Inc."
+   ]
+  },
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "In September 2025, amendments to the Atmos Rewards co-branded credit card agreement with Bank of America became effective, resulting in changes to the separately identifiable performance obligations."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Amended and Restated Credit and Guaranty Agreement, dated September 20, 2024, among Alaska Airlines, Inc., as borrower, Alaska Air Group, Inc. and others guarantors, as guarantors, and Citibank, N.A., as administrative agent, and other lenders"
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000010/alk-20251231.htm"
+}

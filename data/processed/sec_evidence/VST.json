@@ -1,0 +1,404 @@
+{
+ "id": "VST",
+ "name": "Vistra",
+ "cik": 1692819,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001692819-26-000006",
+  "filingDate": "2026-02-27",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "vistra-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 41550000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001692819-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "equity": {
+   "value": 5097000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001692819-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "revenue": {
+   "value": 17738000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001692819-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 1906000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001692819-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "cash": {
+   "value": 785000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001692819-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 17043000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001692819-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "current_debt": {
+   "value": 1800000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermBorrowings",
+   "accession": "0001692819-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "inventory": {
+   "value": 970000000.0,
+   "end": "2024-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001692819-25-000013",
+   "form": "10-K",
+   "filed": "2025-02-28"
+  },
+  "receivables": {
+   "value": 2323000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001692819-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "current_liabilities": {
+   "value": 11814000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001692819-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "\u25e6In September 2025, we announced that we had entered into a 20-year power purchase agreement (PPA) (with options to extend for up to an additional 20 years) with Amazon Web Services (AWS) to supply 1,200 MW of carbon-free power from our Comanche Peak Nuclear Power Plant.",
+    "In September 2025, Vistra announced that it had entered into a 20-year PPA (with options to extend for up to an additional 20 years) with AWS, pursuant to which we have agreed to supply to AWS 1,200 MW of carbon-free power from the Comanche Peak Nuclear Power Plant."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Seventh Amendment to Credit Agreement, dated as of June 14, 2018, by and among Vistra Operations Company LLC, Vistra Intermediate Company LLC, the other Credit Parties party thereto, Credit Suisse and Citibank, N.A. as the 2018 Incremental Term Loan Lenders, the various other Lenders party thereto, Credit Suisse as Successor Administrative Agent and as Successor Collateral Agent, and Delaware Trust Company, as Collateral Trustee.",
+    "Sixteenth Amendment to the Credit Agreement, dated October 11, 2024, by and among Vistra Operations Company LLC (as Borrower), Vistra Intermediate Company LLC (as Holdings), the guarantors party thereto, the revolving credit lenders and revolving letter of credit issuers party thereto, and Citibank, N.A.",
+    "Seventeenth Amendment to Credit Agreement, dated December 10, 2024, by and among Vistra Operations Company LLC (as Borrower), Vistra Intermediate Company LLC (as Holdings), the other Credit Parties (as defined in the Credit Agreement) party thereto, the lenders party thereto, and Citibank, N.A.",
+    "Credit Agreement, dated as of February 4, 2022, among Vistra Operations Company LLC, as Borrower, Vistra Intermediate Company LLC, as Holdings, Citibank, N.A., as Administrative Agent and as Collateral Agent, and the other lenders party thereto",
+    "First Amendment to Credit Agreement, dated as of May 5, 2022, among Vistra Operations Company LLC, as Borrower, Vistra Intermediate Company LLC, as Holdings, Citibank, N.A., as Administrative Agent and as Collateral Agent, and the other lenders party thereto",
+    "Second Amendment to Credit Agreement, dated as of May 26, 2022, among Vistra Operations Company LLC, as Borrower, Vistra Intermediate Company LLC, as Holdings, Citibank, N.A., as Administrative Agent and as Collateral Agent, and the other lenders party thereto"
+   ]
+  },
+  {
+   "counterparty": "META",
+   "sentences": [
+    "(Meta) to supply 2,609 MW of carbon-free power and capacity from our PJM nuclear power plants, including 2,176 MW of operating energy and capacity and 433 of uprate energy and capacity to be constructed.",
+    "In January 2026, Vistra announced it had entered into 20-year PPAs with Meta, pursuant to which the Company has agreed to supply Meta with a total of 2,609 MW of carbon-free power and capacity from the Company's PJM nuclear power plants as follows:"
+   ]
+  },
+  {
+   "counterparty": "MUFG",
+   "sentences": [
+    "Master Framework Agreement, dated as of October 9, 2020, by and among TXU Energy Retail Company LLC, as seller and seller party agent, certain originators named therein, and MUFG Bank, Ltd., as buyer",
+    "Amendment No. 1 to Master Framework Agreement, dated as of July 1, 2021, by and among TXU Energy Retail Company LLC, as seller and seller party agent, certain originators named therein, Vistra Operations Company LLC, as guarantor, and MUFG Bank, Ltd., as buyer",
+    "Amendment No. 2 to Master Framework Agreement, dated as of August 3, 2021, by and among TXU Energy Retail Company LLC, as seller and seller party agent, certain originators named therein, Vistra Operations Company LLC, as guarantor, and MUFG Bank, Ltd., as buyer",
+    "Amendment No. 3 to Master Framework Agreement, dated as of July 11, 2022, by and among TXU Energy Retail Company LLC, as seller and seller party agent, certain originators named therein, Vistra Operations Company LLC, as guarantor, and MUFG Bank, Ltd., as buyer",
+    "Amendment No. 4 to Master Framework Agreement, dated as of July 11, 2023, by and among TXU Energy Retail Company LLC, as seller and seller party agent, certain originators name therein, Vistra Operations Company LLC, as guarantor, and MUFG Bank, Ltd., as buyer",
+    "Amendment No. 5 to Master Framework Agreement, dated as of July 11, 2024, by and among TXU Energy Retail Company LLC, as seller and seller party agent, certain originators name therein, Vistra Operations Company LLC, as guarantor, and MUFG Bank, Ltd., as buyer"
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001140361-26-038468",
+   "filingDate": "2026-10-05",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126038468/ef20083016_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Citibank, N.A., as administrative agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-26-037577",
+   "filingDate": "2026-09-24",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126037577/ef20082680_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "Vistra and Barclays Capital Inc., BofA Securities, Inc., Mizuho Securities USA LLC, MUFG Securities Americas Inc. and Truist Securities, Inc., as representatives of the several underwriters named in Schedule A to the Underwriting Agreement.",
+      "Underwriting Agreement, dated September 10, 2026, by and among Vistra Operations Company LLC, Vistra Corp. and Barclays Capital Inc., BofA Securities, Inc., Mizuho Securities USA LLC, MUFG"
+     ]
+    },
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "Vistra and Barclays Capital Inc., BofA Securities, Inc., Mizuho Securities USA LLC, MUFG Securities Americas Inc. and Truist Securities, Inc., as representatives of the several underwriters named in Schedule A to the Underwriting Agreement.",
+      "Underwriting Agreement, dated September 10, 2026, by and among Vistra Operations Company LLC, Vistra Corp. and Barclays Capital Inc., BofA Securities, Inc., Mizuho Securities USA LLC, MUFG"
+     ]
+    },
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "Vistra and Barclays Capital Inc., BofA Securities, Inc., Mizuho Securities USA LLC, MUFG Securities Americas Inc. and Truist Securities, Inc., as representatives of the several underwriters named in Schedule A to the Underwriting Agreement.",
+      "Underwriting Agreement, dated September 10, 2026, by and among Vistra Operations Company LLC, Vistra Corp. and Barclays Capital Inc., BofA Securities, Inc., Mizuho Securities USA LLC, MUFG"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-26-028619",
+   "filingDate": "2026-07-16",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126028619/ef20077984_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "On July 10, 2026, TXU Retail, as seller and seller party agent, Vistra Operations, as guarantor, the originators named therein (collectively with TXU Retail, the \u201cOriginators\u201d), and MUFG Bank, Ltd., as buyer (\u201cBuyer\u201d), entered into an amendment (the \u201cFramework Amendment\u201d) to the Master Framework Agreement, dated as of October 9, 2020 (as amended, supplemented or otherwise modified from time to time, the \u201cMFA\u201d), among TXU Retail, the Originators, and Buyer.",
+      "Amendment No. 7 to Master Framework Agreement, dated as of July 10, 2026, by and among TXU Energy Retail Company LLC, as seller and seller party agent, certain originators named therein, Vistra Operations Company LLC, as guarantor, and MUFG Bank, Ltd., as buyer."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-26-026944",
+   "filingDate": "2026-06-30",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126026944/ef20077059_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(a) an amendment (the \u201cCredit Agreement Amendment\u201d) among Vistra Operations, the lenders party thereto, the letter of credit issuers party thereto, the cash management bank party thereto, Citibank, N.A., as Administrative and Collateral Agent, and",
+      "(b) an amendment (the \u201cCommodity-Linked Credit Agreement Amendment\u201d) among Vistra Operations, the lenders party thereto and Citibank, N.A., as Administrative and Collateral Agent, which amended that certain Credit Agreement, dated as of February 4,",
+      "Tenth Amendment to Credit Agreement, dated June 24, 2026, by and among Vistra Operations Company LLC (as Borrower), the lenders party thereto and Citibank, N.A."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-008508",
+   "filingDate": "2026-01-09",
+   "items": "7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312526008508/d20785d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "META",
+     "sentences": [
+      "(\u201cVistra\u201d or the \u201cCompany\u201d) announced that it has entered into 20-year power purchase agreements (\u201cPPAs\u201d) with Meta Platforms, Inc.",
+      "(\u201cMeta\u201d), pursuant to which the Company has agreed to supply Meta with a total of 2,609 MW of carbon-free power and capacity from the Company\u2019s PJM nuclear power plants as follows:"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-002589",
+   "filingDate": "2026-01-05",
+   "items": "1.01,3.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312526002589/d62722d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "In connection with its entry into the Transaction Agreements, Buyer entered into a debt commitment letter, dated December 31, 2025, and related fee letters with Goldman Sachs Bank USA (\u201cGSB\u201d), pursuant to which, and subject to the terms and conditions set forth therein, GSB has committed to provide up to approximately $2.0 billion in an aggregate principal amount of senior secured bridge loans under a 364-day senior secured bridge loan credit facility (the \u201cAcquisition Bridge Facility\u201d)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-230840",
+   "filingDate": "2025-10-06",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525230840/d69542d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(the \u201cCompany\u201d), entered into an amendment (the \u201cCredit Agreement Amendment\u201d) to that certain credit agreement (as amended, including by the Credit Agreement Amendment, the \u201cCommodity Linked Credit Agreement\u201d), dated as of February 4, 2022, by and among Borrower, Vistra Intermediate Company LLC (\u201cVistra Intermediate\u201d), Citibank, N.A., as administrative agent (in such capacity, the \u201cAdministrative Agent\u201d) and collateral agent (in such capacity, the \u201cCollateral Agent\u201d and together with the Administrative Agent, the \u201cAgent\u201d), the financial institutions from time to time party thereto, as lenders (the \u201cLenders\u201d) and letter of credit issuers, and the other parties party thereto.",
+      "Ninth Amendment to Credit Agreement, dated as of October 1, 2025, among Vistra Operations Company LLC, as Borrower, Vistra Intermediate Company LLC, as Holdings, Citibank, N.A., as Administrative Agent and as Collateral Agent, and the other lenders party thereto"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-159906",
+   "filingDate": "2025-07-16",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525159906/d66888d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "On July 11, 2025, TXU Retail, as seller and seller party agent, Vistra Operations, as guarantor, the originators named therein (collectively with TXU Retail, the \u201cOriginators\u201d), and MUFG Bank, Ltd., as buyer (\u201cBuyer\u201d), entered into an amendment (the \u201cFramework Amendment\u201d) to the Master Framework Agreement, dated as of October 9, 2020 (as amended, supplemented or otherwise modified from time to time, the \u201cMFA\u201d), among TXU Retail, the Originators, and Buyer.",
+      "Amendment No. 6 to Master Framework Agreement, dated as of July 11, 2025, by and among TXU Energy Retail Company LLC, as seller and seller party agent, certain originators name therein, Vistra Operations Company LLC, as guarantor, and MUFG Bank, Ltd., as buyer."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-282044",
+   "filingDate": "2024-12-19",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524282044/d903599d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(the \u201cCompany\u201d), and the direct owner and operator of the Company\u2019s 1.4 gigawatts of operating solar and battery storage facilities, entered into an amendment (the \u201cCredit Agreement Amendment\u201d) among Vistra Zero, the guarantors party thereto, the lenders party thereto and Citibank, N.A., as Administrative Agent and Collateral Agent, which amended that certain Credit Agreement, dated as of March 26, 2024 (as amended, supplemented or otherwise modified from time to time, including by the Credit Agreement Amendment, the \u201cCredit Agreement\u201d).",
+      "First Amendment to Credit Agreement, dated December 17, 2024, by and among Vistra Zero Operating Company, LLC, the guarantors party thereto, the lenders party thereto and Citibank, N.A."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-278982",
+   "filingDate": "2024-12-16",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524278982/d902830d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(the \u201cCompany\u201d), entered into an amendment (the \u201cCredit Agreement Amendment\u201d) among Vistra Operations, Vistra Intermediate Company LLC, the guarantors party thereto, the lenders party thereto, Citibank, N.A., as Administrative and Collateral Agent, and the other parties named therein, which amended that certain Credit Agreement, dated as of October 3, 2016 (as amended, supplemented or otherwise modified from time to time, including by the Credit Agreement Amendment, the \u201cCredit Agreement\u201d).",
+      "Seventeenth Amendment to the Credit Agreement, dated December 10, 2024, by and among Vistra Operations Company LLC (as Borrower), Vistra Intermediate Company LLC (as Holdings), the other Credit Parties (as defined in the Credit Agreement) party thereto, the lenders party thereto, and Citibank, N.A."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-238672",
+   "filingDate": "2024-10-17",
+   "items": "1.01,2.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524238672/d852493d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(the \u201cCompany\u201d), entered into an amendment (the \u201cCredit Agreement Amendment\u201d) among Vistra Operations, Vistra Intermediate Company LLC, the guarantors party thereto, the revolving credit lenders and revolving letter of credit issuers party thereto, Citibank, N.A, as Administrative and Collateral Agent, and the other parties named therein, which amended that certain Credit Agreement, dated as of October 3, 2016 (as amended, supplemented or otherwise modified from time to time, including by the Credit Agreement Amendment, the \u201cCredit Agreement\u201d)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-233978",
+   "filingDate": "2024-10-08",
+   "items": "1.01,2.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524233978/d846196d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(the \u201cCompany\u201d), entered into an amendment (the \u201cCredit Agreement Amendment\u201d) to that certain credit agreement (as amended, including by the Credit Agreement Amendment, the \u201cCommodity Linked Credit Agreement\u201d), dated as of February 4, 2022, by and among Borrower, Vistra Intermediate Company LLC (\u201cVistra Intermediate\u201d), Citibank, N.A., as administrative agent (in such capacity, the \u201cAdministrative Agent\u201d) and collateral agent (in such capacity, the \u201cCollateral Agent\u201d and together with the Administrative Agent, the \u201cAgent\u201d), the financial institutions from time to time party thereto, as lenders (the \u201cLenders\u201d) and letter of credit issuers, and the other parties party thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-178569",
+   "filingDate": "2024-07-12",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524178569/d861698d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "On July 11, 2024, TXU Retail, as seller and seller party agent, Vistra Operations, as guarantor, the originators named therein (collectively with TXU Retail, the \u201cOriginators\u201d), and MUFG Bank, Ltd., as buyer (\u201cBuyer\u201d), entered into an amendment (the \u201cFramework Amendment\u201d) to the Master Framework Agreement, dated as of October 9, 2020 (as amended, supplemented or otherwise modified from time to time, the \u201cMFA\u201d), among TXU Retail, the Originators, and Buyer.",
+      "Additionally, on July 11, 2024, TXU Retail, as seller and MUFG, as buyer, entered into an amendment (the \u201cRepurchase Amendment\u201d) to the Master Repurchase Agreement, dated as of October 9, 2020, between TXU Retail and MUFG.",
+      "Amendment No. 5 to Master Framework Agreement, dated as of July 11, 2024, by and among TXU Energy Retail Company LLC, as seller and seller party agent, certain originators name therein, Vistra Operations Company LLC, as guarantor, and MUFG Bank, Ltd., as buyer.",
+      "Amendment No. 4 to Master Repurchase Agreement, dated as of July 11, 2024, by and among TXU Energy Retail Company LLC, as seller and MUFG Bank, Ltd., as buyer."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-090258",
+   "filingDate": "2024-04-09",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524090258/d816579d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "(\u201cMUFG\u201d), as buyer, entered into a Joinder Agreement (the \u201cJoinder Agreement\u201d), whereby Energy Harbor (i) became party to that certain Master Framework Agreement, dated as of October 9, 2020 (as amended, supplemented or otherwise modified from time to time, the \u201cFramework Agreement\u201d), by and among TXU Retail, Dynegy, Dynegy East, Ambit, Trieagle, Value Brands and MUFG and (ii) granted MUFG a security interest in the Subordinated Note to secure its obligations under the Framework Agreement.",
+      "Joinder Agreement, dated as of April 8, 2024, among TXU Retail, as seller party agent, Vistra Operations, as guarantor, certain originators named therein, and MUFG, as buyer."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-083639",
+   "filingDate": "2024-04-01",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524083639/d820354d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(the \u201cCompany\u201d), and the direct owner and operator of the Company\u2019s 1.4 gigawatts of operating solar and battery storage facilities, entered into a Credit Agreement (the \u201cCredit Agreement\u201d) among the Borrower, the Lenders party thereto, Citibank, N.A., as Administrative Agent and Collateral Agent, and the other parties named therein.",
+      "The Credit Agreement contains customary covenants and warranties which are generally consistent in scope with the senior secured credit agreement, dated as of October 3, 2016 (as amended, restated, amended and restated, supplemented or otherwise modified from time to time, the \u201cVistra Operations Credit Agreement\u201d) among Borrower\u2019s indirect parent, Vistra Operations Company LLC (\u201cVistra Operations\u201d), as borrower, Vistra Intermediate Company LLC, as holdings, the lenders party thereto, Citibank, N.A., as administrative agent and collateral agent, and the other parties named therein, except that there is no financial maintenance covenant in the Credit Agreement.",
+      "Credit Agreement, dated March 26, 2024, by and among Vistra Zero Operating Company, LLC, the Lenders (as defined in the Credit Agreement) party thereto and Citibank, N.A."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231.htm"
+}

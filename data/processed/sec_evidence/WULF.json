@@ -1,0 +1,341 @@
+{
+ "id": "WULF",
+ "name": "TeraWulf",
+ "cik": 1083301,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001083301-26-000031",
+  "filingDate": "2026-02-27",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "wulf-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 6558182000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001083301-26-000031",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "equity": {
+   "value": 140445000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001083301-26-000031",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "revenue": {
+   "value": 168455000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001083301-26-000031",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "cost_of_revenue": {
+   "value": 82663000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001083301-26-000031",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "operating_income": {
+   "value": -186213000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001083301-26-000031",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "cash": {
+   "value": 3266389000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001083301-26-000031",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "short_term_investments": {
+   "value": 0.0,
+   "end": "2020-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001437749-21-004835",
+   "form": "10-K",
+   "filed": "2021-03-03"
+  },
+  "long_term_debt": {
+   "value": 3052240000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001083301-26-000031",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "current_debt": {
+   "value": 46316000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001083301-26-000031",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "inventory": {
+   "value": 1644975.0,
+   "end": "2020-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001437749-21-004835",
+   "form": "10-K",
+   "filed": "2021-03-03"
+  },
+  "receivables": {
+   "value": 1212000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001083301-26-000031",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "current_liabilities": {
+   "value": 1735848000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001083301-26-000031",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.109,
+   "end": "2023-12-31",
+   "customer": "wulf:DataCenterHostingCustomerMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "FLUIDSTACK",
+   "sentences": [
+    "In August 2025, Akela entered into three data center lease agreements (the \u201cAkela Fluidstack Leases\u201d) with Fluidstack USA I Inc.",
+    "Under the Akela Fluidstack Leases, we will provide 378 MW of critical IT load at the Lake Mariner Data Campus.",
+    "The Akela Fluidstack Leases benefit from substantial credit support provided by Google, which supports Fluidstack\u2019s payment and performance obligations under the leases and materially enhances the credit quality and bankability of our contracted lease revenues.",
+    "In October 2025, the Company entered into an amended and restated limited liability company agreement (the \u201cAbernathy Joint Venture Agreement\u201d) with Fluidstack CS I Inc.",
+    "(the \u201cFluidstack Member\u201d) to govern the terms of operation of FS CS 1 LLC (the \u201cAbernathy Joint Venture\u201d), which will develop, lease and operate the Abernathy HPC Campus.",
+    "This capacity is fully pre-leased to Fluidstack USA III under a 25-year data center lease with built-in rent escalators and options for term contraction (the \u201cAbernathy Fluidstack Lease\u201d and, together with the Akela Fluidstack Leases, the"
+   ]
+  },
+  {
+   "counterparty": "GOOGL",
+   "sentences": [
+    "The Akela Fluidstack Leases benefit from substantial credit support provided by Google, which supports Fluidstack\u2019s payment and performance obligations under the leases and materially enhances the credit quality and bankability of our contracted lease revenues.",
+    "Similar to Akela, the Abernathy Fluidstack Lease benefits from credit support from Google, which provides financial support for Fluidstack\u2019s obligations under the sublease, materially strengthening the risk profile of our contracted revenues and facilitating third-party financing.",
+    "Customer backstop arrangements of obligations under certain leases (for example, Google\u2019s Backstop of Fluidstack\u2019s obligations under the applicable Fluidstack Leases) are only effective following the commencement of the relevant lease.",
+    "The Abernathy HPC Campus is designed to support HPC and AI workloads, with a total gross capacity of 240 MW and a critical IT load of 168 MW, fully pre-leased to Fluidstack USA III and backstopped by Google\u2019s credit support.",
+    "Lease obligations are supported by investment-grade credit enhancement provided by Google, materially strengthening the credit profile of the contracted revenues and facilitating third-party debt financing.",
+    "Change in fair value of warrant and derivative liabilities during the year ended December 31, 2025 was $429.8 million related to the Google Warrants and the conversion feature of the 2031 Convertible Notes which was originally accounted for separately as a derivative liability."
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "The unsecured notes were sold pursuant to a purchase agreement between the Company and Morgan Stanley & Co."
+   ]
+  },
+  {
+   "counterparty": "TLN",
+   "sentences": [
+    "The facility was operated under a ground lease agreement between Nautilus and Cumulus Data LLC (\u201cCumulus Data\u201d), an affiliate of Talen Energy Corporation.",
+    "In May 2021, the Company and a subsidiary of Talen Energy Corporation (\u201cTalen\u201d) (each a \u201cMember\u201d and collectively the \u201cMembers\u201d) entered into the Nautilus Joint Venture (\u201cNautilus\u201d) to develop, construct and operate up to 300 MW of zero-carbon bitcoin mining in Pennsylvania which was subsequently amended in August 2022 (the \u201cA&R Nautilus Agreement\u201d) and in March 2023 (the \u201cSecond A&R Nautilus Agreement\u201d).",
+    "In connection with the Nautilus Joint Venture, Nautilus simultaneously entered into (i) a ground lease (the \u201cNautilus Ground Lease\u201d), which included an electricity supply component, with a related party of Talen, (ii) a Facility Operations Agreement (the \u201cFOA\u201d) originally with a related party of the Company and subsequently amended with a related party of Talen and (iii) a Corporate Services Agreement (the \u201cCSA\u201d) with a related party of Talen.",
+    "In March 2024, a subsidiary of Talen sold substantially all its assets to an unaffiliated third party, including the land that Nautilus utilizes pursuant to the Nautilus Ground Lease.",
+    "In connection with the sale, the Nautilus Ground Lease was assigned from Talen to the purchaser of the assets.",
+    "In August 2022, due to the change in Member ownership percentage and governance rights under the A&R Nautilus Agreement, Talen determined it controlled the Nautilus Joint Venture from an accounting perspective and thereby was required to fair value the identifiable assets and liabilities of the Nautilus Joint Venture for its internal accounting purposes."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Revenue from one bitcoin miner hosting customer represented 10.9% of consolidated revenue for the year ended December 31, 2023."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001628280-26-069810",
+   "filingDate": "2026-11-04",
+   "items": "1.01,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026069810/wulf-20261104.htm",
+   "candidates": [
+    {
+     "counterparty": "ANTHROPIC",
+     "sentences": [
+      "(\u201cTeraWulf\u201d or the \u201cCompany\u201d), in July 2026, the Company\u2019s subsidiary Raylan Data LLC (\u201cRaylan\u201d) entered into a 20-year lease agreement with Anthropic, PBC (\u201cAnthropic\u201d), as tenant, to provide Anthropic with approximately 401 MW of critical IT load for high-performance computing (\u201cHPC\u201d) operations at the Company\u2019s data center campus located in Hawesville, Kentucky.",
+      "Anthropic\u2019s obligation to pay rent commences upon the delivery of each data hall at the applicable leased premises, which consist of CB-1, CB-2 and CB-3 (the leases for such premises are referred to individually as a \u201cJustified Lease\u201d and, collectively, as the \u201cJustified Leases\u201d).",
+      "In connection with the Justified Leases, on November 4, 2026, the Company entered into three Credit Support Agreements for CB-1, CB-2 and CB-3, respectively (each a \u201cGoogle Credit Support Agreement\u201d and collectively, the \u201cGoogle Credit Support Agreements\u201d), with Raylan, Justified DataPower LLC, a wholly owned subsidiary of the Company, Anthropic and Google LLC (\u201cGoogle\u201d), pursuant to which Google agreed to backstop (the \u201cJustified Google Backstop\u201d) certain obligations of Anthropic under the Justified Leases.",
+      "The Justified Google Backstop under each Google Credit Support Agreement will become effective as of the commencement date for the final data hall under the corresponding Justified Lease and will terminate upon the conditions described in the Google Credit Support Agreements, including Anthropic (or its affiliate, if such affiliate has agreed to guarantee Anthropic\u2019s obligations under the applicable Justified Lease) achieving and maintaining certain investment grade credit ratings for a period of at least three months."
+     ]
+    },
+    {
+     "counterparty": "GOOGL",
+     "sentences": [
+      "In connection with the Justified Leases, on November 4, 2026, the Company entered into three Credit Support Agreements for CB-1, CB-2 and CB-3, respectively (each a \u201cGoogle Credit Support Agreement\u201d and collectively, the \u201cGoogle Credit Support Agreements\u201d), with Raylan, Justified DataPower LLC, a wholly owned subsidiary of the Company, Anthropic and Google LLC (\u201cGoogle\u201d), pursuant to which Google agreed to backstop (the \u201cJustified Google Backstop\u201d) certain obligations of Anthropic under the Justified Leases.",
+      "The Justified Google Backstop under each Google Credit Support Agreement will become effective as of the commencement date for the final data hall under the corresponding Justified Lease and will terminate upon the conditions described in the Google Credit Support Agreements, including Anthropic (or its affiliate, if such affiliate has agreed to guarantee Anthropic\u2019s obligations under the applicable Justified Lease) achieving and maintaining certain investment grade credit ratings for a period of at least three months.",
+      "The Justified Google Backstop provides that in the event of a payment default under a Justified Lease, or if Anthropic becomes subject to an insolvency event, following notice from Raylan, Google will have the option to (i) pay all rent currently due under the applicable Justified Lease and assume the Justified Lease as the tenant thereunder, or (ii) under certain circumstances, pay a certain termination fee pursuant to the applicable Google Credit Support Agreement; provided that upon payment of such termination fee, Google would be entitled to acquire an equity interest in Raylan.",
+      "In addition, in the event of a payment default under a Justified Lease, Google may defer its election of the foregoing options (i) and (ii) for a certain specified period, during which deferral period Google will pay all unpaid rent under the applicable Justified Lease and all additional rent that becomes due."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001628280-26-067100",
+   "filingDate": "2026-10-23",
+   "items": "1.01,2.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026067100/wulf-20261023.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "(\u201cTeraWulf\u201d or the \u201cCompany\u201d) entered into Amendment No. 1 (the \u201cAmendment\u201d) to the Existing Credit Agreement (as defined below), by and among the Company, as borrower, certain of the Company\u2019s subsidiaries, as guarantors, the lenders from time to time party thereto, and Morgan Stanley Senior Funding, Inc., as administrative agent and collateral agent (the \u201cAgent\u201d)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-080583",
+   "filingDate": "2026-07-06",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465926080583/tm2619468d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "ANTHROPIC",
+     "sentences": [
+      "20-year lease agreement (the \u201cJustified Data Campus Lease\u201d) with Anthropic PBC (\u201cAnthropic\u201d), as tenant.",
+      "Under the Justified Data Campus Lease, the Landlord will provide Anthropic with approximately 401 MW of critical IT load for",
+      "Anthropic\u2019s obligation to pay rent under the Justified Data Campus Lease will commence upon the",
+      "delivery of the applicable leased premises and continue for a term of 20 years thereafter, subject to Anthropic\u2019s option to"
+     ]
+    },
+    {
+     "counterparty": "FLUIDSTACK",
+     "sentences": [
+      "Member\u201d), entered into a Membership Interest Purchase Agreement (the \u201cPurchase Agreement\u201d) with Fluidstack CS I"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-044387",
+   "filingDate": "2026-04-16",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465926044387/tm2611661d9_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "\u201cCompany\u201d) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Morgan Stanley &"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-25-102858",
+   "filingDate": "2025-10-28",
+   "items": "1.01,2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925102858/tm2529509d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "FLUIDSTACK",
+     "sentences": [
+      "liability company agreement (the \u201cJoint Venture Agreement\u201d) with Fluidstack CS I Inc.",
+      "to the terms of the Joint Venture Agreement, the Fluidstack Member and the TeraWulf Member will be the sole initial members of the Joint",
+      "Date\u201d) and ending on the three-year anniversary of the RFS Date, the Fluidstack Member has the right to purchase from the TeraWulf",
+      "Datacenter Lease\u201d) with Fluidstack USA III Inc."
+     ]
+    },
+    {
+     "counterparty": "GOOGL",
+     "sentences": [
+      "Datacenter Lease, or if Fluidstack becomes subject to an insolvency event, following notice from FS AB, Google will have the option to either (i) terminate the Abernathy Datacenter Lease and pay a termination fee under the Datacenter Recognition Agreement or (ii) pay all rent currently due under the Abernathy Datacenter Lease and assume the Abernathy Datacenter Lease as the tenant thereunder",
+      "into recognition agreements with Google and Fluidstack, respectively, and the landlord under the Abernathy Ground Lease, pursuant to which",
+      "Google and Fluidstack have certain rights and obligations with respect to the Abernathy Ground Lease in the event of certain defaults under"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-25-079463",
+   "filingDate": "2025-08-18",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925079463/tm2523651d3_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "FLUIDSTACK",
+     "sentences": [
+      "Lease Agreement for colocation building number 5 (\u201cCB-5\u201d) (the \u201cFluidstack Lease\u201d) with Fluidstack USA I",
+      "Inc., a Delaware corporation (\u201cFluidstack\u201d), pursuant to which Akela has agreed to lease property at the Company\u2019s",
+      "Fluidstack\u2019s obligations to pay rent under the Fluidstack Lease begin",
+      "In connection with the Fluidstack Lease, the Company"
+     ]
+    },
+    {
+     "counterparty": "GOOGL",
+     "sentences": [
+      "Recognition Agreement for CB-5 (the \u201cGoogle Recognition Agreement\u201d), among Akela, Fluidstack and Google LLC",
+      "The Google BackStop under the Google Recognition Agreement will become effective as of the",
+      "Lease, or if Fluidstack becomes subject to an insolvency event, following notice from Akela, Google will have the option to either (i) pay",
+      "The description of the Google Recognition Agreement"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-25-078084",
+   "filingDate": "2025-08-14",
+   "items": "1.01,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925078084/tm2523008d2_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "FLUIDSTACK",
+     "sentences": [
+      "announced that its indirect subsidiary Akela Data LLC (\u201cAkela\u201d) had entered into two Datacenter Lease Agreements (the \u201cFluidstack",
+      "Leases\u201d) with Fluidstack USA I Inc., a Delaware corporation (\u201cFluidstack\u201d), pursuant to which Akela has agreed to lease",
+      "Fluidstack Leases begin on the completion date for each lease and continue for a 10-year term.",
+      "In connection with the Fluidstack Leases, the Company"
+     ]
+    },
+    {
+     "counterparty": "GOOGL",
+     "sentences": [
+      "Lease, or if Fluidstack becomes subject to an insolvency event, following notice from Akela, Google will have the option to either (i) pay",
+      "Google providing the Google BackStop, the Company entered into two Warrant Agreements for CB-3 and CB-4, respectively (the \u201cWarrant Agreements\u201d) with Google,",
+      "to a customary warrant pledge agreement until such time as the Google BackStop becomes effective.",
+      "Form of Warrant Agreement, dated August 13, 2025, by and between TeraWulf Inc. and Google LLC."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000031/wulf-20251231.htm"
+}

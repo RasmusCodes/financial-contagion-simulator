@@ -1,0 +1,137 @@
+{
+ "id": "CRS",
+ "name": "Carpenter Technology",
+ "cik": 17843,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000017843-26-000034",
+  "filingDate": "2026-08-12",
+  "reportDate": "2026-06-30",
+  "primaryDocument": "crs-20260630.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 3838300000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000017843-26-000034",
+   "form": "10-K",
+   "filed": "2026-08-12"
+  },
+  "equity": {
+   "value": 2227600000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000017843-26-000034",
+   "form": "10-K",
+   "filed": "2026-08-12"
+  },
+  "revenue": {
+   "value": 2157700000.0,
+   "end": "2018-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000017843-18-000047",
+   "form": "10-K",
+   "filed": "2018-08-14"
+  },
+  "cost_of_revenue": {
+   "value": 1935400000.0,
+   "end": "2019-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000017843-19-000058",
+   "form": "10-K",
+   "filed": "2019-08-29"
+  },
+  "operating_income": {
+   "value": 702000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000017843-26-000034",
+   "form": "10-K",
+   "filed": "2026-08-12"
+  },
+  "cash": {
+   "value": 393300000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000017843-26-000034",
+   "form": "10-K",
+   "filed": "2026-08-12"
+  },
+  "short_term_investments": {
+   "value": 30500000.0,
+   "end": "2011-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0001193125-11-231043",
+   "form": "10-K",
+   "filed": "2011-08-24"
+  },
+  "long_term_debt": {
+   "value": 690700000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000017843-26-000034",
+   "form": "10-K",
+   "filed": "2026-08-12"
+  },
+  "current_debt": {
+   "value": 0.0,
+   "end": "2019-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000017843-19-000058",
+   "form": "10-K",
+   "filed": "2019-08-29"
+  },
+  "inventory": {
+   "value": 822900000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000017843-26-000034",
+   "form": "10-K",
+   "filed": "2026-08-12"
+  },
+  "receivables": {
+   "value": 701900000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000017843-26-000034",
+   "form": "10-K",
+   "filed": "2026-08-12"
+  },
+  "current_liabilities": {
+   "value": 520000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000017843-26-000034",
+   "form": "10-K",
+   "filed": "2026-08-12"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "On November 20, 2025, we entered into a Third Amended and Restated Credit Agreement with Bank of America, N.A., as administrative agent, swing line lender and letter of credit issuer and the other lenders, agents and arrangers party thereto (the \"Credit Facility\").",
+    "On November 20, 2025, the Company entered into a Third Amended and Restated Credit Agreement with Bank of America, N.A., as administrative agent, swing line lender and letter of credit issuer and the other lenders, agents and arrangers party thereto (the \"Credit Facility\").",
+    "Third Amended and Restated Credit Agreement dated as of November 20, 2025, by and among the Company, Bank of America, N.A. as administrative agent, swing line lender and letter of credit issuer, and the other lenders, agents and arrangers party thereto (Exhibit 10.1 to our Current Report on Form 8-K filed on November 20, 2025, and incorporated herein by reference)."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/17843/000001784326000034/crs-20260630.htm"
+}

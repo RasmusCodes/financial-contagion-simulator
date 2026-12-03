@@ -22,6 +22,17 @@
    "title": "Did fire-sale vulnerability add to failure prediction in 2008-2011?",
    "verdict": "supported"
   },
+  "FCS-C-supplier-contagion": {
+   "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+   "created_at_utc": "2026-11-29T16:21:36Z",
+   "kind": "historical-preregistered",
+   "model_version": "fcsim-engine-1.0",
+   "path": "results/FCS-C-supplier-contagion/result.json",
+   "preregistered": true,
+   "question": "Supplier abnormal returns around customers' 8-K Item 1.03 bankruptcy filings (2004-2024) and their relation to the customer's share of supplier sales.",
+   "title": "Do suppliers suffer when a major customer files for bankruptcy?",
+   "verdict": "not supported (C1, C2)"
+  },
   "FCS-D-bis-reconstruction": {
    "commit": "5154c1aba92c238793d119e587b6cb960fce313c",
    "created_at_utc": "2026-11-29T16:09:51Z",
@@ -43,8 +54,74 @@
    "question": "Same as study D but with each banking system's reported capital (BIS, 2013Q4 on).",
    "title": "Reconstruction errors with reported banking-system capital",
    "verdict": "exploratory"
+  },
+  "FCS-I-industrial-missing-links": {
+   "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+   "created_at_utc": "2026-12-03T00:58:13Z",
+   "kind": "descriptive",
+   "model_version": "fcsim-engine-1.0",
+   "path": "results/FCS-I-industrial-missing-links/result.json",
+   "preregistered": false,
+   "question": "Do systemic-importance rankings survive dropping unverified links, random deletion of links, and how complete are filing-based networks?",
+   "title": "How much do missing relationships change the conclusions?",
+   "verdict": "descriptive"
+  },
+  "FCS-I-industrial-systemic": {
+   "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+   "created_at_utc": "2026-12-03T00:56:39Z",
+   "kind": "descriptive",
+   "model_version": "fcsim-engine-1.0",
+   "path": "results/FCS-I-industrial-systemic/result.json",
+   "preregistered": false,
+   "question": "Which companies' defaults cause the largest losses to others, and is the ranking robust to parameters the filings do not disclose?",
+   "title": "Who is systemically important in the industrial networks?",
+   "verdict": "descriptive"
+  },
+  "FCS-S1-gai-kapadia-window": {
+   "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+   "created_at_utc": "2026-11-29T16:23:10Z",
+   "kind": "synthetic",
+   "model_version": "fcsim-engine-1.0",
+   "path": "results/FCS-S1-gai-kapadia-window/result.json",
+   "preregistered": false,
+   "question": "For which average degrees can one bank's default trigger a system-wide cascade, and does the generating-function result match simulation?",
+   "title": "The contagion window: analytic vs simulated",
+   "verdict": "analytic and Monte Carlo agree inside the window; rare total collapses beyond it"
+  },
+  "FCS-S2-network-structure": {
+   "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+   "created_at_utc": "2026-11-29T16:19:57Z",
+   "kind": "synthetic",
+   "model_version": "fcsim-engine-1.0",
+   "path": "results/FCS-S2-network-structure/result.json",
+   "preregistered": false,
+   "question": "With identical balance sheets, how do ER, scale-free, core-periphery, small-world, ring and complete networks differ in contagion?",
+   "title": "How network structure changes systemic risk",
+   "verdict": "see rows"
+  },
+  "FCS-S3-centrality-predicts-contagion": {
+   "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+   "created_at_utc": "2026-11-29T16:23:42Z",
+   "kind": "synthetic",
+   "model_version": "fcsim-engine-1.0",
+   "path": "results/FCS-S3-centrality-predicts-contagion/result.json",
+   "preregistered": false,
+   "question": "Out of sample (new random networks), which node measure best ranks the systemic impact of single-node defaults?",
+   "title": "Does centrality predict contagion?",
+   "verdict": "robust: in_strength (0.63); fragile: in_strength (0.59)"
+  },
+  "FCS-S4-interventions": {
+   "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+   "created_at_utc": "2026-11-29T16:20:39Z",
+   "kind": "synthetic",
+   "model_version": "fcsim-engine-1.0",
+   "path": "results/FCS-S4-interventions/result.json",
+   "preregistered": false,
+   "question": "With the same extra capital, is targeting better than uniform buffers, and how do exposure caps and compression compare?",
+   "title": "Which interventions reduce cascades? (equal budgets)",
+   "verdict": "see rows"
   }
  },
  "schema": "fcsim.experiment-index/1",
- "updated_at_utc": "2026-11-29T16:10:18Z"
+ "updated_at_utc": "2026-12-03T00:58:13Z"
 }

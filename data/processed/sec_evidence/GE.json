@@ -1,0 +1,224 @@
+{
+ "id": "GE",
+ "name": "GE Aerospace",
+ "cik": 40545,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000040545-26-000008",
+  "filingDate": "2026-01-29",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "ge-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 130169000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000040545-26-000008",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "equity": {
+   "value": 18677000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000040545-26-000008",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "revenue": {
+   "value": 45855000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000040545-26-000008",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "cost_of_revenue": {
+   "value": 60421000000.0,
+   "end": "2020-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000040545-21-000011",
+   "form": "10-K",
+   "filed": "2021-02-12"
+  },
+  "operating_income": {
+   "value": 22887000000.0,
+   "end": "2012-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000040545-13-000036",
+   "form": "10-K",
+   "filed": "2013-02-26"
+  },
+  "cash": {
+   "value": 43299000000.0,
+   "end": "2017-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000040545-18-000014",
+   "form": "10-K",
+   "filed": "2018-02-23"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 20469000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0000040545-26-000008",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "current_debt": {
+   "value": 1686000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:DebtCurrent",
+   "accession": "0000040545-26-000008",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "inventory": {
+   "value": 11868000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000040545-26-000008",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "receivables": {
+   "value": 16691000000.0,
+   "end": "2020-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000040545-21-000011",
+   "form": "10-K",
+   "filed": "2021-02-12"
+  },
+  "current_liabilities": {
+   "value": 38980000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000040545-26-000008",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.1,
+   "end": "2025-12-31",
+   "customer": "ge:U.S.GovernmentAgenciesMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2024-12-31",
+   "customer": "ge:U.S.GovernmentAgenciesMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.14,
+   "end": "2023-12-31",
+   "customer": "ge:U.S.GovernmentAgenciesMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.6,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:NonUsMember"
+   }
+  },
+  {
+   "value": 0.55,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:NonUsMember"
+   }
+  },
+  {
+   "value": 0.52,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:NonUsMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AER",
+   "sentences": [
+    "Cash used for investing activities was $0.8 billion in 2025, an increase of $0.2 billion compared to 2024, primarily due to: a decrease in proceeds from the dispositions of our ownership interests in GE HealthCare of $5.3 billion and from the dispositions of our non-core licensing business and Electric Insurance Company of $0.5 billion in 2024, and an increase in cash paid for business acquisitions of $0.2 billion; partially offset by higher cash received related to net settlements between continuing operations and businesses in discontinued operations of $3.3 billion, primarily related to the establishment of the opening cash balances for our former GE Vernova business in 2024 (a component of All other investing activities), higher net dispositions of insurance investment securities of $1.4 billion and AerCap senior note proceeds of $1.0 billion received in the fourth quarter of 2025.",
+    "Investment in and note with AerCap realized and unrealized gain (loss)"
+   ]
+  },
+  {
+   "counterparty": "AIRBUS",
+   "sentences": [
+    "Our CES customers for equipment and services consist primarily of airframers and airlines, including both Boeing and Airbus, and third-party MRO shops, to whom we sell spare parts and license MRO technology."
+   ]
+  },
+  {
+   "counterparty": "BA",
+   "sentences": [
+    "Our CES customers for equipment and services consist primarily of airframers and airlines, including both Boeing and Airbus, and third-party MRO shops, to whom we sell spare parts and license MRO technology.",
+    "Depending on the aircraft model, airline customers may have a choice between our engines and those of other manufacturers or, as in the case of some Boeing models, our engines may be the sole source engine for a particular aircraft.",
+    "The most significant program relates to DPT contracts for the Boeing 777X aircraft, which will be amortized once entered into service."
+   ]
+  },
+  {
+   "counterparty": "GEV",
+   "sentences": [
+    "Cash used for investing activities was $0.8 billion in 2025, an increase of $0.2 billion compared to 2024, primarily due to: a decrease in proceeds from the dispositions of our ownership interests in GE HealthCare of $5.3 billion and from the dispositions of our non-core licensing business and Electric Insurance Company of $0.5 billion in 2024, and an increase in cash paid for business acquisitions of $0.2 billion; partially offset by higher cash received related to net settlements between continuing operations and businesses in discontinued operations of $3.3 billion, primarily related to the establishment of the opening cash balances for our former GE Vernova business in 2024 (a component of All other investing activities), higher net dispositions of insurance investment securities of $1.4 billion and AerCap senior note proceeds of $1.0 billion received in the fourth quarter of 2025.",
+    "We have continuing involvement with GE Vernova primarily through ongoing sales of products, a transition services agreement, through which GE Aerospace and GE Vernova continue to provide certain services to each other for a period of time following the separation, a separation and distribution agreement, including performance and financial guarantees, a tax matters agreement and a trademark licensing agreement.",
+    "To support GE Vernova in selling products and services globally, we often entered into contracts on behalf of GE Vernova or issued parent company guarantees or trade finance instruments supporting the performance of what were subsidiary legal entities transacting directly with customers, in addition to providing similar credit support for non-customer related activities of GE Vernova (collectively, \"GE Aerospace credit support\").",
+    "Under the Separation and Distribution Agreement (SDA), GE Vernova is obligated to use reasonable best efforts to replace us as the guarantor on or terminate all such credit support instruments.",
+    "The underlying obligations are predominantly customer contracts that GE Vernova performs in the normal course of its business.",
+    "We have no known instances historically where payments or performance were required by us under parent company guarantees relating to GE Vernova customer contracts."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "(mm) Credit Agreement, dated as of March 26, 2024, by and among General Electric Company, the lenders from time to time party thereto and JPMorgan Chase Bank, N.A., as administrative agent (incorporated by reference to Exhibit 10.2 to the Company\u2019s Current Report on Form 8-K dated April 2, 2024)."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "The U.S. government and our other government customers often have the ability to modify, curtail or terminate their contracts and subcontracts with us either at their convenience or for default based on performance.",
+    "Our U.S. government contracts are subject to the Federal Acquisition Regulation (FAR), as well as department-specific implementing regulations such as the U.S.",
+    "In particular, trends globally toward increased protectionism, import and export controls, required licenses or authorizations to engage in business with certain countries or entities, the use of tariffs, restrictions on outbound investment and other trade barriers can result in actions by the U.S. government and governments around the world that have been and may continue to be disruptive and costly to our business, and can interfere with our global operating model and weaken our competitive position.",
+    "Suspension or debarment, depending on the entity involved and length of time, can limit our ability to bid on or perform U.S. government contracts or business with other government-related customers, and this could adversely affect our results of operations, financial position and cash flows.",
+    "Our contracts with the U.S. government are typically subject to the Federal Acquisition Regulation (FAR) and are either fixed-priced or based on estimated or actual costs of providing services."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm"
+}

@@ -1,0 +1,1112 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "Financial contagion simulator API",
+  "description": "Networks built from FDIC, BIS and SEC data; multi-channel contagion engine; Monte Carlo; pre-registered research results. Model version fcsim-engine-1.0. Every result is reproducible from its request and the network file hash it reports.",
+  "version": "1.0.0"
+ },
+ "paths": {
+  "/api/v1": {
+   "get": {
+    "tags": [
+     "meta"
+    ],
+    "summary": "Index",
+    "operationId": "index_api_v1_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "additionalProperties": true,
+         "type": "object",
+         "title": "Response Index Api V1 Get"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/health": {
+   "get": {
+    "tags": [
+     "meta"
+    ],
+    "summary": "Health",
+    "operationId": "health_api_v1_health_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "additionalProperties": true,
+         "type": "object",
+         "title": "Response Health Api V1 Health Get"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/project": {
+   "get": {
+    "tags": [
+     "meta"
+    ],
+    "summary": "Project",
+    "operationId": "project_api_v1_project_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "additionalProperties": true,
+         "type": "object",
+         "title": "Response Project Api V1 Project Get"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/catalog/shocks": {
+   "get": {
+    "tags": [
+     "catalog"
+    ],
+    "summary": "Shock Types",
+    "operationId": "shock_types_api_v1_catalog_shocks_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "additionalProperties": true,
+         "type": "object",
+         "title": "Response Shock Types Api V1 Catalog Shocks Get"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/catalog/interventions": {
+   "get": {
+    "tags": [
+     "catalog"
+    ],
+    "summary": "Intervention Types",
+    "operationId": "intervention_types_api_v1_catalog_interventions_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "additionalProperties": true,
+         "type": "object",
+         "title": "Response Intervention Types Api V1 Catalog Interventions Get"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/catalog/params": {
+   "get": {
+    "tags": [
+     "catalog"
+    ],
+    "summary": "Param Catalog",
+    "operationId": "param_catalog_api_v1_catalog_params_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "additionalProperties": true,
+         "type": "object",
+         "title": "Response Param Catalog Api V1 Catalog Params Get"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/networks": {
+   "get": {
+    "tags": [
+     "networks"
+    ],
+    "summary": "Networks",
+    "operationId": "networks_api_v1_networks_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "items": {
+          "additionalProperties": true,
+          "type": "object"
+         },
+         "type": "array",
+         "title": "Response Networks Api V1 Networks Get"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/networks/{network}": {
+   "get": {
+    "tags": [
+     "networks"
+    ],
+    "summary": "Network",
+    "operationId": "network_api_v1_networks__network__get",
+    "parameters": [
+     {
+      "name": "network",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Network"
+      }
+     },
+     {
+      "name": "full",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "boolean",
+       "description": "return the whole exported payload",
+       "default": false,
+       "title": "Full"
+      },
+      "description": "return the whole exported payload"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": true,
+         "title": "Response Network Api V1 Networks  Network  Get"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/networks/{network}/nodes": {
+   "get": {
+    "tags": [
+     "networks"
+    ],
+    "summary": "Network Nodes",
+    "operationId": "network_nodes_api_v1_networks__network__nodes_get",
+    "parameters": [
+     {
+      "name": "network",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Network"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "additionalProperties": true
+         },
+         "title": "Response Network Nodes Api V1 Networks  Network  Nodes Get"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/catalog/verification": {
+   "get": {
+    "tags": [
+     "catalog"
+    ],
+    "summary": "Verification Levels",
+    "operationId": "verification_levels_api_v1_catalog_verification_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "additionalProperties": true,
+         "type": "object",
+         "title": "Response Verification Levels Api V1 Catalog Verification Get"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/networks/{network}/edges": {
+   "get": {
+    "tags": [
+     "networks"
+    ],
+    "summary": "Network Edges",
+    "operationId": "network_edges_api_v1_networks__network__edges_get",
+    "parameters": [
+     {
+      "name": "network",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Network"
+      }
+     },
+     {
+      "name": "verification",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "description": "one level from /api/v1/catalog/verification, or 'verified' for every level that counts as evidence of a real relationship",
+       "title": "Verification"
+      },
+      "description": "one level from /api/v1/catalog/verification, or 'verified' for every level that counts as evidence of a real relationship"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "additionalProperties": true
+         },
+         "title": "Response Network Edges Api V1 Networks  Network  Edges Get"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/networks/{network}/importance": {
+   "get": {
+    "tags": [
+     "simulation"
+    ],
+    "summary": "Network Importance",
+    "operationId": "network_importance_api_v1_networks__network__importance_get",
+    "parameters": [
+     {
+      "name": "network",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Network"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": true,
+         "title": "Response Network Importance Api V1 Networks  Network  Importance Get"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/simulate": {
+   "post": {
+    "tags": [
+     "simulation"
+    ],
+    "summary": "Run Scenario",
+    "operationId": "run_scenario_api_v1_simulate_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/ScenarioRequest"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "additionalProperties": true,
+         "type": "object",
+         "title": "Response Run Scenario Api V1 Simulate Post"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/montecarlo": {
+   "post": {
+    "tags": [
+     "simulation"
+    ],
+    "summary": "Run Montecarlo",
+    "operationId": "run_montecarlo_api_v1_montecarlo_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/MonteCarloRequest"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "additionalProperties": true,
+         "type": "object",
+         "title": "Response Run Montecarlo Api V1 Montecarlo Post"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/experiments": {
+   "get": {
+    "tags": [
+     "research"
+    ],
+    "summary": "Experiments",
+    "operationId": "experiments_api_v1_experiments_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "additionalProperties": true,
+         "type": "object",
+         "title": "Response Experiments Api V1 Experiments Get"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/experiments/{experiment_id}": {
+   "get": {
+    "tags": [
+     "research"
+    ],
+    "summary": "Experiment",
+    "operationId": "experiment_api_v1_experiments__experiment_id__get",
+    "parameters": [
+     {
+      "name": "experiment_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Experiment Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": true,
+         "title": "Response Experiment Api V1 Experiments  Experiment Id  Get"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/experiments/{experiment_id}/manifest": {
+   "get": {
+    "tags": [
+     "research"
+    ],
+    "summary": "Experiment Manifest",
+    "operationId": "experiment_manifest_api_v1_experiments__experiment_id__manifest_get",
+    "parameters": [
+     {
+      "name": "experiment_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Experiment Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": true,
+         "title": "Response Experiment Manifest Api V1 Experiments  Experiment Id  Manifest Get"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/experiments/{experiment_id}/tables": {
+   "get": {
+    "tags": [
+     "research"
+    ],
+    "summary": "Experiment Tables",
+    "operationId": "experiment_tables_api_v1_experiments__experiment_id__tables_get",
+    "parameters": [
+     {
+      "name": "experiment_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Experiment Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         },
+         "title": "Response Experiment Tables Api V1 Experiments  Experiment Id  Tables Get"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/experiments/{experiment_id}/tables/{table}": {
+   "get": {
+    "tags": [
+     "research"
+    ],
+    "summary": "Experiment Table",
+    "operationId": "experiment_table_api_v1_experiments__experiment_id__tables__table__get",
+    "parameters": [
+     {
+      "name": "experiment_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Experiment Id"
+      }
+     },
+     {
+      "name": "table",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Table"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "text/plain": {
+        "schema": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "schemas": {
+   "HTTPValidationError": {
+    "properties": {
+     "detail": {
+      "items": {
+       "$ref": "#/components/schemas/ValidationError"
+      },
+      "type": "array",
+      "title": "Detail"
+     }
+    },
+    "type": "object",
+    "title": "HTTPValidationError"
+   },
+   "Intervention": {
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "capital_uniform",
+       "capital_targeted",
+       "exposure_cap",
+       "compression",
+       "liquidity_backstop",
+       "dual_sourcing",
+       "inventory_buffer",
+       "deposit_guarantee"
+      ],
+      "title": "Kind"
+     },
+     "amount": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Amount"
+     },
+     "cap": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Cap"
+     },
+     "k": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "K"
+     },
+     "targets": {
+      "anyOf": [
+       {
+        "items": {
+         "type": "string"
+        },
+        "type": "array"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Targets"
+     },
+     "factor": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Factor"
+     },
+     "weeks": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Weeks"
+     }
+    },
+    "additionalProperties": false,
+    "type": "object",
+    "required": [
+     "kind"
+    ],
+    "title": "Intervention"
+   },
+   "MonteCarloConfig": {
+    "properties": {
+     "n_paths": {
+      "type": "integer",
+      "maximum": 5000.0,
+      "minimum": 1.0,
+      "title": "N Paths",
+      "default": 1000
+     },
+     "seed": {
+      "type": "integer",
+      "title": "Seed",
+      "default": 20261127
+     },
+     "mode": {
+      "type": "string",
+      "enum": [
+       "pd",
+       "asset"
+      ],
+      "title": "Mode",
+      "default": "pd"
+     },
+     "rho_global": {
+      "type": "number",
+      "exclusiveMaximum": 1.0,
+      "minimum": 0.0,
+      "title": "Rho Global",
+      "default": 0.15
+     },
+     "rho_sector": {
+      "type": "number",
+      "exclusiveMaximum": 1.0,
+      "minimum": 0.0,
+      "title": "Rho Sector",
+      "default": 0.1
+     },
+     "pd_default": {
+      "type": "number",
+      "exclusiveMaximum": 1.0,
+      "exclusiveMinimum": 0.0,
+      "title": "Pd Default",
+      "default": 0.02
+     },
+     "asset_vol_default": {
+      "type": "number",
+      "exclusiveMinimum": 0.0,
+      "title": "Asset Vol Default",
+      "default": 0.08
+     },
+     "systemic_threshold": {
+      "type": "number",
+      "maximum": 1.0,
+      "exclusiveMinimum": 0.0,
+      "title": "Systemic Threshold",
+      "default": 0.1
+     }
+    },
+    "additionalProperties": false,
+    "type": "object",
+    "title": "MonteCarloConfig"
+   },
+   "MonteCarloRequest": {
+    "properties": {
+     "network": {
+      "type": "string",
+      "title": "Network",
+      "description": "network id or file name (GET /api/v1/networks)"
+     },
+     "preset": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Preset",
+      "description": "preset index or label substring; its shocks come first"
+     },
+     "shocks": {
+      "items": {
+       "$ref": "#/components/schemas/ShockSpec"
+      },
+      "type": "array",
+      "title": "Shocks"
+     },
+     "params": {
+      "additionalProperties": true,
+      "type": "object",
+      "title": "Params",
+      "description": "engine parameter overrides (GET /api/v1/catalog/params)"
+     },
+     "intervention": {
+      "anyOf": [
+       {
+        "$ref": "#/components/schemas/Intervention"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "config": {
+      "$ref": "#/components/schemas/MonteCarloConfig"
+     },
+     "include_paths": {
+      "type": "boolean",
+      "title": "Include Paths",
+      "default": false
+     }
+    },
+    "additionalProperties": false,
+    "type": "object",
+    "required": [
+     "network"
+    ],
+    "title": "MonteCarloRequest",
+    "examples": [
+     {
+      "config": {
+       "n_paths": 1000,
+       "seed": 7
+      },
+      "network": "synthetic-core_periphery"
+     }
+    ]
+   },
+   "ScenarioRequest": {
+    "properties": {
+     "network": {
+      "type": "string",
+      "title": "Network",
+      "description": "network id or file name (GET /api/v1/networks)"
+     },
+     "preset": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Preset",
+      "description": "preset index or label substring; its shocks come first"
+     },
+     "shocks": {
+      "items": {
+       "$ref": "#/components/schemas/ShockSpec"
+      },
+      "type": "array",
+      "title": "Shocks"
+     },
+     "params": {
+      "additionalProperties": true,
+      "type": "object",
+      "title": "Params",
+      "description": "engine parameter overrides (GET /api/v1/catalog/params)"
+     },
+     "intervention": {
+      "anyOf": [
+       {
+        "$ref": "#/components/schemas/Intervention"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "additionalProperties": false,
+    "type": "object",
+    "required": [
+     "network"
+    ],
+    "title": "ScenarioRequest",
+    "examples": [
+     {
+      "network": "us-banks-2022",
+      "params": {
+       "run_rate": 0.5,
+       "run_trigger": 0.5
+      },
+      "shocks": [
+       {
+        "bp": 280,
+        "type": "interest_rate_shock"
+       }
+      ]
+     }
+    ]
+   },
+   "ShockSpec": {
+    "properties": {
+     "type": {
+      "type": "string",
+      "enum": [
+       "bank_failure",
+       "corporate_bankruptcy",
+       "supplier_disruption",
+       "liquidity_shock",
+       "interest_rate_shock",
+       "commodity_shock",
+       "semiconductor_shortage",
+       "credit_market_freeze"
+      ],
+      "title": "Type"
+     },
+     "targets": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Targets",
+      "description": "node ids; empty = rule-based (all nodes / sector)"
+     },
+     "severity": {
+      "type": "number",
+      "title": "Severity",
+      "description": "share (0-1) for capacity / liquidity shocks; signed price move for commodities",
+      "default": 1.0
+     },
+     "bp": {
+      "type": "number",
+      "title": "Bp",
+      "description": "parallel rate rise in basis points (interest_rate_shock)",
+      "default": 0.0
+     },
+     "commodity": {
+      "type": "string",
+      "title": "Commodity",
+      "default": ""
+     },
+     "sector": {
+      "type": "string",
+      "title": "Sector",
+      "default": ""
+     },
+     "label": {
+      "type": "string",
+      "title": "Label",
+      "default": ""
+     }
+    },
+    "additionalProperties": false,
+    "type": "object",
+    "required": [
+     "type"
+    ],
+    "title": "ShockSpec"
+   },
+   "ValidationError": {
+    "properties": {
+     "loc": {
+      "items": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "integer"
+        }
+       ]
+      },
+      "type": "array",
+      "title": "Location"
+     },
+     "msg": {
+      "type": "string",
+      "title": "Message"
+     },
+     "type": {
+      "type": "string",
+      "title": "Error Type"
+     },
+     "input": {
+      "title": "Input"
+     },
+     "ctx": {
+      "type": "object",
+      "title": "Context"
+     }
+    },
+    "type": "object",
+    "required": [
+     "loc",
+     "msg",
+     "type"
+    ],
+    "title": "ValidationError"
+   }
+  }
+ }
+}

@@ -1,0 +1,295 @@
+{
+ "id": "EQIX",
+ "name": "Equinix",
+ "cik": 1101239,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001101239-26-000032",
+  "filingDate": "2026-02-11",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "eqix-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 40141000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001101239-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "equity": {
+   "value": 14156000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001101239-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "revenue": {
+   "value": 5998545000.0,
+   "end": "2020-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001628280-21-002563",
+   "form": "10-K",
+   "filed": "2021-02-19"
+  },
+  "cost_of_revenue": {
+   "value": 4508000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001101239-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "operating_income": {
+   "value": 1848000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001101239-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "cash": {
+   "value": 1727000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001101239-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "short_term_investments": {
+   "value": 1500000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001101239-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "long_term_debt": {
+   "value": 15334000000.0,
+   "end": "2024-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001628280-25-005126",
+   "form": "10-K",
+   "filed": "2025-02-12"
+  },
+  "current_debt": {
+   "value": 1299000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001101239-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "inventory": null,
+  "receivables": {
+   "value": 1001000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001101239-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "current_liabilities": {
+   "value": 3893000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001101239-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Credit Agreement dated January 7, 2022 by and among Equinix, Inc., as borrower, a syndicate of financial institutions, as lenders, Bank of America, N.A., as administrative agent, Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as co-syndication agents, Barclays Bank PLC, BNP Paribas, Deutsche Bank AG New York Branch, ING Bank N.V., Dublin Branch, Morgan Stanley Senior Funding, Inc., Sumitomo Mitsui Banking Corporation, The Bank of Nova Scotia and TD Securities (USA) LLC, as co-documentation agents, and BofA Securities, Inc., Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as joint lead arrangers and book runners.",
+    "First Amendment and Joinder to Credit Agreement dated April 4, 2025 by and among Equinix, Inc., Bank of America, N.A., as administrative agent, lender and L/C issuer, the lenders, Equinix Europe 1 Financing Corporation LLC and Equinix Europe 2 Financing Corporation LLC Securities."
+   ]
+  },
+  {
+   "counterparty": "BCS",
+   "sentences": [
+    "Credit Agreement dated January 7, 2022 by and among Equinix, Inc., as borrower, a syndicate of financial institutions, as lenders, Bank of America, N.A., as administrative agent, Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as co-syndication agents, Barclays Bank PLC, BNP Paribas, Deutsche Bank AG New York Branch, ING Bank N.V., Dublin Branch, Morgan Stanley Senior Funding, Inc., Sumitomo Mitsui Banking Corporation, The Bank of Nova Scotia and TD Securities (USA) LLC, as co-documentation agents, and BofA Securities, Inc., Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as joint lead arrangers and book runners."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Credit Agreement dated January 7, 2022 by and among Equinix, Inc., as borrower, a syndicate of financial institutions, as lenders, Bank of America, N.A., as administrative agent, Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as co-syndication agents, Barclays Bank PLC, BNP Paribas, Deutsche Bank AG New York Branch, ING Bank N.V., Dublin Branch, Morgan Stanley Senior Funding, Inc., Sumitomo Mitsui Banking Corporation, The Bank of Nova Scotia and TD Securities (USA) LLC, as co-documentation agents, and BofA Securities, Inc., Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as joint lead arrangers and book runners."
+   ]
+  },
+  {
+   "counterparty": "GS",
+   "sentences": [
+    "Credit Agreement dated January 7, 2022 by and among Equinix, Inc., as borrower, a syndicate of financial institutions, as lenders, Bank of America, N.A., as administrative agent, Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as co-syndication agents, Barclays Bank PLC, BNP Paribas, Deutsche Bank AG New York Branch, ING Bank N.V., Dublin Branch, Morgan Stanley Senior Funding, Inc., Sumitomo Mitsui Banking Corporation, The Bank of Nova Scotia and TD Securities (USA) LLC, as co-documentation agents, and BofA Securities, Inc., Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as joint lead arrangers and book runners."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Credit Agreement dated January 7, 2022 by and among Equinix, Inc., as borrower, a syndicate of financial institutions, as lenders, Bank of America, N.A., as administrative agent, Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as co-syndication agents, Barclays Bank PLC, BNP Paribas, Deutsche Bank AG New York Branch, ING Bank N.V., Dublin Branch, Morgan Stanley Senior Funding, Inc., Sumitomo Mitsui Banking Corporation, The Bank of Nova Scotia and TD Securities (USA) LLC, as co-documentation agents, and BofA Securities, Inc., Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as joint lead arrangers and book runners."
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "Credit Agreement dated January 7, 2022 by and among Equinix, Inc., as borrower, a syndicate of financial institutions, as lenders, Bank of America, N.A., as administrative agent, Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as co-syndication agents, Barclays Bank PLC, BNP Paribas, Deutsche Bank AG New York Branch, ING Bank N.V., Dublin Branch, Morgan Stanley Senior Funding, Inc., Sumitomo Mitsui Banking Corporation, The Bank of Nova Scotia and TD Securities (USA) LLC, as co-documentation agents, and BofA Securities, Inc., Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as joint lead arrangers and book runners."
+   ]
+  },
+  {
+   "counterparty": "MUFG",
+   "sentences": [
+    "Credit Agreement dated January 7, 2022 by and among Equinix, Inc., as borrower, a syndicate of financial institutions, as lenders, Bank of America, N.A., as administrative agent, Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as co-syndication agents, Barclays Bank PLC, BNP Paribas, Deutsche Bank AG New York Branch, ING Bank N.V., Dublin Branch, Morgan Stanley Senior Funding, Inc., Sumitomo Mitsui Banking Corporation, The Bank of Nova Scotia and TD Securities (USA) LLC, as co-documentation agents, and BofA Securities, Inc., Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as joint lead arrangers and book runners."
+   ]
+  },
+  {
+   "counterparty": "SMFG",
+   "sentences": [
+    "Credit Agreement dated January 7, 2022 by and among Equinix, Inc., as borrower, a syndicate of financial institutions, as lenders, Bank of America, N.A., as administrative agent, Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as co-syndication agents, Barclays Bank PLC, BNP Paribas, Deutsche Bank AG New York Branch, ING Bank N.V., Dublin Branch, Morgan Stanley Senior Funding, Inc., Sumitomo Mitsui Banking Corporation, The Bank of Nova Scotia and TD Securities (USA) LLC, as co-documentation agents, and BofA Securities, Inc., Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as joint lead arrangers and book runners."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "We derive revenues from contracts with the U.S. government, state and local governments and foreign governments.",
+    "As of December 31, 2025, our investment portfolio of cash equivalents and short-term investments consisted of money market funds, time deposits and U.S. government securities.",
+    "Risks associated with cash and cash equivalents and short-term investments are mitigated by our investment policy, which limits our investing to only money market funds, U.S. government agency and treasury notes, government sponsored enterprise and bank money instruments rated at least A-1/P-1 Short Term Rating or A-/A3 Long Term Rating, as determined by independent credit rating agencies."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Our largest customer accounted for approximately 3% of our recurring revenues for the years ended December 31, 2025, 2024 and 2023.",
+  "Our 50 largest customers accounted for approximately 36%, 36% and 37% of our recurring revenues for the years ended December 31, 2025, 2024 and 2023, respectively.",
+  "There was no other country from which we derived revenues that exceeded 10% of our total revenues and no single customer accounted for 10% or greater of our accounts receivable or revenues as at or for the year ended December 31, 2025.",
+  "There was no other country from which we derived revenues that exceeded 10% of our total revenues and no single customer accounted for 10% or greater of our accounts receivable or revenues as at or for the year ended December 31, 2024.",
+  "There was no other country from which we derived revenues that exceeded 10% of our total revenues and no single customer accounted for 10% or greater of our accounts receivable or revenues as at or for the year ended December 31, 2023."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-092009",
+   "filingDate": "2026-08-06",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465926092009/tm2622384d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "Underwriting Agreement, dated July 30, 2026 by and among Equinix, Inc., as issuer, and BNP Paribas Securities Corp., Deutsche Bank Securities Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated July 30, 2026 by and among Equinix Europe 2 Financing Corporation LLC, as issuer, Equinix, Inc., as guarantor, and BNP Paribas Securities Corp., Deutsche Bank Securities Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-25-111473",
+   "filingDate": "2025-11-13",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465925111473/tm2530925d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "Underwriting Agreement, dated November 5, 2025 among Equinix Europe 2 Financing Corporation LLC, as issuer, Equinix, Inc., as guarantor, and Barclays Capital Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Underwriting Agreement, dated November 5, 2025 among Equinix Europe 2 Financing Corporation LLC, as issuer, Equinix, Inc., as guarantor, and Barclays Capital Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "Underwriting Agreement, dated November 5, 2025 among Equinix Europe 2 Financing Corporation LLC, as issuer, Equinix, Inc., as guarantor, and Barclays Capital Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-24-122119",
+   "filingDate": "2024-11-22",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465924122119/tm2428009d4_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "Underwriting Agreement, dated November 13, 2024 among Equinix Europe 2 Financing Corporation LLC, as issuer, Equinix, Inc., as guarantor, and Deutsche Bank AG, London Branch, Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-24-105000",
+   "filingDate": "2024-10-01",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465924105000/tm2424083d4_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "into an Equity Distribution Agreement (the \u201cEquity Distribution Agreement\u201d) with Barclays Capital Inc.",
+      "Sale Agreement (as defined below), a \u201cForward Purchaser\u201d and collectively, the \u201cForward Purchasers\u201d) and Barclays,"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-24-096370",
+   "filingDate": "2024-09-03",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465924096370/tm2422480d4_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Underwriting Agreement, dated August 28, 2024 among Equinix Europe 2 Financing Corporation LLC, as issuer, Equinix, Inc., as guarantor, and Citigroup Global Markets Limited, Deutsche Bank AG, London Branch, HSBC Bank plc, ING Bank N.V., J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-24-066737",
+   "filingDate": "2024-05-30",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465924066737/tm248732d11_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "Underwriting Agreement, dated May 22, 2024 among Equinix Europe 2 Financing Corporation LLC, as issuer, Equinix, Inc., as guarantor, and Barclays Capital Inc., BNP Paribas Securities Corp., BofA Securities, Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "Underwriting Agreement, dated May 22, 2024 among Equinix Europe 2 Financing Corporation LLC, as issuer, Equinix, Inc., as guarantor, and Barclays Capital Inc., BNP Paribas Securities Corp., BofA Securities, Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000032/eqix-20251231.htm"
+}

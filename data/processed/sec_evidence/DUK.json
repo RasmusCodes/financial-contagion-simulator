@@ -1,0 +1,195 @@
+{
+ "id": "DUK",
+ "name": "Duke Energy",
+ "cik": 1326160,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001326160-26-000014",
+  "filingDate": "2026-02-26",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "duk-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 195736000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001326160-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "equity": {
+   "value": 51842000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001326160-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "revenue": {
+   "value": 19624000000.0,
+   "end": "2012-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001326160-13-000009",
+   "form": "10-K",
+   "filed": "2013-03-01"
+  },
+  "cost_of_revenue": {
+   "value": 6826000000.0,
+   "end": "2019-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001326160-20-000034",
+   "form": "10-K",
+   "filed": "2020-02-20"
+  },
+  "operating_income": {
+   "value": 8626000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001326160-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "cash": {
+   "value": 245000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001326160-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "short_term_investments": {
+   "value": 44000000.0,
+   "end": "2013-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001326160-15-000008",
+   "form": "10-K",
+   "filed": "2015-03-02"
+  },
+  "long_term_debt": {
+   "value": 80108000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001326160-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "current_debt": {
+   "value": 7104000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001326160-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "inventory": {
+   "value": 1588000000.0,
+   "end": "2011-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001193125-12-085533",
+   "form": "10-K",
+   "filed": "2012-02-28"
+  },
+  "receivables": {
+   "value": 16000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001326160-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "current_liabilities": {
+   "value": 21047000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001326160-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "These projects include transformational manufacturing, logistics, energy, and life sciences facilities as well as data centers, including Amazon's planned $10 billion investment to launch a new high-tech cloud computing and AI innovation campus in Richmond County, North Carolina."
+   ]
+  },
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "$6,000,000,000 Five-Year Credit Agreement between Duke Energy Corporation, Duke Energy Carolinas, LLC, Duke Energy Ohio, Inc., Duke Energy Indiana, LLC, Duke Energy Kentucky, Inc., Carolina Power and Light Company d/b/a Duke Energy Progress, Inc. and Florida Power Corporation, d/b/a Duke Energy Florida, Inc., as Borrowers, the lenders listed therein, Wells Fargo Bank, National Association, as Administrative Agent, Bank of America, N.A. and The Royal Bank of Scotland plc, as Co-Syndication Agents and Bank of China, New York Branch, Barclays Bank PLC, Citibank, N.A., Credit Suisse AG, Cayman Islands Branch, Industrial and Commercial Bank of China Limited, New York Branch, JPMorgan Chase Bank, N.A. and UBS Securities LLC, as Co-Documentation Agents, dated as of November 18, 2011 (incorporated by reference to Exhibit 10.1 to registrant's Current Report on Form 8-K filed on November 25, 2011, File Nos. 1-32853, 1-4928, 1-1232 and 1-3543)."
+   ]
+  },
+  {
+   "counterparty": "BCS",
+   "sentences": [
+    "$6,000,000,000 Five-Year Credit Agreement between Duke Energy Corporation, Duke Energy Carolinas, LLC, Duke Energy Ohio, Inc., Duke Energy Indiana, LLC, Duke Energy Kentucky, Inc., Carolina Power and Light Company d/b/a Duke Energy Progress, Inc. and Florida Power Corporation, d/b/a Duke Energy Florida, Inc., as Borrowers, the lenders listed therein, Wells Fargo Bank, National Association, as Administrative Agent, Bank of America, N.A. and The Royal Bank of Scotland plc, as Co-Syndication Agents and Bank of China, New York Branch, Barclays Bank PLC, Citibank, N.A., Credit Suisse AG, Cayman Islands Branch, Industrial and Commercial Bank of China Limited, New York Branch, JPMorgan Chase Bank, N.A. and UBS Securities LLC, as Co-Documentation Agents, dated as of November 18, 2011 (incorporated by reference to Exhibit 10.1 to registrant's Current Report on Form 8-K filed on November 25, 2011, File Nos. 1-32853, 1-4928, 1-1232 and 1-3543).",
+    "Equity Distribution Agreement, dated November 10, 2022, among Duke Energy Corporation and Barclays Capital, Inc., BofA Securities, Inc., Credit Suisse Securities (USA) LLC, Mizuho Securities USA LLC, Scotia Capital (USA) Inc. and SMBC Nikko Securities America, Inc., acting as sales agents, and Barclays Capital Inc., BofA Securities Inc., Credit Suisse Securities (USA) LLC, Mizuho Markets Americas LLC and Scotia Capital (USA) Inc. or their respective affiliates, acting as forward purchasers (incorporated by reference to Exhibit 10.1 to registrant's Current Report on Form 8-K, filed on November 10, 2022, File No. 1-32853)."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Agreement of Resignation, Appointment and Acceptance dated as of March 29, 2007, by and among Piedmont Natural Gas Company, Inc., Citibank, N.A., and The Bank of New York Trust Company, N.A.",
+    "$6,000,000,000 Five-Year Credit Agreement between Duke Energy Corporation, Duke Energy Carolinas, LLC, Duke Energy Ohio, Inc., Duke Energy Indiana, LLC, Duke Energy Kentucky, Inc., Carolina Power and Light Company d/b/a Duke Energy Progress, Inc. and Florida Power Corporation, d/b/a Duke Energy Florida, Inc., as Borrowers, the lenders listed therein, Wells Fargo Bank, National Association, as Administrative Agent, Bank of America, N.A. and The Royal Bank of Scotland plc, as Co-Syndication Agents and Bank of China, New York Branch, Barclays Bank PLC, Citibank, N.A., Credit Suisse AG, Cayman Islands Branch, Industrial and Commercial Bank of China Limited, New York Branch, JPMorgan Chase Bank, N.A. and UBS Securities LLC, as Co-Documentation Agents, dated as of November 18, 2011 (incorporated by reference to Exhibit 10.1 to registrant's Current Report on Form 8-K filed on November 25, 2011, File Nos. 1-32853, 1-4928, 1-1232 and 1-3543)."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "$6,000,000,000 Five-Year Credit Agreement between Duke Energy Corporation, Duke Energy Carolinas, LLC, Duke Energy Ohio, Inc., Duke Energy Indiana, LLC, Duke Energy Kentucky, Inc., Carolina Power and Light Company d/b/a Duke Energy Progress, Inc. and Florida Power Corporation, d/b/a Duke Energy Florida, Inc., as Borrowers, the lenders listed therein, Wells Fargo Bank, National Association, as Administrative Agent, Bank of America, N.A. and The Royal Bank of Scotland plc, as Co-Syndication Agents and Bank of China, New York Branch, Barclays Bank PLC, Citibank, N.A., Credit Suisse AG, Cayman Islands Branch, Industrial and Commercial Bank of China Limited, New York Branch, JPMorgan Chase Bank, N.A. and UBS Securities LLC, as Co-Documentation Agents, dated as of November 18, 2011 (incorporated by reference to Exhibit 10.1 to registrant's Current Report on Form 8-K filed on November 25, 2011, File Nos. 1-32853, 1-4928, 1-1232 and 1-3543).",
+    "Accelerated Stock Repurchase Program executed by Goldman, Sachs & Co., and JPMorgan Chase Bank, N.A. on April 6, 2015, under an agreement with Duke Energy Corporation (incorporated by reference to Exhibit 10.1 to Duke Energy Corporation's Current Report on Form 8-K filed on April 6, 2015, File No. 1-32853)."
+   ]
+  },
+  {
+   "counterparty": "MFG",
+   "sentences": [
+    "$800 million Credit Agreement, dated as of October 21, 2022, among Duke Energy Florida, LLC, as Borrower, the lenders listed therein, Truist Bank, as Administrative Agent, Truist Securities, Inc., Mizuho Bank Ltd., and TD Bank, N.A., as Joint Lead Arrangers, and Truist Securities, Inc., as Sole Bookrunner (incorporated by reference to Exhibit 10.1 to registrant's Current Report on Form 8-K filed on October 21, 2022, File No. 1-3274",
+    "Equity Distribution Agreement, dated November 10, 2022, among Duke Energy Corporation and Barclays Capital, Inc., BofA Securities, Inc., Credit Suisse Securities (USA) LLC, Mizuho Securities USA LLC, Scotia Capital (USA) Inc. and SMBC Nikko Securities America, Inc., acting as sales agents, and Barclays Capital Inc., BofA Securities Inc., Credit Suisse Securities (USA) LLC, Mizuho Markets Americas LLC and Scotia Capital (USA) Inc. or their respective affiliates, acting as forward purchasers (incorporated by reference to Exhibit 10.1 to registrant's Current Report on Form 8-K, filed on November 10, 2022, File No. 1-32853)."
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "Formation and Sale Agreement between Duke Ventures, LLC, Crescent Resources, LLC, Morgan Stanley Real Estate Fund V U.S."
+   ]
+  },
+  {
+   "counterparty": "SMFG",
+   "sentences": [
+    "$1,000,000,000 Credit Agreement, dated as of June 14, 2017, among Duke Energy Corporation, the Lenders listed therein, The Bank of Nova Scotia, as Administrative Agent, PNC Bank, N.A., Sumitomo Mitsui Banking Corporation, and TD Bank, N.A., as Co-Syndication Agents, and Bank of China, New York Branch, BNP Paribas, Santander Bank, N.A. and U.S.",
+    "$1,000,000,000 Credit Agreement, dated as of May 15, 2019, among Duke Energy Corporation, the Lenders party thereto, The Bank of Nova Scotia, as Administrative Agent, PNC Bank, N.A., Sumitomo Mitsui Banking Corporation, and TD Bank, N.A., as Co-Syndication Agents, and Bank of China, New York Branch, BNP Paribas, Santander Bank, N.A., and U.S.",
+    "First Amendment to $1,000,000,000 Credit Agreement, dated as of May 15, 2019, among Duke Energy Corporation, the Lenders party therein, The Bank of Nova Scotia, as Administrative Agent, PNC Bank, N.A., Sumitomo Mitsui Banking Corporation, and TD Bank, N.A., as Co-Syndication Agents, and Bank of China, New York Branch, BNP Paribas, Santander Bank, N.A., and U.S.",
+    "Equity Distribution Agreement, dated November 10, 2022, among Duke Energy Corporation and Barclays Capital, Inc., BofA Securities, Inc., Credit Suisse Securities (USA) LLC, Mizuho Securities USA LLC, Scotia Capital (USA) Inc. and SMBC Nikko Securities America, Inc., acting as sales agents, and Barclays Capital Inc., BofA Securities Inc., Credit Suisse Securities (USA) LLC, Mizuho Markets Americas LLC and Scotia Capital (USA) Inc. or their respective affiliates, acting as forward purchasers (incorporated by reference to Exhibit 10.1 to registrant's Current Report on Form 8-K, filed on November 10, 2022, File No. 1-32853)."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "$6,000,000,000 Five-Year Credit Agreement between Duke Energy Corporation, Duke Energy Carolinas, LLC, Duke Energy Ohio, Inc., Duke Energy Indiana, LLC, Duke Energy Kentucky, Inc., Carolina Power and Light Company d/b/a Duke Energy Progress, Inc. and Florida Power Corporation, d/b/a Duke Energy Florida, Inc., as Borrowers, the lenders listed therein, Wells Fargo Bank, National Association, as Administrative Agent, Bank of America, N.A. and The Royal Bank of Scotland plc, as Co-Syndication Agents and Bank of China, New York Branch, Barclays Bank PLC, Citibank, N.A., Credit Suisse AG, Cayman Islands Branch, Industrial and Commercial Bank of China Limited, New York Branch, JPMorgan Chase Bank, N.A. and UBS Securities LLC, as Co-Documentation Agents, dated as of November 18, 2011 (incorporated by reference to Exhibit 10.1 to registrant's Current Report on Form 8-K filed on November 25, 2011, File Nos. 1-32853, 1-4928, 1-1232 and 1-3543).",
+    "Amendment No. 2 and Consent between Duke Energy Corporation, Duke Energy Carolinas, LLC, Duke Energy Ohio, Inc., Duke Energy Indiana, LLC, Duke Energy Kentucky, Inc., Duke Energy Progress, Inc., and Duke Energy Florida, Inc., the Lenders party hereto, the issuing Lenders party hereto, Wells Fargo Bank, National Association, as Administrative Agent and Swingline Lender, dated as of January 30, 2015 (incorporated by reference to Exhibit 10.1 of registrant's Current Report on Form 8-K filed on February 5, 2015, File Nos. 1-32853, 1-4928, 1-1232, 1-3543, 1-3382 and 1-3274).",
+    "Amendment No. 3 and Consent, dated as of March 16, 2017, among the registrants, the Lenders party thereto, the issuing Lenders party thereto, and Wells Fargo Bank, National Association, as Administrative Agent and Swingline Lender (incorporated by reference to Exhibit 10.1 to registrants' Current Report on Form 8-K filed on March 17, 2017, File Nos. 1-32853, 1-04928, 1-03382, 1-03274, 1-01232, 1-03543, 1-06196).",
+    "Amendment No.4 and Consent, dated as of March 18, 2019, among Duke Energy Corporation, Duke Energy Carolinas, LLC, Duke Energy Ohio, Inc., Duke Energy Indiana, LLC, Duke Energy Kentucky, Inc., Duke Energy Progress, LLC, Duke Energy Florida, LLC, and Piedmont Natural Gas Company, Inc., the Lenders party thereto, the Issuing Lenders party thereto, and Wells Fargo Bank, National Association, as Administrative Agent and Swingline Lender (incorporated by reference to Exhibit 10.1 to registrants\u2019 Current Report on Form 8-K filed on March 21, 2019, File Nos. 1-32853. 1-4928, 1-3382, 1-3274, 1-1232, 1-3543, 1-6196).",
+    "Amendment No. 5 and Consent, dated as of March 16, 2020, among registrants, the Lenders party thereto, the Issuing Lenders party thereto, and Wells Fargo Bank, N.A., as Administrative Agent, and Swingline Lender (incorporated by reference to Exhibit 10.1 to registrants' Current Report on Form 8-K filed on March 17, 2020, File Nos. 1-32853, 1-4928, 1-3382, 1-3274, 1-1232, 1-3543, 1-6196).",
+    "Amended and Restated Credit Agreement, dated as of March 18, 2022, among Duke Energy Corporation, Duke Energy Carolinas, LLC, Duke Energy Ohio, Inc., Duke Energy Indiana, LLC, Duke Energy Kentucky, Inc., Duke Energy Progress, LLC, Duke Energy Florida, LLC, and Piedmont Natural Gas Company, Inc., the Lenders party thereto, Wells Fargo Bank, National Association, as Administrative Agent and Swingline Lender and Wells Fargo Securities, LLC, as Joint Lead Arranger, Joint Bookrunner and Sustainability Structuring Agent. that increases the amount of the credit facility from $8B to $9B (incorporated by reference to Exhibit 10.1 to registrants' Current Report on Form 8-K filed on March 21, 2022, File Nos. 1-32853, 1-4928, 1-3382, 1-3274, 1-1232, 1-3543, 1-6196)."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000014/duk-20251231.htm"
+}

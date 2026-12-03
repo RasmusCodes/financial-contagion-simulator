@@ -1,0 +1,125 @@
+{
+ "id": "JPM",
+ "name": "JPMorgan Chase",
+ "cik": 19617,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-26-008131",
+  "filingDate": "2026-02-13",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "jpm-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 4424900000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-008131",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "equity": {
+   "value": 362438000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-26-008131",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "revenue": {
+   "value": 182447000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001628280-26-008131",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "cost_of_revenue": null,
+  "operating_income": null,
+  "cash": {
+   "value": 278793000000.0,
+   "end": "2018-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000019617-19-000054",
+   "form": "10-K",
+   "filed": "2019-02-26"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 267889000000.0,
+   "end": "2013-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0000019617-14-000289",
+   "form": "10-K",
+   "filed": "2014-02-20"
+  },
+  "current_debt": {
+   "value": 64776000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermBorrowings",
+   "accession": "0001628280-26-008131",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": null
+ },
+ "concentrations": [
+  {
+   "value": 0.9500000000000001,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "jpm:CreditExposureSecuredbyHighlyLiquidFormsofCollateralMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {
+    "FinancingReceivablePortfolioSegmentAxis": "us-gaap:CommercialPortfolioSegmentMember",
+    "EquitySecuritiesByIndustryAxis": "jpm:OtherSectorMember"
+   }
+  },
+  {
+   "value": 0.05,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "jpm:CreditExposureSecuredbyLessLiquidFormsofCollateralMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {
+    "FinancingReceivablePortfolioSegmentAxis": "us-gaap:CommercialPortfolioSegmentMember",
+    "EquitySecuritiesByIndustryAxis": "jpm:OtherSectorMember"
+   }
+  },
+  {
+   "value": 0.9400000000000001,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "jpm:CreditExposureSecuredbyHighlyLiquidFormsofCollateralMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {
+    "FinancingReceivablePortfolioSegmentAxis": "us-gaap:CommercialPortfolioSegmentMember",
+    "EquitySecuritiesByIndustryAxis": "jpm:OtherSectorMember"
+   }
+  },
+  {
+   "value": 0.06,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "jpm:CreditExposureSecuredbyLessLiquidFormsofCollateralMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {
+    "FinancingReceivablePortfolioSegmentAxis": "us-gaap:CommercialPortfolioSegmentMember",
+    "EquitySecuritiesByIndustryAxis": "jpm:OtherSectorMember"
+   }
+  }
+ ],
+ "candidates": [],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+}

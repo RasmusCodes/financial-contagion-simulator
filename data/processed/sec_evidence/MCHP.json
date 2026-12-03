@@ -1,0 +1,319 @@
+{
+ "id": "MCHP",
+ "name": "Microchip Technology",
+ "cik": 827054,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000827054-26-000016",
+  "filingDate": "2026-05-21",
+  "reportDate": "2026-03-31",
+  "primaryDocument": "mchp-20260331.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 14370100000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000827054-26-000016",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "equity": {
+   "value": 6432400000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000827054-26-000016",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "revenue": {
+   "value": 5349500000.0,
+   "end": "2019-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000827054-19-000143",
+   "form": "10-K",
+   "filed": "2019-05-30"
+  },
+  "cost_of_revenue": {
+   "value": 1992000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0000827054-26-000016",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "operating_income": {
+   "value": 490100000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000827054-26-000016",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "cash": {
+   "value": 240300000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000827054-26-000016",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "short_term_investments": {
+   "value": 0.0,
+   "end": "2023-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000827054-23-000080",
+   "form": "10-K",
+   "filed": "2023-05-25"
+  },
+  "long_term_debt": {
+   "value": 5496400000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000827054-26-000016",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "current_debt": {
+   "value": 0.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000827054-26-000016",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "inventory": {
+   "value": 1035400000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000827054-26-000016",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "receivables": {
+   "value": 894700000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000827054-26-000016",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "current_liabilities": {
+   "value": 1136300000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000827054-26-000016",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.14,
+   "end": "2025-03-31",
+   "customer": "mchp:ArrowElectronicsMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.75,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:NonUsMember"
+   }
+  },
+  {
+   "value": 0.21,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:EuropeMember"
+   }
+  },
+  {
+   "value": 0.2,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:EuropeMember"
+   }
+  },
+  {
+   "value": 0.24,
+   "end": "2024-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:EuropeMember"
+   }
+  },
+  {
+   "value": 0.5,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaMember"
+   }
+  },
+  {
+   "value": 0.5,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaMember"
+   }
+  },
+  {
+   "value": 0.47000000000000003,
+   "end": "2024-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaMember"
+   }
+  },
+  {
+   "value": 0.18,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.17,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.18,
+   "end": "2024-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.15,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TW"
+   }
+  },
+  {
+   "value": 0.16,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TW"
+   }
+  },
+  {
+   "value": 0.12,
+   "end": "2024-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TW"
+   }
+  },
+  {
+   "value": 0.12,
+   "end": "2026-03-31",
+   "customer": "mchp:ArrowElectronicsMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.1,
+   "end": "2025-03-31",
+   "customer": "mchp:ArrowElectronicsMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2024-03-31",
+   "customer": "mchp:ArrowElectronicsMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Second Amended and Restated Credit Agreement, dated as of March 25, 2025, by and among Microchip Technology Incorporated, the lenders from time to time party thereto and JPMorgan Chase Bank, N.A., as administrative agent"
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "National Defense Authorization Act for Fiscal Year 2023 (the FY2023 NDAA), signed into law on December 23, 2022, with provisions that go into effect in December 2027, prohibits U.S. government agencies from buying semiconductor products or services manufactured by SMIC, YMTC, CXMT and any other entity that the Secretary of Defense or the Secretary of Commerce determine is owned, controlled, or connected to the government of a foreign country of concern (Prohibited Companies).",
+    "If we are unable to alternately source or manufacture certain of our products, or discontinue use of products from Prohibited Companies, if any, when Section 5949 of the FY2023 NDAA go into effect in December 2027, this could adversely impact our sales to U.S. government agencies and their prime customers.",
+    "The U.S. government and its contractors may terminate their contracts with us at any time.",
+    "To be awarded new contracts after November 10, 2025 for the U.S. government, we may be required to meet a CMMC level that we may not meet, or may choose not to meet.",
+    "Due to the types of products we sell and the significant amount of sales we make to government agencies or customers whose principal sales are to U.S. government agencies, we have experienced and expect to continue to experience in the future, attacks on our IT systems and data, including attempts to breach our security, network compromises and attempts to introduce malicious software into our IT systems."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "With the exception of Arrow Electronics, our largest distributor, which made up 12% and 10% of our net sales, in fiscal 2026 and in fiscal 2025, respectively, no distributor or direct customer accounted for more than 10% of our net sales.",
+  "Sales to distributors accounted for approximately 47% of our net sales in fiscal 2026 and approximately 45% of our net sales in fiscal 2025.",
+  "While we had approximately 101,000 customers, and our ten largest direct customers accounted for approximately 11% of our total revenue in fiscal 2026, and two of our top ten direct customers are contract manufacturers that perform manufacturing services for many customers, cancellation of customer contracts could have an adverse impact on our revenue and profits.",
+  "Distributors accounted for approximately 47% and 45% of our net sales in fiscal 2026 and fiscal 2025, respectively.",
+  "With the exception of Arrow Electronics, our largest distributor, which accounted for 12% and 10% of our net sales in fiscal 2026 and in fiscal 2025, respectively, no other distributor or direct customer accounted for more than 10% of our net sales during these periods.",
+  "Sales to foreign customers accounted for approximately 75% of our total net sales in each of fiscal 2026 and fiscal 2025.",
+  "With the exception of Arrow Electronics, the Company's largest distributor, which accounted for 14% of the accounts receivable balance as of March 31, 2026, no other customer accounted for more than 10% of the accounts receivable balance as of March 31, 2026 or March 31, 2025.",
+  "Sales to customers in Europe represented approximately 21%, 20% and 24% of consolidated net sales for fiscal 2026, fiscal 2025 and fiscal 2024, respectively.",
+  "Sales to customers in Asia represented approximately 50%, 50% and 47% of consolidated net sales for fiscal 2026, fiscal 2025 and fiscal 2024, respectively.",
+  "With the exception of Arrow Electronics, the Company's largest distributor, which accounted for 12%, 10% and 12% of net sales in fiscal 2026, fiscal 2025 and fiscal 2024, respectively, no other distributor or direct customer accounted for more than 10% of net sales in either of fiscal 2026, fiscal 2025 or fiscal 2024."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000016/mchp-20260331.htm"
+}

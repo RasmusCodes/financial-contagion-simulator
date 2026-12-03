@@ -1,0 +1,191 @@
+{
+ "id": "OWL",
+ "name": "Blue Owl Capital",
+ "cik": 1823945,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001823945-26-000009",
+  "filingDate": "2026-02-19",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "owl-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 12467684000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001823945-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "equity": {
+   "value": 2205362000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001823945-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "revenue": {
+   "value": 567754000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001823945-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "cost_of_revenue": null,
+  "operating_income": null,
+  "cash": {
+   "value": 194512000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001823945-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 3324426000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001823945-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "current_debt": null,
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": {
+   "value": 142101.0,
+   "end": "2020-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001193125-21-054904",
+   "form": "10-K",
+   "filed": "2021-02-24"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "GS",
+   "sentences": [
+    "Registration Rights Agreement, dated as of April 18, 2024 among Blue Owl Finance LLC, as issuer, the guarantors named therein, BofA Securities, Inc. and Goldman Sachs & Co.",
+    "Registration Rights Agreement, dated as of June 6, 2024 among Blue Owl Finance LLC, as issuer, the guarantors named therein, and Goldman Sachs & Co."
+   ]
+  },
+  {
+   "counterparty": "MUFG",
+   "sentences": [
+    "Amended and Restated Credit Agreement, dated as of June 15, 2022, by and among Blue Owl Finance LLC, Blue Owl Capital Holdings LP, Blue Owl Capital Carry LP, the subsidiary guarantors party thereto, the several banks and other financial institutions or entities party thereto and MUFG Bank, Ltd.(incorporated by reference to Exhibit 1.1 of Blue Owl Capital Inc.",
+    "First Amendment to the Amended and Restated Credit Agreement, dated as of June 29, 2023, by and among Blue Owl Finance LLC, Blue Owl Capital Holdings LP, Blue Owl Capital Carry LP, the subsidiary guarantors party thereto, the several banks and other financial institutions or entities party thereto and MUFG Bank, Ltd.",
+    "Second Amendment to the Amended and Restated Credit Agreement, dated as of July 23, 2024, by and among Blue Owl Finance LLC, the guarantors party thereto, the several banks and other financial institutions or entities party thereto and MUFG Bank, Ltd.",
+    "Third Amendment to the Amended and Restated Credit Agreement, dated as of August 8, 2025, by and among Blue Owl Finance LLC, the guarantors party thereto, the several banks and other financial institutions or entities party thereto and MUFG Bank, Ltd."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-422905",
+   "filingDate": "2026-10-15",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823945/000119312526422905/d901314d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "Fourth Amendment to the Amended and Restated Credit Agreement, dated as of October 14, 2026, by and among Blue Owl Finance LLC, the guarantors party thereto, the several banks and other financial institutions or entities party thereto and MUFG Bank, Ltd."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-355671",
+   "filingDate": "2026-08-18",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823945/000119312526355671/d166284d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "In connection with the issuance and sale of the Notes, the Issuer and the Guarantors entered into an underwriting agreement, dated August 11, 2026 (the \u201cUnderwriting Agreement\u201d), with BofA Securities, Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated August 11, 2026, by and among Blue Owl Finance LLC, the guarantors party thereto and BofA Securities, Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-177104",
+   "filingDate": "2025-08-08",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823945/000119312525177104/d887624d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "(the \u201cCompany\u201d), Blue Owl Capital Holdings LP (\u201cBlue Owl Holdings\u201d), Blue Owl Capital Carry LP (together with Blue Owl Holdings, each, a \u201cParent Guarantor\u201d and, collectively, the \u201cParent Guarantors\u201d), Blue Owl Capital Group LLC, Blue Owl GPSC Holdings LLC, Blue Owl GP Stakes GP Holdings LLC, Blue Owl Real Estate GP Holdings LLC, Blue Owl Capital Holdings LLC, Blue Owl Capital GP Holdings LP and Blue Owl Real Estate Holdings LP (collectively with the Parent Guarantors, the \u201cGuarantors\u201d), the several banks and other financial institutions or entities party thereto and MUFG Bank, Ltd., as administrative agent (the \u201cAdministrative Agent\u201d) entered into an amendment (the \u201cThird Amendment\u201d) to the Amended and Restated Credit Agreement, dated as of June 15, 2022 (the \u201cCredit Agreement\u201d, as amended by the First Amendment to the Amended and Restated Credit Agreement, dated as of June 29, 2023, the Second Amendment to the Amended and Restated Credit Agreement dated as of July 23, 2024, the Third Amendment and as may be further amended, restated, amended and restated, supplemented or otherwise modified from time to time, the \u201cAmended Credit Agreement\u201d).",
+      "Third Amendment to the Amended and Restated Credit Agreement, dated as of August 8, 2025, by and among Blue Owl Finance LLC, the guarantors party thereto, the several banks and other financial institutions or entities party thereto and MUFG Bank, Ltd."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-182973",
+   "filingDate": "2024-07-23",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823945/000119312524182973/d841605d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "(the \u201cCompany\u201d), Blue Owl Capital Holdings LP (\u201cBlue Owl Holdings\u201d), Blue Owl Capital Carry LP (together with Blue Owl Holdings, each, a \u201cParent Guarantor\u201d and, collectively, the \u201cParent Guarantors\u201d), Blue Owl Capital Group LLC, Blue Owl GPSC Holdings LLC, Blue Owl GP Stakes GP Holdings LLC, Blue Owl Real Estate GP Holdings LLC, Blue Owl Capital Holdings LLC, Blue Owl Capital GP Holdings LP and Blue Owl Real Estate Holdings LP (collectively with the Parent Guarantors, the \u201cGuarantors\u201d), the several banks and other financial institutions or entities party thereto and MUFG Bank, Ltd., as administrative agent (the \u201cAdministrative Agent\u201d) entered into an amendment (the \u201cSecond Amendment\u201d) to the Amended and Restated Credit Agreement, dated as of June 15, 2022 (the \u201cCredit Agreement\u201d, as amended by the First Amendment to the Amended and Restated Credit Agreement, dated as of June 29, 2023, the Second Amendment and as may be further amended, restated, amended and restated, supplemented or otherwise modified from time to time, the \u201cAmended Credit Agreement\u201d).",
+      "Second Amendment to the Amended and Restated Credit Agreement, dated as of July 23, 2024, by and among Blue Owl Finance LLC, the guarantors party thereto, the several banks and other financial institutions or entities party thereto and MUFG Bank, Ltd."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-156080",
+   "filingDate": "2024-06-06",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823945/000119312524156080/d843987d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "Registration Rights Agreement, dated as of June 6, 2024 among Blue Owl Finance LLC, as issuer, the guarantors named therein, and Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-100869",
+   "filingDate": "2024-04-18",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823945/000119312524100869/d805730d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "Registration Rights Agreement, dated as of April 18, 2024 among Blue Owl Finance LLC, as issuer, the guarantors named therein, BofA Securities, Inc. and Goldman Sachs & Co."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1823945/000182394526000009/owl-20251231.htm"
+}

@@ -1,0 +1,136 @@
+{
+ "schema": "fcsim.experiment-result/1",
+ "experiment_id": "FCS-S3-centrality-predicts-contagion",
+ "title": "Does centrality predict contagion?",
+ "kind": "synthetic",
+ "question": "Out of sample (new random networks), which node measure best ranks the systemic impact of single-node defaults?",
+ "preregistered": false,
+ "verdict": "robust: in_strength (0.63); fragile: in_strength (0.59)",
+ "created_at_utc": "2026-11-29T16:23:42Z",
+ "model_version": "fcsim-engine-1.0",
+ "package_version": "1.0.0",
+ "code": {
+  "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+  "dirty": true
+ },
+ "data": [],
+ "params": {
+  "train_networks": 200,
+  "test_networks": 200,
+  "n": 60
+ },
+ "seed": 11,
+ "tables": [
+  "performance.csv"
+ ],
+ "result": {
+  "regimes": {
+   "fragile": {
+    "capital_ratio": 0.03,
+    "share_test_networks_with_contagion": 1.0,
+    "performance": {
+     "size": {
+      "mean_spearman": 0.3146598588322286,
+      "n_networks": 200,
+      "se": 0.016708439955877386
+     },
+     "in_strength": {
+      "mean_spearman": 0.5871946740756084,
+      "n_networks": 200,
+      "se": 0.01077274859963625
+     },
+     "out_strength": {
+      "mean_spearman": 0.2892983288322705,
+      "n_networks": 200,
+      "se": 0.018185403891998294
+     },
+     "eigenvector": {
+      "mean_spearman": 0.5052913978555291,
+      "n_networks": 200,
+      "se": 0.009557599052543917
+     },
+     "katz": {
+      "mean_spearman": 0.5700843428108324,
+      "n_networks": 200,
+      "se": 0.009977554287984119
+     },
+     "pagerank": {
+      "mean_spearman": 0.2968839466611094,
+      "n_networks": 200,
+      "se": 0.01685264149442235
+     },
+     "betweenness": {
+      "mean_spearman": 0.40724653287063634,
+      "n_networks": 200,
+      "se": 0.013548063251198393
+     },
+     "debtrank": {
+      "mean_spearman": 0.534142046714403,
+      "n_networks": 200,
+      "se": 0.009071246480346209
+     },
+     "learned_combination": {
+      "mean_spearman": 0.5742492261705252,
+      "n_networks": 200,
+      "se": 0.010947191687500853
+     }
+    }
+   },
+   "robust": {
+    "capital_ratio": 0.08,
+    "share_test_networks_with_contagion": 1.0,
+    "performance": {
+     "size": {
+      "mean_spearman": 0.46195864747742066,
+      "n_networks": 200,
+      "se": 0.009737201315159023
+     },
+     "in_strength": {
+      "mean_spearman": 0.6261219010049374,
+      "n_networks": 200,
+      "se": 0.008203137465925445
+     },
+     "out_strength": {
+      "mean_spearman": 0.4517878204629756,
+      "n_networks": 200,
+      "se": 0.010007637671715083
+     },
+     "eigenvector": {
+      "mean_spearman": 0.5039694115210211,
+      "n_networks": 200,
+      "se": 0.007092886418127155
+     },
+     "katz": {
+      "mean_spearman": 0.5932168064376431,
+      "n_networks": 200,
+      "se": 0.007798296411599689
+     },
+     "pagerank": {
+      "mean_spearman": 0.41390030085238666,
+      "n_networks": 200,
+      "se": 0.010526140703036285
+     },
+     "betweenness": {
+      "mean_spearman": 0.42123862133061635,
+      "n_networks": 200,
+      "se": 0.012155526477046178
+     },
+     "debtrank": {
+      "mean_spearman": 0.5829628486711677,
+      "n_networks": 200,
+      "se": 0.006970106599370801
+     },
+     "learned_combination": {
+      "mean_spearman": 0.5457729435464975,
+      "n_networks": 200,
+      "se": 0.007509117379684751
+     }
+    }
+   }
+  },
+  "headline_metrics": {
+   "best_robust_spearman": 0.6261219010049374,
+   "best_fragile_spearman": 0.5871946740756084
+  }
+ }
+}

@@ -1,0 +1,2321 @@
+{
+ "schema": "fcsim.network/1",
+ "id": "industrial-aerospace",
+ "title": "Aerospace",
+ "description": "Aerospace: relationships disclosed in SEC filings (10-K / 20-F / 8-K), each with its verbatim sentence and accession number; balance sheets from XBRL. Unnamed customers stay unnamed; commodity exposures are labelled assumptions.",
+ "as_of": "2026-11",
+ "currency": "USD millions",
+ "provenance": {
+  "datasets": [
+   "curated_relationships",
+   "sec_evidence_summary"
+  ]
+ },
+ "nodes": [
+  {
+   "id": "BA",
+   "name": "Boeing",
+   "kind": "company",
+   "sector": "aerospace",
+   "country": "",
+   "attrs": {
+    "total_assets": 168235.0,
+    "equity": 5454.0,
+    "revenue": 89463.0,
+    "cogs": 85174.0,
+    "short_term_debt": 8461.0,
+    "long_term_debt": 53848.0,
+    "receivables": 2921.0,
+    "liquid_assets": 29400.0,
+    "contribution_margin": 0.05,
+    "floating_debt": 8461.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001628280-26-004357)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001628280-26-004357)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001628280-26-004357)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0001628280-26-004357)",
+    "short_term_debt": "SEC XBRL us-gaap:DebtCurrent FY ending 2025-12-31 (0001628280-26-004357)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0001628280-26-004357)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001628280-26-004357)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "AIRBUS",
+   "name": "Airbus",
+   "kind": "company",
+   "sector": "aerospace",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {}
+  },
+  {
+   "id": "SPR",
+   "name": "Spirit AeroSystems (Boeing subsidiary)",
+   "kind": "company",
+   "sector": "aerostructures",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {}
+  },
+  {
+   "id": "GE",
+   "name": "GE Aerospace",
+   "kind": "company",
+   "sector": "aircraft engines",
+   "country": "",
+   "attrs": {
+    "total_assets": 130169.0,
+    "equity": 18677.0,
+    "revenue": 45855.0,
+    "cogs": 60421.0,
+    "short_term_debt": 1686.0,
+    "long_term_debt": 20469.0,
+    "inventory": 11868.0,
+    "receivables": 16691.0,
+    "liquid_assets": 43299.0,
+    "contribution_margin": 0.05,
+    "inventory_weeks": 10.213932242101256,
+    "floating_debt": 1686.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000040545-26-000008)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000040545-26-000008)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0000040545-26-000008)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2020-12-31 (0000040545-21-000011)",
+    "short_term_debt": "SEC XBRL us-gaap:DebtCurrent FY ending 2025-12-31 (0000040545-26-000008)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0000040545-26-000008)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0000040545-26-000008)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2020-12-31 (0000040545-21-000011)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "RTX",
+   "name": "RTX",
+   "kind": "company",
+   "sector": "aerospace and defense",
+   "country": "",
+   "attrs": {
+    "total_assets": 171079.0,
+    "equity": 65245.0,
+    "revenue": 80738.0,
+    "short_term_debt": 204.0,
+    "long_term_debt": 41078.0,
+    "inventory": 13364.0,
+    "liquid_assets": 8185.0,
+    "floating_debt": 204.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000101829-26-000006)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000101829-26-000006)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2024-12-31 (0000101829-25-000005)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2025-12-31 (0000101829-26-000006)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2024-12-31 (0000101829-25-000005)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0000101829-26-000006)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "HWM",
+   "name": "Howmet Aerospace",
+   "kind": "company",
+   "sector": "aerospace components",
+   "country": "",
+   "attrs": {
+    "total_assets": 11179.0,
+    "equity": 5353.0,
+    "revenue": 8252.0,
+    "short_term_debt": 191.0,
+    "long_term_debt": 2859.0,
+    "inventory": 1849.0,
+    "receivables": 779.0,
+    "liquid_assets": 742.0,
+    "floating_debt": 191.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000004281-26-000012)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000004281-26-000012)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-31 (0000004281-26-000012)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0000004281-26-000012)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0000004281-26-000012)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0000004281-26-000012)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0000004281-26-000012)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "HXL",
+   "name": "Hexcel",
+   "kind": "company",
+   "sector": "aerospace materials",
+   "country": "",
+   "attrs": {
+    "total_assets": 2704.0,
+    "equity": 1250.7,
+    "revenue": 1893.9,
+    "cogs": 1459.1,
+    "short_term_debt": 0.0,
+    "long_term_debt": 993.0,
+    "inventory": 328.8,
+    "receivables": 249.3,
+    "liquid_assets": 71.0,
+    "contribution_margin": 0.2295791752468452,
+    "inventory_weeks": 11.717908299636763,
+    "floating_debt": 0.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001193125-26-046377)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001193125-26-046377)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-31 (0001193125-26-046377)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-31 (0001193125-26-046377)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001193125-26-046377)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001193125-26-046377)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001193125-26-046377)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001193125-26-046377)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "TDG",
+   "name": "TransDigm",
+   "kind": "company",
+   "sector": "aerospace components",
+   "country": "",
+   "attrs": {
+    "total_assets": 28014.0,
+    "equity": -10000.0,
+    "revenue": 10557.0,
+    "cogs": 4303.0,
+    "short_term_debt": 147.0,
+    "long_term_debt": 19384.0,
+    "inventory": 2713.0,
+    "receivables": 2054.0,
+    "liquid_assets": 2279.0,
+    "contribution_margin": 0.5924031448328123,
+    "inventory_weeks": 32.78549848942598,
+    "floating_debt": 147.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-09-30 (0001260221-26-000077)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-09-30 (0001260221-26-000077)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2026-09-30 (0001260221-26-000077)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2026-09-30 (0001260221-26-000077)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2026-09-30 (0001260221-26-000077)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2020-09-30 (0001260221-20-000099)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-09-30 (0001260221-26-000077)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-09-30 (0001260221-26-000077)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "WWD",
+   "name": "Woodward",
+   "kind": "company",
+   "sector": "aerospace components",
+   "country": "",
+   "attrs": {
+    "total_assets": 5340.654,
+    "equity": 2440.275,
+    "revenue": 4356.925,
+    "cogs": 3043.811,
+    "short_term_debt": 86.857,
+    "long_term_debt": 1066.328,
+    "inventory": 707.754,
+    "receivables": 599.061,
+    "liquid_assets": 521.61,
+    "contribution_margin": 0.3013854955042834,
+    "inventory_weeks": 12.09116071924308,
+    "floating_debt": 86.857
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-09-30 (0001193125-26-468267)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-09-30 (0001193125-26-468267)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2026-09-30 (0001193125-26-468267)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2026-09-30 (0001193125-26-468267)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2026-09-30 (0001193125-26-468267)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2026-09-30 (0001193125-26-468267)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-09-30 (0001193125-26-468267)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-09-30 (0001193125-26-468267)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "DCO",
+   "name": "Ducommun",
+   "kind": "company",
+   "sector": "aerostructures",
+   "country": "",
+   "attrs": {
+    "total_assets": 1186.225,
+    "equity": 662.11,
+    "revenue": 824.73,
+    "cogs": 603.115,
+    "short_term_debt": 5.0,
+    "long_term_debt": 300.0,
+    "inventory": 182.788,
+    "receivables": 124.442,
+    "liquid_assets": 45.289,
+    "contribution_margin": 0.26871218459374585,
+    "inventory_weeks": 15.75980700198138,
+    "floating_debt": 5.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001628280-26-011952)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001628280-26-011952)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-31 (0001628280-26-011952)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-31 (0001628280-26-011952)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001628280-26-011952)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001628280-26-011952)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001628280-26-011952)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001628280-26-011952)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "ATI",
+   "name": "ATI",
+   "kind": "company",
+   "sector": "specialty materials",
+   "country": "",
+   "attrs": {
+    "total_assets": 5099.6,
+    "equity": 1804.5,
+    "revenue": 4043.5,
+    "cogs": 3580.4,
+    "short_term_debt": 31.1,
+    "inventory": 1403.2,
+    "receivables": 686.1,
+    "liquid_assets": 416.7,
+    "contribution_margin": 0.11452949177692591,
+    "inventory_weeks": 20.37939894983801,
+    "floating_debt": 31.1
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-28 (0001628280-26-010140)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-28 (0001628280-26-010140)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2013-12-31 (0001445305-14-000663)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-28 (0001628280-26-010140)",
+    "short_term_debt": "SEC XBRL us-gaap:DebtCurrent FY ending 2025-12-28 (0001628280-26-010140)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-28 (0001628280-26-010140)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-28 (0001628280-26-010140)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "CRS",
+   "name": "Carpenter Technology",
+   "kind": "company",
+   "sector": "specialty materials",
+   "country": "",
+   "attrs": {
+    "total_assets": 3838.3,
+    "equity": 2227.6,
+    "revenue": 2157.7,
+    "cogs": 1935.4,
+    "short_term_debt": 0.0,
+    "long_term_debt": 690.7,
+    "inventory": 822.9,
+    "receivables": 701.9,
+    "liquid_assets": 423.8,
+    "contribution_margin": 0.1030263706724752,
+    "inventory_weeks": 22.109538079983466,
+    "floating_debt": 0.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-06-30 (0000017843-26-000034)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-06-30 (0000017843-26-000034)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2018-06-30 (0000017843-18-000047)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2019-06-30 (0000017843-19-000058)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2019-06-30 (0000017843-19-000058)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2026-06-30 (0000017843-26-000034)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-06-30 (0000017843-26-000034)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-06-30 (0000017843-26-000034)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "DAL",
+   "name": "Delta Air Lines",
+   "kind": "company",
+   "sector": "airline",
+   "country": "",
+   "attrs": {
+    "total_assets": 81317.0,
+    "equity": 20853.0,
+    "revenue": 41244.0,
+    "short_term_debt": 1372.0,
+    "long_term_debt": 11936.0,
+    "liquid_assets": 4310.0,
+    "floating_debt": 1372.0,
+    "commodity_exposure": {
+     "oil": -0.22
+    }
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000027904-26-000013)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000027904-26-000013)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2017-12-31 (0000027904-18-000006)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0000027904-26-000013)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0000027904-26-000013)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon",
+    "commodity_exposure": "hypothetical: typical cost or revenue share of the commodity, not from the filings"
+   }
+  },
+  {
+   "id": "UAL",
+   "name": "United Airlines",
+   "kind": "company",
+   "sector": "airline",
+   "country": "",
+   "attrs": {
+    "total_assets": 76448.0,
+    "equity": 15282.0,
+    "revenue": 37736.0,
+    "short_term_debt": 4096.0,
+    "long_term_debt": 17170.0,
+    "inventory": 7.0,
+    "liquid_assets": 12240.0,
+    "floating_debt": 4096.0,
+    "commodity_exposure": {
+     "oil": -0.22
+    }
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000100517-26-000023)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000100517-26-000023)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2017-12-31 (0001193125-18-054235)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0000100517-26-000023)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0000100517-26-000023)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2015-12-31 (0001193125-18-054235)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon",
+    "commodity_exposure": "hypothetical: typical cost or revenue share of the commodity, not from the filings"
+   }
+  },
+  {
+   "id": "AAL",
+   "name": "American Airlines",
+   "kind": "company",
+   "sector": "airline",
+   "country": "",
+   "attrs": {
+    "total_assets": 61774.0,
+    "equity": -3727.0,
+    "revenue": 54633.0,
+    "short_term_debt": 3641.0,
+    "long_term_debt": 6735.0,
+    "receivables": 2075.0,
+    "liquid_assets": 5911.0,
+    "floating_debt": 3641.0,
+    "commodity_exposure": {
+     "oil": -0.22
+    }
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000006201-26-000014)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000006201-26-000014)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-31 (0000006201-26-000014)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0000006201-26-000014)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2012-12-31 (0000006201-13-000023)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0000006201-26-000014)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon",
+    "commodity_exposure": "hypothetical: typical cost or revenue share of the commodity, not from the filings"
+   }
+  },
+  {
+   "id": "LUV",
+   "name": "Southwest Airlines",
+   "kind": "company",
+   "sector": "airline",
+   "country": "",
+   "attrs": {
+    "total_assets": 29061.0,
+    "equity": 7981.0,
+    "revenue": 21171.0,
+    "short_term_debt": 271.0,
+    "long_term_debt": 2883.0,
+    "receivables": 98.0,
+    "liquid_assets": 3231.0,
+    "floating_debt": 271.0,
+    "commodity_exposure": {
+     "oil": -0.22
+    }
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000092380-26-000004)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000092380-26-000004)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2017-12-31 (0000092380-18-000031)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2012-12-31 (0001193125-13-041608)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2012-12-31 (0001193125-13-041608)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0000092380-26-000004)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon",
+    "commodity_exposure": "hypothetical: typical cost or revenue share of the commodity, not from the filings"
+   }
+  },
+  {
+   "id": "ALK",
+   "name": "Alaska Air",
+   "kind": "company",
+   "sector": "airline",
+   "country": "",
+   "attrs": {
+    "total_assets": 20361.0,
+    "equity": 4118.0,
+    "revenue": 10426.0,
+    "short_term_debt": 540.0,
+    "long_term_debt": 4769.0,
+    "inventory": 203.0,
+    "liquid_assets": 1901.0,
+    "floating_debt": 540.0,
+    "commodity_exposure": {
+     "oil": -0.22
+    }
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000766421-26-000010)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000766421-26-000010)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2023-12-31 (0000766421-24-000012)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0000766421-26-000010)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0000766421-26-000010)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0000766421-26-000010)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon",
+    "commodity_exposure": "hypothetical: typical cost or revenue share of the commodity, not from the filings"
+   }
+  },
+  {
+   "id": "AER",
+   "name": "AerCap",
+   "kind": "company",
+   "sector": "aircraft lessor",
+   "country": "",
+   "attrs": {
+    "total_assets": 71671.79,
+    "equity": 18323.28,
+    "revenue": 8516.668,
+    "long_term_debt": 43565.321,
+    "inventory": 112.438,
+    "receivables": 5.203,
+    "liquid_assets": 1379.18
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001628280-26-007513)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001628280-26-007513)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001628280-26-007513)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0001628280-26-007513)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001628280-26-007513)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2013-12-31 (0001047469-14-002538)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments"
+   }
+  },
+  {
+   "id": "FTAI",
+   "name": "FTAI Aviation",
+   "kind": "company",
+   "sector": "aircraft engines aftermarket",
+   "country": "",
+   "attrs": {
+    "total_assets": 4373.758,
+    "equity": 334.174,
+    "revenue": 2507.409,
+    "cogs": 1349.719,
+    "short_term_debt": 0.0,
+    "long_term_debt": 3448.891,
+    "inventory": 1193.773,
+    "receivables": 209.907,
+    "liquid_assets": 300.476,
+    "contribution_margin": 0.4617076831103342,
+    "inventory_weeks": 45.99194054466151,
+    "floating_debt": 0.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001628280-26-012940)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001628280-26-012940)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001628280-26-012940)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-31 (0001628280-26-012940)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001628280-26-012940)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0001628280-26-012940)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001628280-26-012940)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001628280-26-012940)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "SAFRAN",
+   "name": "Safran",
+   "kind": "company",
+   "sector": "aircraft engines",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {}
+  },
+  {
+   "id": "PH",
+   "name": "Parker-Hannifin",
+   "kind": "company",
+   "sector": "machinery",
+   "country": "",
+   "attrs": {
+    "total_assets": 30877.0,
+    "equity": 15404.0,
+    "revenue": 14302.392,
+    "cogs": 13397.0,
+    "short_term_debt": 3763.175,
+    "long_term_debt": 8796.284,
+    "inventory": 3166.0,
+    "receivables": 3170.0,
+    "liquid_assets": 509.39,
+    "contribution_margin": 0.06330353691885944,
+    "inventory_weeks": 12.288721355527358,
+    "floating_debt": 3763.175
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-06-30 (0000076334-26-000105)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-06-30 (0000076334-26-000105)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2018-06-30 (0000076334-18-000087)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2026-06-30 (0000076334-26-000105)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2023-06-30 (0000076334-23-000042)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2023-06-30 (0000076334-23-000042)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-06-30 (0000076334-26-000105)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-06-30 (0000076334-26-000105)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "HON",
+   "name": "Honeywell",
+   "kind": "company",
+   "sector": "industrial conglomerate",
+   "country": "",
+   "attrs": {
+    "total_assets": 73681.0,
+    "equity": 13904.0,
+    "revenue": 36529.0,
+    "cogs": 23613.0,
+    "short_term_debt": 5893.0,
+    "long_term_debt": 29046.0,
+    "inventory": 6162.0,
+    "receivables": 7621.0,
+    "liquid_assets": 12930.0,
+    "contribution_margin": 0.3535820854663418,
+    "inventory_weeks": 13.569813238470333,
+    "floating_debt": 5893.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000773840-26-000013)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000773840-26-000013)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2011-12-31 (0000930413-12-000976)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-31 (0000773840-26-000013)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2025-12-31 (0000773840-26-000013)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0000773840-26-000013)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0000773840-26-000013)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0000773840-26-000013)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "LMT",
+   "name": "Lockheed Martin",
+   "kind": "company",
+   "sector": "aerospace and defense",
+   "country": "",
+   "attrs": {
+    "total_assets": 59840.0,
+    "equity": 6721.0,
+    "revenue": 75048.0,
+    "cogs": 67429.0,
+    "short_term_debt": 1168.0,
+    "long_term_debt": 20532.0,
+    "inventory": 3524.0,
+    "liquid_assets": 4124.0,
+    "contribution_margin": 0.10152169278328536,
+    "inventory_weeks": 2.717643743789764,
+    "floating_debt": 1168.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001628280-26-004195)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001628280-26-004195)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001628280-26-004195)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0001628280-26-004195)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001628280-26-004195)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001628280-26-004195)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001628280-26-004195)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "NOC",
+   "name": "Northrop Grumman",
+   "kind": "company",
+   "sector": "aerospace and defense",
+   "country": "",
+   "attrs": {
+    "total_assets": 51377.0,
+    "equity": 16674.0,
+    "revenue": 41954.0,
+    "short_term_debt": 534.0,
+    "long_term_debt": 15162.0,
+    "inventory": 1309.0,
+    "receivables": 1375.0,
+    "liquid_assets": 4653.0,
+    "floating_debt": 534.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001133421-26-000003)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001133421-26-000003)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001133421-26-000003)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001133421-26-000003)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001133421-26-000003)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001133421-26-000003)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001133421-26-000003)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "VSAT",
+   "name": "Viasat",
+   "kind": "company",
+   "sector": "satellite communications",
+   "country": "",
+   "attrs": {
+    "total_assets": 15226.596,
+    "equity": 4660.301,
+    "revenue": 4640.28,
+    "short_term_debt": 57.753,
+    "long_term_debt": 1392.903,
+    "inventory": 281.22,
+    "receivables": 753.43,
+    "liquid_assets": 1746.835,
+    "floating_debt": 57.753
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-03-31 (0001193125-26-248290)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-03-31 (0001193125-26-248290)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2026-03-31 (0001193125-26-248290)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2026-03-31 (0001193125-26-248290)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2019-03-31 (0001564590-19-020649)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-03-31 (0001193125-26-248290)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-03-31 (0001193125-26-248290)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "JPM",
+   "name": "JPMorgan Chase",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 4424900.0,
+    "equity": 362438.0,
+    "revenue": 182447.0,
+    "short_term_debt": 64776.0,
+    "long_term_debt": 267889.0,
+    "liquid_assets": 278793.0,
+    "floating_debt": 64776.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001628280-26-008131)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001628280-26-008131)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001628280-26-008131)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2025-12-31 (0001628280-26-008131)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2013-12-31 (0000019617-14-000289)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "BAC",
+   "name": "Bank of America",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 3411738.0,
+    "equity": 303243.0,
+    "revenue": 113097.0,
+    "short_term_debt": 45999.0,
+    "long_term_debt": 317816.0,
+    "liquid_assets": 161560.0,
+    "floating_debt": 45999.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000070858-26-000157)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000070858-26-000157)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0000070858-26-000157)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2013-12-31 (0000070858-14-000012)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0000070858-26-000157)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "C",
+   "name": "Citigroup",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 2657202.0,
+    "equity": 212291.0,
+    "revenue": 85225.0,
+    "cogs": 17495.0,
+    "short_term_debt": 51878.0,
+    "long_term_debt": 315827.0,
+    "liquid_assets": 188105.0,
+    "contribution_margin": 0.7947198591962452,
+    "floating_debt": 51878.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000831001-26-000011)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000831001-26-000011)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0000831001-26-000011)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2020-12-31 (0000831001-21-000042)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2025-12-31 (0000831001-26-000011)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0000831001-26-000011)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "WFC",
+   "name": "Wells Fargo",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 2148631.0,
+    "equity": 181117.0,
+    "revenue": 85063.0,
+    "short_term_debt": 18323.0,
+    "long_term_debt": 174712.0,
+    "floating_debt": 18323.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000072971-26-000133)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000072971-26-000133)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2019-12-31 (0000072971-20-000217)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2025-12-31 (0000072971-26-000133)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0000072971-26-000133)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "GS",
+   "name": "Goldman Sachs",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 1809320.0,
+    "equity": 124972.0,
+    "short_term_debt": 69709.0,
+    "long_term_debt": 236027.0,
+    "liquid_assets": 164259.0,
+    "floating_debt": 69709.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000886982-26-000091)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000886982-26-000091)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2024-12-31 (0000886982-25-000005)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2018-12-31 (0001193125-19-050198)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "MS",
+   "name": "Morgan Stanley",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 1420270.0,
+    "equity": 111632.0,
+    "revenue": 34275.0,
+    "short_term_debt": 24241.0,
+    "long_term_debt": 341681.0,
+    "liquid_assets": 111695.0,
+    "floating_debt": 24241.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000895421-26-000086)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000895421-26-000086)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2014-12-31 (0001193125-15-071980)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2020-12-31 (0000895421-22-000400)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0000895421-26-000086)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "MUFG",
+   "name": "Mitsubishi UFJ Financial Group",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 2668268.6268040785,
+    "equity": 122717.64176563607,
+    "revenue": 74404.16678772015,
+    "short_term_debt": 60766.25564885496,
+    "long_term_debt": 153516.7361007667,
+    "liquid_assets": 17857.204660303203,
+    "floating_debt": 60766.25564885496
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-03-31 (0001628280-26-047095); JPY at ECB reference rates (cross via EUR)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-03-31 (0001628280-26-047095); JPY at ECB reference rates (cross via EUR)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2026-03-31 (0001628280-26-047095); JPY at ECB reference rates (cross via EUR)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2019-03-31 (0001193125-19-191525); JPY at ECB reference rates (cross via EUR)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2012-03-31 (0001193125-12-309692); JPY at ECB reference rates (cross via EUR)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "SMFG",
+   "name": "Sumitomo Mitsui Financial Group",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 1955300.2673576733,
+    "equity": 93896.38463919259,
+    "liquid_assets": 503607.7296163366
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL ifrs-full:Assets FY ending 2025-03-31 (0001193125-25-149706); JPY at ECB reference rates (cross via EUR)",
+    "equity": "SEC XBRL ifrs-full:EquityAttributableToOwnersOfParent FY ending 2020-03-31 (0001193125-20-179718); JPY at ECB reference rates (cross via EUR)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments"
+   }
+  },
+  {
+   "id": "MFG",
+   "name": "Mizuho Financial Group",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 1848907.1591068215,
+    "equity": 68086.6242619554,
+    "revenue": 55138.86307868477,
+    "long_term_debt": 130651.11756257157,
+    "liquid_assets": 439848.5687014087
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-03-31 (0001193125-26-283791); JPY at ECB reference rates (cross via EUR)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-03-31 (0001193125-26-283791); JPY at ECB reference rates (cross via EUR)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2026-03-31 (0001193125-26-283791); JPY at ECB reference rates (cross via EUR)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2026-03-31 (0001193125-26-283791); JPY at ECB reference rates (cross via EUR)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments"
+   }
+  },
+  {
+   "id": "BCS",
+   "name": "Barclays",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 2079296.212468485,
+    "equity": 104740.08709603484,
+    "liquid_assets": 345340.3907861563
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL ifrs-full:Assets FY ending 2025-12-31 (0000312069-26-000004); GBP at ECB reference rates (cross via EUR)",
+    "equity": "SEC XBRL ifrs-full:EquityAttributableToOwnersOfParent FY ending 2025-12-31 (0000312069-26-000004); GBP at ECB reference rates (cross via EUR)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments"
+   }
+  },
+  {
+   "id": "USGOV",
+   "name": "U.S. Government",
+   "kind": "government",
+   "sector": "government",
+   "country": "",
+   "attrs": {
+    "no_default": true
+   },
+   "attr_sources": {}
+  },
+  {
+   "id": "FTAI:CUSTOMER_A",
+   "name": "Unnamed customer A of FTAI Aviation",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "FTAI:CUSTOMER_B",
+   "name": "Unnamed customer B of FTAI Aviation",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "MUFG",
+   "target": "MS",
+   "type": "equity_holding",
+   "verification": "filed_named",
+   "as_of": "2026-03-31",
+   "sources": [
+    {
+     "doc": "Mitsubishi UFJ Financial Group 20-F FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/67088/000162828026047095/mufg-20260331.htm",
+     "accession": "0001628280-26-047095",
+     "date": "2026-07-06",
+     "quote": "We apply equity method accounting to our investment in Morgan Stanley in our consolidated financial statements.",
+     "note": "MUFG equity-method investee; ownership percentage not stated in the sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "MUFG equity-method investee; ownership percentage not stated in the sentence"
+   }
+  },
+  {
+   "source": "BCS",
+   "target": "AAL",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2023-02-15",
+   "sources": [
+    {
+     "doc": "American Airlines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000014/aal-20251231.htm",
+     "accession": "0000006201-26-000014",
+     "date": "2026-02-18",
+     "quote": "Seventh Amendment to Amended and Restated Credit and Guaranty Agreement, dated as of February 15, 2023, amending the Amended and Restated Credit and Guaranty Agreement, dated as of May 21, 2015, among American Airlines, Inc., American Airlines Group Inc., the lenders from time to time party thereto and Barclays Bank PLC, as administrative agent (incorporated by reference to Exhibit 10.1 to AAG\u2019s Quarterly Report on Form 10-Q for the quarter ended September 30, 2024 (Commission File No. 1-8400)).**",
+     "note": "Barclays as administrative agent; facility size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Barclays as administrative agent; facility size not stated"
+   }
+  },
+  {
+   "source": "AIRBUS",
+   "target": "AAL",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "American Airlines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000014/aal-20251231.htm",
+     "accession": "0000006201-26-000014",
+     "date": "2026-02-18",
+     "quote": "For example, all of our mainline aircraft were manufactured by either Airbus or Boeing and all of our regional aircraft were manufactured by either Bombardier or Embraer.",
+     "note": "Aircraft supplier; mainline fleet Airbus or Boeing"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Aircraft supplier; mainline fleet Airbus or Boeing"
+   }
+  },
+  {
+   "source": "BA",
+   "target": "AAL",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "American Airlines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000014/aal-20251231.htm",
+     "accession": "0000006201-26-000014",
+     "date": "2026-02-18",
+     "quote": "For example, all of our mainline aircraft were manufactured by either Airbus or Boeing and all of our regional aircraft were manufactured by either Bombardier or Embraer.",
+     "note": "Aircraft supplier; mainline fleet Airbus or Boeing"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Aircraft supplier; mainline fleet Airbus or Boeing"
+   }
+  },
+  {
+   "source": "C",
+   "target": "AER",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-17",
+   "sources": [
+    {
+     "doc": "AerCap 20-F FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1378789/000162828026007513/aer-20251231.htm",
+     "accession": "0001628280-26-007513",
+     "date": "2026-02-12",
+     "quote": "Second Amended and Restated Revolving Credit Agreement, dated as of December 17, 2025, among AerCap Holdings N.V., AerCap Ireland Capital Designated Activity Company, the subsidiary guarantors party thereto, the lending institutions party thereto and Citibank, N.A, as administrative agent",
+     "note": "Citibank as administrative agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank as administrative agent; size not stated"
+   }
+  },
+  {
+   "source": "MFG",
+   "target": "AER",
+   "type": "loan",
+   "verification": "filed_named",
+   "as_of": "2025-04-16",
+   "sources": [
+    {
+     "doc": "AerCap 20-F FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1378789/000162828026007513/aer-20251231.htm",
+     "accession": "0001628280-26-007513",
+     "date": "2026-02-12",
+     "quote": "Second Amended and Restated Term Loan Credit Agreement, dated as of April 16, 2025, among AerCap Holdings N.V., AerCap Ireland Capital Designated Activity Company, the subsidiary guarantors party thereto, the lenders party thereto, and Mizuho Bank, Ltd., as administrative agent.",
+     "note": "Mizuho as administrative agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Mizuho as administrative agent; size not stated"
+   }
+  },
+  {
+   "source": "AER",
+   "target": "GE",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "AerCap 20-F FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1378789/000162828026007513/aer-20251231.htm",
+     "accession": "0001628280-26-007513",
+     "date": "2026-02-12",
+     "quote": "We have longstanding relationships and contractual commitments with approximately 150 customers, including the two largest manufacturers of commercial aviation engines, GE Aerospace and CFMI, to which we provide spare engines services for their airline customers.",
+     "note": "AerCap provides spare engine services to GE Aerospace and CFMI; amounts not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "AerCap provides spare engine services to GE Aerospace and CFMI; amounts not stated"
+   }
+  },
+  {
+   "source": "C",
+   "target": "ALK",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2024-09-20",
+   "sources": [
+    {
+     "doc": "Alaska Air 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000010/alk-20251231.htm",
+     "accession": "0000766421-26-000010",
+     "date": "2026-02-12",
+     "quote": "Amended and Restated Credit and Guaranty Agreement, dated September 20, 2024, among Alaska Airlines, Inc., as borrower, Alaska Air Group, Inc. and others guarantors, as guarantors, and Citibank, N.A., as administrative agent, and other lenders",
+     "note": "Citibank as administrative agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank as administrative agent; size not stated"
+   }
+  },
+  {
+   "source": "BA",
+   "target": "ALK",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Alaska Air 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000010/alk-20251231.htm",
+     "accession": "0000766421-26-000010",
+     "date": "2026-02-12",
+     "quote": "In 2025, Alaska executed an amendment to its purchase agreement with Boeing to purchase 53 incremental B737-10 aircraft scheduled for delivery between 2032 and 2035, and exercised 52 B737-10 option aircraft scheduled for delivery between 2028 and 2032.",
+     "note": "Aircraft purchase agreement; no dollar amount stated"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Aircraft purchase agreement; no dollar amount stated"
+   }
+  },
+  {
+   "source": "AIRBUS",
+   "target": "ALK",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Alaska Air 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000010/alk-20251231.htm",
+     "accession": "0000766421-26-000010",
+     "date": "2026-02-12",
+     "quote": "Airbus A320 Family Purchase Agreement between Airbus S.A.S. and Hawaiian Airlines, Inc.",
+     "note": "Purchase agreement exhibit (Hawaiian Airlines, now Alaska subsidiary)"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Purchase agreement exhibit (Hawaiian Airlines, now Alaska subsidiary)"
+   }
+  },
+  {
+   "source": "ATI",
+   "target": "BA",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-28",
+   "sources": [
+    {
+     "doc": "ATI 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm",
+     "accession": "0001628280-26-010140",
+     "date": "2026-02-20",
+     "quote": "Our LTAs include a titanium products supply agreement for aircraft airframes and structural components with Boeing.",
+     "note": "Long-term supply agreement; value not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Long-term supply agreement; value not stated"
+   }
+  },
+  {
+   "source": "ATI",
+   "target": "RTX",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-28",
+   "sources": [
+    {
+     "doc": "ATI 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm",
+     "accession": "0001628280-26-010140",
+     "date": "2026-02-20",
+     "quote": "In addition, we have LTAs with Rolls-Royce plc for the supply of disc-quality mill products and precision forgings for commercial jet engine applications and with Pratt & Whitney to provide isothermal and conventional forgings for use in jet engines.",
+     "note": "LTA with Pratt & Whitney (RTX); Rolls-Royce id not in candidates"
+    }
+   ],
+   "attrs": {
+    "notes": "LTA with Pratt & Whitney (RTX); Rolls-Royce id not in candidates"
+   }
+  },
+  {
+   "source": "ATI",
+   "target": "SAFRAN",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-28",
+   "sources": [
+    {
+     "doc": "ATI 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm",
+     "accession": "0001628280-26-010140",
+     "date": "2026-02-20",
+     "quote": "We have LTAs with several aircraft engine manufacturers, including GE Aviation and Safran, to supply premium titanium alloys, nickel-based alloys, and vacuum-melted specialty alloys products for commercial and military jet engine applications.",
+     "note": "Long-term supply agreement; value not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Long-term supply agreement; value not stated"
+   }
+  },
+  {
+   "source": "ATI",
+   "target": "GE",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-28",
+   "sources": [
+    {
+     "doc": "ATI 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm",
+     "accession": "0001628280-26-010140",
+     "date": "2026-02-20",
+     "quote": "We have LTAs with several aircraft engine manufacturers, including GE Aviation and Safran, to supply premium titanium alloys, nickel-based alloys, and vacuum-melted specialty alloys products for commercial and military jet engine applications.",
+     "note": "Long-term supply agreement with GE Aviation; value not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Long-term supply agreement with GE Aviation; value not stated"
+   }
+  },
+  {
+   "source": "BA",
+   "target": "SPR",
+   "type": "ownership",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Boeing 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+     "accession": "0001628280-26-004357",
+     "date": "2026-01-30",
+     "quote": "In connection with the closing of the transactions contemplated by the Merger Agreement (Spirit Acquisition), Boeing became the ultimate parent company of Spirit and its respective subsidiaries, including Spirit AeroSystems, Inc.",
+     "note": "Spirit AeroSystems acquired by Boeing; 100% parent"
+    }
+   ],
+   "attrs": {
+    "notes": "Spirit AeroSystems acquired by Boeing; 100% parent"
+   }
+  },
+  {
+   "source": "C",
+   "target": "BA",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-08-25",
+   "sources": [
+    {
+     "doc": "Boeing 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+     "accession": "0001628280-26-004357",
+     "date": "2026-01-30",
+     "quote": "364-Day Credit Agreement, dated as of August 25, 2025, among The Boeing Company for itself and on behalf of its Subsidiaries, as a Borrower, the Lenders party hereto, Citibank, N.A., as Administrative Agent, JPMorgan Chase Bank, N.A. as Syndication Agent and Citibank, N.A. and JPMorgan Chase Bank N.A., as Joint Lead Arrangers and Joint Book Managers (Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K dated August 25, 2025)",
+     "note": "Citibank as administrative agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank as administrative agent; size not stated"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "BA",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-08-25",
+   "sources": [
+    {
+     "doc": "Boeing 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+     "accession": "0001628280-26-004357",
+     "date": "2026-01-30",
+     "quote": "364-Day Credit Agreement, dated as of August 25, 2025, among The Boeing Company for itself and on behalf of its Subsidiaries, as a Borrower, the Lenders party hereto, Citibank, N.A., as Administrative Agent, JPMorgan Chase Bank, N.A. as Syndication Agent and Citibank, N.A. and JPMorgan Chase Bank N.A., as Joint Lead Arrangers and Joint Book Managers (Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K dated August 25, 2025)",
+     "note": "JPMorgan as syndication agent and joint lead arranger; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan as syndication agent and joint lead arranger; size not stated"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "CRS",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-11-20",
+   "sources": [
+    {
+     "doc": "Carpenter Technology 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/17843/000001784326000034/crs-20260630.htm",
+     "accession": "0000017843-26-000034",
+     "date": "2026-08-12",
+     "quote": "On November 20, 2025, we entered into a Third Amended and Restated Credit Agreement with Bank of America, N.A., as administrative agent, swing line lender and letter of credit issuer and the other lenders, agents and arrangers party thereto (the \"Credit Facility\").",
+     "note": "Bank of America as administrative agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Bank of America as administrative agent; size not stated"
+   }
+  },
+  {
+   "source": "AIRBUS",
+   "target": "DAL",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2026-01-27",
+   "sources": [
+    {
+     "doc": "Delta Air Lines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm",
+     "accession": "0000027904-26-000013",
+     "date": "2026-02-11",
+     "quote": "On January 27, 2026, we entered into a definitive agreement with Airbus S.A.S. to purchase 16 Airbus A330-900 aircraft and 15 Airbus A350-900 aircraft, with an option to purchase up to an additional 20 widebody aircraft.",
+     "note": "16 A330-900 and 15 A350-900 aircraft; amount not stated"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "16 A330-900 and 15 A350-900 aircraft; amount not stated"
+   }
+  },
+  {
+   "source": "BA",
+   "target": "DAL",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2026-01-12",
+   "sources": [
+    {
+     "doc": "Delta Air Lines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm",
+     "accession": "0000027904-26-000013",
+     "date": "2026-02-11",
+     "quote": "On January 12, 2026, we entered into a definitive agreement with The Boeing Company to acquire 30 Boeing 787-10 aircraft, with an option to purchase up to an additional 30 of the same aircraft.",
+     "note": "30 Boeing 787-10 aircraft; amount not stated"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "30 Boeing 787-10 aircraft; amount not stated"
+   }
+  },
+  {
+   "source": "BCS",
+   "target": "DAL",
+   "type": "loan",
+   "verification": "filed_named",
+   "as_of": "2025-09-30",
+   "sources": [
+    {
+     "doc": "Delta Air Lines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm",
+     "accession": "0000027904-26-000013",
+     "date": "2026-02-11",
+     "quote": "Second Amendment to Term Loan Credit and Guaranty Agreement, dated as of September 30, 2025, among SkyMiles IP Ltd., Delta Air Lines, Inc. and Barclays Bank PLC, as lender and as administrative agent (Filed as Exhibit 10.1 to Delta's Quarterly Report on Form 10-Q for the quarter ended September 30, 2025).*",
+     "note": "Barclays as lender and administrative agent; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Barclays as lender and administrative agent; amount not stated"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "DAL",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2023-11-06",
+   "sources": [
+    {
+     "doc": "Delta Air Lines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm",
+     "accession": "0000027904-26-000013",
+     "date": "2026-02-11",
+     "quote": "Amended and Restated Credit Agreement, dated as of November 6, 2023, among Delta Air Lines, Inc., as borrower, the lenders party thereto and JPMorgan Chase Bank, N.A., as administrative agent (Filed as Exhibit 10.1 to Delta's Annual Report on Form 10-K for the year ended December 31, 2023).*",
+     "note": "JPMorgan as administrative agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan as administrative agent; size not stated"
+   }
+  },
+  {
+   "source": "DCO",
+   "target": "BA",
+   "type": "supply",
+   "amount": 109.68909000000001,
+   "share_of_source": 0.133,
+   "verification": "filed_quantified",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Ducommun 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/30305/000162828026011952/dco-20251231.htm",
+     "accession": "0001628280-26-011952",
+     "date": "2026-02-26",
+     "quote": "For 2025, Boeing and RTX Corporation (f/k/a Raytheon Technologies Corporation) (\u201cRTX\u201d) were our largest customers, with Boeing generating 13% and RTX generating 18% of our 2025 net revenues.",
+     "note": "2025 share of net revenues (XBRL 13.3%)"
+    }
+   ],
+   "attrs": {
+    "notes": "2025 share of net revenues (XBRL 13.3%)",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "DCO",
+   "target": "RTX",
+   "type": "supply",
+   "amount": 147.62667,
+   "share_of_source": 0.179,
+   "verification": "filed_quantified",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Ducommun 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/30305/000162828026011952/dco-20251231.htm",
+     "accession": "0001628280-26-011952",
+     "date": "2026-02-26",
+     "quote": "For 2025, Boeing and RTX Corporation (f/k/a Raytheon Technologies Corporation) (\u201cRTX\u201d) were our largest customers, with Boeing generating 13% and RTX generating 18% of our 2025 net revenues.",
+     "note": "2025 share of net revenues (XBRL 17.9%)"
+    }
+   ],
+   "attrs": {
+    "notes": "2025 share of net revenues (XBRL 17.9%)",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "DCO",
+   "target": "NOC",
+   "type": "supply",
+   "amount": 47.834340000000005,
+   "share_of_source": 0.058,
+   "verification": "filed_quantified",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Ducommun 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/30305/000162828026011952/dco-20251231.htm",
+     "accession": "0001628280-26-011952",
+     "date": "2026-02-26",
+     "quote": "Net revenues from our top ten customers, including The Boeing Company (\u201cBoeing\u201d), Lockheed Martin Corporation (\u201cLockheed\u201d), Northrop Grumman Corporation (\u201cNorthrop\u201d), RTX Corporation (f/k/a Raytheon Technologies Corporation) (\u201cRTX\u201d), and Viasat, Inc.",
+     "note": "XBRL 5.8% of revenue; NOC id not in candidate list"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL 5.8% of revenue; NOC id not in candidate list",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "DCO",
+   "target": "LMT",
+   "type": "supply",
+   "amount": 34.63866,
+   "share_of_source": 0.042,
+   "verification": "filed_quantified",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Ducommun 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/30305/000162828026011952/dco-20251231.htm",
+     "accession": "0001628280-26-011952",
+     "date": "2026-02-26",
+     "quote": "Net revenues from our top ten customers, including The Boeing Company (\u201cBoeing\u201d), Lockheed Martin Corporation (\u201cLockheed\u201d), Northrop Grumman Corporation (\u201cNorthrop\u201d), RTX Corporation (f/k/a Raytheon Technologies Corporation) (\u201cRTX\u201d), and Viasat, Inc.",
+     "note": "XBRL 4.2% of revenue; LMT id not in candidate list"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL 4.2% of revenue; LMT id not in candidate list",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "DCO",
+   "target": "VSAT",
+   "type": "supply",
+   "amount": 32.989200000000004,
+   "share_of_source": 0.04,
+   "verification": "filed_quantified",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Ducommun 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/30305/000162828026011952/dco-20251231.htm",
+     "accession": "0001628280-26-011952",
+     "date": "2026-02-26",
+     "quote": "Net revenues from our top ten customers, including The Boeing Company (\u201cBoeing\u201d), Lockheed Martin Corporation (\u201cLockheed\u201d), Northrop Grumman Corporation (\u201cNorthrop\u201d), RTX Corporation (f/k/a Raytheon Technologies Corporation) (\u201cRTX\u201d), and Viasat, Inc.",
+     "note": "XBRL 4.0% of revenue; VSAT id not in candidate list"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL 4.0% of revenue; VSAT id not in candidate list",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "DCO",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-11-24",
+   "sources": [
+    {
+     "doc": "Ducommun 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/30305/000162828026011952/dco-20251231.htm",
+     "accession": "0001628280-26-011952",
+     "date": "2026-02-26",
+     "quote": "*10.33 First Amendment to Credit Agreement, Security Agreement and Pledge Agreement, dated as of November 24, 2025., by and among Ducommun Incorporated as Borrower, the subsidiaries of the Borrower party thereto, as Guarantors, Bank of America N.A., as Administrative Agent, Swingline Lender and an L/C Issuer, and the lenders party thereto, Incorporated by reference to Exhibit 10.1 to Form 8-K dated December 1, 2025.",
+     "note": "Bank of America as administrative agent; 2025 Revolving Credit Facility, size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Bank of America as administrative agent; 2025 Revolving Credit Facility, size not stated"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "FTAI",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2024-05-22",
+   "sources": [
+    {
+     "doc": "FTAI Aviation 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590364/000162828026012940/ftai-20251231.htm",
+     "accession": "0001628280-26-012940",
+     "date": "2026-02-27",
+     "quote": "Third Amended and Restated Credit Agreement, dated as of May 22, 2024, between the Company, the lenders and issuing banks from time to time party thereto and JPMorgan Chase Bank, N.A., as administrative agent.",
+     "note": "JPMorgan as administrative agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan as administrative agent; size not stated"
+   }
+  },
+  {
+   "source": "FTAI",
+   "target": "FTAI:CUSTOMER_A",
+   "type": "supply",
+   "amount": 325.96317000000005,
+   "share_of_source": 0.13,
+   "verification": "filed_anonymized",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "FTAI Aviation 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590364/000162828026012940/ftai-20251231.htm",
+     "accession": "0001628280-26-012940",
+     "date": "2026-02-27",
+     "quote": "XBRL fact in the filing: us-gaap:ConcentrationRiskPercentage1 = 0.13 for member ftai:CustomerOneMember (SalesRevenueNetMember)",
+     "note": "XBRL ftai:CustomerOneMember 13% of revenue (2025); no matching sentence in input | verified against the XBRL fact, no sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL ftai:CustomerOneMember 13% of revenue (2025); no matching sentence in input | verified against the XBRL fact, no sentence",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "FTAI",
+   "target": "FTAI:CUSTOMER_B",
+   "type": "supply",
+   "amount": 250.7409,
+   "share_of_source": 0.1,
+   "verification": "filed_anonymized",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "FTAI Aviation 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590364/000162828026012940/ftai-20251231.htm",
+     "accession": "0001628280-26-012940",
+     "date": "2026-02-27",
+     "quote": "XBRL fact in the filing: us-gaap:ConcentrationRiskPercentage1 = 0.1 for member ftai:CustomerTwoMember (SalesRevenueNetMember)",
+     "note": "XBRL ftai:CustomerTwoMember 10% of revenue (2025); no matching sentence in input | verified against the XBRL fact, no sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL ftai:CustomerTwoMember 10% of revenue (2025); no matching sentence in input | verified against the XBRL fact, no sentence",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "GE",
+   "target": "USGOV",
+   "type": "supply",
+   "amount": 4585.5,
+   "share_of_source": 0.1,
+   "verification": "filed_quantified",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "GE Aerospace 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
+     "accession": "0000040545-26-000008",
+     "date": "2026-01-29",
+     "quote": "XBRL fact in the filing: us-gaap:ConcentrationRiskPercentage1 = 0.1 for member ge:U.S.GovernmentAgenciesMember (SalesRevenueNetMember)",
+     "note": "XBRL ge:U.S.GovernmentAgenciesMember 10% of sales; no matching sentence in input | verified against the XBRL fact, no sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL ge:U.S.GovernmentAgenciesMember 10% of sales; no matching sentence in input | verified against the XBRL fact, no sentence",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "GE",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2024-03-26",
+   "sources": [
+    {
+     "doc": "GE Aerospace 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
+     "accession": "0000040545-26-000008",
+     "date": "2026-01-29",
+     "quote": "(mm) Credit Agreement, dated as of March 26, 2024, by and among General Electric Company, the lenders from time to time party thereto and JPMorgan Chase Bank, N.A., as administrative agent (incorporated by reference to Exhibit 10.2 to the Company\u2019s Current Report on Form 8-K dated April 2, 2024).",
+     "note": "JPMorgan as administrative agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan as administrative agent; size not stated"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "HON",
+   "type": "loan",
+   "verification": "filed_named",
+   "as_of": "2025-05-07",
+   "sources": [
+    {
+     "doc": "Honeywell 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000013/hon-20251231.htm",
+     "accession": "0000773840-26-000013",
+     "date": "2026-02-17",
+     "quote": "Delayed Draw Term Loan Agreement, dated as of May 7, 2025, among Honeywell International Inc., Bank of America, N.A., as administrative agent, and the syndication agents and documentation agents named therein in such capacity and as the initial lenders (incorporated by reference to Exhibit 10.1 to Honeywell's Form 8-K filed May 8, 2025)",
+     "note": "Bank of America as administrative agent and initial lender; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Bank of America as administrative agent and initial lender; amount not stated"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "HON",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-03-17",
+   "sources": [
+    {
+     "doc": "Honeywell 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000013/hon-20251231.htm",
+     "accession": "0000773840-26-000013",
+     "date": "2026-02-17",
+     "quote": "364-Day Credit Agreement, dated as of March 17, 2025, among Honeywell International Inc., the banks, financial institutions and other institutional lenders party thereto, Bank of America, N.A., as administrative agent, and JPMorgan Chase Bank, N.A. and Wells Fargo Bank, National Association, as syndication agents, and the documentation agents named therein (incorporated by reference to Exhibit 10.1 to Honeywell's Form 8-K filed March 17, 2025)",
+     "note": "JPMorgan as syndication agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan as syndication agent; size not stated"
+   }
+  },
+  {
+   "source": "WFC",
+   "target": "HON",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-03-17",
+   "sources": [
+    {
+     "doc": "Honeywell 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000013/hon-20251231.htm",
+     "accession": "0000773840-26-000013",
+     "date": "2026-02-17",
+     "quote": "364-Day Credit Agreement, dated as of March 17, 2025, among Honeywell International Inc., the banks, financial institutions and other institutional lenders party thereto, Bank of America, N.A., as administrative agent, and JPMorgan Chase Bank, N.A. and Wells Fargo Bank, National Association, as syndication agents, and the documentation agents named therein (incorporated by reference to Exhibit 10.1 to Honeywell's Form 8-K filed March 17, 2025)",
+     "note": "Wells Fargo as syndication agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Wells Fargo as syndication agent; size not stated"
+   }
+  },
+  {
+   "source": "HWM",
+   "target": "GE",
+   "type": "supply",
+   "amount": 907.72,
+   "share_of_source": 0.11,
+   "verification": "filed_quantified",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Howmet Aerospace 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+     "accession": "0000004281-26-000012",
+     "date": "2026-02-12",
+     "quote": "XBRL fact in the filing: us-gaap:ConcentrationRiskPercentage1 = 0.11 for member hwm:GeneralElectricCompanyMember (SalesRevenueNetMember)",
+     "note": "XBRL hwm:GeneralElectricCompanyMember 11% of sales; no matching sentence in input | verified against the XBRL fact, no sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL hwm:GeneralElectricCompanyMember 11% of sales; no matching sentence in input | verified against the XBRL fact, no sentence",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "C",
+   "target": "HWM",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-02-09",
+   "sources": [
+    {
+     "doc": "Howmet Aerospace 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+     "accession": "0000004281-26-000012",
+     "date": "2026-02-12",
+     "quote": "On February 9, 2026, the Company entered into the Third Amended and Restated Five-Year Revolving Credit Agreement by and among the Company, a syndicate of lenders and issuers named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent, which amended and restated the Credit Agreement.",
+     "note": "Citibank as administrative agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank as administrative agent; size not stated"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "HWM",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-02-09",
+   "sources": [
+    {
+     "doc": "Howmet Aerospace 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+     "accession": "0000004281-26-000012",
+     "date": "2026-02-12",
+     "quote": "On February 9, 2026, the Company entered into the Third Amended and Restated Five-Year Revolving Credit Agreement by and among the Company, a syndicate of lenders and issuers named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent, which amended and restated the Credit Agreement.",
+     "note": "JPMorgan as syndication agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan as syndication agent; size not stated"
+   }
+  },
+  {
+   "source": "SMFG",
+   "target": "HWM",
+   "type": "loan",
+   "verification": "filed_named",
+   "as_of": "2023-11-22",
+   "sources": [
+    {
+     "doc": "Howmet Aerospace 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+     "accession": "0000004281-26-000012",
+     "date": "2026-02-12",
+     "quote": "Term Loan Agreement, dated as of November 22, 2023, among Howmet Aerospace Inc, the lenders named therein, and Sumitomo Mitsui Banking Corporation, as administrative agent, incorporated by reference to Exhibit 10(c) to the Company\u2019s Annual Report on Form 10-K for the year ended December 31, 2023.",
+     "note": "SMBC as administrative agent; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "SMBC as administrative agent; amount not stated"
+   }
+  },
+  {
+   "source": "HXL",
+   "target": "AIRBUS",
+   "type": "supply",
+   "amount": 738.6210000000001,
+   "share_of_source": 0.39,
+   "verification": "filed_quantified",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Hexcel 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/717605/000119312526046377/hxl-20251231.htm",
+     "accession": "0001193125-26-046377",
+     "date": "2026-02-11",
+     "quote": "Two customers and their related subcontractors accounted for approximately 52% of our annual net sales in 2025, 55% in 2024 and 54% in 2023.",
+     "note": "Airbus and subcontractors 39% of 2025 net sales per XBRL (EADS/Airbus member)"
+    }
+   ],
+   "attrs": {
+    "notes": "Airbus and subcontractors 39% of 2025 net sales per XBRL (EADS/Airbus member)",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "HXL",
+   "target": "BA",
+   "type": "supply",
+   "amount": 246.20700000000002,
+   "share_of_source": 0.13,
+   "verification": "filed_quantified",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Hexcel 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/717605/000119312526046377/hxl-20251231.htm",
+     "accession": "0001193125-26-046377",
+     "date": "2026-02-11",
+     "quote": "Two customers and their related subcontractors accounted for approximately 52% of our annual net sales in 2025, 55% in 2024 and 54% in 2023.",
+     "note": "Boeing and subcontractors 13% of 2025 net sales per XBRL"
+    }
+   ],
+   "attrs": {
+    "notes": "Boeing and subcontractors 13% of 2025 net sales per XBRL",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "BA",
+   "target": "LUV",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Southwest Airlines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/luv-20251231.htm",
+     "accession": "0000092380-26-000004",
+     "date": "2026-02-05",
+     "quote": "The Company is currently dependent on Boeing as the sole manufacturer of the Company's aircraft.",
+     "note": "Sole aircraft manufacturer"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.9,
+    "notes": "Sole aircraft manufacturer"
+   }
+  },
+  {
+   "source": "AER",
+   "target": "LUV",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2023-03-31",
+   "sources": [
+    {
+     "doc": "Southwest Airlines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/luv-20251231.htm",
+     "accession": "0000092380-26-000004",
+     "date": "2026-02-05",
+     "quote": "In first quarter 2023, the Company completed the purchase of eight -700 aircraft from an aircraft sale agreement with AerCap Ireland Limited (\u201cAerCap\u201d) to purchase a total of 39 -700 aircraft, all of which were already in the Company's fleet under finance lease terms.",
+     "note": "Purchase of 39 -700 aircraft from AerCap Ireland; amount not stated; date approximate (Q1 2023 close)"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Purchase of 39 -700 aircraft from AerCap Ireland; amount not stated; date approximate (Q1 2023 close)"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "LUV",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2022-07-19",
+   "sources": [
+    {
+     "doc": "Southwest Airlines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/luv-20251231.htm",
+     "accession": "0000092380-26-000004",
+     "date": "2026-02-05",
+     "quote": "Fourth Amendment to Revolving Credit Facility Agreement dated as of August 3, 2016, as amended by the First Amendment dated as of March 30, 2020, the Second Amendment dated as of November 23, 2020, and the Third Amendment dated as of July 28, 2021, among Southwest Airlines Co., the banks party thereto, JPMorgan Chase Bank, N.A., as Paying Agent and Collateral Agent, and JPMorgan Chase Bank N.A. and Citibank, N.A., as Co-Administrative Agents, dated as of July 19, 2022 (incorporated by reference to Exhibit 10.1 to t ...",
+     "note": "JPMorgan as Paying Agent, Collateral Agent and Co-Administrative Agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan as Paying Agent, Collateral Agent and Co-Administrative Agent; size not stated"
+   }
+  },
+  {
+   "source": "C",
+   "target": "LUV",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2022-07-19",
+   "sources": [
+    {
+     "doc": "Southwest Airlines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/luv-20251231.htm",
+     "accession": "0000092380-26-000004",
+     "date": "2026-02-05",
+     "quote": "Fourth Amendment to Revolving Credit Facility Agreement dated as of August 3, 2016, as amended by the First Amendment dated as of March 30, 2020, the Second Amendment dated as of November 23, 2020, and the Third Amendment dated as of July 28, 2021, among Southwest Airlines Co., the banks party thereto, JPMorgan Chase Bank, N.A., as Paying Agent and Collateral Agent, and JPMorgan Chase Bank N.A. and Citibank, N.A., as Co-Administrative Agents, dated as of July 19, 2022 (incorporated by reference to Exhibit 10.1 to t ...",
+     "note": "Citibank as Co-Administrative Agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank as Co-Administrative Agent; size not stated"
+   }
+  },
+  {
+   "source": "WFC",
+   "target": "LUV",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2022-07-19",
+   "sources": [
+    {
+     "doc": "Southwest Airlines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/luv-20251231.htm",
+     "accession": "0000092380-26-000004",
+     "date": "2026-02-05",
+     "quote": "Fifth Amendment to Revolving Credit Facility Agreement dated as of August 3, 2016, as amended by the First Amendment dated as of March 30, 2020, the Second Amendment dated as of November 23, 2020, the Third Amendment dated as of July 28, 2021, and the Fourth Amendment dated as of July 19, 2022, among Southwest Airlines Co., the banks party thereto, JPMorgan Chase Bank, N.A., as Paying Agent, Wells Fargo Bank, N.A., as Documentation Agent, and JPMorgan Chase Bank N.A. and Citibank, N.A., as Co-Administrative Agents, ...",
+     "note": "Wells Fargo as Documentation Agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Wells Fargo as Documentation Agent; size not stated"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "LUV",
+   "type": "credit_facility",
+   "amount": 500.0,
+   "verification": "filed_named",
+   "as_of": "2016-08-03",
+   "sources": [
+    {
+     "doc": "Southwest Airlines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/luv-20251231.htm",
+     "accession": "0000092380-26-000004",
+     "date": "2026-02-05",
+     "quote": "$1,000,000,000 Revolving Credit Facility Agreement among the Company, the Banks party thereto, Barclays Bank PLC, as Syndication Agent, Bank of America, N.A., BNP Paribas, Goldman Sachs Bank USA, Morgan Stanley Senior Funding, Inc., U.S.",
+     "note": "Whole facility; Bank of America listed among banks; original Aug 2016 agreement"
+    }
+   ],
+   "attrs": {
+    "notes": "Whole facility; Bank of America listed among banks; original Aug 2016 agreement",
+    "facility_total_musd": 1000.0,
+    "allocation": "derived: facility split equally across 2 named banks"
+   }
+  },
+  {
+   "source": "BCS",
+   "target": "LUV",
+   "type": "credit_facility",
+   "amount": 500.0,
+   "verification": "filed_named",
+   "as_of": "2016-08-03",
+   "sources": [
+    {
+     "doc": "Southwest Airlines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/luv-20251231.htm",
+     "accession": "0000092380-26-000004",
+     "date": "2026-02-05",
+     "quote": "$1,000,000,000 Revolving Credit Facility Agreement among the Company, the Banks party thereto, Barclays Bank PLC, as Syndication Agent, Bank of America, N.A., BNP Paribas, Goldman Sachs Bank USA, Morgan Stanley Senior Funding, Inc., U.S.",
+     "note": "Whole facility; Barclays as Syndication Agent; original Aug 2016 agreement"
+    }
+   ],
+   "attrs": {
+    "notes": "Whole facility; Barclays as Syndication Agent; original Aug 2016 agreement",
+    "facility_total_musd": 1000.0,
+    "allocation": "derived: facility split equally across 2 named banks"
+   }
+  },
+  {
+   "source": "BCS",
+   "target": "PH",
+   "type": "loan",
+   "verification": "filed_named",
+   "as_of": "2025-12-10",
+   "sources": [
+    {
+     "doc": "Parker-Hannifin 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633426000105/ph-20260630.htm",
+     "accession": "0000076334-26-000105",
+     "date": "2026-08-21",
+     "quote": "364-Day Term Loan Agreement, dated December 10, 2025, by and among Parker-Hannifin Corporation, Barclays Bank PLC, as administrative agent, and the lenders party thereto, incorporated by reference to Exhibit 10.1 to Registrant\u2019s Report on Form 8-K filed with the SEC on December 10, 2025 (Commission File No. 1-4982).",
+     "note": "Barclays as administrative agent; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Barclays as administrative agent; amount not stated"
+   }
+  },
+  {
+   "source": "RTX",
+   "target": "AIRBUS",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "RTX 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm",
+     "accession": "0000101829-26-000006",
+     "date": "2026-02-06",
+     "quote": "Pratt & Whitney\u2019s largest commercial customer by sales is Airbus, with sales, prior to discounts and incentives, of 29%, 31%, and 48% of total Pratt & Whitney segment sales in 2025, 2024, and 2023, respectively.",
+     "note": "Airbus = 29% of Pratt & Whitney segment sales 2025 (segment-level, not consolidated share)"
+    }
+   ],
+   "attrs": {
+    "notes": "Airbus = 29% of Pratt & Whitney segment sales 2025 (segment-level, not consolidated share)"
+   }
+  },
+  {
+   "source": "RTX",
+   "target": "USGOV",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "RTX 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm",
+     "accession": "0000101829-26-000006",
+     "date": "2026-02-06",
+     "quote": "The U.S. government is our largest customer, representing a substantial majority of our total defense sales.",
+     "note": "Share of total RTX revenue not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Share of total RTX revenue not stated"
+   }
+  },
+  {
+   "source": "C",
+   "target": "RTX",
+   "type": "loan",
+   "verification": "filed_named",
+   "as_of": "2023-11-07",
+   "sources": [
+    {
+     "doc": "RTX 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm",
+     "accession": "0000101829-26-000006",
+     "date": "2026-02-06",
+     "quote": "Term Loan Credit Agreement, dated November 7, 2023, among RTX Corporation, as borrower, the lenders from time to time party thereto and Citibank, N.A., as administrative agent, incorporated by reference to Exhibit 10.1 of the Company\u2019s Current Report on Form 8-K (Commission file number 1-812) filed with the SEC on November 8, 2023.",
+     "note": "Citibank as administrative agent; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank as administrative agent; amount not stated"
+   }
+  },
+  {
+   "source": "GS",
+   "target": "TDG",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2023-11-28",
+   "sources": [
+    {
+     "doc": "TransDigm 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000077/tdg-20260930.htm",
+     "accession": "0001260221-26-000077",
+     "date": "2026-11-10",
+     "quote": "Amendment No. 13 and Incremental Term Loan Assumption Agreement, dated November 28, 2023, to the Second Amended and Restated Credit Agreement, dated June 4, 2014, among TransDigm Inc., TransDigm Group Incorporated, each subsidiary of TransDigm Inc. party thereto, the lenders party thereto, and Goldman Sachs Bank USA, as administrative agent and collateral agent for the lenders**",
+     "note": "Goldman Sachs Bank USA as administrative and collateral agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Goldman Sachs Bank USA as administrative and collateral agent; size not stated"
+   }
+  },
+  {
+   "source": "WFC",
+   "target": "TDG",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-07-11",
+   "sources": [
+    {
+     "doc": "TransDigm 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000077/tdg-20260930.htm",
+     "accession": "0001260221-26-000077",
+     "date": "2026-11-10",
+     "quote": "Eighteenth Amendment to the Receivables Purchase Agreement dated as of July 11, 2025, among TransDigm Receivables LLC, TransDigm Inc., PNC Bank, National Association, as a Committed Purchaser, as Purchaser Agent for its Purchaser Group and as Administrator, and Wells Fargo Bank, National Association, as a Committed Purchaser and as Purchaser Agent for its Purchaser Group**",
+     "note": "Wells Fargo committed purchaser under receivables purchase facility; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Wells Fargo committed purchaser under receivables purchase facility; size not stated"
+   }
+  },
+  {
+   "source": "AIRBUS",
+   "target": "UAL",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "United Airlines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000023/ual-20251231.htm",
+     "accession": "0000100517-26-000023",
+     "date": "2026-02-12",
+     "quote": "Amended and Restated A350-900 Purchase Agreement, dated as of September 1, 2017, including letter agreements related thereto, between Airbus S.A.S. and United Airlines, Inc.",
+     "note": "A350-900 purchase agreement; amount not stated"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "A350-900 purchase agreement; amount not stated"
+   }
+  },
+  {
+   "source": "BA",
+   "target": "UAL",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "United Airlines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000023/ual-20251231.htm",
+     "accession": "0000100517-26-000023",
+     "date": "2026-02-12",
+     "quote": "Aircraft General Terms Agreement, dated as of October 10, 1997, by and among Continental Airlines, Inc. and The Boeing Company (filed as Exhibit 10.2 to UAL's Form 10-Q for the quarter ended September 30, 2023 and incorporated herein by reference)",
+     "note": "Boeing general terms agreement (Continental legacy); amount not stated"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Boeing general terms agreement (Continental legacy); amount not stated"
+   }
+  },
+  {
+   "source": "UAL",
+   "target": "JPM",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "United Airlines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000023/ual-20251231.htm",
+     "accession": "0000100517-26-000023",
+     "date": "2026-02-12",
+     "quote": "United's most significant contract to sell MileagePlus miles is with its co-branded credit card partner JPMorgan Chase Bank USA, N.A.",
+     "note": "Co-brand card partner; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Co-brand card partner; amount not stated"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "UAL",
+   "type": "loan",
+   "verification": "filed_named",
+   "as_of": "2021-04-21",
+   "sources": [
+    {
+     "doc": "United Airlines 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000023/ual-20251231.htm",
+     "accession": "0000100517-26-000023",
+     "date": "2026-02-12",
+     "quote": "Term Loan Credit and Guaranty Agreement, dated as of April 21, 2021, among United Airlines, Inc., United Airlines Holdings, Inc., each of the several banks and other financial institutions or entities from time to time party thereto, as lenders, JPMorgan Chase Bank, N.A., as administrative agent, and Wilmington Trust, National Association, as collateral trustee (filed as Exhibit 10.1 to UAL's Form 8-K filed April 22, 2021 and incorporated herein by reference)",
+     "note": "JPMorgan as administrative agent; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan as administrative agent; amount not stated"
+   }
+  },
+  {
+   "source": "WWD",
+   "target": "GE",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2026-09-30",
+   "sources": [
+    {
+     "doc": "Woodward 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm",
+     "accession": "0001193125-26-468267",
+     "date": "2026-11-19",
+     "quote": "We have also partnered with our customers in the past, such as our strategic joint venture with one of our largest customers, GE Aerospace.",
+     "note": "GE Aerospace named one of largest customers; also JV partner; share not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "GE Aerospace named one of largest customers; also JV partner; share not stated"
+   }
+  },
+  {
+   "source": "WWD",
+   "target": "AIRBUS",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2026-09-30",
+   "sources": [
+    {
+     "doc": "Woodward 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm",
+     "accession": "0001193125-26-468267",
+     "date": "2026-11-19",
+     "quote": "We have announced that Airbus has selected Woodward as the supplier for the electro-hydraulic A350 Spoiler Actuation System.",
+     "note": "A350 spoiler actuation system supply; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "A350 spoiler actuation system supply; amount not stated"
+   }
+  },
+  {
+   "source": "WFC",
+   "target": "WWD",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-05-28",
+   "sources": [
+    {
+     "doc": "Woodward 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm",
+     "accession": "0001193125-26-468267",
+     "date": "2026-11-19",
+     "quote": "Third Amended and Restated Credit Agreement, dated as of May 28, 2026, among Woodward, Inc., certain wholly-owned subsidiaries of Woodward, Inc. as borrowers from time to time, the lenders party thereto, Wells Fargo Bank, National Association, as administrative agent, Wells Fargo Securities, LLC, JPMorgan Chase Bank, N.A., Citibank, N.A. and BOFA Securities, Inc., as joint lead arrangers and book runners, HSBC Bank USA, N.A., PNC Bank, National Association, and U.S.",
+     "note": "Wells Fargo as administrative agent; size not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Wells Fargo as administrative agent; size not stated"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "WWD",
+   "type": "loan",
+   "verification": "filed_named",
+   "as_of": "2026-05-28",
+   "sources": [
+    {
+     "doc": "Woodward 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm",
+     "accession": "0001193125-26-468267",
+     "date": "2026-11-19",
+     "quote": "Term Loan Credit Agreement, dated as of May 28, 2026, among Woodward, Inc., the lenders party thereto, Wells Fargo Bank, National Association, as administrative agent, Wells Fargo Securities, LLC, JPMorgan Chase Bank, N.A. and BOFA Securities, Inc., as joint lead arrangers and book runners, HSBC Bank USA, N.A., PNC Bank, National Association, and U.S.",
+     "note": "JPMorgan joint lead arranger and book runner; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan joint lead arranger and book runner; amount not stated"
+   }
+  }
+ ]
+}

@@ -35,6 +35,18 @@
   "source": "bis",
   "url": "https://stats.bis.org/api/v1/data/WS_CBS_PUB/.../all?format=csv&startPeriod=2005-Q1"
  },
+ "curated_relationships": {
+  "bytes": 167182,
+  "kind": "derived",
+  "license": "SEC EDGAR filings - U.S. government public records",
+  "notes": "374 reviewed relationships with verbatim quotes checked against the filings",
+  "path": "data/curated/relationships.csv",
+  "redistributable": true,
+  "retrieved_at_utc": "2026-12-01T06:19:44Z",
+  "sha256": "269a68d98a2bf79050606837adac48e112b25a84ec7a98d82892a2d4b2cce180",
+  "source": "sec",
+  "url": ""
+ },
  "fdic_failures_2008-01-01_2011-12-31": {
   "bytes": 42134,
   "kind": "raw",
@@ -155,6 +167,18 @@
   "source": "fdic",
   "url": "https://banks.data.fdic.gov/api/financials?filters=REPDTE:20230331"
  },
+ "sec_8k_item103": {
+  "bytes": 186751,
+  "kind": "derived",
+  "license": "SEC EDGAR filings - U.S. government public records",
+  "notes": "2105 bankruptcy episodes (8-K Item 1.03), 2004-08-23..2024-11-29",
+  "path": "data/processed/supplychain/bankruptcy_8k_item103.csv",
+  "redistributable": true,
+  "retrieved_at_utc": "2026-11-29T16:21:29Z",
+  "sha256": "9de4bf690485c895e159b9fe3f94a8f178a8df2b5362e3c6c3adf6fa766b0ec4",
+  "source": "sec",
+  "url": "https://efts.sec.gov/LATEST/search-index"
+ },
  "sec_company_tickers": {
   "bytes": 868950,
   "kind": "raw",
@@ -162,20 +186,20 @@
   "notes": "",
   "path": "data/raw/sec/company_tickers.json",
   "redistributable": true,
-  "retrieved_at_utc": "2026-11-29T16:14:30Z",
+  "retrieved_at_utc": "2026-12-01T01:08:49Z",
   "sha256": "017d47919c840c32476fb731791980ae34026017a71c214f9fe9c529583a2ed7",
   "source": "sec",
   "url": "https://www.sec.gov/files/company_tickers.json"
  },
  "sec_evidence_summary": {
-  "bytes": 411,
+  "bytes": 15483,
   "kind": "derived",
   "license": "SEC EDGAR filings - U.S. government public records",
-  "notes": "3 registrants",
+  "notes": "150 registrants",
   "path": "data/processed/sec_evidence/_summary.csv",
   "redistributable": true,
-  "retrieved_at_utc": "2026-11-29T16:14:08Z",
-  "sha256": "e24f5847417dc1472f129f0843f4e7b685e6dc00750df5db2ce0feff3a35b14b",
+  "retrieved_at_utc": "2026-12-01T01:09:23Z",
+  "sha256": "ad9b4be3b247d803f462eb8f6ad07beb9f196478308380f17cb4fd1d39810615",
   "source": "sec",
   "url": ""
  },
@@ -258,7 +282,7 @@
   "notes": "",
   "path": "data/raw/treasury/par_curve_2021.csv",
   "redistributable": true,
-  "retrieved_at_utc": "2026-11-29T16:03:19Z",
+  "retrieved_at_utc": "2026-12-02T01:35:09Z",
   "sha256": "b95ddd5634bc0a78b5246571568dd5c1888c7157fa274cf692f88934273e0941",
   "source": "treasury",
   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv"
@@ -270,9 +294,105 @@
   "notes": "",
   "path": "data/raw/treasury/par_curve_2022.csv",
   "redistributable": true,
-  "retrieved_at_utc": "2026-11-29T16:03:19Z",
+  "retrieved_at_utc": "2026-12-02T01:35:09Z",
   "sha256": "8db9e2dfdc1dd4290dc5781be2a4c14ec2b72d11a67a5518e7af0b3fe8cee1fe",
   "source": "treasury",
   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv"
+ },
+ "wrds_ccm_link": {
+  "bytes": 196640,
+  "kind": "raw",
+  "license": "WRDS (Compustat, CRSP) - licensed; never redistributed, only aggregates published",
+  "notes": "select gvkey, lpermno as permno, linktype, linkprim, linkdt, linkenddt from crsp.ccmxpf_lnkhist where linktype in ('LU','LC') and linkprim in ('P','C') and gvkey in (select gvkey from wrdsapps.seglink)",
+  "path": "data/wrds/ccm_link.parquet",
+  "redistributable": false,
+  "retrieved_at_utc": "2026-11-29T16:20:18Z",
+  "sha256": "c80c8ca6bac6e8c9afc710051d23e1e376b9e307c7ee70f823cb6cd3cc961d1d",
+  "source": "wrds",
+  "url": "wrds-pgdata.wharton.upenn.edu"
+ },
+ "wrds_comp_company": {
+  "bytes": 450932,
+  "kind": "raw",
+  "license": "WRDS (Compustat, CRSP) - licensed; never redistributed, only aggregates published",
+  "notes": "select gvkey, conm, cik, dldte, dlrsn, sic from comp.company where gvkey in (select gvkey from wrdsapps.seglink union select cgvkey from wrdsapps.seglink)",
+  "path": "data/wrds/comp_company.parquet",
+  "redistributable": false,
+  "retrieved_at_utc": "2026-11-29T16:20:18Z",
+  "sha256": "9c87380cea3082800e0144201d616f25164fca98fe94f75f27e19980c5f95737",
+  "source": "wrds",
+  "url": "wrds-pgdata.wharton.upenn.edu"
+ },
+ "wrds_comp_funda_sales": {
+  "bytes": 574724,
+  "kind": "raw",
+  "license": "WRDS (Compustat, CRSP) - licensed; never redistributed, only aggregates published",
+  "notes": "select gvkey, datadate, fyear, sale from comp.funda where indfmt='INDL' and datafmt='STD' and popsrc='D' and consol='C' and datadate >= '2002-01-01' and gvkey in (select gvkey from wrdsapps.seglink)",
+  "path": "data/wrds/comp_funda_sales.parquet",
+  "redistributable": false,
+  "retrieved_at_utc": "2026-11-29T16:20:18Z",
+  "sha256": "0cffd15b3ca7ed152d173e3af20f9fb2626c80cb6e556799e0217dd93feaebc3",
+  "source": "wrds",
+  "url": "wrds-pgdata.wharton.upenn.edu"
+ },
+ "wrds_crsp_dsf_suppliers": {
+  "bytes": 3027221,
+  "kind": "raw",
+  "license": "WRDS (Compustat, CRSP) - licensed; never redistributed, only aggregates published",
+  "notes": "select permno, date, ret from crsp.dsf where permno in (10272,10404,10421,11306,12008,12269,12488,12513,12871,12905,13123,13358,13700,13823,13887,13956,14168,14181,14193,14196,14380,14550,14638,15142,15279,15584,16401,16479,16631,17045,17273,17981,18259,19584,19601,19843,19880,19947,21792,22128,2217",
+  "path": "data/wrds/crsp_dsf_suppliers.parquet",
+  "redistributable": false,
+  "retrieved_at_utc": "2026-11-29T16:20:29Z",
+  "sha256": "352f50294a9fb32e5f845847ac022313c41319b08923a16ef3af0cb31dbbd88d",
+  "source": "wrds",
+  "url": "wrds-pgdata.wharton.upenn.edu"
+ },
+ "wrds_crsp_dsi": {
+  "bytes": 82240,
+  "kind": "raw",
+  "license": "WRDS (Compustat, CRSP) - licensed; never redistributed, only aggregates published",
+  "notes": "select date, vwretd from crsp.dsi where date >= '2003-01-01'",
+  "path": "data/wrds/crsp_dsi.parquet",
+  "redistributable": false,
+  "retrieved_at_utc": "2026-11-29T16:20:19Z",
+  "sha256": "4b3bf25cac0091f3c25fb5d2a33947e426aed36cb01de709e2441a6bb8c2bf5b",
+  "source": "wrds",
+  "url": "wrds-pgdata.wharton.upenn.edu"
+ },
+ "wrds_revere_universe_links": {
+  "bytes": 1936,
+  "kind": "raw",
+  "license": "WRDS (Compustat, CRSP) - licensed; never redistributed, only aggregates published",
+  "notes": "select s.ticker as supplier, c.ticker as customer, max(sc.revenue_percent) as revenue_percent from revere.supply_chain sc join revere.wrds_company s on s.id = sc.supplier_id join revere.wrds_company c on c.id = sc.customer_id where sc.end_ is null and s.ticker in ('AAL','AAOI','AAPL','ADI','AEP','AE",
+  "path": "data/wrds/revere_universe_links.parquet",
+  "redistributable": false,
+  "retrieved_at_utc": "2026-12-01T06:23:01Z",
+  "sha256": "74a3a0daf45452c986e7a7054b5308d54634b42d03a40d926b53b0e291e919b6",
+  "source": "wrds",
+  "url": "wrds-pgdata.wharton.upenn.edu"
+ },
+ "wrds_revere_universe_links_current": {
+  "bytes": 4288,
+  "kind": "raw",
+  "license": "WRDS (Compustat, CRSP) - licensed; never redistributed, only aggregates published",
+  "notes": "select s.ticker as supplier, c.ticker as customer, max(sc.revenue_percent) as revenue_percent from revere.supply_chain sc join revere.wrds_company s on s.id = sc.supplier_id join revere.wrds_company c on c.id = sc.customer_id where sc.end_ = '4000-01-01' and s.ticker in ('AAL','AAOI','AAPL','ADI','A",
+  "path": "data/wrds/revere_universe_links_current.parquet",
+  "redistributable": false,
+  "retrieved_at_utc": "2026-12-01T14:52:03Z",
+  "sha256": "53408d2b996ef2b440194fd6e0b9ca2c7944a7bb43c9608da133220aa5e8378c",
+  "source": "wrds",
+  "url": "wrds-pgdata.wharton.upenn.edu"
+ },
+ "wrds_seglink": {
+  "bytes": 1169645,
+  "kind": "raw",
+  "license": "WRDS (Compustat, CRSP) - licensed; never redistributed, only aggregates published",
+  "notes": "select gvkey, cgvkey, cnms, cconm, conm, srcdate, salecs, stic, ctic from wrdsapps.seglink where srcdate >= '2002-01-01'",
+  "path": "data/wrds/seglink.parquet",
+  "redistributable": false,
+  "retrieved_at_utc": "2026-11-29T16:20:17Z",
+  "sha256": "8971faa3b5b4c5a98970a358fe6ae876427e3c2093113af0ee88064f8a701861",
+  "source": "wrds",
+  "url": "wrds-pgdata.wharton.upenn.edu"
  }
 }

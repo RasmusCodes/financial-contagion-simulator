@@ -1,0 +1,195 @@
+{
+ "id": "AAPL",
+ "name": "Apple",
+ "cik": 320193,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000320193-26-000026",
+  "filingDate": "2026-11-03",
+  "reportDate": "2026-09-26",
+  "primaryDocument": "aapl-20260926.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 404548000000.0,
+   "end": "2026-09-26",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000320193-26-000026",
+   "form": "10-K",
+   "filed": "2026-11-03"
+  },
+  "equity": {
+   "value": 112093000000.0,
+   "end": "2026-09-26",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000320193-26-000026",
+   "form": "10-K",
+   "filed": "2026-11-03"
+  },
+  "revenue": {
+   "value": 265595000000.0,
+   "end": "2018-09-29",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000320193-18-000145",
+   "form": "10-K",
+   "filed": "2018-11-05"
+  },
+  "cost_of_revenue": {
+   "value": 245232000000.0,
+   "end": "2026-09-26",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000320193-26-000026",
+   "form": "10-K",
+   "filed": "2026-11-03"
+  },
+  "operating_income": {
+   "value": 158063000000.0,
+   "end": "2026-09-26",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000320193-26-000026",
+   "form": "10-K",
+   "filed": "2026-11-03"
+  },
+  "cash": {
+   "value": 36305000000.0,
+   "end": "2026-09-26",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000320193-26-000026",
+   "form": "10-K",
+   "filed": "2026-11-03"
+  },
+  "short_term_investments": {
+   "value": 20417000000.0,
+   "end": "2026-09-26",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0000320193-26-000026",
+   "form": "10-K",
+   "filed": "2026-11-03"
+  },
+  "long_term_debt": {
+   "value": 68208000000.0,
+   "end": "2026-09-26",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000320193-26-000026",
+   "form": "10-K",
+   "filed": "2026-11-03"
+  },
+  "current_debt": {
+   "value": 9906000000.0,
+   "end": "2026-09-26",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000320193-26-000026",
+   "form": "10-K",
+   "filed": "2026-11-03"
+  },
+  "inventory": {
+   "value": 14541000000.0,
+   "end": "2026-09-26",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000320193-26-000026",
+   "form": "10-K",
+   "filed": "2026-11-03"
+  },
+  "receivables": {
+   "value": 43817000000.0,
+   "end": "2026-09-26",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000320193-26-000026",
+   "form": "10-K",
+   "filed": "2026-11-03"
+  },
+  "current_liabilities": {
+   "value": 169915000000.0,
+   "end": "2026-09-26",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000320193-26-000026",
+   "form": "10-K",
+   "filed": "2026-11-03"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.13,
+   "end": "2026-09-26",
+   "customer": "aapl:CustomerOneMember",
+   "benchmark": "us-gaap:TradeAccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2025-09-27",
+   "customer": "aapl:CustomerOneMember",
+   "benchmark": "us-gaap:TradeAccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.33,
+   "end": "2026-09-26",
+   "customer": "aapl:CellularNetworkCarriersMember",
+   "benchmark": "us-gaap:TradeAccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.34,
+   "end": "2025-09-27",
+   "customer": "aapl:CellularNetworkCarriersMember",
+   "benchmark": "us-gaap:TradeAccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.45,
+   "end": "2026-09-26",
+   "customer": "aapl:VendorOneMember",
+   "benchmark": "aapl:NonTradeReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.27,
+   "end": "2026-09-26",
+   "customer": "aapl:VendorTwoMember",
+   "benchmark": "aapl:NonTradeReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.46,
+   "end": "2025-09-27",
+   "customer": "aapl:VendorOneMember",
+   "benchmark": "aapl:NonTradeReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.23,
+   "end": "2025-09-27",
+   "customer": "aapl:VendorTwoMember",
+   "benchmark": "aapl:NonTradeReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [],
+ "concentration_sentences": [
+  "As of both September 26, 2026 and September 27, 2025, the Company had one customer that represented 10% or more of total trade receivables, which accounted for 13% and 12%, respectively."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+}

@@ -1,0 +1,271 @@
+{
+ "id": "ORCL",
+ "name": "Oracle",
+ "cik": 1341439,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001193125-26-277521",
+  "filingDate": "2026-06-22",
+  "reportDate": "2026-05-31",
+  "primaryDocument": "orcl-20260531.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 261759000000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001193125-26-277521",
+   "form": "10-K",
+   "filed": "2026-06-22"
+  },
+  "equity": {
+   "value": 42508000000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001193125-26-277521",
+   "form": "10-K",
+   "filed": "2026-06-22"
+  },
+  "revenue": {
+   "value": 67357000000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001193125-26-277521",
+   "form": "10-K",
+   "filed": "2026-06-22"
+  },
+  "cost_of_revenue": {
+   "value": 2057000000.0,
+   "end": "2011-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001193125-11-174819",
+   "form": "10-K",
+   "filed": "2011-06-28"
+  },
+  "operating_income": {
+   "value": 20606000000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001193125-26-277521",
+   "form": "10-K",
+   "filed": "2026-06-22"
+  },
+  "cash": {
+   "value": 31289000000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001193125-26-277521",
+   "form": "10-K",
+   "filed": "2026-06-22"
+  },
+  "short_term_investments": {
+   "value": 605000000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+   "accession": "0001193125-26-277521",
+   "form": "10-K",
+   "filed": "2026-06-22"
+  },
+  "long_term_debt": {
+   "value": 0.0,
+   "end": "2022-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001564590-22-023675",
+   "form": "10-K",
+   "filed": "2022-06-21"
+  },
+  "current_debt": {
+   "value": 7199000000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:DebtCurrent",
+   "accession": "0001193125-26-277521",
+   "form": "10-K",
+   "filed": "2026-06-22"
+  },
+  "inventory": {
+   "value": 303000000.0,
+   "end": "2025-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000950170-25-087926",
+   "form": "10-K",
+   "filed": "2025-06-18"
+  },
+  "receivables": {
+   "value": 10385000000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001193125-26-277521",
+   "form": "10-K",
+   "filed": "2026-06-22"
+  },
+  "current_liabilities": {
+   "value": 41764000000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001193125-26-277521",
+   "form": "10-K",
+   "filed": "2026-06-22"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "On March 6, 2026, we terminated our existing $6.0 billion, five-year revolving credit agreement among us, as borrower, Bank of America, N.A., as administrative agent, and the lenders and other agents named therein, which was originally scheduled to terminate on March 8, 2027.",
+    "On March 6, 2026, we entered into a new $10.0 billion, five-year revolving credit agreement (the Revolving Credit Agreement) among us, as borrower, Bank of America, N.A., as administrative agent, and the lenders and other agents named therein, which provides for an unsecured $10.0 billion, five-year revolving credit facility (the Revolving Facility) to us for working capital purposes and for other general corporate purposes."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "We derive revenues from contracts with the U.S. government, state and local governments, and foreign governments and are subject to procurement laws relating to the award, administration and performance of those contracts."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Our services business, which represented 8% and 9% of our total revenues in fiscal 2026 and 2025, respectively, helps customers and partners maximize the performance of their investments in Oracle applications and infrastructure technologies.",
+  "No single customer accounted for 10% or more of our total revenues in fiscal 2026, 2025 or 2024."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-039344",
+   "filingDate": "2026-02-05",
+   "items": "1.01,3.03,5.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526039344/d63638d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On February 2, 2026, Oracle Corporation, a Delaware corporation (\u201cOracle\u201d) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated as of February 2, 2026, by and among Oracle Corporation, BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "On February 2, 2026, Oracle Corporation, a Delaware corporation (\u201cOracle\u201d) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated as of February 2, 2026, by and among Oracle Corporation, BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-037840",
+   "filingDate": "2026-02-04",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526037840/d23732d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On February 2, 2026, Oracle Corporation, a Delaware corporation (\u201cOracle\u201d) entered into an equity distribution agreement (the \u201cEquity Distribution Agreement\u201d) with BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Goldman Sachs & Co.",
+      "On February 3, 2026, HSBC Securities (USA) Inc., BNP Paribas Securities Corp., PNC Capital Markets LLC, SMBC Nikko Securities America, Inc., Santander US Capital Markets LLC, TD Securities (USA) LLC, BNY Mellon Capital Markets, LLC, Credit Agricole Securities (USA) Inc., ING Financial Markets LLC and Wells Fargo Securities, LLC executed a joinder agreement to the Equity Distribution Agreement, pursuant to which each became a sales agent thereunder (each, together with BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Goldman Sachs & Co.",
+      "On February 4, 2026, Oracle consummated the issuance and sale of $500,000,000 aggregate principal amount of its Floating Rate Notes due 2029, $3,000,000,000 aggregate principal amount of its 4.550% Notes due 2029, $3,500,000,000 aggregate principal amount of its 4.950% Notes due 2031, $3,000,000,000 aggregate principal amount of its 5.350% Notes due 2033, $5,000,000,000 aggregate principal amount of its 5.700% Notes due 2036, $2,250,000,000 aggregate principal amount of its 6.550% Notes due 2046, $5,000,000,000 aggregate principal amount of its 6.700% Notes due 2056 and $2,750,000,000 aggregate principal amount of its 6.850% Notes due 2066 (collectively, the \u201cNotes\u201d), pursuant to an underwriting agreement dated February 2, 2026 among Oracle and BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Goldman Sachs & Co.",
+      "Equity Distribution Agreement, dated as of February 2, 2026, by and among Oracle Corporation, BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "On February 2, 2026, Oracle Corporation, a Delaware corporation (\u201cOracle\u201d) entered into an equity distribution agreement (the \u201cEquity Distribution Agreement\u201d) with BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Goldman Sachs & Co.",
+      "On February 3, 2026, HSBC Securities (USA) Inc., BNP Paribas Securities Corp., PNC Capital Markets LLC, SMBC Nikko Securities America, Inc., Santander US Capital Markets LLC, TD Securities (USA) LLC, BNY Mellon Capital Markets, LLC, Credit Agricole Securities (USA) Inc., ING Financial Markets LLC and Wells Fargo Securities, LLC executed a joinder agreement to the Equity Distribution Agreement, pursuant to which each became a sales agent thereunder (each, together with BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Goldman Sachs & Co.",
+      "On February 4, 2026, Oracle consummated the issuance and sale of $500,000,000 aggregate principal amount of its Floating Rate Notes due 2029, $3,000,000,000 aggregate principal amount of its 4.550% Notes due 2029, $3,500,000,000 aggregate principal amount of its 4.950% Notes due 2031, $3,000,000,000 aggregate principal amount of its 5.350% Notes due 2033, $5,000,000,000 aggregate principal amount of its 5.700% Notes due 2036, $2,250,000,000 aggregate principal amount of its 6.550% Notes due 2046, $5,000,000,000 aggregate principal amount of its 6.700% Notes due 2056 and $2,750,000,000 aggregate principal amount of its 6.850% Notes due 2066 (collectively, the \u201cNotes\u201d), pursuant to an underwriting agreement dated February 2, 2026 among Oracle and BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Goldman Sachs & Co.",
+      "Equity Distribution Agreement, dated as of February 2, 2026, by and among Oracle Corporation, BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "SMFG",
+     "sentences": [
+      "On February 3, 2026, HSBC Securities (USA) Inc., BNP Paribas Securities Corp., PNC Capital Markets LLC, SMBC Nikko Securities America, Inc., Santander US Capital Markets LLC, TD Securities (USA) LLC, BNY Mellon Capital Markets, LLC, Credit Agricole Securities (USA) Inc., ING Financial Markets LLC and Wells Fargo Securities, LLC executed a joinder agreement to the Equity Distribution Agreement, pursuant to which each became a sales agent thereunder (each, together with BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "On February 3, 2026, HSBC Securities (USA) Inc., BNP Paribas Securities Corp., PNC Capital Markets LLC, SMBC Nikko Securities America, Inc., Santander US Capital Markets LLC, TD Securities (USA) LLC, BNY Mellon Capital Markets, LLC, Credit Agricole Securities (USA) Inc., ING Financial Markets LLC and Wells Fargo Securities, LLC executed a joinder agreement to the Equity Distribution Agreement, pursuant to which each became a sales agent thereunder (each, together with BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-220445",
+   "filingDate": "2025-09-26",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525220445/d31817d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On September 26, 2025, Oracle Corporation (\u201cOracle\u201d) consummated the issuance and sale of $3,000,000,000 aggregate principal amount of its 4.450% Notes due 2030, $3,000,000,000 aggregate principal amount of its 4.800% Notes due 2032, $4,000,000,000 aggregate principal amount of its 5.200% Notes due 2035, $2,500,000,000 aggregate principal amount of its 5.875% Notes due 2045, $3,500,000,000 aggregate principal amount of its 5.950% Notes due 2055 and $2,000,000,000 aggregate principal amount of its 6.100% Notes due 2065 (collectively, the \u201cNotes\u201d), pursuant to an underwriting agreement dated September 24, 2025 among Oracle and BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "On September 26, 2025, Oracle Corporation (\u201cOracle\u201d) consummated the issuance and sale of $3,000,000,000 aggregate principal amount of its 4.450% Notes due 2030, $3,000,000,000 aggregate principal amount of its 4.800% Notes due 2032, $4,000,000,000 aggregate principal amount of its 5.200% Notes due 2035, $2,500,000,000 aggregate principal amount of its 5.875% Notes due 2045, $3,500,000,000 aggregate principal amount of its 5.950% Notes due 2055 and $2,000,000,000 aggregate principal amount of its 6.100% Notes due 2065 (collectively, the \u201cNotes\u201d), pursuant to an underwriting agreement dated September 24, 2025 among Oracle and BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-019281",
+   "filingDate": "2025-02-03",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525019281/d927919d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On February 3, 2025, Oracle Corporation (\u201cOracle\u201d) consummated the issuance and sale of $500,000,000 aggregate principal amount of its Floating Rate Notes due 2028, $1,500,000,000 aggregate principal amount of its 4.800% Notes due 2028, $1,250,000,000 aggregate principal amount of its 5.250% Notes due 2032, $1,750,000,000 aggregate principal amount of its 5.500% Notes due 2035, $1,750,000,000 aggregate principal amount of its 6.000% Notes due 2055 and $1,000,000,000 aggregate principal amount of its 6.125% Notes due 2065 (collectively, the \u201cNotes\u201d), pursuant to an underwriting agreement dated January 30, 2025 among Oracle and BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "On February 3, 2025, Oracle Corporation (\u201cOracle\u201d) consummated the issuance and sale of $500,000,000 aggregate principal amount of its Floating Rate Notes due 2028, $1,500,000,000 aggregate principal amount of its 4.800% Notes due 2028, $1,250,000,000 aggregate principal amount of its 5.250% Notes due 2032, $1,750,000,000 aggregate principal amount of its 5.500% Notes due 2035, $1,750,000,000 aggregate principal amount of its 6.000% Notes due 2055 and $1,000,000,000 aggregate principal amount of its 6.125% Notes due 2065 (collectively, the \u201cNotes\u201d), pursuant to an underwriting agreement dated January 30, 2025 among Oracle and BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-227971",
+   "filingDate": "2024-09-27",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312524227971/d832518d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On September 27, 2024, Oracle Corporation (\u201cOracle\u201d) consummated the issuance and sale of $1,500,000,000 aggregate principal amount of its 4.200% Notes due 2029, $1,750,000,000 aggregate principal amount of its 4.700% Notes due 2034, $1,750,000,000 aggregate principal amount of its 5.375% Notes due 2054 and $1,250,000,000 aggregate principal amount of its 5.500% Notes due 2064 (collectively, the \u201cNotes\u201d), pursuant to an underwriting agreement dated September 25, 2024 among Oracle and BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "On September 27, 2024, Oracle Corporation (\u201cOracle\u201d) consummated the issuance and sale of $1,500,000,000 aggregate principal amount of its 4.200% Notes due 2029, $1,750,000,000 aggregate principal amount of its 4.700% Notes due 2034, $1,750,000,000 aggregate principal amount of its 5.375% Notes due 2054 and $1,250,000,000 aggregate principal amount of its 5.500% Notes due 2064 (collectively, the \u201cNotes\u201d), pursuant to an underwriting agreement dated September 25, 2024 among Oracle and BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm"
+}

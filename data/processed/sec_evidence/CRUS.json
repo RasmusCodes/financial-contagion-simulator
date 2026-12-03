@@ -1,0 +1,245 @@
+{
+ "id": "CRUS",
+ "name": "Cirrus Logic",
+ "cik": 772406,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000772406-26-000018",
+  "filingDate": "2026-05-21",
+  "reportDate": "2026-03-28",
+  "primaryDocument": "crus-20260328.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 2489374000.0,
+   "end": "2026-03-28",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000772406-26-000018",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "equity": {
+   "value": 2127996000.0,
+   "end": "2026-03-28",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000772406-26-000018",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "revenue": {
+   "value": 1997379000.0,
+   "end": "2026-03-28",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0000772406-26-000018",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "cost_of_revenue": {
+   "value": 943207000.0,
+   "end": "2026-03-28",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000772406-26-000018",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "operating_income": {
+   "value": 460380000.0,
+   "end": "2026-03-28",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000772406-26-000018",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "cash": {
+   "value": 800930000.0,
+   "end": "2026-03-28",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000772406-26-000018",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "short_term_investments": {
+   "value": 105235000.0,
+   "end": "2013-03-30",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0001193125-13-239492",
+   "form": "10-K",
+   "filed": "2013-05-29"
+  },
+  "long_term_debt": null,
+  "current_debt": null,
+  "inventory": {
+   "value": 240871000.0,
+   "end": "2026-03-28",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000772406-26-000018",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "receivables": {
+   "value": 220149000.0,
+   "end": "2026-03-28",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000772406-26-000018",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  },
+  "current_liabilities": {
+   "value": 194656000.0,
+   "end": "2026-03-28",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000772406-26-000018",
+   "form": "10-K",
+   "filed": "2026-05-21"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.39,
+   "end": "2026-03-28",
+   "customer": "crus:FoxconnMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.22,
+   "end": "2026-03-28",
+   "customer": "crus:LuxshareMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.41000000000000003,
+   "end": "2025-03-29",
+   "customer": "crus:FoxconnMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.27,
+   "end": "2025-03-29",
+   "customer": "crus:LuxshareMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.96,
+   "end": "2026-03-28",
+   "customer": "crus:TenLargestCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.96,
+   "end": "2025-03-29",
+   "customer": "crus:TenLargestCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.9500000000000001,
+   "end": "2024-03-30",
+   "customer": "crus:TenLargestCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.91,
+   "end": "2026-03-28",
+   "customer": "crus:AppleIncMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.89,
+   "end": "2025-03-29",
+   "customer": "crus:AppleIncMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.87,
+   "end": "2024-03-30",
+   "customer": "crus:AppleIncMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AAPL",
+   "sentences": [
+    "For fiscal years 2026, 2025, and 2024, we had one end customer, Apple Inc., who purchased through multiple contract manufacturers and represented approximately 91 percent, 89 percent, and 87 percent, of the Company\u2019s total net sales, respectively.",
+    "For the twelve-month periods ending March 28, 2026, March 29, 2025, and March 30, 2024, we had one end customer, Apple Inc., who purchased through multiple contract manufacturers and represented approximately 91 percent, 89 percent and 87 percent of the Company\u2019s total net sales, respectively."
+   ]
+  },
+  {
+   "counterparty": "FOXCONN",
+   "sentences": [
+    "Contract manufacturers aggregated at their parent level, that represented more than 10 percent of consolidated gross trade accounts receivable included Foxconn and Luxshare, representing 39 percent and 22 percent, respectively, of our consolidated gross trade accounts receivable as of the end of fiscal year 2026, and Foxconn and Luxshare, representing 41 percent and 27 percent, respectively, of our consolidated gross trade accounts receivable as of the end of fiscal year 2025."
+   ]
+  },
+  {
+   "counterparty": "GFS",
+   "sentences": [
+    "We use a variety of foundries in the production of wafers, primarily supplied by GLOBALFOUNDRIES Inc., (\"GlobalFoundries\") and Taiwan Semiconductor Manufacturing Company, Limited (\"TSMC\").",
+    "In fiscal year 2022, the Company entered into a Capacity Reservation and Wafer Supply Commitment Agreement with GlobalFoundries to reserve capacity and set wafer pricing for products purchased pursuant to the agreement through calendar year 2026.",
+    "\u2022Risks related to our long-term capacity reservation and wafer supply agreement with GlobalFoundries",
+    "Outside of our long-term supply agreement for wafer fabrication supply with GlobalFoundries, our outside foundries and assembly and test suppliers generally manufacture our products on a purchase order basis, and we have few other long-term supply arrangements with these suppliers.",
+    "We have a long-term capacity reservation and wafer supply agreement with GlobalFoundries, which includes obligations to purchase wafers from GlobalFoundries through calendar year 2026.",
+    "If our requirements are different from the number of wafers that we have committed to purchase from GlobalFoundries, or if GlobalFoundries is not able to satisfy our manufacturing requirements, our results of operations and financial condition could be adversely impacted."
+   ]
+  },
+  {
+   "counterparty": "TSM",
+   "sentences": [
+    "We use a variety of foundries in the production of wafers, primarily supplied by GLOBALFOUNDRIES Inc., (\"GlobalFoundries\") and Taiwan Semiconductor Manufacturing Company, Limited (\"TSMC\").",
+    "Although we seek to reduce our dependence on any one subcontractor, the substantial majority of our semiconductor wafers are manufactured by TSMC at fabs in Taiwan, and GlobalFoundries in Singapore and Germany."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "If one of our customers is listed on the BIS Entity List or another U.S. government sanctioned persons' list, we may be precluded from doing business with that customer.",
+    "Additionally, export restrictions imposed by the U.S. government, including the addition of licensing requirements by the United States Department of Commerce's Bureau of Industry and Security (\"BIS\") through the addition of companies to the BIS Entity List, as well as trade restrictions imposed by the U.S. related to goods imported from regions in China with records of forced labor and other human rights issues, may require us to suspend our business with certain international customers and/or manufacturing entities if we conclude or are notified by the U.S. government that such business presents a risk of noncompliance with U.S. regulations.",
+    "While we have in the past received licenses from the U.S. government to export certain items to companies on the BIS Entity List, there can be no assurances that we will be able to continue to obtain or maintain licenses for the manufacture or sale of future products or for other entities if the U.S government adds other companies to the BIS Entity List and/or subjects them to additional trade restrictions.",
+    "- further changes in U.S. trade policy, including potential adoption and expansion of trade restrictions, higher tariffs, or cross border taxation by the U.S. government involving other countries, particularly China, that might impact overall customer demand for our products or affect our ability to manufacture and/or sell our products overseas;"
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "On July 8, 2021, the Company entered into a second amended and restated credit agreement (the \"Second Amended Credit Agreement\") with Wells Fargo Bank, National Association, as administrative agent, and the lenders party thereto.",
+    "On March 20, 2023, the Company, entered into the First Amendment (the \"Amendment\") to its Second Amended Credit Agreement, with the lending institutions party thereto and Wells Fargo Bank, National Association, as administrative agent.",
+    "On March 20, 2023, the Company entered into the First Amendment (the \"Amendment\") to its Second Amended Credit Agreement, with the lending institutions party thereto and Wells Fargo Bank, National Association, as administrative agent.",
+    "On May 4, 2026, subsequent to fiscal 2026 year-end, the Company entered into a third amended and restated credit agreement (the \"Third Amended Credit Agreement\") with Wells Fargo Bank, National Association, as Administrative Agent, and the Lenders party thereto, which amended and restated the Second Amended Credit Agreement.",
+    "Second Amended and Restated Credit Agreement, entered July 8, 2021, among Cirrus Logic, Inc., the Lenders party thereto and Wells Fargo Bank, National Association, as a Lender and Administrative Agent (8)",
+    "First Amendment to the Second Amended and Restated Credit Agreement, dated as of March 20, 2023, with the Lending party thereto and Wells Fargo Bank, National Association, as administrative agent (12)"
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm"
+}

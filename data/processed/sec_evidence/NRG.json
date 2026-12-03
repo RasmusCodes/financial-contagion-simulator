@@ -1,0 +1,138 @@
+{
+ "id": "NRG",
+ "name": "NRG Energy",
+ "cik": 1013871,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001013871-26-000004",
+  "filingDate": "2026-02-24",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "nrg-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 29140000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001013871-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "equity": {
+   "value": 1681000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+   "accession": "0001013871-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "revenue": {
+   "value": 30713000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001013871-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "cost_of_revenue": {
+   "value": 6540000000.0,
+   "end": "2020-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001013871-21-000005",
+   "form": "10-K",
+   "filed": "2021-03-01"
+  },
+  "operating_income": {
+   "value": 1845000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001013871-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "cash": {
+   "value": 4708000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001013871-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 10892000000.0,
+   "end": "2024-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001013871-25-000006",
+   "form": "10-K",
+   "filed": "2025-02-26"
+  },
+  "current_debt": null,
+  "inventory": {
+   "value": 461000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001013871-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "receivables": {
+   "value": 4065000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001013871-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "current_liabilities": {
+   "value": 8029000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001013871-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "CEG",
+   "sentences": [
+    "Equity Purchase Agreement, dated May 31, 2023 by and among Constellation Energy Generation, LLC, as Buyer and Texas Genco GP, LLC, Texas Genco LP, LLC, together, Seller.",
+    "Amendment No.1 to Equity Purchase Agreement dated September 29, 2023 by and among Constellation Energy Generation, LLC. as Buyer and Texas Genco GP, LLC, together, Seller",
+    "Amendment No. 2 to Equity Purchase Agreement dated November 1, 2023 by and among Constellation Energy Generation, LLC. as Buyer and Texas Genco GP, LLC, together, Seller",
+    "Amendment No. 3 to Equity Purchase Agreement dated November 1, 2023 by and among Constellation Energy Generation, LLC. as Buyer and Texas Genco GP, LLC, together, Seller"
+   ]
+  },
+  {
+   "counterparty": "GEV",
+   "sentences": [
+    "On February 13, 2025, NRG signed a strategic Project Development Agreement with GE Vernova (\u201cGEV\u201d) and Kiewit\u2019s subsidiary, TIC, to develop and construct up to 5.4 GW of new gas-fired, combined cycle generation projects."
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "On the Acquisition Closing Date, Lightning remained party to a credit agreement (the \u201cLightning Credit Agreement\u201d) with Morgan Stanley Senior Funding, Inc. as administrative agent and collateral agent and various lenders and issuing banks from time to time party thereto.",
+    "Amendment No. 1 to Credit Agreement, dated February 18, 2025, by and among Lightning Power, LLC, the subsidiary guarantors party thereto, each of the lenders party thereto and Morgan Stanley Senior Funding, Inc. as administrative agent, collateral agent and replacement lender, and included as Exhibit A thereto a clean, conformed copy of Lightning Credit Agreement.**"
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "The Company had no customer that comprised more than 10% of the Company's consolidated revenues for the year ended December 31, 2025.",
+  "The Company had no customer that comprised more than 10% of the Company's consolidated revenues during the years ended December 31, 2025, 2024 and 2023."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000004/nrg-20251231.htm"
+}

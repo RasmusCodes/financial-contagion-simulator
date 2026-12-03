@@ -1,0 +1,565 @@
+{
+ "id": "SMCI",
+ "name": "Super Micro Computer",
+ "cik": 1375365,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001375365-26-000022",
+  "filingDate": "2026-08-31",
+  "reportDate": "2026-06-30",
+  "primaryDocument": "smci-20260630.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 29945467000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001375365-26-000022",
+   "form": "10-K",
+   "filed": "2026-08-31"
+  },
+  "equity": {
+   "value": 14479452000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001375365-26-000022",
+   "form": "10-K",
+   "filed": "2026-08-31"
+  },
+  "revenue": {
+   "value": 2484929000.0,
+   "end": "2017-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001375365-19-000039",
+   "form": "10-K",
+   "filed": "2019-05-17"
+  },
+  "cost_of_revenue": {
+   "value": 34835821000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001375365-26-000022",
+   "form": "10-K",
+   "filed": "2026-08-31"
+  },
+  "operating_income": {
+   "value": 2770486000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001375365-26-000022",
+   "form": "10-K",
+   "filed": "2026-08-31"
+  },
+  "cash": {
+   "value": 7521474000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001375365-26-000022",
+   "form": "10-K",
+   "filed": "2026-08-31"
+  },
+  "short_term_investments": {
+   "value": 23110000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0001375365-26-000022",
+   "form": "10-K",
+   "filed": "2026-08-31"
+  },
+  "long_term_debt": {
+   "value": 120179000.0,
+   "end": "2023-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001375365-23-000036",
+   "form": "10-K",
+   "filed": "2023-08-28"
+  },
+  "current_debt": {
+   "value": 42554000.0,
+   "end": "2014-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001445305-14-003958",
+   "form": "10-K",
+   "filed": "2014-09-15"
+  },
+  "inventory": {
+   "value": 12895949000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001375365-26-000022",
+   "form": "10-K",
+   "filed": "2026-08-31"
+  },
+  "receivables": {
+   "value": 6125414000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001375365-26-000022",
+   "form": "10-K",
+   "filed": "2026-08-31"
+  },
+  "current_liabilities": {
+   "value": 7160106000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001375365-26-000022",
+   "form": "10-K",
+   "filed": "2026-08-31"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.631,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "smci:PurchasesTotalMember",
+   "risk_type": "us-gaap:SupplierConcentrationRiskMember",
+   "other_dims": {
+    "ShareBasedGoodsAndNonemployeeServicesTransactionBySupplierAxis": "smci:SupplierOneMember"
+   }
+  },
+  {
+   "value": 0.644,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "smci:PurchasesTotalMember",
+   "risk_type": "us-gaap:SupplierConcentrationRiskMember",
+   "other_dims": {
+    "ShareBasedGoodsAndNonemployeeServicesTransactionBySupplierAxis": "smci:SupplierOneMember"
+   }
+  },
+  {
+   "value": 0.654,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "smci:PurchasesTotalMember",
+   "risk_type": "us-gaap:SupplierConcentrationRiskMember",
+   "other_dims": {
+    "ShareBasedGoodsAndNonemployeeServicesTransactionBySupplierAxis": "smci:SupplierOneMember"
+   }
+  },
+  {
+   "value": 0.021,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:CostOfGoodsTotalMember",
+   "risk_type": "us-gaap:SupplierConcentrationRiskMember",
+   "other_dims": {
+    "ShareBasedGoodsAndNonemployeeServicesTransactionBySupplierAxis": "smci:AblecomAndCompuwareMember",
+    "RelatedPartyTransactionsByRelatedPartyAxis": "us-gaap:RelatedPartyMember"
+   }
+  },
+  {
+   "value": 0.033,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:CostOfGoodsTotalMember",
+   "risk_type": "us-gaap:SupplierConcentrationRiskMember",
+   "other_dims": {
+    "ShareBasedGoodsAndNonemployeeServicesTransactionBySupplierAxis": "smci:AblecomAndCompuwareMember",
+    "RelatedPartyTransactionsByRelatedPartyAxis": "us-gaap:RelatedPartyMember"
+   }
+  },
+  {
+   "value": 0.043,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:CostOfGoodsTotalMember",
+   "risk_type": "us-gaap:SupplierConcentrationRiskMember",
+   "other_dims": {
+    "ShareBasedGoodsAndNonemployeeServicesTransactionBySupplierAxis": "smci:AblecomAndCompuwareMember",
+    "RelatedPartyTransactionsByRelatedPartyAxis": "us-gaap:RelatedPartyMember"
+   }
+  },
+  {
+   "value": 0.23,
+   "end": "2026-06-30",
+   "customer": "smci:CustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.171,
+   "end": "2026-06-30",
+   "customer": "smci:CustomerTwoMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.125,
+   "end": "2025-06-30",
+   "customer": "smci:CustomerThreeMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.334,
+   "end": "2025-06-30",
+   "customer": "smci:CustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.136,
+   "end": "2025-06-30",
+   "customer": "smci:CustomerTwoMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.7090000000000001,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.594,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.109,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TH"
+   }
+  },
+  {
+   "value": 0.68,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.281,
+   "end": "2026-06-30",
+   "customer": "smci:CustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.209,
+   "end": "2025-06-30",
+   "customer": "smci:CustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.115,
+   "end": "2025-06-30",
+   "customer": "smci:CustomerTwoMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.113,
+   "end": "2025-06-30",
+   "customer": "smci:CustomerThreeMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.111,
+   "end": "2025-06-30",
+   "customer": "smci:CustomerFourMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.2,
+   "end": "2024-06-30",
+   "customer": "smci:CustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.9440000000000001,
+   "end": "2026-06-30",
+   "customer": "smci:CompuwareMember",
+   "benchmark": "smci:PowerSuppliesPurchasedBenchmarkMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "RelatedPartyTransactionsByRelatedPartyAxis": "us-gaap:RelatedPartyMember"
+   }
+  },
+  {
+   "value": 0.946,
+   "end": "2025-06-30",
+   "customer": "smci:CompuwareMember",
+   "benchmark": "smci:PowerSuppliesPurchasedBenchmarkMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "RelatedPartyTransactionsByRelatedPartyAxis": "us-gaap:RelatedPartyMember"
+   }
+  },
+  {
+   "value": 0.966,
+   "end": "2024-06-30",
+   "customer": "smci:CompuwareMember",
+   "benchmark": "smci:PowerSuppliesPurchasedBenchmarkMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "RelatedPartyTransactionsByRelatedPartyAxis": "us-gaap:RelatedPartyMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "INTC",
+   "sentences": [
+    "Giordano also held roles as corporate secretary and vice president and managing director of Intel Capital where she provided primary legal support to the president of Intel Capital, Intel\u2019s global investment organization that makes equity investments and handles acquisitions, divestitures and other strategic transactions."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "On December 29, 2025, we entered into a credit agreement (the \u201cCredit Agreement\u201d) with JPMorgan Chase Bank, N.A., (\u201cJP Morgan\u201d) as administrative agent and collateral agent, and a syndicate of lenders, which provides for a revolving credit facility of up to $2,000.0 million (the \u201cRevolving Credit Facility\u201d), including a $200.0 million letter of credit sub-limit and a $150.0 million same-day borrowing sub-limit, with an option to increase total commitments by up to $1,000.0 million subject to certain conditions.",
+    "Credit Agreement, dated as of December 29, 2025, by and among Super Micro Computer, Inc., various financial institutions from time to time party thereto as lenders, and JPMorgan Chase Bank, N.A., as administrative agent and collateral agent (Incorporated by reference to Exhibit 10.1 from the Company\u2019s Current Report on Form 8-K (Commission File No. 001-33383) filed with the Securities and Exchange Commission on January 2, 2026)",
+    "Amendment No.1 to the Credit Agreement, dated as of January 26, 2026, by and among Super Micro Computer, Inc. and JPMorgan Chase Bank, N.A., as administrative agent and collateral agent (Incorporated by reference to Exhibit 10.1 from the Company\u2019s Current Report on Form 8-K (Commission File No. 001-33383) filed with the Securities and Exchange Commission on January 29, 2026)",
+    "Amendment No. 2 to the Credit Agreement, dated as of June 10, 2026, by and among Super Micro Computer, Inc. and JPMorgan Chase Bank, N.A., as administrative agent and collateral agent."
+   ]
+  },
+  {
+   "counterparty": "MU",
+   "sentences": [
+    "On August 11, 2026, Netlist filed a similar complaint with the USITC against Micron and certain downstream customers, including the Company, alleging that certain Micron memory products infringe Netlist patents and seeking a limited exclusion order, cease-and-desist orders and a bond."
+   ]
+  },
+  {
+   "counterparty": "MUFG",
+   "sentences": [
+    "On July 16, 2025, we entered into a Receivables Purchase Agreement (as amended, supplemented or otherwise modified from time to time, the \u201cReceivables Purchase Agreement\u201d), by and among, us, as seller and guarantor, MUFG Bank, Ltd.",
+    "(\u201cMUFG\u201d), Cr\u00e9dit Agricole Corporate and Investment Bank, and certain other entities from time to time party thereto as purchasers (the \u201cPurchasers\u201d), and MUFG as administrative agent (in such capacity, the \u201cAdministrative Agent\u201d).",
+    "Receivables Purchase Agreement, dated as of July 16, 2025, by and among Super Micro Computer, Inc., MUFG Bank, Ltd., Cr\u00e9dit Agricole Corporate and Investment Bank, and certain other entities from time to time party thereto (Incorporated by reference to Exhibit 10.1 from the Company\u2019s Current Report on Form 8-K (Commission File No. 001-33383) filed with the Securities and Exchange Commission on July 21, 2025)"
+   ]
+  },
+  {
+   "counterparty": "NVDA",
+   "sentences": [
+    "\u2022We announced support for, and expanded rack-scale manufacturing and liquid-cooling capacity for, the upcoming NVIDIA Vera Rubin platform, including the NVIDIA Vera Rubin NVL72 and NVIDIA HGX Rubin NVL8 systems, and introduced DCBBS Blueprints for these platforms designed to scale AI data centers from a 5 megawatt (\u201cMW\u201d) to a 1 gigawatt (\"GW\") power envelope;"
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "For the fiscal year ended June 30, 2026, sales to one customer represented 28.1% of total net sales.",
+  "For the fiscal year ended June 30, 2024, sales to one customer represented 20.0% of total net sales."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-269703",
+   "filingDate": "2026-06-12",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375365/000119312526269703/d45696d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "On June 10, 2026, the Company entered into Amendment No. 2 (\u201cAmendment No. 2\u201d) to the Credit Agreement, dated December 29, 2025 (as amended by Amendment No. 1, dated as of January 26, 2026 and as amended, restated, supplemented or otherwise modified from time to time, the \u201cCredit Agreement\u201d), by and among the Company, as lead borrower, the various financial institutions from time to time party thereto, as lenders, and JPMorgan Chase Bank, N.A., as administrative agent and collateral agent.",
+      "Amendment No. 2 to the Credit Agreement, dated as of June 10, 2026, by and among Super Micro Computer, Inc. and JPMorgan Chase Bank, N.A., as administrative agent and collateral agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001375365-26-000005",
+   "filingDate": "2026-01-29",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000005/smci-20260126.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "On January 26, 2026, Super Micro Computer, Inc, a Delaware corporation (the \u201cCompany\u201d) entered into Amendment #1 (the \u201cAmendment\u201d) to the Credit Agreement (as amended and as it may be restated, supplemented and/or otherwise modified from time to time, the \u201cCredit Agreement\u201d) dated December 29, 2025 by and among the Company as the lead borrower, the additional borrowers from time to time party thereto, the various financial institutions from time to time party thereto, as lenders, and JPMorgan Chase Bank, N.A., as administrative agent and collateral agent (in such capacities, the \u201cAdministrative Agent\u201d).",
+      "Amendment No. 1 to the Credit Agreement, dated as of January 26, 2026, by and among Super Micro Computer, Inc. and JPMorgan Chase Bank, N.A., as administrative agent and collateral agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001375365-26-000001",
+   "filingDate": "2026-01-02",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000001/smci-20251229.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into a Credit Agreement (the \u201cCredit Agreement\u201d) by and among the Company, as the lead borrower, the additional borrowers from time to time party thereto, the various financial institutions from time to time party thereto, as lenders, and JPMorgan Chase Bank, N.A., as administrative agent and collateral agent (in such capacities, the \u201cAdministrative Agent\u201d).",
+      "Credit Agreement, dated as of December 29, 2025, by and among Super Micro Computer, Inc., various financial institutions from time to time party thereto as lenders, and JPMorgan Chase Bank, N.A., as administrative agent and collateral agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001375365-25-000022",
+   "filingDate": "2025-07-21",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536525000022/smci-20250716.htm",
+   "candidates": [
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into a Receivables Purchase Agreement (as amended, supplemented or otherwise modified from time to time, the \u201cReceivables Purchase Agreement\u201d), by and among, the Company, as seller and guarantor, MUFG Bank, Ltd.",
+      "(\u201cMUFG\u201d), Cr\u00e9dit Agricole Corporate and Investment Bank, and certain other entities from time to time party thereto as purchasers (the \u201cPurchasers\u201d), and MUFG as administrative agent (in such capacity, the \u201cAdministrative Agent\u201d).",
+      "Receivables Purchase Agreement, dated as of July 16, 2025, by and among Super Micro Computer, Inc., MUFG Bank, Ltd., Cr\u00e9dit Agricole Corporate and Investment Bank, and certain other entities from time to time party thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001375365-25-000020",
+   "filingDate": "2025-06-27",
+   "items": "1.01,2.03,3.02,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536525000020/smci-20250623.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "On June 23, 2025, in connection with the pricing of the Convertible Notes, the Company entered into privately negotiated capped call transactions (the \u201cBase Capped Call Transactions\u201d) with each of Bank of Montreal, Barclays Bank PLC, BNP Paribas, Citibank, N.A., Cr\u00e9dit Agricole Corporate and Investment Bank, Royal Bank of Canada, Mizuho Markets Americas LLC and The Toronto-Dominion Bank (collectively, the \u201cCapped Call Counterparties\u201d)."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On June 23, 2025, in connection with the pricing of the Convertible Notes, the Company entered into privately negotiated capped call transactions (the \u201cBase Capped Call Transactions\u201d) with each of Bank of Montreal, Barclays Bank PLC, BNP Paribas, Citibank, N.A., Cr\u00e9dit Agricole Corporate and Investment Bank, Royal Bank of Canada, Mizuho Markets Americas LLC and The Toronto-Dominion Bank (collectively, the \u201cCapped Call Counterparties\u201d)."
+     ]
+    },
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "On June 23, 2025, in connection with the pricing of the Convertible Notes, the Company entered into privately negotiated capped call transactions (the \u201cBase Capped Call Transactions\u201d) with each of Bank of Montreal, Barclays Bank PLC, BNP Paribas, Citibank, N.A., Cr\u00e9dit Agricole Corporate and Investment Bank, Royal Bank of Canada, Mizuho Markets Americas LLC and The Toronto-Dominion Bank (collectively, the \u201cCapped Call Counterparties\u201d)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001375365-24-000035",
+   "filingDate": "2024-09-30",
+   "items": "1.01,2.03,3.03,5.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536524000035/smci-20240927.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into a Ninth Amendment to Loan and Security Agreement (the \u201cABL Amendment\u201d), by and among the Company, the lenders party thereto, and Bank of America, N.A., as administrative agent for the lenders, which amends the Loan and Security Agreement, dated as of April 19, 2018 (as amended, the \u201cABL Agreement\u201d).",
+      "In addition, on September 27, 2024, the Company entered into Amendment No. 1 to Term Loan Credit Agreement (the \u201cTerm Loan Amendment\u201d), by and among the Company, the lenders party thereto, and Bank of America, N.A., as administrative agent for the lenders (as amended, the \u201cTerm Loan Agreement\u201d).",
+      "Ninth Amendment to Loan and Security Agreement, dated September 27, 2024, by and among the Company, the lenders party thereto, and Bank of America, N.A., as administrative agent for the lenders",
+      "Amendment No. 1 to Term Loan Credit Agreement, dated September 27, 2024, by and among the Company, the lenders party thereto, and Bank of America, N.A., as administrative agent for the lenders"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001375365-24-000029",
+   "filingDate": "2024-08-19",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536524000029/smci-20240815.htm",
+   "candidates": [
+    {
+     "counterparty": "INTC",
+     "sentences": [
+      "Giordano also held roles as vice president and managing director of Intel Capital where she provided primary legal support to the president of Intel Capital, Intel\u2019s global investment organization that makes equity investments and handles acquisitions, divestitures and other strategic transactions."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001375365-24-000027",
+   "filingDate": "2024-07-22",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536524000027/smci-20240719.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into a Term Loan Credit Agreement (the \u201cTerm Loan Agreement\u201d), by and among the Company, the lenders party thereto (the \u201cLenders\u201d), and Bank of America, N.A., as the administrative agent.",
+      "In addition, on July 19, 2024, the Company entered into an Eighth Amendment to Loan and Security Agreement, by and among the Company, the lenders party thereto, and Bank of America, N.A., as administrative agent for the lenders, which amends the Loan and Security Agreement, dated as of April 19, 2018 (as amended, the \u201cABL Agreement\u201d) to, among other things, allow for the Company\u2019s entry into and borrowing under the Term Loan Facility.",
+      "Term Loan Credit Agreement, dated July 19, 2024, by and among the Company, the Lenders, and Bank of America, N.A. as the administrative agent",
+      "Eighth Amendment to Loan and Security Agreement, dated July 19, 2024, by and among the Company, the lenders party thereto, and Bank of America, N.A., as administrative agent for the lenders"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001375365-24-000020",
+   "filingDate": "2024-03-22",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536524000020/smci-20240319.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Goldman Sachs & Co.",
+      "Underwriting Agreement, dated March 19, 2024, by and between Super Micro Computer, Inc. and Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001375365-24-000015",
+   "filingDate": "2024-02-22",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536524000015/smci-20240221.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into a Seventh Amendment to Loan and Security Agreement (the \u201cAgreement\u201d) dated April 19, 2018, by and among the Company, as Borrower, the lenders party thereto (the \u201cLenders\u201d) and Bank of America, N.A., as administrative agent for the Lenders to amend certain financial covenants of the Agreement to allow for the Company\u2019s proposed offering of convertible senior notes as described below and the entry into capped call transactions in connection therewith.",
+      "Seventh Amendment to Loan and Security Agreement, dated as of February 21, 2024, by and among the Company, as Borrower, the Lenders party thereto and Bank of America, N.A., as administrative agent for the Lenders."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm"
+}

@@ -1,0 +1,429 @@
+{
+ "id": "APLD",
+ "name": "Applied Digital",
+ "cik": 1144879,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001144879-26-000048",
+  "filingDate": "2026-07-29",
+  "reportDate": "2026-05-31",
+  "primaryDocument": "apld-20260531.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 9929312000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001144879-26-000048",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  },
+  "equity": {
+   "value": 1717476000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001144879-26-000048",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  },
+  "revenue": {
+   "value": 611311000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001144879-26-000048",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  },
+  "cost_of_revenue": {
+   "value": 396858000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001144879-26-000048",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  },
+  "operating_income": {
+   "value": -236462000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001144879-26-000048",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  },
+  "cash": {
+   "value": 1591988000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001144879-26-000048",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 7190000.0,
+   "end": "2022-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001628280-22-023816",
+   "form": "10-K",
+   "filed": "2022-08-29"
+  },
+  "current_debt": null,
+  "inventory": null,
+  "receivables": {
+   "value": 56309000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001144879-26-000048",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  },
+  "current_liabilities": {
+   "value": 1162856000.0,
+   "end": "2026-05-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001144879-26-000048",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.59,
+   "end": "2026-05-31",
+   "customer": "apld:CustomerAMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.25,
+   "end": "2026-05-31",
+   "customer": "apld:CustomerBMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.59,
+   "end": "2025-05-31",
+   "customer": "apld:CustomerBMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.62,
+   "end": "2024-05-31",
+   "customer": "apld:CustomerBMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2026-05-31",
+   "customer": "apld:CustomerCMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.28,
+   "end": "2025-05-31",
+   "customer": "apld:CustomerCMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2024-05-31",
+   "customer": "apld:CustomerDMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "CMI",
+   "sentences": [
+    "Employment Agreement, effective as of November 1, 2021, by and between the Company and Wes Cummins.",
+    "Amendment No. 1 to Executive Employment Agreement, dated as of September 25, 2023, by and between the Company and Wes Cummins.",
+    "Executive Employment Agreement, dated October 10, 2024, by and between Applied Digital Corporation and Wes Cummins (Incorporated by reference to Exhibit 10.3 to the Company's Current Report on Form 8-K, filed with the SEC on October 15, 2024)."
+   ]
+  },
+  {
+   "counterparty": "CRWV",
+   "sentences": [
+    "On May 28, 2025, our subsidiaries APLD ELN-02 LLC and APLD ELN-03 LLC each entered into a data center lease (the \"ELN-02 Lease\" and the \"ELN-03 Lease\u201d) with CoreWeave, Inc.",
+    "On August 28, 2025, our subsidiary APLD ELN-02 C LLC entered into a third lease (the \u201cBuilding 4 Lease\u201d) with CoreWeave for an additional 150 MW, bringing the total contracted capacity at Polaris Forge 1 under our CoreWeave leases to 400 MW.",
+    "On March 30, 2026, as a result of an internal restructuring at CoreWeave, the ELN-02 Lease was amended and the ELN-03 Lease was assigned, in each case, to a wholly owned subsidiary of CoreWeave, CoreWeave Compute Acquisition Co.",
+    "Each lease is a direct, long-term agreement with CoreWeave or an investment-grade hyperscaler, is structured",
+    "On May 28, 2025, APLD ELN-02 LLC and APLD ELN-03 LLC, our subsidiaries, each entered into a data center lease (the \u201cELN-02 Lease\u201d and the \u201cELN-03 Lease\u201d) with CoreWeave, Inc.",
+    "On March 30, 2026, the Company and CoreWeave amended the ELN-02 Lease to suspend the term for two of the four data halls covered by the lease (the \u201cELN-02 Lease Amendment\u201d) and the Company entered into a new datacenter lease with CoreWeave Compute Acquisition Co."
+   ]
+  },
+  {
+   "counterparty": "GS",
+   "sentences": [
+    "On May 1, 2026, APLD ComputeCo 3 LLC (\"APLD ComputeCo 3\"), a subsidiary of the Company, and APLD ComputeCo 3's wholly owned subsidiaries as subsidiary guarantors entered into a Credit and Guaranty Agreement with Goldman Sachs Bank USA, as administrative agent and as collateral agent (in such capacity, the \u201cBridge Facility Collateral Agent\u201d) and the Lenders party thereto, providing for a bridge loan facility in an aggregate principal amount of $300 million (the \u201cBridge Facility\u201d).",
+    "On May 1, 2026, as described above, our subsidiary APLD ComputeCo 3 entered into a Credit and Guaranty Agreement with Goldman Sachs Bank USA, providing for a bridge loan facility in an aggregate principal amount of $300.0 million.",
+    "The 2031 6.750% Notes were sold pursuant to the terms of a purchase agreement, dates as of March 3, 2026, entered into by and among APLD ComputeCo 2, the subsidiary guarantors thereto and Goldman Sachs & Co.",
+    "On May 1, 2026, the Company's subsidiary APLD ComputeCo 3 LLC (\"APLD ComputeCo 3\"), along with APLD ComputeCo 3's wholly owned subsidiaries as subsidiary guarantors, entered into a Credit and Guaranty Agreement with Goldman Sachs Bank USA, as administrative agent and as collateral agent (in such capacity, the \u201cBridge Facility Collateral Agent\u201d), and the Lenders party thereto, providing for a bridge loan facility in an aggregate principal amount of $300 million (the \u201cBridge Facility\u201d)."
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "The 2030 9.250% Notes were sold pursuant to the terms of a purchase agreement, dated as of November 13, 2025 and as amended thereafter, entered into by and among APLD ComputeCo, the subsidiary guarantors party thereto (the \u201cSubsidiary Guarantors\u201d) and Morgan Stanley & Co."
+   ]
+  },
+  {
+   "counterparty": "SMFG",
+   "sentences": [
+    "Concurrently with the closing of the 2030 9.250% Notes Offering, we repaid in full the aggregate principal balance plus accrued interest under the Credit and Guaranty Agreement, dated as of February 11, 2025, by and among APLD HPC Holdings LLC, the Subsidiary Guarantors thereunder (as defined therein), the lenders party thereto and Sumitomo Mitsui Banking Corporation (\u201cSMBC\u201d), as administrative agent.",
+    "(2)The SMBC Loan was guaranteed by APLD HPC TopCo LLC, a wholly-owned subsidiary of the Company, and was secured by a continuing security interest in all of the membership interests of the borrower, APLD HPC Holdings LLC, including a mortgage on certain properties as defined in the collateral agency, security and depositary agreement.",
+    "Credit and Guaranty Agreement, dated as of February 11, 2025, by and among APLD HPC Holdings LLC, the Subsidiary Guarantors, the Lenders and Sumitomo Mitsui Banking Corporation (Incorporated by reference to Exhibit 10.1 to the Company's Current Report on Form 8-K, filed with the SEC on February 13, 2025).",
+    "Pledge Agreement, dated as of February 11, 2025, by and among APLD HPC Holdings LLC, APLD HPC TopCo LLC and Sumitomo Mitsui Banking Corporation (Incorporated by reference to Exhibit 10.2 to the Company's Current Report on Form 8-K, filed with the SEC on February 13, 2025).",
+    "Collateral Agency, Security and Depositary Agreement, dated as of February 11, 2025, by and among APLD HPC Holdings LLC, the Subsidiary Guarantors and Sumitomo Mitsui Banking Corporation (Incorporated by reference to Exhibit 10.4 to the Company's Current Report on Form 8-K, filed with the SEC on February 13, 2025)."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "On June 2, 2025, we entered into a Sales Agreement with Northland Securities, Inc. and Wells Fargo Securities, LLC (the \u201cJune 2025 Sales Agreement\").",
+    "On June 2, 2025, the Company entered into a Sales Agreement with Northland Securities, Inc. and Wells Fargo Securities, LLC (the \u201cJune 2025 Sales Agreement\u201d), pursuant to which, up to $200,000,000 of shares of the Company's common stock may be issued if and when sold.",
+    "CoreWeave concurrently assigned the remaining portion of the CoreWeave Warrant to acquire up to 6,531,260 shares of the Company's common stock to Jane Street (the \u201cJane Street CW Warrant\u201d), and on or around May 15, 2026, Jane Street assigned all of its right, title and interest in and to the Jane Street CW Warrant to Wells Fargo Bank, National Association (\"WFBNA\").",
+    "On October 31, 2025, MEC assigned the Macquarie Warrants and its rights under the Registration Rights Agreement in connection therewith to Jane Street Global Trading, LLC (\u201cJane Street\u201d) and on or around May 15, 2026, Jane Street assigned all of its right, title and interest in and to Macquarie Warrants to Wells Fargo Bank, National Association (\"WFBNA\")."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "During fiscal year 2026, this business segment was comprised of one customer accounting for 59% of our total revenue from continuing operations.",
+  "No other customers accounted for more than 10% of revenue.",
+  "During fiscal year 2026, this business segment was comprised of one customer accounting for 25% of our revenue from continuing operations.",
+  "No other customers accounted for more than 10% of revenue."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001493152-26-030333",
+   "filingDate": "2026-06-26",
+   "items": "1.01,2.03,3.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226030333/form8-k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "Credit Agreement, dated as of May 29, 2026, by and between Applied Digital Corporation, APLD Intermediate Holdco LLC, the lenders party thereto, First National Bank of Omaha and Goldman Sachs Lending Partners LLC."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001493152-26-028899",
+   "filingDate": "2026-06-16",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226028899/form8-k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "under the Credit and Guaranty Agreement with Goldman Sachs Bank USA, as administrative agent and as collateral agent and the lenders"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001493152-26-027979",
+   "filingDate": "2026-06-09",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226027979/form8-k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "(ii) repay the aggregate principal balance plus any accrued interest under the Credit and Guaranty Agreement with Goldman Sachs Bank"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001493152-26-027857",
+   "filingDate": "2026-06-09",
+   "items": "7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226027857/form8-k.htm",
+   "candidates": [
+    {
+     "counterparty": "CRWV",
+     "sentences": [
+      "2026, to assign the lease with CoreWeave, Inc. for ELN-04 (as defined below) to a CoreWeave, Inc. subsidiary, if that subsidiary achieves"
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "The Credit Facility was arranged by Goldman Sachs Lending Partners LLC"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001493152-26-009538",
+   "filingDate": "2026-03-10",
+   "items": "1.01,2.03,5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226009538/form8-k.htm",
+   "candidates": [
+    {
+     "counterparty": "ORCL",
+     "sentences": [
+      "Dakota currently leased to Oracle, as well as the \u201cProject Accounts\u201d (including but not limited to the Debt Service Reserve"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001493152-26-008772",
+   "filingDate": "2026-03-04",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226008772/form8-k.htm",
+   "candidates": [
+    {
+     "counterparty": "ORCL",
+     "sentences": [
+      "IT load at Polaris Forge 2, its AI Factory campus in Harwood, North Dakota currently leased to Oracle, as well as the \u201cProject"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001493152-26-008549",
+   "filingDate": "2026-03-02",
+   "items": "7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226008549/form8-k.htm",
+   "candidates": [
+    {
+     "counterparty": "ORCL",
+     "sentences": [
+      "in Harwood, North Dakota currently leased to Oracle, as well as the \u201cProject Accounts\u201d (including but not limited to the"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001493152-26-002580",
+   "filingDate": "2026-01-16",
+   "items": "5.02,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226002580/form8-k.htm",
+   "candidates": [
+    {
+     "counterparty": "DELL",
+     "sentences": [
+      "Zhang was on the investment team at MSD Capital, Michael Dell\u2019s family office, where he focused on both private and public"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001493152-25-024479",
+   "filingDate": "2025-11-20",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225024479/form8-k.htm",
+   "candidates": [
+    {
+     "counterparty": "SMFG",
+     "sentences": [
+      "the lenders party thereto and Sumitomo Mitsui Banking Corporation, as administrative agent and as collateral agent, fund debt"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001493152-25-013210",
+   "filingDate": "2025-09-12",
+   "items": "1.01,2.03,3.02,5.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225013210/form8-k.htm",
+   "candidates": [
+    {
+     "counterparty": "CRWV",
+     "sentences": [
+      "our obligations under our leases with key customers, including without limitation, the datacenter leases with CoreWeave; our ability"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001493152-25-012458",
+   "filingDate": "2025-08-29",
+   "items": "1.01,3.02,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225012458/form8-k.htm",
+   "candidates": [
+    {
+     "counterparty": "CRWV",
+     "sentences": [
+      "and CoreWeave entered into a third datacenter lease (the \u201cBuilding 4 Lease\u201d) for the full capacity of Building 4 at Polaris",
+      "capacity leased by CoreWeave at Polaris Forge 1 to 400MW.",
+      "August 28, 2025, in connection with the entry into the Building 4 Lease, the Company issued to CoreWeave a warrant (the \u201cBuilding",
+      "warrant issued to CoreWeave on May 28, 2025, in connection with the datacenter leases entered into for Building 2 and Building 3."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001641172-25-013199",
+   "filingDate": "2025-06-02",
+   "items": "1.01,3.02,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000164117225013199/form8-k.htm",
+   "candidates": [
+    {
+     "counterparty": "CRWV",
+     "sentences": [
+      "each entered into a datacenter lease (together, the \u201cDatacenter Leases\u201d) with CoreWeave, Inc.",
+      "to the terms of the Datacenter Leases, the Company is bound to provide CoreWeave customary service levels and may be penalized with customary",
+      "addition, CoreWeave has the right to terminate any affected Datacenter Lease, if, subject to certain limited exclusions and procedural",
+      "Upon such termination, CoreWeave\u2019s obligations as to such terminated Datacenter Lease"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001493152-25-006049",
+   "filingDate": "2025-02-12",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225006049/form8-k.htm",
+   "candidates": [
+    {
+     "counterparty": "SMFG",
+     "sentences": [
+      "and Sumitomo Mitsui Banking Corporation, as Administrative Agent (in such capacity, the \u201cAdministrative Agent\u201d) and as Collateral",
+      "the Borrower, the Subsidiary Guarantors, the Administrative Agent, the Collateral Agent, and Sumitomo Mitsui Banking Corporation, as"
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm"
+}

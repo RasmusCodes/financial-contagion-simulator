@@ -1,0 +1,243 @@
+{
+ "id": "FTAI",
+ "name": "FTAI Aviation",
+ "cik": 1590364,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-26-012940",
+  "filingDate": "2026-02-27",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "ftai-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 4373758000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-012940",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "equity": {
+   "value": 334174000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-26-012940",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "revenue": {
+   "value": 2507409000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001628280-26-012940",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "cost_of_revenue": {
+   "value": 1349719000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001628280-26-012940",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "operating_income": null,
+  "cash": {
+   "value": 300476000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001628280-26-012940",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 3448891000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001628280-26-012940",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "current_debt": {
+   "value": 0.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001628280-26-012940",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "inventory": {
+   "value": 1193773000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001628280-26-012940",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "receivables": {
+   "value": 209907000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001628280-26-012940",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "current_liabilities": {
+   "value": 399875000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001628280-26-012940",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.13,
+   "end": "2025-12-31",
+   "customer": "ftai:CustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "ftai:AerospaceProductsSegmentMember"
+   }
+  },
+  {
+   "value": 0.1,
+   "end": "2025-12-31",
+   "customer": "ftai:CustomerTwoMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "ftai:AerospaceProductsSegmentMember"
+   }
+  },
+  {
+   "value": 0.23,
+   "end": "2025-12-31",
+   "customer": "ftai:CustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "ftai:AerospaceProductsSegmentMember"
+   }
+  },
+  {
+   "value": 0.34,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.11,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:IE"
+   }
+  },
+  {
+   "value": 0.31,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.16,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:IE"
+   }
+  },
+  {
+   "value": 0.47000000000000003,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.22,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:PropertyPlantAndEquipmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.17,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:PropertyPlantAndEquipmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.12,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:PropertyPlantAndEquipmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:IT"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Third Amended and Restated Credit Agreement, dated as of May 22, 2024, between the Company, the lenders and issuing banks from time to time party thereto and JPMorgan Chase Bank, N.A., as administrative agent."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Tariffs, sanctions and other restrictions imposed by the U.S. government, and the potential for further regulatory changes, may create regulatory uncertainty and adversely affect the investment strategies and the profitability of the 2025 Partnership and future partnerships.",
+    "Section 3(a)(1)(C) of the Investment Company Act defines an investment company as any issuer that is engaged or proposes to engage in the business of investing, reinvesting, owning, holding or trading in securities and owns or proposes to acquire investment securities having a value exceeding 40% of the value of the issuer\u2019s total assets (exclusive of U.S. government securities and cash items) on an unconsolidated basis.",
+    "Excluded from the term \u201cinvestment securities,\u201d among other things, are U.S. government securities and securities issued by majority-owned subsidiaries that are not themselves investment companies and are not relying on the exception from the definition of investment company for certain privately-offered investment vehicles set forth in Section 3(c)(1) or Section 3(c)(7) of the Investment Company Act.",
+    "The Investment Company Act may limit our and our subsidiaries\u2019 ability to enter into financing leases and engage in other types of financial activity because less than 40% of the value of our and our subsidiaries\u2019 total assets (exclusive of U.S. government securities and cash items) on an unconsolidated basis can consist of \u201cinvestment securities.\u201d"
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "No single customer or lessee accounted for greater than 10% of total revenue during the years ended December 31, 2024 and 2023.",
+  "As of December 31, 2025, there was one customer in the Aerospace Products segment that represented 23% of total accounts receivable, net.",
+  "As of December 31, 2024 no single customer or lessee accounted for greater than 10% of total accounts receivable, net."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1590364/000162828026012940/ftai-20251231.htm"
+}

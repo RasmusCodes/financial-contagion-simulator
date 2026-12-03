@@ -1,0 +1,3383 @@
+{
+ "schema": "fcsim.network/1",
+ "id": "industrial-datacenters",
+ "title": "Data centers and their power supply",
+ "description": "Data centers and their power supply: relationships disclosed in SEC filings (10-K / 20-F / 8-K), each with its verbatim sentence and accession number; balance sheets from XBRL. Unnamed customers stay unnamed; commodity exposures are labelled assumptions.",
+ "as_of": "2026-11",
+ "currency": "USD millions",
+ "provenance": {
+  "datasets": [
+   "curated_relationships",
+   "sec_evidence_summary"
+  ]
+ },
+ "nodes": [
+  {
+   "id": "MSFT",
+   "name": "Microsoft",
+   "kind": "company",
+   "sector": "cloud",
+   "country": "",
+   "attrs": {
+    "total_assets": 758376.0,
+    "equity": 442387.0,
+    "revenue": 62484.0,
+    "cogs": 34261.0,
+    "short_term_debt": 9227.0,
+    "long_term_debt": 31067.0,
+    "inventory": 1397.0,
+    "receivables": 80876.0,
+    "liquid_assets": 76843.0,
+    "contribution_margin": 0.45168363100953846,
+    "inventory_weeks": 2.1203117247015557,
+    "floating_debt": 9227.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-06-30 (0001193125-26-323660)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-06-30 (0001193125-26-323660)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2010-06-30 (0001193125-10-171791)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2017-06-30 (0001564590-17-014900)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2026-06-30 (0001193125-26-323660)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2026-06-30 (0001193125-26-323660)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-06-30 (0001193125-26-323660)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-06-30 (0001193125-26-323660)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "AMZN",
+   "name": "Amazon",
+   "kind": "company",
+   "sector": "cloud",
+   "country": "",
+   "attrs": {
+    "total_assets": 818042.0,
+    "equity": 411065.0,
+    "revenue": 716924.0,
+    "cogs": 356414.0,
+    "short_term_debt": 2748.0,
+    "long_term_debt": 65648.0,
+    "inventory": 38325.0,
+    "receivables": 67729.0,
+    "liquid_assets": 123029.0,
+    "contribution_margin": 0.5028566486824266,
+    "inventory_weeks": 5.5915311968665655,
+    "floating_debt": 2748.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001018724-26-000004)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001018724-26-000004)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-31 (0001018724-26-000004)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-31 (0001018724-26-000004)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001018724-26-000004)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001018724-26-000004)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001018724-26-000004)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001018724-26-000004)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "GOOGL",
+   "name": "Alphabet",
+   "kind": "company",
+   "sector": "cloud",
+   "country": "",
+   "attrs": {
+    "total_assets": 595281.0,
+    "equity": 415265.0,
+    "revenue": 402836.0,
+    "cogs": 162535.0,
+    "short_term_debt": 1996.0,
+    "long_term_debt": 46547.0,
+    "inventory": 2670.0,
+    "receivables": 62886.0,
+    "liquid_assets": 126843.0,
+    "contribution_margin": 0.5965231508603998,
+    "inventory_weeks": 0.8542160150121512,
+    "floating_debt": 1996.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001652044-26-000018)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001652044-26-000018)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001652044-26-000018)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0001652044-26-000018)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001652044-26-000018)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001652044-26-000018)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2022-12-31 (0001652044-23-000016)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001652044-26-000018)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "META",
+   "name": "Meta Platforms",
+   "kind": "company",
+   "sector": "cloud",
+   "country": "",
+   "attrs": {
+    "total_assets": 366021.0,
+    "equity": 217243.0,
+    "revenue": 40653.0,
+    "cogs": 36175.0,
+    "long_term_debt": 58744.0,
+    "receivables": 19769.0,
+    "liquid_assets": 81592.0,
+    "contribution_margin": 0.11015177231692617
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001628280-26-003942)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001628280-26-003942)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2017-12-31 (0001326801-18-000009)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0001628280-26-003942)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001628280-26-003942)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001628280-26-003942)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)"
+   }
+  },
+  {
+   "id": "ORCL",
+   "name": "Oracle",
+   "kind": "company",
+   "sector": "cloud",
+   "country": "",
+   "attrs": {
+    "total_assets": 261759.0,
+    "equity": 42508.0,
+    "revenue": 67357.0,
+    "cogs": 2057.0,
+    "short_term_debt": 7199.0,
+    "long_term_debt": 0.0,
+    "inventory": 303.0,
+    "receivables": 10385.0,
+    "liquid_assets": 31894.0,
+    "contribution_margin": 0.9,
+    "inventory_weeks": 7.6596985901798735,
+    "floating_debt": 7199.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-05-31 (0001193125-26-277521)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-05-31 (0001193125-26-277521)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2026-05-31 (0001193125-26-277521)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2011-05-31 (0001193125-11-174819)",
+    "short_term_debt": "SEC XBRL us-gaap:DebtCurrent FY ending 2026-05-31 (0001193125-26-277521)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2022-05-31 (0001564590-22-023675)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-05-31 (0000950170-25-087926)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-05-31 (0001193125-26-277521)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "CRWV",
+   "name": "CoreWeave",
+   "kind": "company",
+   "sector": "neocloud",
+   "country": "",
+   "attrs": {
+    "total_assets": 49302.0,
+    "equity": 3335.0,
+    "revenue": 5131.0,
+    "cogs": 1453.0,
+    "short_term_debt": 6708.0,
+    "long_term_debt": 14665.0,
+    "receivables": 3169.0,
+    "liquid_assets": 3161.0,
+    "contribution_margin": 0.7168193334632625,
+    "floating_debt": 6708.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001769628-26-000104)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001769628-26-000104)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-31 (0001769628-26-000104)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-31 (0001769628-26-000104)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001769628-26-000104)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001769628-26-000104)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001769628-26-000104)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "NBIS",
+   "name": "Nebius Group",
+   "kind": "company",
+   "sector": "neocloud",
+   "country": "",
+   "attrs": {
+    "total_assets": 12430.6,
+    "equity": 4594.0,
+    "revenue": 529.8,
+    "cogs": 166.2,
+    "short_term_debt": 24.5,
+    "long_term_debt": 4103.2,
+    "receivables": 720.3,
+    "liquid_assets": 3731.861733825398,
+    "contribution_margin": 0.6862967157417893,
+    "floating_debt": 24.5
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001104659-26-052948)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001104659-26-052948)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001104659-26-052948)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0001104659-26-052948)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001104659-26-052948)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001104659-26-052948)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001104659-26-052948)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "IREN",
+   "name": "IREN",
+   "kind": "company",
+   "sector": "neocloud",
+   "country": "",
+   "attrs": {
+    "total_assets": 15790.039,
+    "equity": 4185.613,
+    "revenue": 707.007,
+    "cogs": 219.706,
+    "short_term_debt": 169.37,
+    "long_term_debt": 7423.574,
+    "receivables": 21.062,
+    "liquid_assets": 5895.591,
+    "contribution_margin": 0.6892449438265816,
+    "floating_debt": 169.37
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-06-30 (0001878848-26-000052)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-06-30 (0001878848-26-000052)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2026-06-30 (0001878848-26-000052)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2026-06-30 (0001878848-26-000052)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2026-06-30 (0001878848-26-000052)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2026-06-30 (0001878848-26-000052)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-06-30 (0001878848-26-000052)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "FLUIDSTACK",
+   "name": "Fluidstack",
+   "kind": "company",
+   "sector": "neocloud",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {}
+  },
+  {
+   "id": "EQIX",
+   "name": "Equinix",
+   "kind": "company",
+   "sector": "data center REIT",
+   "country": "",
+   "attrs": {
+    "total_assets": 40141.0,
+    "equity": 14156.0,
+    "revenue": 5998.545,
+    "cogs": 4508.0,
+    "short_term_debt": 1299.0,
+    "long_term_debt": 15334.0,
+    "receivables": 1001.0,
+    "liquid_assets": 3227.0,
+    "contribution_margin": 0.24848442413952052,
+    "floating_debt": 1299.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001101239-26-000032)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001101239-26-000032)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2020-12-31 (0001628280-21-002563)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0001101239-26-000032)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001101239-26-000032)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2024-12-31 (0001628280-25-005126)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001101239-26-000032)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "DLR",
+   "name": "Digital Realty",
+   "kind": "company",
+   "sector": "data center REIT",
+   "country": "",
+   "attrs": {
+    "total_assets": 49410.468,
+    "equity": 22925.663,
+    "revenue": 6112.692,
+    "long_term_debt": 2940.21,
+    "liquid_assets": 3451.647
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001104659-26-015365)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001104659-26-015365)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001104659-26-015365)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2011-12-31 (0001193125-12-082659)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments"
+   }
+  },
+  {
+   "id": "APLD",
+   "name": "Applied Digital",
+   "kind": "company",
+   "sector": "data center developer",
+   "country": "",
+   "attrs": {
+    "total_assets": 9929.312,
+    "equity": 1717.476,
+    "revenue": 611.311,
+    "cogs": 396.858,
+    "long_term_debt": 7.19,
+    "receivables": 56.309,
+    "liquid_assets": 1591.988,
+    "contribution_margin": 0.35080834468871
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-05-31 (0001144879-26-000048)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-05-31 (0001144879-26-000048)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2026-05-31 (0001144879-26-000048)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2026-05-31 (0001144879-26-000048)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2022-05-31 (0001628280-22-023816)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-05-31 (0001144879-26-000048)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)"
+   }
+  },
+  {
+   "id": "CIFR",
+   "name": "Cipher Mining",
+   "kind": "company",
+   "sector": "data center developer",
+   "country": "",
+   "attrs": {
+    "total_assets": 4291.908,
+    "equity": 805.535,
+    "revenue": 223.942,
+    "cogs": 81.216,
+    "short_term_debt": 37.793,
+    "long_term_debt": 2711.648,
+    "receivables": 0.098,
+    "liquid_assets": 798.290342,
+    "contribution_margin": 0.6373346670119941,
+    "floating_debt": 37.793
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001819989-26-000009)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001819989-26-000009)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001819989-26-000009)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0001819989-26-000009)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001819989-26-000009)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001819989-26-000009)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2022-12-31 (0000950170-23-007793)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "HUT",
+   "name": "Hut 8",
+   "kind": "company",
+   "sector": "data center developer",
+   "country": "",
+   "attrs": {
+    "total_assets": 2753.72,
+    "equity": 1421.925,
+    "revenue": 235.118,
+    "cogs": 107.774,
+    "short_term_debt": 64.965,
+    "long_term_debt": 235.62,
+    "receivables": 31.122,
+    "liquid_assets": 44.914,
+    "contribution_margin": 0.5416174006243674,
+    "floating_debt": 64.965
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001104659-26-019392)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001104659-26-019392)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-31 (0001104659-26-019392)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0001104659-26-019392)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2024-12-31 (0001558370-25-001996)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2024-12-31 (0001558370-25-001996)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001104659-26-019392)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "GLXY",
+   "name": "Galaxy Digital",
+   "kind": "company",
+   "sector": "data center developer",
+   "country": "",
+   "attrs": {
+    "total_assets": 11348.081,
+    "equity": 1955.735,
+    "revenue": 60406.728,
+    "receivables": 34.012,
+    "liquid_assets": 1955.309
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001859392-26-000016)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001859392-26-000016)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001859392-26-000016)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001859392-26-000016)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments"
+   }
+  },
+  {
+   "id": "CORZ",
+   "name": "Core Scientific",
+   "kind": "company",
+   "sector": "data center developer",
+   "country": "",
+   "attrs": {
+    "total_assets": 2347.644,
+    "equity": -962.74,
+    "revenue": 319.019,
+    "cogs": 281.121,
+    "receivables": 1.025,
+    "liquid_assets": 311.378,
+    "contribution_margin": 0.11879543224698223
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001628280-26-013305)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001628280-26-013305)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001628280-26-013305)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0001628280-26-013305)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2024-12-31 (0001628280-25-008302)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)"
+   }
+  },
+  {
+   "id": "WULF",
+   "name": "TeraWulf",
+   "kind": "company",
+   "sector": "data center developer",
+   "country": "",
+   "attrs": {
+    "total_assets": 6558.182,
+    "equity": 140.445,
+    "revenue": 168.455,
+    "cogs": 82.663,
+    "short_term_debt": 46.316,
+    "long_term_debt": 3052.24,
+    "inventory": 1.644975,
+    "receivables": 1.212,
+    "liquid_assets": 3266.389,
+    "contribution_margin": 0.5092873467691669,
+    "inventory_weeks": 1.0347882365750094,
+    "floating_debt": 46.316
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001083301-26-000031)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001083301-26-000031)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001083301-26-000031)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-31 (0001083301-26-000031)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001083301-26-000031)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001083301-26-000031)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2020-12-31 (0001437749-21-004835)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001083301-26-000031)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "VRT",
+   "name": "Vertiv",
+   "kind": "company",
+   "sector": "power and cooling",
+   "country": "",
+   "attrs": {
+    "total_assets": 12212.4,
+    "equity": 3941.3,
+    "revenue": 0.0,
+    "cogs": 6514.7,
+    "short_term_debt": 20.9,
+    "long_term_debt": 2892.1,
+    "inventory": 1456.5,
+    "receivables": 3109.0,
+    "liquid_assets": 1728.4,
+    "inventory_weeks": 11.62570801418331,
+    "floating_debt": 20.9
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001674101-26-000008)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001674101-26-000008)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2019-12-31 (0001104659-20-032055)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-31 (0001674101-26-000008)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001674101-26-000008)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001674101-26-000008)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001674101-26-000008)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001674101-26-000008)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "ETN",
+   "name": "Eaton",
+   "kind": "company",
+   "sector": "electrical equipment",
+   "country": "",
+   "attrs": {
+    "total_assets": 41251.0,
+    "equity": 19425.0,
+    "revenue": 0.0,
+    "cogs": 17131.0,
+    "short_term_debt": 1.0,
+    "long_term_debt": 8024.0,
+    "inventory": 4721.0,
+    "liquid_assets": 803.0,
+    "inventory_weeks": 14.330278442589458,
+    "floating_debt": 1.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001551182-26-000007)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001551182-26-000007)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2016-12-31 (0001551182-17-000014)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0001551182-26-000007)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2025-12-31 (0001551182-26-000007)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2014-12-31 (0001551182-15-000007)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001551182-26-000007)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "GEV",
+   "name": "GE Vernova",
+   "kind": "company",
+   "sector": "power equipment",
+   "country": "",
+   "attrs": {
+    "total_assets": 63016.0,
+    "equity": 11178.0,
+    "revenue": 38068.0,
+    "cogs": 30533.0,
+    "short_term_debt": 63.0,
+    "inventory": 10429.0,
+    "contribution_margin": 0.19793527372071032,
+    "inventory_weeks": 17.76137294075263,
+    "floating_debt": 63.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001996810-26-000015)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001996810-26-000015)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-31 (0001996810-26-000015)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-31 (0001996810-26-000015)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2025-12-31 (0001996810-26-000015)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001996810-26-000015)",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "BE",
+   "name": "Bloom Energy",
+   "kind": "company",
+   "sector": "power equipment",
+   "country": "",
+   "attrs": {
+    "total_assets": 4396.711,
+    "equity": 768.641,
+    "revenue": 2023.994,
+    "cogs": 1436.594,
+    "short_term_debt": 4.153,
+    "long_term_debt": 2613.726,
+    "inventory": 643.306,
+    "receivables": 371.796,
+    "liquid_assets": 2454.108,
+    "contribution_margin": 0.29021825163513326,
+    "inventory_weeks": 23.2855712887566,
+    "floating_debt": 4.153
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001628280-26-006516)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001628280-26-006516)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001628280-26-006516)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0001628280-26-006516)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001628280-26-006516)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001628280-26-006516)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001628280-26-006516)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001628280-26-006516)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "CAT",
+   "name": "Caterpillar",
+   "kind": "company",
+   "sector": "machinery",
+   "country": "",
+   "attrs": {
+    "total_assets": 98585.0,
+    "equity": 21318.0,
+    "revenue": 67589.0,
+    "cogs": 44752.0,
+    "short_term_debt": 5514.0,
+    "long_term_debt": 30696.0,
+    "inventory": 18135.0,
+    "receivables": 10920.0,
+    "liquid_assets": 9980.0,
+    "contribution_margin": 0.33788042432940274,
+    "inventory_weeks": 21.07213085448695,
+    "floating_debt": 5514.0,
+    "commodity_exposure": {
+     "steel": -0.08
+    }
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000018230-26-000008)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest FY ending 2025-12-31 (0000018230-26-000008)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0000018230-26-000008)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0000018230-26-000008)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2025-12-31 (0000018230-26-000008)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0000018230-26-000008)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0000018230-26-000008)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0000018230-26-000008)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon",
+    "commodity_exposure": "hypothetical: typical cost or revenue share of the commodity, not from the filings"
+   }
+  },
+  {
+   "id": "CMI",
+   "name": "Cummins",
+   "kind": "company",
+   "sector": "machinery",
+   "country": "",
+   "attrs": {
+    "total_assets": 33992.0,
+    "equity": 12349.0,
+    "revenue": 33670.0,
+    "cogs": 25154.0,
+    "short_term_debt": 94.0,
+    "long_term_debt": 1630.0,
+    "inventory": 5822.0,
+    "liquid_assets": 2865.0,
+    "contribution_margin": 0.25292545292545293,
+    "inventory_weeks": 12.035620577244176,
+    "floating_debt": 94.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000026172-26-000009)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000026172-26-000009)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0000026172-26-000009)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0000026172-26-000009)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0000026172-26-000009)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2013-12-31 (0000026172-14-000008)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0000026172-26-000009)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "POWL",
+   "name": "Powell Industries",
+   "kind": "company",
+   "sector": "electrical equipment",
+   "country": "",
+   "attrs": {
+    "total_assets": 1658.551,
+    "equity": 836.913,
+    "revenue": 448.716,
+    "cogs": 863.264,
+    "short_term_debt": 0.0,
+    "long_term_debt": 0.0,
+    "inventory": 116.69,
+    "receivables": 351.37,
+    "liquid_assets": 860.825,
+    "contribution_margin": 0.05,
+    "inventory_weeks": 7.028996923305037,
+    "floating_debt": 0.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-09-30 (0000080420-26-000143)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-09-30 (0000080420-26-000143)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2018-09-30 (0000080420-18-000036)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2026-09-30 (0000080420-26-000143)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2022-09-30 (0000080420-22-000036)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2022-09-30 (0000080420-22-000036)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-09-30 (0000080420-26-000143)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-09-30 (0000080420-26-000143)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "MOD",
+   "name": "Modine",
+   "kind": "company",
+   "sector": "cooling",
+   "country": "",
+   "attrs": {
+    "total_assets": 2674.6,
+    "equity": 1194.5,
+    "revenue": 1352.5,
+    "cogs": 2450.0,
+    "short_term_debt": 0.5,
+    "long_term_debt": 141.892,
+    "inventory": 506.1,
+    "receivables": 731.0,
+    "liquid_assets": 73.5,
+    "contribution_margin": 0.05,
+    "inventory_weeks": 10.741714285714286,
+    "floating_debt": 0.5
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-03-31 (0001104659-26-066795)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-03-31 (0001104659-26-066795)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2016-03-31 (0001140361-16-067258)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2026-03-31 (0001104659-26-066795)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2013-03-31 (0001140361-13-023524)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2012-03-31 (0001140361-12-030062)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-03-31 (0001104659-26-066795)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-03-31 (0001104659-26-066795)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "HUBB",
+   "name": "Hubbell",
+   "kind": "company",
+   "sector": "electrical equipment",
+   "country": "",
+   "attrs": {
+    "total_assets": 8228.8,
+    "equity": 3847.9,
+    "revenue": 5844.6,
+    "cogs": 3780.5,
+    "short_term_debt": 15.0,
+    "long_term_debt": 2036.3,
+    "inventory": 1083.8,
+    "liquid_assets": 497.9,
+    "contribution_margin": 0.3531636040105397,
+    "inventory_weeks": 14.907446105012562,
+    "floating_debt": 15.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001628280-26-007500)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001628280-26-007500)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-31 (0001628280-26-007500)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-31 (0001628280-26-007500)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2023-12-31 (0001628280-25-005311)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001628280-26-007500)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001628280-26-007500)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "CEG",
+   "name": "Constellation Energy",
+   "kind": "company",
+   "sector": "utility",
+   "country": "",
+   "attrs": {
+    "total_assets": 57249.0,
+    "equity": 14517.0,
+    "revenue": 25533.0,
+    "short_term_debt": 92.0,
+    "long_term_debt": 7250.0,
+    "inventory": 1736.0,
+    "receivables": 4266.0,
+    "liquid_assets": 3641.0,
+    "floating_debt": 92.0,
+    "commodity_exposure": {
+     "natural_gas": -0.15
+    }
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001868275-26-000032)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001868275-26-000032)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001868275-26-000032)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001868275-26-000032)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001868275-26-000032)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001868275-26-000032)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001868275-26-000032)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon",
+    "commodity_exposure": "hypothetical: typical cost or revenue share of the commodity, not from the filings"
+   }
+  },
+  {
+   "id": "VST",
+   "name": "Vistra",
+   "kind": "company",
+   "sector": "utility",
+   "country": "",
+   "attrs": {
+    "total_assets": 41550.0,
+    "equity": 5097.0,
+    "revenue": 17738.0,
+    "short_term_debt": 1800.0,
+    "long_term_debt": 17043.0,
+    "inventory": 970.0,
+    "receivables": 2323.0,
+    "liquid_assets": 785.0,
+    "floating_debt": 1800.0,
+    "commodity_exposure": {
+     "natural_gas": -0.25
+    }
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001692819-26-000006)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001692819-26-000006)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001692819-26-000006)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2025-12-31 (0001692819-26-000006)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0001692819-26-000006)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2024-12-31 (0001692819-25-000013)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001692819-26-000006)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon",
+    "commodity_exposure": "hypothetical: typical cost or revenue share of the commodity, not from the filings"
+   }
+  },
+  {
+   "id": "TLN",
+   "name": "Talen Energy",
+   "kind": "company",
+   "sector": "utility",
+   "country": "",
+   "attrs": {
+    "total_assets": 10905.0,
+    "equity": 1093.0,
+    "revenue": 2581.0,
+    "short_term_debt": 29.0,
+    "long_term_debt": 6782.0,
+    "inventory": 278.0,
+    "receivables": 160.0,
+    "liquid_assets": 689.0,
+    "floating_debt": 29.0,
+    "commodity_exposure": {
+     "natural_gas": -0.25
+    }
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001622536-26-000017)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001622536-26-000017)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001622536-26-000017)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001622536-26-000017)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001622536-26-000017)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001622536-26-000017)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001622536-26-000017)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon",
+    "commodity_exposure": "hypothetical: typical cost or revenue share of the commodity, not from the filings"
+   }
+  },
+  {
+   "id": "D",
+   "name": "Dominion Energy",
+   "kind": "company",
+   "sector": "utility",
+   "country": "",
+   "attrs": {
+    "total_assets": 115857.0,
+    "equity": 29083.0,
+    "revenue": 16506.0,
+    "short_term_debt": 3078.0,
+    "long_term_debt": 30948.0,
+    "receivables": 2531.0,
+    "liquid_assets": 250.0,
+    "floating_debt": 3078.0,
+    "commodity_exposure": {
+     "natural_gas": -0.15
+    }
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001193125-26-063120)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001193125-26-063120)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001193125-26-063120)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2017-12-31 (0001193125-18-059578)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2017-12-31 (0001193125-18-059578)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001193125-26-063120)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon",
+    "commodity_exposure": "hypothetical: typical cost or revenue share of the commodity, not from the filings"
+   }
+  },
+  {
+   "id": "AEP",
+   "name": "American Electric Power",
+   "kind": "company",
+   "sector": "utility",
+   "country": "",
+   "attrs": {
+    "total_assets": 114460.0,
+    "equity": 31138.0,
+    "revenue": 21876.0,
+    "short_term_debt": 3194.0,
+    "long_term_debt": 44128.0,
+    "receivables": 2867.0,
+    "liquid_assets": 417.0,
+    "floating_debt": 3194.0,
+    "commodity_exposure": {
+     "natural_gas": -0.12
+    }
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000004904-26-000013)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000004904-26-000013)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0000004904-26-000013)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0000004904-26-000013)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0000004904-26-000013)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0000004904-26-000013)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon",
+    "commodity_exposure": "hypothetical: typical cost or revenue share of the commodity, not from the filings"
+   }
+  },
+  {
+   "id": "ETR",
+   "name": "Entergy",
+   "kind": "company",
+   "sector": "utility",
+   "country": "",
+   "attrs": {
+    "total_assets": 71890.73,
+    "equity": 16923.076,
+    "revenue": 12946.686,
+    "short_term_debt": 2375.14,
+    "long_term_debt": 27902.021,
+    "receivables": 1393.455,
+    "liquid_assets": 1928.916,
+    "floating_debt": 2375.14,
+    "commodity_exposure": {
+     "natural_gas": -0.15
+    }
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000065984-26-000174)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000065984-26-000174)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0000065984-26-000174)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0000065984-26-000174)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0000065984-26-000174)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2023-12-31 (0000065984-24-000012)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon",
+    "commodity_exposure": "hypothetical: typical cost or revenue share of the commodity, not from the filings"
+   }
+  },
+  {
+   "id": "PWR",
+   "name": "Quanta Services",
+   "kind": "company",
+   "sector": "grid contractor",
+   "country": "",
+   "attrs": {
+    "total_assets": 24926.901,
+    "equity": 8938.249,
+    "revenue": 28479.697,
+    "cogs": 24204.616,
+    "short_term_debt": 32.224,
+    "long_term_debt": 1040.532,
+    "inventory": 370.372,
+    "receivables": 6847.091,
+    "liquid_assets": 439.508,
+    "contribution_margin": 0.15010977820445204,
+    "inventory_weeks": 0.795688888433512,
+    "floating_debt": 32.224
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001050915-26-000006)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001050915-26-000006)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-31 (0001050915-26-000006)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-31 (0001050915-26-000006)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2018-12-31 (0001050915-19-000014)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2018-12-31 (0001050915-19-000014)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001050915-26-000006)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001050915-26-000006)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "JPM",
+   "name": "JPMorgan Chase",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 4424900.0,
+    "equity": 362438.0,
+    "revenue": 182447.0,
+    "short_term_debt": 64776.0,
+    "long_term_debt": 267889.0,
+    "liquid_assets": 278793.0,
+    "floating_debt": 64776.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001628280-26-008131)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001628280-26-008131)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001628280-26-008131)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2025-12-31 (0001628280-26-008131)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2013-12-31 (0000019617-14-000289)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "BAC",
+   "name": "Bank of America",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 3411738.0,
+    "equity": 303243.0,
+    "revenue": 113097.0,
+    "short_term_debt": 45999.0,
+    "long_term_debt": 317816.0,
+    "liquid_assets": 161560.0,
+    "floating_debt": 45999.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000070858-26-000157)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000070858-26-000157)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0000070858-26-000157)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2013-12-31 (0000070858-14-000012)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0000070858-26-000157)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "C",
+   "name": "Citigroup",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 2657202.0,
+    "equity": 212291.0,
+    "revenue": 85225.0,
+    "cogs": 17495.0,
+    "short_term_debt": 51878.0,
+    "long_term_debt": 315827.0,
+    "liquid_assets": 188105.0,
+    "contribution_margin": 0.7947198591962452,
+    "floating_debt": 51878.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000831001-26-000011)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000831001-26-000011)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0000831001-26-000011)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2020-12-31 (0000831001-21-000042)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2025-12-31 (0000831001-26-000011)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0000831001-26-000011)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "WFC",
+   "name": "Wells Fargo",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 2148631.0,
+    "equity": 181117.0,
+    "revenue": 85063.0,
+    "short_term_debt": 18323.0,
+    "long_term_debt": 174712.0,
+    "floating_debt": 18323.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000072971-26-000133)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000072971-26-000133)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2019-12-31 (0000072971-20-000217)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2025-12-31 (0000072971-26-000133)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0000072971-26-000133)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "GS",
+   "name": "Goldman Sachs",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 1809320.0,
+    "equity": 124972.0,
+    "short_term_debt": 69709.0,
+    "long_term_debt": 236027.0,
+    "liquid_assets": 164259.0,
+    "floating_debt": 69709.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000886982-26-000091)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000886982-26-000091)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2024-12-31 (0000886982-25-000005)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2018-12-31 (0001193125-19-050198)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "MS",
+   "name": "Morgan Stanley",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 1420270.0,
+    "equity": 111632.0,
+    "revenue": 34275.0,
+    "short_term_debt": 24241.0,
+    "long_term_debt": 341681.0,
+    "liquid_assets": 111695.0,
+    "floating_debt": 24241.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000895421-26-000086)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000895421-26-000086)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2014-12-31 (0001193125-15-071980)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2020-12-31 (0000895421-22-000400)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0000895421-26-000086)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "MUFG",
+   "name": "Mitsubishi UFJ Financial Group",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 2668268.6268040785,
+    "equity": 122717.64176563607,
+    "revenue": 74404.16678772015,
+    "short_term_debt": 60766.25564885496,
+    "long_term_debt": 153516.7361007667,
+    "liquid_assets": 17857.204660303203,
+    "floating_debt": 60766.25564885496
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-03-31 (0001628280-26-047095); JPY at ECB reference rates (cross via EUR)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-03-31 (0001628280-26-047095); JPY at ECB reference rates (cross via EUR)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2026-03-31 (0001628280-26-047095); JPY at ECB reference rates (cross via EUR)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2019-03-31 (0001193125-19-191525); JPY at ECB reference rates (cross via EUR)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2012-03-31 (0001193125-12-309692); JPY at ECB reference rates (cross via EUR)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "SMFG",
+   "name": "Sumitomo Mitsui Financial Group",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 1955300.2673576733,
+    "equity": 93896.38463919259,
+    "liquid_assets": 503607.7296163366
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL ifrs-full:Assets FY ending 2025-03-31 (0001193125-25-149706); JPY at ECB reference rates (cross via EUR)",
+    "equity": "SEC XBRL ifrs-full:EquityAttributableToOwnersOfParent FY ending 2020-03-31 (0001193125-20-179718); JPY at ECB reference rates (cross via EUR)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments"
+   }
+  },
+  {
+   "id": "MFG",
+   "name": "Mizuho Financial Group",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 1848907.1591068215,
+    "equity": 68086.6242619554,
+    "revenue": 55138.86307868477,
+    "long_term_debt": 130651.11756257157,
+    "liquid_assets": 439848.5687014087
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-03-31 (0001193125-26-283791); JPY at ECB reference rates (cross via EUR)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-03-31 (0001193125-26-283791); JPY at ECB reference rates (cross via EUR)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2026-03-31 (0001193125-26-283791); JPY at ECB reference rates (cross via EUR)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2026-03-31 (0001193125-26-283791); JPY at ECB reference rates (cross via EUR)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments"
+   }
+  },
+  {
+   "id": "BX",
+   "name": "Blackstone",
+   "kind": "nonbank_financial",
+   "sector": "private credit",
+   "country": "",
+   "attrs": {
+    "total_assets": 47708.975,
+    "equity": 8665.526,
+    "revenue": 14450.265,
+    "long_term_debt": 12576.587,
+    "liquid_assets": 2631.241
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001193125-26-082531)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001193125-26-082531)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001193125-26-082531)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0001193125-26-082531)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments"
+   }
+  },
+  {
+   "id": "APO",
+   "name": "Apollo Global Management",
+   "kind": "nonbank_financial",
+   "sector": "private credit",
+   "country": "",
+   "attrs": {
+    "total_assets": 460949.0,
+    "equity": 23341.0,
+    "revenue": 32049.0,
+    "long_term_debt": 13364.0,
+    "liquid_assets": 8980.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001858681-26-000013)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001858681-26-000013)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001858681-26-000013)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0001858681-26-000013)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments"
+   }
+  },
+  {
+   "id": "OWL",
+   "name": "Blue Owl Capital",
+   "kind": "nonbank_financial",
+   "sector": "private credit",
+   "country": "",
+   "attrs": {
+    "total_assets": 12467.684,
+    "equity": 2205.362,
+    "revenue": 567.754,
+    "long_term_debt": 3324.426,
+    "liquid_assets": 194.512
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001823945-26-000009)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001823945-26-000009)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001823945-26-000009)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0001823945-26-000009)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments"
+   }
+  },
+  {
+   "id": "KKR",
+   "name": "KKR",
+   "kind": "nonbank_financial",
+   "sector": "private credit",
+   "country": "",
+   "attrs": {
+    "total_assets": 410144.072,
+    "equity": 30902.561,
+    "revenue": 19464.307,
+    "long_term_debt": 36914.472,
+    "liquid_assets": 5363.009
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001404912-26-000007)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001404912-26-000007)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001404912-26-000007)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2021-12-31 (0001404912-22-000004)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments"
+   }
+  },
+  {
+   "id": "APLD:CUSTOMER_A",
+   "name": "Unnamed customer A of Applied Digital",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "APLD:CUSTOMER_B",
+   "name": "Unnamed customer B of Applied Digital",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "APLD:CUSTOMER_C",
+   "name": "Unnamed customer C of Applied Digital",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "BE:CUSTOMER_A",
+   "name": "Unnamed customer A of Bloom Energy",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "BE:CUSTOMER_B",
+   "name": "Unnamed customer B of Bloom Energy",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "BE:CUSTOMER_C",
+   "name": "Unnamed customer C of Bloom Energy",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "DLR:CUSTOMER_A",
+   "name": "Unnamed customer A of Digital Realty",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "NBIS:CUSTOMER_A",
+   "name": "Unnamed customer A of Nebius Group",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "NBIS:CUSTOMER_B",
+   "name": "Unnamed customer B of Nebius Group",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "WFC",
+   "target": "AEP",
+   "type": "credit_facility",
+   "amount": 4000.0,
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "American Electric Power 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000013/aep-20251231.htm",
+     "accession": "0000004904-26-000013",
+     "date": "2026-02-12",
+     "quote": "$4,000,000,000 Credit Agreement dated March 31, 2021 among AEP, Initial Lenders and Wells Fargo Bank National Association as Administrative Agent.",
+     "note": "Wells Fargo is administrative agent; 4,000 is the whole facility (exhibit list; later amended/extended), not Wells Fargo share"
+    }
+   ],
+   "attrs": {
+    "notes": "Wells Fargo is administrative agent; 4,000 is the whole facility (exhibit list; later amended/extended), not Wells Fargo share"
+   }
+  },
+  {
+   "source": "SMFG",
+   "target": "AEP",
+   "type": "credit_facility",
+   "amount": 500.0,
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "American Electric Power 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000013/aep-20251231.htm",
+     "accession": "0000004904-26-000013",
+     "date": "2026-02-12",
+     "quote": "April 19, 2022 Amendment and extension to $500,000,000 Credit Agreement dated January 19, 2021 among PSO, Initial Lenders and Sumitomo Mitsui Banking Corporation as Administrative Agent.",
+     "note": "Borrower is AEP subsidiary PSO (Public Service Co of Oklahoma); SMBC is administrative agent; 500 is whole facility, not SMBC share"
+    }
+   ],
+   "attrs": {
+    "notes": "Borrower is AEP subsidiary PSO (Public Service Co of Oklahoma); SMBC is administrative agent; 500 is whole facility, not SMBC share"
+   }
+  },
+  {
+   "source": "BE",
+   "target": "AEP",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "American Electric Power 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000013/aep-20251231.htm",
+     "accession": "0000004904-26-000013",
+     "date": "2026-02-12",
+     "quote": "In the fourth quarter of 2024, Devco executed a purchase agreement with Bloom Energy, acquiring 100 MWs of solid oxide fuel cells.",
+     "note": "Devco (AEP VIE) buys 100 MW of solid oxide fuel cells; no dollar amount stated"
+    },
+    {
+     "doc": "Bloom Energy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
+     "accession": "0001628280-26-006516",
+     "date": "2026-02-09",
+     "quote": "We entered into multiple agreements with utilities in 2024, including a landmark 1 GW supply agreement with American Electric Power (AEP) that included a 100 MW order in 2024.",
+     "note": "1 GW supply agreement (Nov 2024) with 100 MW ordered in 2024; no dollar amount stated"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Devco (AEP VIE) buys 100 MW of solid oxide fuel cells; no dollar amount stated"
+   }
+  },
+  {
+   "source": "KKR",
+   "target": "AEP",
+   "type": "equity_holding",
+   "amount": 2820.0,
+   "verification": "filed_quantified",
+   "as_of": "2025-01-10",
+   "sources": [
+    {
+     "doc": "American Electric Power 8-K 2025-01-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490425000010/aep-20250109.htm",
+     "accession": "0000004904-25-000010",
+     "date": "2025-01-10",
+     "quote": "(\"KKR\") and (ii) Public Sector Pension Investment Board (\"PSPIB\"), pursuant to which the Company agreed to issue to Investor at the closing (the \u201cClosing\u201d), and Investor agreed to acquire from the Company, certain newly issued membership interests of the Company, such that Investor will own 19.9% of the issued and outstanding membership interests of the Company, for a purchase price of $2,820,000,000.",
+     "note": "Investor SPE controlled by KKR and PSPIB acquires 19.9% of newly issued membership interests of AEP Transmission Company (AEP subsidiary) for $2.82bn; agreement 2025-01-09; shown against AEP parent"
+    }
+   ],
+   "attrs": {
+    "notes": "Investor SPE controlled by KKR and PSPIB acquires 19.9% of newly issued membership interests of AEP Transmission Company (AEP subsidiary) for $2.82bn; agreement 2025-01-09; shown against AEP parent"
+   }
+  },
+  {
+   "source": "C",
+   "target": "AMZN",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-06-10",
+   "sources": [
+    {
+     "doc": "Amazon 8-K 2026-06-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926072140/tm2613616d4_8k.htm",
+     "accession": "0001104659-26-072140",
+     "date": "2026-06-10",
+     "quote": "Term Loan Agreement, dated as of June 8 2026, among Amazon.com, Inc., Citibank N.A., as administrative agent, and the lenders party thereto.",
+     "note": "Citibank is administrative agent of delayed-draw term loan (DDTL) credit agreement; amount not stated in sentence; Citibank also agent of 5-yr revolver (Nov 2023) and 364-day revolver (Oct 2025)"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank is administrative agent of delayed-draw term loan (DDTL) credit agreement; amount not stated in sentence; Citibank also agent of 5-yr revolver (Nov 2023) and 364-day revolver (Oct 2025)"
+   }
+  },
+  {
+   "source": "APLD",
+   "target": "APLD:CUSTOMER_A",
+   "type": "contract",
+   "amount": 360.67349,
+   "share_of_source": 0.59,
+   "verification": "filed_anonymized",
+   "as_of": "2026-05-31",
+   "sources": [
+    {
+     "doc": "Applied Digital 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+     "accession": "0001144879-26-000048",
+     "date": "2026-07-29",
+     "quote": "During fiscal year 2026, this business segment was comprised of one customer accounting for 59% of our total revenue from continuing operations.",
+     "note": "Unnamed customer; FY ended 2026-05-31; XBRL CustomerAMember 0.59 of revenue"
+    }
+   ],
+   "attrs": {
+    "notes": "Unnamed customer; FY ended 2026-05-31; XBRL CustomerAMember 0.59 of revenue",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "APLD",
+   "target": "APLD:CUSTOMER_B",
+   "type": "contract",
+   "amount": 152.82775,
+   "share_of_source": 0.25,
+   "verification": "filed_anonymized",
+   "as_of": "2026-05-31",
+   "sources": [
+    {
+     "doc": "Applied Digital 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+     "accession": "0001144879-26-000048",
+     "date": "2026-07-29",
+     "quote": "During fiscal year 2026, this business segment was comprised of one customer accounting for 25% of our revenue from continuing operations.",
+     "note": "Unnamed customer; XBRL CustomerBMember 0.25 of revenue"
+    }
+   ],
+   "attrs": {
+    "notes": "Unnamed customer; XBRL CustomerBMember 0.25 of revenue",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "APLD",
+   "target": "APLD:CUSTOMER_C",
+   "type": "contract",
+   "amount": 73.35732,
+   "share_of_source": 0.12,
+   "verification": "filed_anonymized",
+   "as_of": "2026-05-31",
+   "sources": [
+    {
+     "doc": "Applied Digital 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+     "accession": "0001144879-26-000048",
+     "date": "2026-07-29",
+     "quote": "XBRL fact in the filing: us-gaap:ConcentrationRiskPercentage1 = 0.12 for member apld:CustomerCMember (SalesRevenueNetMember)",
+     "note": "XBRL structured fact only (apld:CustomerCMember = 0.12 of revenue); no sentence in input | verified against the XBRL fact, no sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL structured fact only (apld:CustomerCMember = 0.12 of revenue); no sentence in input | verified against the XBRL fact, no sentence",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "APLD",
+   "target": "CRWV",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2026-05-31",
+   "sources": [
+    {
+     "doc": "Applied Digital 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+     "accession": "0001144879-26-000048",
+     "date": "2026-07-29",
+     "quote": "On August 28, 2025, our subsidiary APLD ELN-02 C LLC entered into a third lease (the \u201cBuilding 4 Lease\u201d) with CoreWeave for an additional 150 MW, bringing the total contracted capacity at Polaris Forge 1 under our CoreWeave leases to 400 MW.",
+     "note": "Polaris Forge 1 data center leases with CoreWeave total 400 MW contracted capacity; contract value not stated; not linked to anonymized customers"
+    }
+   ],
+   "attrs": {
+    "notes": "Polaris Forge 1 data center leases with CoreWeave total 400 MW contracted capacity; contract value not stated; not linked to anonymized customers"
+   }
+  },
+  {
+   "source": "APLD",
+   "target": "ORCL",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2026-03-04",
+   "sources": [
+    {
+     "doc": "Applied Digital 8-K 2026-03-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226008772/form8-k.htm",
+     "accession": "0001493152-26-008772",
+     "date": "2026-03-04",
+     "quote": "IT load at Polaris Forge 2, its AI Factory campus in Harwood, North Dakota currently leased to Oracle, as well as the \u201cProject",
+     "note": "Polaris Forge 2 (Harwood ND) leased to Oracle; value not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Polaris Forge 2 (Harwood ND) leased to Oracle; value not stated"
+   }
+  },
+  {
+   "source": "GS",
+   "target": "APLD",
+   "type": "loan",
+   "amount": 300.0,
+   "verification": "filed_named",
+   "as_of": "2026-05-31",
+   "sources": [
+    {
+     "doc": "Applied Digital 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+     "accession": "0001144879-26-000048",
+     "date": "2026-07-29",
+     "quote": "On May 1, 2026, as described above, our subsidiary APLD ComputeCo 3 entered into a Credit and Guaranty Agreement with Goldman Sachs Bank USA, providing for a bridge loan facility in an aggregate principal amount of $300.0 million.",
+     "note": "Goldman Sachs Bank USA administrative and collateral agent of $300M bridge loan facility to APLD ComputeCo 3; 300 is whole facility"
+    }
+   ],
+   "attrs": {
+    "notes": "Goldman Sachs Bank USA administrative and collateral agent of $300M bridge loan facility to APLD ComputeCo 3; 300 is whole facility"
+   }
+  },
+  {
+   "source": "C",
+   "target": "APO",
+   "type": "credit_facility",
+   "amount": 1250.0,
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Apollo Global Management 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000013/apo-20251231.htm",
+     "accession": "0001858681-26-000013",
+     "date": "2026-02-25",
+     "quote": "On November 21, 2024, AGM and AMH, as parent borrower and subsidiary borrower, respectively, entered into a $1.25 billion revolving credit facility with Citibank, N.A., as administrative agent, which matures on November 21, 2029 (\u201cAGM credit facility\u201d).",
+     "note": "Citibank administrative agent; whole facility, borrowers AGM and AMH; matures 2029-11-21"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank administrative agent; whole facility, borrowers AGM and AMH; matures 2029-11-21"
+   }
+  },
+  {
+   "source": "SMFG",
+   "target": "APO",
+   "type": "credit_facility",
+   "amount": 1250.0,
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Apollo Global Management 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000013/apo-20251231.htm",
+     "accession": "0001858681-26-000013",
+     "date": "2026-02-25",
+     "quote": "The Apollo Capital Markets Partnership also has a revolving credit facility with Sumitomo Mitsui Banking Corporation, as lead arranger, administrative agent and letter of credit issuer, Mizuho Bank Ltd., and other lenders party thereto, pursuant to which it may borrow up to $2.5 billion.",
+     "note": "Borrower is Apollo Capital Markets Partnership; SMBC lead arranger/admin agent; 2,500 is whole facility"
+    }
+   ],
+   "attrs": {
+    "notes": "Borrower is Apollo Capital Markets Partnership; SMBC lead arranger/admin agent; 2,500 is whole facility",
+    "facility_total_musd": 2500.0,
+    "allocation": "derived: facility split equally across 2 named banks"
+   }
+  },
+  {
+   "source": "MFG",
+   "target": "APO",
+   "type": "credit_facility",
+   "amount": 1250.0,
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Apollo Global Management 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000013/apo-20251231.htm",
+     "accession": "0001858681-26-000013",
+     "date": "2026-02-25",
+     "quote": "The Apollo Capital Markets Partnership also has a revolving credit facility with Sumitomo Mitsui Banking Corporation, as lead arranger, administrative agent and letter of credit issuer, Mizuho Bank Ltd., and other lenders party thereto, pursuant to which it may borrow up to $2.5 billion.",
+     "note": "Mizuho Bank named lender on Apollo Capital Markets Partnership revolver; 2,500 is whole facility, not Mizuho share"
+    }
+   ],
+   "attrs": {
+    "notes": "Mizuho Bank named lender on Apollo Capital Markets Partnership revolver; 2,500 is whole facility, not Mizuho share",
+    "facility_total_musd": 2500.0,
+    "allocation": "derived: facility split equally across 2 named banks"
+   }
+  },
+  {
+   "source": "WFC",
+   "target": "APO",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Apollo Global Management 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000013/apo-20251231.htm",
+     "accession": "0001858681-26-000013",
+     "date": "2026-02-25",
+     "quote": "AHL Liquidity Facility\u2014On June 27, 2025, AHL, AARe, ALRe and AAIA entered into a revolving credit agreement with a syndicate of banks and Wells Fargo Bank, National Association, as administrative agent, (\u201cAHL liquidity facility\u201d), which replaced the previous credit agreement dated as of June 28, 2024 and the commitments under it, which expired on June 27, 2025.",
+     "note": "Wells Fargo administrative agent of AHL liquidity facility (Athene entities) entered 2025-06-27; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Wells Fargo administrative agent of AHL liquidity facility (Athene entities) entered 2025-06-27; amount not stated"
+   }
+  },
+  {
+   "source": "BE",
+   "target": "BE:CUSTOMER_A",
+   "type": "supply",
+   "amount": 870.31742,
+   "share_of_source": 0.43,
+   "verification": "filed_anonymized",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Bloom Energy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
+     "accession": "0001628280-26-006516",
+     "date": "2026-02-09",
+     "quote": "During the year ended December 31, 2025, revenue from three of these customers and distributors, the first of which is related party, accounted for approximately 43%, 13% and 12% of our total revenue.",
+     "note": "First customer is a related party (unnamed); XBRL CustomerOneMember 0.43 of revenue"
+    }
+   ],
+   "attrs": {
+    "notes": "First customer is a related party (unnamed); XBRL CustomerOneMember 0.43 of revenue",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "BE",
+   "target": "BE:CUSTOMER_B",
+   "type": "supply",
+   "amount": 263.11922,
+   "share_of_source": 0.13,
+   "verification": "filed_anonymized",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Bloom Energy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
+     "accession": "0001628280-26-006516",
+     "date": "2026-02-09",
+     "quote": "During the year ended December 31, 2025, revenue from three of these customers and distributors, the first of which is related party, accounted for approximately 43%, 13% and 12% of our total revenue.",
+     "note": "Second customer unnamed; XBRL CustomerTwoMember 0.13 of revenue"
+    }
+   ],
+   "attrs": {
+    "notes": "Second customer unnamed; XBRL CustomerTwoMember 0.13 of revenue",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "BE",
+   "target": "BE:CUSTOMER_C",
+   "type": "supply",
+   "amount": 242.87928,
+   "share_of_source": 0.12,
+   "verification": "filed_anonymized",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Bloom Energy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
+     "accession": "0001628280-26-006516",
+     "date": "2026-02-09",
+     "quote": "During the year ended December 31, 2025, revenue from three of these customers and distributors, the first of which is related party, accounted for approximately 43%, 13% and 12% of our total revenue.",
+     "note": "Third customer unnamed; XBRL CustomerThreeMember 0.12 of revenue"
+    }
+   ],
+   "attrs": {
+    "notes": "Third customer unnamed; XBRL CustomerThreeMember 0.12 of revenue",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "ORCL",
+   "target": "BE",
+   "type": "equity_holding",
+   "verification": "filed_named",
+   "as_of": "2026-04-13",
+   "sources": [
+    {
+     "doc": "Bloom Energy 8-K 2026-04-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026024896/be-20260413.htm",
+     "accession": "0001628280-26-024896",
+     "date": "2026-04-13",
+     "quote": "On April 9, 2026, the Company issued the Warrant to Oracle.",
+     "note": "Warrant for up to 3,531,073 Class A shares, issued 2026-04-09 in connection with Oracle on-site power partnership; exercise price $113.28 per 10-K"
+    }
+   ],
+   "attrs": {
+    "notes": "Warrant for up to 3,531,073 Class A shares, issued 2026-04-09 in connection with Oracle on-site power partnership; exercise price $113.28 per 10-K"
+   }
+  },
+  {
+   "source": "WFC",
+   "target": "BE",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-23",
+   "sources": [
+    {
+     "doc": "Bloom Energy 8-K 2025-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828025058618/be-20251219.htm",
+     "accession": "0001628280-25-058618",
+     "date": "2025-12-23",
+     "quote": "On December 19, 2025, Bloom Energy Corporation (the \u201cCompany\u201d) entered into a Credit Agreement (the \u201cCredit Agreement\u201d) with Wells Fargo Bank, National Association, as administrative agent and collateral agent, the letter of credit issuer party thereto, and the financial institutions party thereto as lenders.",
+     "note": "Wells Fargo administrative and collateral agent and L/C issuer; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Wells Fargo administrative and collateral agent and L/C issuer; amount not stated"
+   }
+  },
+  {
+   "source": "C",
+   "target": "BX",
+   "type": "credit_facility",
+   "amount": 4325.0,
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Blackstone 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
+     "accession": "0001193125-26-082531",
+     "date": "2026-02-27",
+     "quote": "L.L.C., has a $4.325 billion unsecured Revolving Credit Facility with Citibank, N.A., as administrative agent with a maturity date of October 16, 2030.",
+     "note": "Citibank administrative agent; 4,325 is whole facility, matures 2030-10-16"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank administrative agent; 4,325 is whole facility, matures 2030-10-16"
+   }
+  },
+  {
+   "source": "C",
+   "target": "CAT",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Caterpillar 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm",
+     "accession": "0000018230-26-000008",
+     "date": "2026-02-13",
+     "quote": "Fourth Amended and Restated Credit Agreement (5-Year Facility) dated August 28, 2025, among the Company, Caterpillar Financial Services Corporation, Caterpillar International Finance Designated Activity Company and Caterpillar Finance Kabushiki Kaisha, certain financial institutions named therein, Citibank, N.A., as Agent, Citibank Europe plc, UK Branch, as Local Currency Agent, and MUFG Bank, LTD., as Japan Local Currency Agent (incorporated by reference from Exhibit 10.9 to the Company\u2019s Current Report on Form 8- ...",
+     "note": "Citibank is Agent on 364-day, 3-year and 5-year facilities dated 2025-08-28; amounts not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank is Agent on 364-day, 3-year and 5-year facilities dated 2025-08-28; amounts not stated"
+   }
+  },
+  {
+   "source": "MUFG",
+   "target": "CAT",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Caterpillar 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm",
+     "accession": "0000018230-26-000008",
+     "date": "2026-02-13",
+     "quote": "Fourth Amended and Restated Credit Agreement (5-Year Facility) dated August 28, 2025, among the Company, Caterpillar Financial Services Corporation, Caterpillar International Finance Designated Activity Company and Caterpillar Finance Kabushiki Kaisha, certain financial institutions named therein, Citibank, N.A., as Agent, Citibank Europe plc, UK Branch, as Local Currency Agent, and MUFG Bank, LTD., as Japan Local Currency Agent (incorporated by reference from Exhibit 10.9 to the Company\u2019s Current Report on Form 8- ...",
+     "note": "MUFG Bank is Japan Local Currency Agent on the 2025-08-28 364-day, 3-year and 5-year facilities; amounts not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "MUFG Bank is Japan Local Currency Agent on the 2025-08-28 364-day, 3-year and 5-year facilities; amounts not stated"
+   }
+  },
+  {
+   "source": "CEG",
+   "target": "MSFT",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2024-09-20",
+   "sources": [
+    {
+     "doc": "Constellation Energy 8-K 2024-09-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000058/ceg-20240920.htm",
+     "accession": "0001868275-24-000058",
+     "date": "2024-09-20",
+     "quote": "On September 20, 2024, Constellation Energy Corporation (Constellation) announced the signing of a 20-year power purchase agreement with Microsoft that will pave the way for the restart of Three Mile Island Unit 1, to be renamed the Crane Clean Energy Center, which was retired in 2019 due to economic conditions.",
+     "note": "20-year PPA: Microsoft purchases output of restarted Three Mile Island Unit 1 (Crane Clean Energy Center); value not stated in sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "20-year PPA: Microsoft purchases output of restarted Three Mile Island Unit 1 (Crane Clean Energy Center); value not stated in sentence"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "CEG",
+   "type": "credit_facility",
+   "amount": 3500.0,
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Constellation Energy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000032/ceg-20251231.htm",
+     "accession": "0001868275-26-000032",
+     "date": "2026-02-24",
+     "quote": "$3,500,000,000 Credit Agreement dated as of February 1, 2022, among Constellation Energy Generation, JPMorgan Chase Bank, N.A., as Administrative Agent, and various financial institutions, as lenders (File No. 001-41137, Form 10-K dated February 25, 2022, Exhibit 10.10)",
+     "note": "JPMorgan administrative agent; borrower Constellation Energy Generation; 3,500 is the original 2022 whole facility, later amended and restated 2024-06-14"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan administrative agent; borrower Constellation Energy Generation; 3,500 is the original 2022 whole facility, later amended and restated 2024-06-14"
+   }
+  },
+  {
+   "source": "C",
+   "target": "CEG",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Constellation Energy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000032/ceg-20251231.htm",
+     "accession": "0001868275-26-000032",
+     "date": "2026-02-24",
+     "quote": "Amendment No. 5 to Credit Agreement, dated November 18, 2025, among Calpine Construction Finance Company, L.P., as borrower, the lenders party thereto, and Citibank, N.A., as administrative agent and collateral agent (File No. 001-41137, Form 8-K, dated January 7, 2026, Exhibit 10.6)",
+     "note": "Citibank administrative and collateral agent; borrower Calpine Construction Finance Company (Calpine, acquired by Constellation); amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank administrative and collateral agent; borrower Calpine Construction Finance Company (Calpine, acquired by Constellation); amount not stated"
+   }
+  },
+  {
+   "source": "MUFG",
+   "target": "CEG",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Constellation Energy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000032/ceg-20251231.htm",
+     "accession": "0001868275-26-000032",
+     "date": "2026-02-24",
+     "quote": "Receivables Financing Agreement, dated as of December 31, 2024, by and among NewEnergy Receivables, LLC, the various financial institutions party thereto, MUFG Bank, Ltd., as Agent, and Constellation NewEnergy, Inc (File No. 001-41137, Form 10-K, dated February 18, 2025, Exhibit 10.29)",
+     "note": "MUFG Bank is Agent of NewEnergy Receivables financing for Constellation NewEnergy; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "MUFG Bank is Agent of NewEnergy Receivables financing for Constellation NewEnergy; amount not stated"
+   }
+  },
+  {
+   "source": "MS",
+   "target": "CEG",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Constellation Energy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000032/ceg-20251231.htm",
+     "accession": "0001868275-26-000032",
+     "date": "2026-02-24",
+     "quote": "Credit Agreement, dated as of November 28, 2017, as thereafter amended and conformed among Constellation Renewables, LLC, Constellation Renewables Holding, LLC, Morgan Stanley Senior Funding, Inc. as administrative agent, Wilmington Trust, National Association, as depository bank and collateral agent, and the lenders and other agents party thereto.",
+     "note": "Morgan Stanley Senior Funding administrative agent of Constellation Renewables credit agreement (as amended); amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Morgan Stanley Senior Funding administrative agent of Constellation Renewables credit agreement (as amended); amount not stated"
+   }
+  },
+  {
+   "source": "CIFR",
+   "target": "AMZN",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Cipher Mining 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000009/cifr-20251231.htm",
+     "accession": "0001819989-26-000009",
+     "date": "2026-02-24",
+     "quote": "In November 2025, we entered into a 15-year lease agreement with Amazon to deliver approximately 300 MW of turnkey",
+     "note": "15-year lease with Amazon (AWS) for ~300 MW turnkey capacity at Black Pearl; contract value not in sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "15-year lease with Amazon (AWS) for ~300 MW turnkey capacity at Black Pearl; contract value not in sentence"
+   }
+  },
+  {
+   "source": "CIFR",
+   "target": "FLUIDSTACK",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Cipher Mining 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000009/cifr-20251231.htm",
+     "accession": "0001819989-26-000009",
+     "date": "2026-02-24",
+     "quote": "In the third quarter of 2025, through our wholly-owned subsidiary Cipher Barber Lake LLC (\u201cCipher Barber Lake\u201d), we entered into long-term HPC leases with Fluidstack USA II Inc.",
+     "note": "Long-term HPC leases at Barber Lake with Fluidstack; value not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Long-term HPC leases at Barber Lake with Fluidstack; value not stated"
+   }
+  },
+  {
+   "source": "GOOGL",
+   "target": "FLUIDSTACK",
+   "type": "guarantee",
+   "amount": 7000.0,
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Cipher Mining 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000009/cifr-20251231.htm",
+     "accession": "0001819989-26-000009",
+     "date": "2026-02-24",
+     "quote": "(\u201cFluidstack\u201d) to construct a data center at our Barber Lake site (\u201cBarber Lake\u201d or the \u201cBarber Lake Facility\u201d), located near Colorado City, Texas, supported by a lease recognition agreement, pursuant to which Google LLC (\u201cGoogle\u201d) has agreed to backstop certain obligations of Fluidstack under our HPC leases with Fluidstack.",
+     "note": "Google backstops Fluidstack obligations under Cipher Barber Lake leases (lease recognition agreement); landlord/beneficiary is Cipher (CIFR); amount not stated in sentence"
+    },
+    {
+     "doc": "Hut 8 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926019392/hut-20251231x10k.htm",
+     "accession": "0001104659-26-019392",
+     "date": "2026-02-25",
+     "quote": "The lease has a base contract value of approximately $7.0 billion, with the potential to increase to $17.7 billion through renewal options, and is supported by a financial backstop from Google, which covers the lease payments and related pass-through obligations for the initial 15-year base term of the lease.",
+     "note": "Google financial backstop of lease payments and pass-through obligations for 15-year base term; landlord/beneficiary is Hut 8 (HUT); 7,000 is base lease value"
+    },
+    {
+     "doc": "TeraWulf 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000031/wulf-20251231.htm",
+     "accession": "0001083301-26-000031",
+     "date": "2026-02-27",
+     "quote": "The Akela Fluidstack Leases benefit from substantial credit support provided by Google, which supports Fluidstack\u2019s payment and performance obligations under the leases and materially enhances the credit quality and bankability of our contracted lease revenues.",
+     "note": "Google credit support/backstop of Fluidstack payment and performance obligations under Akela and Abernathy leases; landlord/beneficiary is TeraWulf (WULF); amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Google backstops Fluidstack obligations under Cipher Barber Lake leases (lease recognition agreement); landlord/beneficiary is Cipher (CIFR); amount not stated in sentence"
+   }
+  },
+  {
+   "source": "GOOGL",
+   "target": "CIFR",
+   "type": "equity_holding",
+   "verification": "filed_named",
+   "as_of": "2025-11-20",
+   "sources": [
+    {
+     "doc": "Cipher Mining 8-K 2025-11-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819989/000095010325015073/dp237633_8k.htm",
+     "accession": "0000950103-25-015073",
+     "date": "2025-11-20",
+     "quote": "Pursuant to the Original Warrant Agreement, the Company issued to Google warrants",
+     "note": "Warrants issued to Google under warrant agreement dated 2025-09-24 (amended and restated Nov 2025); number of shares not in sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "Warrants issued to Google under warrant agreement dated 2025-09-24 (amended and restated Nov 2025); number of shares not in sentence"
+   }
+  },
+  {
+   "source": "MS",
+   "target": "CIFR",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-03-25",
+   "sources": [
+    {
+     "doc": "Cipher Mining 8-K 2026-03-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819989/000095010326004609/dp244113_8k.htm",
+     "accession": "0000950103-26-004609",
+     "date": "2026-03-25",
+     "quote": "Credit Agreement, dated as of March 23, 2026, among Cipher Digital Inc., as borrower, the lenders party thereto, and Morgan Stanley Senior Funding, Inc., as administrative agent and collateral agent.",
+     "note": "Morgan Stanley Senior Funding administrative and collateral agent; borrower Cipher Digital Inc.; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Morgan Stanley Senior Funding administrative and collateral agent; borrower Cipher Digital Inc.; amount not stated"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "CMI",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-06-02",
+   "sources": [
+    {
+     "doc": "Cummins 8-K 2025-06-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/26172/000110465925055520/tm2516646d1_8k.htm",
+     "accession": "0001104659-25-055520",
+     "date": "2025-06-02",
+     "quote": "Third Amended and Restated Credit Agreement, dated as of June 2, 2025, by and among Cummins Inc., the subsidiary borrowers referred to therein, the Lenders party thereto and JPMorgan Chase Bank, N.A., as Administrative Agent.",
+     "note": "JPMorgan administrative agent on 5-year (Third A&R) and 3-year credit agreements dated 2025-06-02; amounts not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan administrative agent on 5-year (Third A&R) and 3-year credit agreements dated 2025-06-02; amounts not stated"
+   }
+  },
+  {
+   "source": "CORZ",
+   "target": "CRWV",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Core Scientific 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000162828026013305/core-20251231.htm",
+     "accession": "0001628280-26-013305",
+     "date": "2026-03-02",
+     "quote": "One customer, CoreWeave, currently accounts for 100% of our Colocation segment revenue.",
+     "note": "100% is share of Colocation SEGMENT revenue, not total revenue (so share_of_source left empty); ~590 MW leased customer power capacity"
+    }
+   ],
+   "attrs": {
+    "notes": "100% is share of Colocation SEGMENT revenue, not total revenue (so share_of_source left empty); ~590 MW leased customer power capacity"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "CORZ",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-08-27",
+   "sources": [
+    {
+     "doc": "Core Scientific 8-K 2026-08-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000021/core-20260825.htm",
+     "accession": "0001839341-26-000021",
+     "date": "2026-08-27",
+     "quote": "Credit Agreement, dated as of August 25, 2026, among Core Scientific, Inc., as borrower, each issuing bank and lender party thereto from time to time, and JPMorgan Chase Bank, N.A., as administrative agent and as collateral agent.",
+     "note": "JPMorgan administrative and collateral agent; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan administrative and collateral agent; amount not stated"
+   }
+  },
+  {
+   "source": "CRWV",
+   "target": "MSFT",
+   "type": "contract",
+   "amount": 3437.77,
+   "share_of_source": 0.67,
+   "verification": "filed_quantified",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "CoreWeave 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
+     "accession": "0001769628-26-000104",
+     "date": "2026-03-02",
+     "quote": "We recognized an aggregate of approximately 67% of our revenue from our top customer, Microsoft, for the year ended December 31, 2025.",
+     "note": "XBRL CustomerAMember 0.67 of revenue; 68% of receivables"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL CustomerAMember 0.67 of revenue; 68% of receivables",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "CRWV",
+   "target": "META",
+   "type": "contract",
+   "amount": 14200.0,
+   "verification": "filed_quantified",
+   "as_of": "2025-09",
+   "sources": [
+    {
+     "doc": "CoreWeave 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
+     "accession": "0001769628-26-000104",
+     "date": "2026-03-02",
+     "quote": "(\"Meta\") initially committed to pay us up to approximately $14.2 billion through December 2031 and, as a result, we also expect Meta to be a significant customer in future periods.",
+     "note": "Order form Sept 2025 under MSA; committed through December 2031"
+    }
+   ],
+   "attrs": {
+    "notes": "Order form Sept 2025 under MSA; committed through December 2031"
+   }
+  },
+  {
+   "source": "MUFG",
+   "target": "CRWV",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "CoreWeave 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
+     "accession": "0001769628-26-000104",
+     "date": "2026-03-02",
+     "quote": "Bank National Association, as depository bank, MUFG Bank, Ltd., as administrative agent, U.S.",
+     "note": "MUFG Bank administrative agent under a CoreWeave facility (sentence fragment); amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "MUFG Bank administrative agent under a CoreWeave facility (sentence fragment); amount not stated"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "CRWV",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-08-10",
+   "sources": [
+    {
+     "doc": "CoreWeave 8-K 2026-08-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/crwv-20260807.htm",
+     "accession": "0001769628-26-000357",
+     "date": "2026-08-10",
+     "quote": "On August 7, 2026, CoreWeave Financing DDTL V-V, LLC (the \u201cBorrower\u201d), a Delaware limited liability company and an indirect subsidiary of CoreWeave, Inc., a Delaware corporation (the \u201cParent\u201d), entered into a credit agreement (the \u201cCredit Agreement\u201d) with, inter alios, JPMorgan Chase Bank, N.A., as administrative agent, U.S.",
+     "note": "JPMorgan administrative agent of DDTL V-V credit agreement; borrower is CoreWeave indirect subsidiary; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan administrative agent of DDTL V-V credit agreement; borrower is CoreWeave indirect subsidiary; amount not stated"
+   }
+  },
+  {
+   "source": "MS",
+   "target": "CRWV",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-05-18",
+   "sources": [
+    {
+     "doc": "CoreWeave 8-K 2026-05-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000236/crwv-20260515.htm",
+     "accession": "0001769628-26-000236",
+     "date": "2026-05-18",
+     "quote": "On May 15, 2026, CoreWeave Financing DDTL V, LLC (the \u201cBorrower\u201d), a Delaware limited liability company and an indirect subsidiary of CoreWeave, Inc., a Delaware corporation (the \u201cParent\u201d), entered into a credit agreement (the \u201cCredit Agreement\u201d) with Morgan Stanley Senior Funding, Inc., as administrative agent, U.S.",
+     "note": "Morgan Stanley Senior Funding administrative agent of DDTL V credit agreement; borrower is CoreWeave indirect subsidiary; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Morgan Stanley Senior Funding administrative agent of DDTL V credit agreement; borrower is CoreWeave indirect subsidiary; amount not stated"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "D",
+   "type": "credit_facility",
+   "amount": 1750.0,
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Dominion Energy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526063120/d-20251231.htm",
+     "accession": "0001193125-26-063120",
+     "date": "2026-02-23",
+     "quote": "$7,000,000,000 Sixth Amended and Restated Revolving Credit Agreement, dated as of April 8, 2025, among Dominion Energy, Inc., Virginia Electric and Power Company, Dominion Energy South Carolina, Inc., JPMorgan Chase Bank, N.A., as Administrative Agent, Mizuho Bank, Ltd., Bank of America, N.A., The Bank of Nova Scotia and Wells Fargo Bank, N.A., as Syndication Agents, JPMorgan Chase Bank, N.A., Mizuho Bank, LTD., BOFA Securities, Inc., The Bank of Nova Scotia and Wells Fargo Securities, LLC, as Joint Lead Arrangers  ...",
+     "note": "Administrative Agent of the whole facility; 7,000 is the whole Core Credit Facility (borrowers Dominion Energy, Virginia Electric and Power, DESC), not this lender share"
+    }
+   ],
+   "attrs": {
+    "notes": "Administrative Agent of the whole facility; 7,000 is the whole Core Credit Facility (borrowers Dominion Energy, Virginia Electric and Power, DESC), not this lender share",
+    "facility_total_musd": 7000.0,
+    "allocation": "derived: facility split equally across 4 named banks"
+   }
+  },
+  {
+   "source": "MFG",
+   "target": "D",
+   "type": "credit_facility",
+   "amount": 1750.0,
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Dominion Energy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526063120/d-20251231.htm",
+     "accession": "0001193125-26-063120",
+     "date": "2026-02-23",
+     "quote": "$7,000,000,000 Sixth Amended and Restated Revolving Credit Agreement, dated as of April 8, 2025, among Dominion Energy, Inc., Virginia Electric and Power Company, Dominion Energy South Carolina, Inc., JPMorgan Chase Bank, N.A., as Administrative Agent, Mizuho Bank, Ltd., Bank of America, N.A., The Bank of Nova Scotia and Wells Fargo Bank, N.A., as Syndication Agents, JPMorgan Chase Bank, N.A., Mizuho Bank, LTD., BOFA Securities, Inc., The Bank of Nova Scotia and Wells Fargo Securities, LLC, as Joint Lead Arrangers  ...",
+     "note": "Joint Lead Arranger and Syndication Agent (Mizuho); 7,000 is the whole Core Credit Facility (borrowers Dominion Energy, Virginia Electric and Power, DESC), not this lender share"
+    }
+   ],
+   "attrs": {
+    "notes": "Joint Lead Arranger and Syndication Agent (Mizuho); 7,000 is the whole Core Credit Facility (borrowers Dominion Energy, Virginia Electric and Power, DESC), not this lender share",
+    "facility_total_musd": 7000.0,
+    "allocation": "derived: facility split equally across 4 named banks"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "D",
+   "type": "credit_facility",
+   "amount": 1750.0,
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Dominion Energy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526063120/d-20251231.htm",
+     "accession": "0001193125-26-063120",
+     "date": "2026-02-23",
+     "quote": "$7,000,000,000 Sixth Amended and Restated Revolving Credit Agreement, dated as of April 8, 2025, among Dominion Energy, Inc., Virginia Electric and Power Company, Dominion Energy South Carolina, Inc., JPMorgan Chase Bank, N.A., as Administrative Agent, Mizuho Bank, Ltd., Bank of America, N.A., The Bank of Nova Scotia and Wells Fargo Bank, N.A., as Syndication Agents, JPMorgan Chase Bank, N.A., Mizuho Bank, LTD., BOFA Securities, Inc., The Bank of Nova Scotia and Wells Fargo Securities, LLC, as Joint Lead Arrangers  ...",
+     "note": "Syndication Agent / Joint Lead Arranger (BofA); 7,000 is the whole Core Credit Facility (borrowers Dominion Energy, Virginia Electric and Power, DESC), not this lender share"
+    }
+   ],
+   "attrs": {
+    "notes": "Syndication Agent / Joint Lead Arranger (BofA); 7,000 is the whole Core Credit Facility (borrowers Dominion Energy, Virginia Electric and Power, DESC), not this lender share",
+    "facility_total_musd": 7000.0,
+    "allocation": "derived: facility split equally across 4 named banks"
+   }
+  },
+  {
+   "source": "WFC",
+   "target": "D",
+   "type": "credit_facility",
+   "amount": 1750.0,
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Dominion Energy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526063120/d-20251231.htm",
+     "accession": "0001193125-26-063120",
+     "date": "2026-02-23",
+     "quote": "$7,000,000,000 Sixth Amended and Restated Revolving Credit Agreement, dated as of April 8, 2025, among Dominion Energy, Inc., Virginia Electric and Power Company, Dominion Energy South Carolina, Inc., JPMorgan Chase Bank, N.A., as Administrative Agent, Mizuho Bank, Ltd., Bank of America, N.A., The Bank of Nova Scotia and Wells Fargo Bank, N.A., as Syndication Agents, JPMorgan Chase Bank, N.A., Mizuho Bank, LTD., BOFA Securities, Inc., The Bank of Nova Scotia and Wells Fargo Securities, LLC, as Joint Lead Arrangers  ...",
+     "note": "Syndication Agent / Joint Lead Arranger (Wells Fargo); 7,000 is the whole Core Credit Facility (borrowers Dominion Energy, Virginia Electric and Power, DESC), not this lender share"
+    }
+   ],
+   "attrs": {
+    "notes": "Syndication Agent / Joint Lead Arranger (Wells Fargo); 7,000 is the whole Core Credit Facility (borrowers Dominion Energy, Virginia Electric and Power, DESC), not this lender share",
+    "facility_total_musd": 7000.0,
+    "allocation": "derived: facility split equally across 4 named banks"
+   }
+  },
+  {
+   "source": "SMFG",
+   "target": "D",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-04-09",
+   "sources": [
+    {
+     "doc": "Dominion Energy 8-K 2025-04-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312525076871/d933759d8k.htm",
+     "accession": "0001193125-25-076871",
+     "date": "2025-04-09",
+     "quote": "Third Amendment, dated as of April 8, 2025, to the Sustainability Revolving Credit Agreement, dated as of June 9, 2021, among Dominion Energy, Inc., Sumitomo Mitsui Banking Corporation, as Administrative Agent and Sustainability Coordinator, Sumitomo Mitsui Banking Corporation, The Bank of Nova Scotia and The Toronto-Dominion Bank, New York Branch, as Joint Lead Arrangers and Joint Bookrunners, and the other lenders  ...",
+     "note": "SMBC administrative agent and sustainability coordinator of Sustainability Revolving Credit Agreement (2021), amended 2025 and 2026-04-07; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "SMBC administrative agent and sustainability coordinator of Sustainability Revolving Credit Agreement (2021), amended 2025 and 2026-04-07; amount not stated"
+   }
+  },
+  {
+   "source": "DLR",
+   "target": "DLR:CUSTOMER_A",
+   "type": "contract",
+   "amount": 715.184964,
+   "share_of_source": 0.117,
+   "verification": "filed_anonymized",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Digital Realty 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1297996/000110465926015365/dlr-20251231x10k.htm",
+     "accession": "0001104659-26-015365",
+     "date": "2026-02-13",
+     "quote": "Our largest customer accounted for approximately 11.7% of our aggregate annualized recurring revenue as of December 31, 2025.",
+     "note": "Share is of aggregate annualized recurring revenue (ARR), not GAAP revenue; unnamed"
+    }
+   ],
+   "attrs": {
+    "notes": "Share is of aggregate annualized recurring revenue (ARR), not GAAP revenue; unnamed",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "C",
+   "target": "DLR",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Digital Realty 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1297996/000110465926015365/dlr-20251231x10k.htm",
+     "accession": "0001104659-26-015365",
+     "date": "2026-02-13",
+     "quote": "Third Amended and Restated Global Senior Credit Agreement, dated as of September 24, 2024, among Digital Realty Trust, L.P. and the other initial borrowers named therein and additional borrowers party thereto, as borrowers, Digital Realty Trust, Inc., as parent guarantor, the additional guarantors party thereto, as additional guarantors, the banks, financial institutions and other institutional lenders listed therein, as the initial lenders, issuing banks and swing line banks listed therein, Citibank, N.A., as admi ...",
+     "note": "Citibank administrative agent (exhibit list); amount not stated; also agent of 2022 euro term loan (Digital Dutch Finco)"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank administrative agent (exhibit list); amount not stated; also agent of 2022 euro term loan (Digital Dutch Finco)"
+   }
+  },
+  {
+   "source": "SMFG",
+   "target": "DLR",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Digital Realty 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1297996/000110465926015365/dlr-20251231x10k.htm",
+     "accession": "0001104659-26-015365",
+     "date": "2026-02-13",
+     "quote": "Second Amended and Restated Credit Agreement, dated as of September 24, 2024, among Digital Realty Trust, L.P., Digital Japan, LLC, as the initial borrower, the additional borrowers party thereto, as borrowers, Digital Realty Trust, Inc., as parent guarantor, the additional guarantors party thereto, the initial lenders and issuing banks named therein, Sumitomo Mitsui Banking Corporation, as administrative agent, Sumitomo Mitsui Banking Corporation as sustainability structuring agent, and certain other parties there ...",
+     "note": "SMBC administrative agent of Japan credit agreement (borrower Digital Japan LLC); amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "SMBC administrative agent of Japan credit agreement (borrower Digital Japan LLC); amount not stated"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "EQIX",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Equinix 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000032/eqix-20251231.htm",
+     "accession": "0001101239-26-000032",
+     "date": "2026-02-11",
+     "quote": "Credit Agreement dated January 7, 2022 by and among Equinix, Inc., as borrower, a syndicate of financial institutions, as lenders, Bank of America, N.A., as administrative agent, Citibank, N.A., JPMorgan Chase Bank, N.A., MUFG Bank, Ltd., RBC Capital Markets, Goldman Sachs Bank USA and HSBC Securities (USA) Inc., as co-syndication agents, Barclays Bank PLC, BNP Paribas, Deutsche Bank AG New York Branch, ING Bank N.V., Dublin Branch, Morgan Stanley Senior Funding, Inc., Sumitomo Mitsui Banking Corporation, The Bank  ...",
+     "note": "Bank of America administrative agent of Equinix credit agreement (syndicate incl. Citibank, JPMorgan, MUFG, GS co-syndication agents); amended 2025-04-04; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Bank of America administrative agent of Equinix credit agreement (syndicate incl. Citibank, JPMorgan, MUFG, GS co-syndication agents); amended 2025-04-04; amount not stated"
+   }
+  },
+  {
+   "source": "C",
+   "target": "ETN",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Eaton 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm",
+     "accession": "0001551182-26-000007",
+     "date": "2026-02-26",
+     "quote": "Five-Year Revolving Credit Agreement, dated as of September 29, 2025, among Eaton Corporation, the Other Borrowers and Guarantors from time to time party thereto, the Banks from time to time party thereto, Citibank, N.A., as Administrative Agent, Citibank, N.A., JPMorgan Chase Bank, N.A., and BofA Securities, Inc., as Joint Lead Arrangers and Joint Bookrunners, JPMorgan Chase Bank, N.A., as Syndication Agent, and Bank of America, N.A. as Documentation Agent - Incorporated by reference to Exhibit 10.1 to the Current ...",
+     "note": "Citibank administrative agent of 5-year revolver; amount not stated; commitment increase and term credit agreement Feb 2026"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank administrative agent of 5-year revolver; amount not stated; commitment increase and term credit agreement Feb 2026"
+   }
+  },
+  {
+   "source": "ETR",
+   "target": "AMZN",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Entergy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000174/etr-20251231.htm",
+     "accession": "0000065984-26-000174",
+     "date": "2026-02-19",
+     "quote": "In March 2024, Entergy Mississippi executed a large customer supply and service agreement to serve two data center campuses located in Madison County, Mississippi in which Amazon Web Services is investing.",
+     "note": "Entergy Mississippi large customer supply and service agreements for AWS data center campuses (Madison County 2024; Warren County Feb 2025); no amount"
+    }
+   ],
+   "attrs": {
+    "notes": "Entergy Mississippi large customer supply and service agreements for AWS data center campuses (Madison County 2024; Warren County Feb 2025); no amount"
+   }
+  },
+  {
+   "source": "ETR",
+   "target": "GOOGL",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Entergy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000174/etr-20251231.htm",
+     "accession": "0000065984-26-000174",
+     "date": "2026-02-19",
+     "quote": "In September 2025, Entergy Arkansas filed an application with the APSC seeking approval of a long-term special rate contract between Altitude, LLC, a subsidiary of Alphabet, Inc.",
+     "note": "Entergy Arkansas special rate contract with Altitude LLC (Alphabet subsidiary); APSC approved Dec 2025; no amount in sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "Entergy Arkansas special rate contract with Altitude LLC (Alphabet subsidiary); APSC approved Dec 2025; no amount in sentence"
+   }
+  },
+  {
+   "source": "ETR",
+   "target": "META",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Entergy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000174/etr-20251231.htm",
+     "accession": "0000065984-26-000174",
+     "date": "2026-02-19",
+     "quote": "In October 2024, Entergy Louisiana filed an application with the LPSC seeking approval of a variety of generation and transmission resources proposed in connection with establishing service to a new data center to be developed by a subsidiary of Meta Platforms, Inc. in north Louisiana, for which an electric service agreement has been executed.",
+     "note": "Electric service agreement executed for Meta data center in north Louisiana; no amount"
+    }
+   ],
+   "attrs": {
+    "notes": "Electric service agreement executed for Meta data center in north Louisiana; no amount"
+   }
+  },
+  {
+   "source": "C",
+   "target": "ETR",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Entergy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000174/etr-20251231.htm",
+     "accession": "0000065984-26-000174",
+     "date": "2026-02-19",
+     "quote": "Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Corporation, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent and LC Issuing Bank, MUFG Bank, Ltd., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto (4.1 to Form 8-K filed June 13, 2024 in 1-11299).",
+     "note": "Citibank administrative agent and LC issuing bank on Entergy Corp credit agreement (and subsidiary agreements); amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank administrative agent and LC issuing bank on Entergy Corp credit agreement (and subsidiary agreements); amount not stated"
+   }
+  },
+  {
+   "source": "MUFG",
+   "target": "ETR",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Entergy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000174/etr-20251231.htm",
+     "accession": "0000065984-26-000174",
+     "date": "2026-02-19",
+     "quote": "Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Corporation, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent and LC Issuing Bank, MUFG Bank, Ltd., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto (4.1 to Form 8-K filed June 13, 2024 in 1-11299).",
+     "note": "MUFG Bank is LC issuing bank on Entergy Corp credit agreement; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "MUFG Bank is LC issuing bank on Entergy Corp credit agreement; amount not stated"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "ETR",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Entergy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000174/etr-20251231.htm",
+     "accession": "0000065984-26-000174",
+     "date": "2026-02-19",
+     "quote": "Fourth Amended and Restated Credit Agreement dated as of June 18, 2024, among Entergy New Orleans, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Bank of America, N.A., as Administrative Agent and LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto (4 to Form 8-K filed June 18, 2024 in 1-35747).",
+     "note": "Bank of America administrative agent and LC issuing bank; borrower Entergy New Orleans; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Bank of America administrative agent and LC issuing bank; borrower Entergy New Orleans; amount not stated"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "GEV",
+   "type": "credit_facility",
+   "amount": 6000.0,
+   "verification": "filed_named",
+   "as_of": "2024-04-02",
+   "sources": [
+    {
+     "doc": "GE Vernova 8-K 2024-04-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996810/000119312524084048/d807682d8k.htm",
+     "accession": "0001193125-24-084048",
+     "date": "2024-04-02",
+     "quote": "On April 2, 2024, in connection with the closing of the Spin-Off, the Company closed $6.0 billion of credit facilities consisting of (i) a five-year unsecured revolving credit facility in an aggregate committed amount of $3.0 billion (the \u201cRevolving Credit Facility\u201d) provided pursuant to a credit agreement, dated as of March 26, 2024, among the Company, GE Albany Funding Unlimited Company and GE Funding Operations Co ...",
+     "note": "JPMorgan is administrative agent (10-K exhibit); 6,000 is the aggregate of facilities incl. $3.0bn revolver, not JPM share; closed 2024-04-02"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan is administrative agent (10-K exhibit); 6,000 is the aggregate of facilities incl. $3.0bn revolver, not JPM share; closed 2024-04-02"
+   }
+  },
+  {
+   "source": "GLXY",
+   "target": "CRWV",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Galaxy Digital 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000016/glxy-20251231.htm",
+     "accession": "0001859392-26-000016",
+     "date": "2026-02-26",
+     "quote": "Galaxy\u2019s Helios data center campus, located in the panhandle region of West Texas, is developing the first 133 MW of critical IT load, utilizing approximately 200 MW of gross power capacity, for CoreWeave under a 15-year lease agreement (the \u201cLease Agreement\u201d) entered into in April 2025.",
+     "note": "Helios campus: first 133 MW critical IT load under 15-year lease; Phase II and III leases add 393 MW; contract value not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Helios campus: first 133 MW critical IT load under 15-year lease; Phase II and III leases add 393 MW; contract value not stated"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "HUBB",
+   "type": "credit_facility",
+   "amount": 1000.0,
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Hubbell 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/48898/000162828026007500/hubb-20251231.htm",
+     "accession": "0001628280-26-007500",
+     "date": "2026-02-12",
+     "quote": "On March 25, 2025, the Company, as borrower, and each foreign subsidiary borrower from time to time party thereto (collectively, the \u201cForeign Subsidiary Borrowers\u201d) entered into a five-year credit agreement with a syndicate of lenders and JPMorgan Chase Bank, N.A., as administrative agent, that provides for a $1.0 billion committed unsecured revolving credit facility (the \u201cRevolving Credit Agreement\u201d).",
+     "note": "JPMorgan administrative agent; 1,000 is whole 5-year revolver (March 2025); also term loan agreements Sept 2025 and May 2026"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan administrative agent; 1,000 is whole 5-year revolver (March 2025); also term loan agreements Sept 2025 and May 2026"
+   }
+  },
+  {
+   "source": "HUT",
+   "target": "FLUIDSTACK",
+   "type": "contract",
+   "amount": 7000.0,
+   "verification": "filed_quantified",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Hut 8 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926019392/hut-20251231x10k.htm",
+     "accession": "0001104659-26-019392",
+     "date": "2026-02-25",
+     "quote": "The lease has a base contract value of approximately $7.0 billion, with the potential to increase to $17.7 billion through renewal options, and is supported by a financial backstop from Google, which covers the lease payments and related pass-through obligations for the initial 15-year base term of the lease.",
+     "note": "15-year triple-net lease for 245 MW at River Bend; base value $7.0bn, up to $17.7bn with renewals"
+    }
+   ],
+   "attrs": {
+    "notes": "15-year triple-net lease for 245 MW at River Bend; base value $7.0bn, up to $17.7bn with renewals"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "HUT",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-09-28",
+   "sources": [
+    {
+     "doc": "Hut 8 8-K 2026-09-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926111154/tm2625691d1_8k.htm",
+     "accession": "0001104659-26-111154",
+     "date": "2026-09-28",
+     "quote": "Credit Agreement, dated as of September 24, 2026, among Hut 8 Corp., as borrower, each issuing bank and lender party thereto from time to time, and JPMorgan Chase Bank, N.A., as administrative agent and as collateral agent.",
+     "note": "JPMorgan administrative and collateral agent; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan administrative and collateral agent; amount not stated"
+   }
+  },
+  {
+   "source": "IREN",
+   "target": "MSFT",
+   "type": "contract",
+   "amount": 9700.0,
+   "verification": "filed_quantified",
+   "as_of": "2025-11-02",
+   "sources": [
+    {
+     "doc": "IREN 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
+     "accession": "0001878848-26-000052",
+     "date": "2026-08-27",
+     "quote": "For example, we announced a five-year agreement with Microsoft in November 2025, which includes GPU acquisitions and the development of the \u201cHorizon 1,\u201d \u201cHorizon 2,\u201d \u201cHorizon 3\u201d and \u201cHorizon 4\u201d data center facilities representing approximately $9.7 billion of total contract value.",
+     "note": "Five-year GPU services agreement incl. GPU acquisitions and Horizon 1-4 data centers, ~$9.7bn total contract value"
+    }
+   ],
+   "attrs": {
+    "notes": "Five-year GPU services agreement incl. GPU acquisitions and Horizon 1-4 data centers, ~$9.7bn total contract value"
+   }
+  },
+  {
+   "source": "OWL",
+   "target": "IREN",
+   "type": "loan",
+   "amount": 1200.0,
+   "verification": "filed_named",
+   "as_of": "2026-06-30",
+   "sources": [
+    {
+     "doc": "IREN 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
+     "accession": "0001878848-26-000052",
+     "date": "2026-08-27",
+     "quote": "(the \u201cBorrower\u201d), a British Columbia corporation and wholly owned subsidiary of IREN Limited, entered into certain financing agreements, each dated August 25, 2026 (collectively, the \u201cAugust 2026 Financing Agreements\u201d), for an aggregate financing of approximately $2.4 billion, comprised of (i) an approximately $1.2 billion master financing and security agreement (the \u201cMFSA\u201d) between the Borrower, as borrower, Blue Owl Capital Corporation (\u201cOBDC\u201d), as administrative agent (in such capacity, the \u201cAdministrative Agent ...",
+     "note": "Aug 2026 financing: ~$1.2bn master financing and security agreement with Blue Owl Capital Corporation (OBDC) as administrative agent, plus ~$1.2bn senior notes (Blue Owl as note agent, PIMCO adviser to purchasers); 1,200 is the MFSA whole facility; aggregate $2.4bn"
+    }
+   ],
+   "attrs": {
+    "notes": "Aug 2026 financing: ~$1.2bn master financing and security agreement with Blue Owl Capital Corporation (OBDC) as administrative agent, plus ~$1.2bn senior notes (Blue Owl as note agent, PIMCO adviser to purchasers); 1,200 is the MFSA whole facility; aggregate $2.4bn"
+   }
+  },
+  {
+   "source": "GS",
+   "target": "IREN",
+   "type": "loan",
+   "verification": "filed_named",
+   "as_of": "2026-06-01",
+   "sources": [
+    {
+     "doc": "IREN 8-K 2026-06-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126023427/ef20075181_8k.htm",
+     "accession": "0001140361-26-023427",
+     "date": "2026-06-01",
+     "quote": "to a credit agreement (the \u201cCredit Agreement\u201d) among Hardware 3, as borrower (in such capacity, the \u201cBorrower\u201d), CSC Delaware Trust Company, as administrative agent (in such capacity, the \u201cAdministrative Agent\u201d), Goldman Sachs Bank USA and JPMorgan",
+     "note": "Goldman Sachs Bank USA joint lead arranger/bookrunner of 2026-05-29 credit agreement for IE US Hardware 3 LLC (IREN subsidiary); amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Goldman Sachs Bank USA joint lead arranger/bookrunner of 2026-05-29 credit agreement for IE US Hardware 3 LLC (IREN subsidiary); amount not stated"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "IREN",
+   "type": "loan",
+   "verification": "filed_named",
+   "as_of": "2026-06-30",
+   "sources": [
+    {
+     "doc": "IREN 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
+     "accession": "0001878848-26-000052",
+     "date": "2026-08-27",
+     "quote": "Credit Agreement, dated as of May 29, 2026, among IE US Hardware 3 LLC, the lenders party thereto, CSC Delaware Trust Company as administrative agent, and Goldman Sachs Bank USA and JPMorgan Chase Bank, N.A. as joint lead arrangers and joint bookrunners",
+     "note": "JPMorgan joint lead arranger/bookrunner of 2026-05-29 credit agreement for IE US Hardware 3 LLC (IREN subsidiary); amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan joint lead arranger/bookrunner of 2026-05-29 credit agreement for IE US Hardware 3 LLC (IREN subsidiary); amount not stated"
+   }
+  },
+  {
+   "source": "MFG",
+   "target": "KKR",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "KKR 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491226000007/kkr-20251231.htm",
+     "accession": "0001404912-26-000007",
+     "date": "2026-02-27",
+     "quote": "Revolving Credit Facility\u201d) with Mizuho Bank, Ltd., as administrative agent, and one or more lenders party thereto.",
+     "note": "Mizuho Bank administrative agent of KKR revolving credit facilities (364-day and 5-year, 2024); amount not stated in sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "Mizuho Bank administrative agent of KKR revolving credit facilities (364-day and 5-year, 2024); amount not stated in sentence"
+   }
+  },
+  {
+   "source": "WFC",
+   "target": "KKR",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "KKR 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491226000007/kkr-20251231.htm",
+     "accession": "0001404912-26-000007",
+     "date": "2026-02-27",
+     "quote": "agreement (the \u201cGA OpCo Credit Agreement\u201d) with Wells Fargo Bank, N.A., as administrative agent (the \u201cGA Administrative",
+     "note": "Wells Fargo administrative agent of GA OpCo credit agreement (Global Atlantic); amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Wells Fargo administrative agent of GA OpCo credit agreement (Global Atlantic); amount not stated"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "MOD",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-07-16",
+   "sources": [
+    {
+     "doc": "Modine 8-K 2025-07-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/67347/000155837025009258/mod-20250710x8k.htm",
+     "accession": "0001558370-25-009258",
+     "date": "2025-07-16",
+     "quote": "On July 10, 2025, Modine Manufacturing Company (the \u201cCompany\u201d) entered into the Sixth Amended and Restated Credit Agreement among the Company, the initial subsidiary borrower and the other subsidiary borrowers from time to time party thereto, the institutions party thereto as lenders, JPMorgan Chase Bank, N.A., as administrative agent and collateral agent, and the institutions party thereto as syndication agents and  ...",
+     "note": "JPMorgan administrative and collateral agent; amended Dec 2025 and Apr 2026; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan administrative and collateral agent; amended Dec 2025 and Apr 2026; amount not stated"
+   }
+  },
+  {
+   "source": "MUFG",
+   "target": "MS",
+   "type": "equity_holding",
+   "verification": "filed_named",
+   "as_of": "2026-03-31",
+   "sources": [
+    {
+     "doc": "Mitsubishi UFJ Financial Group 20-F FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/67088/000162828026047095/mufg-20260331.htm",
+     "accession": "0001628280-26-047095",
+     "date": "2026-07-06",
+     "quote": "We apply equity method accounting to our investment in Morgan Stanley in our consolidated financial statements.",
+     "note": "MUFG equity-method investee; ownership percentage not stated in the sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "MUFG equity-method investee; ownership percentage not stated in the sentence"
+   }
+  },
+  {
+   "source": "NBIS",
+   "target": "MSFT",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Nebius Group 20-F FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm",
+     "accession": "0001104659-26-052948",
+     "date": "2026-04-30",
+     "quote": "In 2025 and early 2026, we secured significant long-term committed contracts with two large hyperscalers, Microsoft and Meta.",
+     "note": "Long-term committed capacity contract with Microsoft (Sept 2025); contract value not stated in input"
+    }
+   ],
+   "attrs": {
+    "notes": "Long-term committed capacity contract with Microsoft (Sept 2025); contract value not stated in input"
+   }
+  },
+  {
+   "source": "NBIS",
+   "target": "META",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2026-03-16",
+   "sources": [
+    {
+     "doc": "Nebius Group 8-K 2026-03-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926027886/tm268879d1_6k.htm",
+     "accession": "0001104659-26-027886",
+     "date": "2026-03-16",
+     "quote": "a wholly owned subsidiary of Nebius Group N.V., entered into an Infrastructure Service Agreement (the \u201cAgreement\u201d) with Meta",
+     "note": "Infrastructure Service Agreement (Mar 2026): Meta obligated to purchase unsold capacity of specified GPU clusters; also Nov 2025 agreement with first order form; value not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "Infrastructure Service Agreement (Mar 2026): Meta obligated to purchase unsold capacity of specified GPU clusters; also Nov 2025 agreement with first order form; value not in input"
+   }
+  },
+  {
+   "source": "NBIS",
+   "target": "NBIS:CUSTOMER_A",
+   "type": "contract",
+   "amount": 132.45,
+   "share_of_source": 0.25,
+   "verification": "filed_anonymized",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Nebius Group 20-F FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm",
+     "accession": "0001104659-26-052948",
+     "date": "2026-04-30",
+     "quote": "The following customers accounted for 10% or more of the Company\u2019s revenue for the years ended December 31, 2023, 2024, and 2025 after deconsolidation of Toloka entities:",
+     "note": "XBRL nbis:CustomeraMember 0.25 of revenue (FY2025); customer unnamed in input"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL nbis:CustomeraMember 0.25 of revenue (FY2025); customer unnamed in input",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "NBIS",
+   "target": "NBIS:CUSTOMER_B",
+   "type": "contract",
+   "amount": 79.46999999999998,
+   "share_of_source": 0.15,
+   "verification": "filed_anonymized",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Nebius Group 20-F FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm",
+     "accession": "0001104659-26-052948",
+     "date": "2026-04-30",
+     "quote": "The following customers accounted for 10% or more of the Company\u2019s revenue for the years ended December 31, 2023, 2024, and 2025 after deconsolidation of Toloka entities:",
+     "note": "XBRL nbis:CustomerbMember 0.15 of revenue (FY2025); customer unnamed in input"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL nbis:CustomerbMember 0.15 of revenue (FY2025); customer unnamed in input",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "C",
+   "target": "NBIS",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-10-22",
+   "sources": [
+    {
+     "doc": "Nebius Group 8-K 2026-10-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926117978/tm2628078d1_6k.htm",
+     "accession": "0001104659-26-117978",
+     "date": "2026-10-22",
+     "quote": "and US Borrower, the \u201cBorrowers\u201d), entered into a Bridge Facility Agreement (the \u201cFacility Agreement\u201d) with Citibank,",
+     "note": "Citibank bridge facility agreement with Nebius borrowers (Oct 2026); amount not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank bridge facility agreement with Nebius borrowers (Oct 2026); amount not in input"
+   }
+  },
+  {
+   "source": "MUFG",
+   "target": "NBIS",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-07-17",
+   "sources": [
+    {
+     "doc": "Nebius Group 8-K 2026-07-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926084452/tm2620683d1_6k.htm",
+     "accession": "0001104659-26-084452",
+     "date": "2026-07-17",
+     "quote": "(i) MUFG Bank, Ltd., London Branch, as mandated lead arranger, underwriter, sole bookrunner and structuring agent, and as agent on behalf",
+     "note": "MUFG Bank London Branch mandated lead arranger, underwriter, sole bookrunner, structuring agent and agent on a July 2026 financing; amount not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "MUFG Bank London Branch mandated lead arranger, underwriter, sole bookrunner, structuring agent and agent on a July 2026 financing; amount not in input"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "ORCL",
+   "type": "credit_facility",
+   "amount": 10000.0,
+   "verification": "filed_named",
+   "as_of": "2026-05-31",
+   "sources": [
+    {
+     "doc": "Oracle 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+     "accession": "0001193125-26-277521",
+     "date": "2026-06-22",
+     "quote": "On March 6, 2026, we entered into a new $10.0 billion, five-year revolving credit agreement (the Revolving Credit Agreement) among us, as borrower, Bank of America, N.A., as administrative agent, and the lenders and other agents named therein, which provides for an unsecured $10.0 billion, five-year revolving credit facility (the Revolving Facility) to us for working capital purposes and for other general corporate purposes.",
+     "note": "Bank of America administrative agent; 10,000 is whole $10.0bn five-year unsecured revolver (replaced $6.0bn facility), not BofA share"
+    }
+   ],
+   "attrs": {
+    "notes": "Bank of America administrative agent; 10,000 is whole $10.0bn five-year unsecured revolver (replaced $6.0bn facility), not BofA share"
+   }
+  },
+  {
+   "source": "MUFG",
+   "target": "OWL",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-10-15",
+   "sources": [
+    {
+     "doc": "Blue Owl Capital 8-K 2026-10-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1823945/000119312526422905/d901314d8k.htm",
+     "accession": "0001193125-26-422905",
+     "date": "2026-10-15",
+     "quote": "Fourth Amendment to the Amended and Restated Credit Agreement, dated as of October 14, 2026, by and among Blue Owl Finance LLC, the guarantors party thereto, the several banks and other financial institutions or entities party thereto and MUFG Bank, Ltd.",
+     "note": "MUFG Bank is agent bank on Blue Owl Finance A&R credit agreement (2022, amended through Oct 2026); amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "MUFG Bank is agent bank on Blue Owl Finance A&R credit agreement (2022, amended through Oct 2026); amount not stated"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "POWL",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-09-30",
+   "sources": [
+    {
+     "doc": "Powell Industries 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000143/powl-20260930.htm",
+     "accession": "0000080420-26-000143",
+     "date": "2026-11-17",
+     "quote": "Amended and Restated Credit Agreement, dated September 27, 2019, by and between the Company, as Borrower, certain subsidiaries of the Company identified therein, as Guarantors, Bank of America, N.A., as Administrative Agent, Swingline Lender and L/C Issuer, the Lenders party thereto and BofA Securities, Inc., as Sole Lead Arranger and Sole Bookrunner (filed as Exhibit 10.25 to our Form 10-K filed December 5, 2019 and incorporated herein by reference).",
+     "note": "Bank of America administrative agent, swingline lender, L/C issuer; amended Oct 2023 (Third Amendment) with commitment increase; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Bank of America administrative agent, swingline lender, L/C issuer; amended Oct 2023 (Third Amendment) with commitment increase; amount not stated"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "PWR",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2024-08-01",
+   "sources": [
+    {
+     "doc": "Quanta Services 8-K 2024-08-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1050915/000119312524190572/d850925d8k.htm",
+     "accession": "0001193125-24-190572",
+     "date": "2024-08-01",
+     "quote": "Thirteenth Amendment to Fourth Amended and Restated Credit Agreement, dated as of July 31, 2024, among Quanta Services, Inc., as a borrower and the guarantor, certain subsidiaries of Quanta Services, Inc., as borrowers, the lenders party thereto and Bank of America, N.A., as Administrative Agent",
+     "note": "Bank of America administrative agent of Quanta credit agreement; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Bank of America administrative agent of Quanta credit agreement; amount not stated"
+   }
+  },
+  {
+   "source": "TLN",
+   "target": "AMZN",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Talen Energy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000017/tln-20251231.htm",
+     "accession": "0001622536-26-000017",
+     "date": "2026-02-26",
+     "quote": "Our baseload fleet has historically generated revenues primarily from energy sales into the PJM wholesale market, PJM capacity sales, and strategic hedging; however, as discussed further below, in June 2025, we and AWS entered into an expanded power purchase agreement for the long-term, fixed-price supply of up to 1,920 MW of power annually from Susquehanna to the adjacent AWS data center campus through 2042.",
+     "note": "Susquehanna PPA: up to 1,920 MW annually to adjacent AWS campus through 2042; dollar value not in sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "Susquehanna PPA: up to 1,920 MW annually to adjacent AWS campus through 2042; dollar value not in sentence"
+   }
+  },
+  {
+   "source": "C",
+   "target": "TLN",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-06-15",
+   "sources": [
+    {
+     "doc": "Talen Energy 8-K 2026-06-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000048/tln-20260615.htm",
+     "accession": "0001622536-26-000048",
+     "date": "2026-06-15",
+     "quote": "On June 15, 2026, Talen Energy Supply, LLC (\u201cTES\u201d), a wholly owned subsidiary of the Company, entered into Amendment No. 7 to the Credit Agreement, by and among TES, as Borrower, the Subsidiary Guarantors party thereto, the 2026-1 Additional Stand-Alone L/C Issuers party thereto, the Stand-Alone L/C Issuers party thereto, the 2026-1 Additional Revolving Lenders party thereto and Citibank, N.A., as Administrative Agen ...",
+     "note": "Citibank administrative agent of Talen Energy Supply credit agreement (Amendment No. 7, 2026-06-15); amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank administrative agent of Talen Energy Supply credit agreement (Amendment No. 7, 2026-06-15); amount not stated"
+   }
+  },
+  {
+   "source": "GS",
+   "target": "TLN",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Talen Energy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000017/tln-20251231.htm",
+     "accession": "0001622536-26-000017",
+     "date": "2026-02-26",
+     "quote": "Credit Agreement, dated as of May 17, 2023, by and among Talen Energy Supply, LLC, the lending institutions from time to time parties thereto, Citibank, N.A., as administrative agent and collateral agent, and Citibank, N.A., BMO Capital Markets Corp., Deutsche Bank Securities Inc., Goldman Sachs Bank USA, RBC Capital Markets, LLC, MUFG Bank, Ltd., Credit Suisse Loan Funding LLC and Morgan Stanley Senior Funding, Inc., as joint lead arrangers and joint bookrunners.",
+     "note": "Goldman Sachs Bank USA joint lead arranger/bookrunner of 2023 credit agreement (Citibank administrative agent), later amended; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Goldman Sachs Bank USA joint lead arranger/bookrunner of 2023 credit agreement (Citibank administrative agent), later amended; amount not stated"
+   }
+  },
+  {
+   "source": "MS",
+   "target": "TLN",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Talen Energy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000017/tln-20251231.htm",
+     "accession": "0001622536-26-000017",
+     "date": "2026-02-26",
+     "quote": "Credit Agreement, dated as of May 17, 2023, by and among Talen Energy Supply, LLC, the lending institutions from time to time parties thereto, Citibank, N.A., as administrative agent and collateral agent, and Citibank, N.A., BMO Capital Markets Corp., Deutsche Bank Securities Inc., Goldman Sachs Bank USA, RBC Capital Markets, LLC, MUFG Bank, Ltd., Credit Suisse Loan Funding LLC and Morgan Stanley Senior Funding, Inc., as joint lead arrangers and joint bookrunners.",
+     "note": "Morgan Stanley Senior Funding joint lead arranger/bookrunner of 2023 credit agreement (Citibank administrative agent), later amended; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Morgan Stanley Senior Funding joint lead arranger/bookrunner of 2023 credit agreement (Citibank administrative agent), later amended; amount not stated"
+   }
+  },
+  {
+   "source": "MUFG",
+   "target": "TLN",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Talen Energy 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000017/tln-20251231.htm",
+     "accession": "0001622536-26-000017",
+     "date": "2026-02-26",
+     "quote": "Credit Agreement, dated as of May 17, 2023, by and among Talen Energy Supply, LLC, the lending institutions from time to time parties thereto, Citibank, N.A., as administrative agent and collateral agent, and Citibank, N.A., BMO Capital Markets Corp., Deutsche Bank Securities Inc., Goldman Sachs Bank USA, RBC Capital Markets, LLC, MUFG Bank, Ltd., Credit Suisse Loan Funding LLC and Morgan Stanley Senior Funding, Inc., as joint lead arrangers and joint bookrunners.",
+     "note": "MUFG Bank joint lead arranger/bookrunner of 2023 credit agreement (Citibank administrative agent), later amended; amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "MUFG Bank joint lead arranger/bookrunner of 2023 credit agreement (Citibank administrative agent), later amended; amount not stated"
+   }
+  },
+  {
+   "source": "C",
+   "target": "VRT",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Vertiv 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm",
+     "accession": "0001674101-26-000008",
+     "date": "2026-02-13",
+     "quote": "Term Loan Credit Agreement, dated as of March 2, 2020, by and among Vertiv Intermediate Holding II Corporation, Vertiv Group Corporation, as borrower, the lenders party thereto and Citibank, N.A., as administrative agent (incorporated by reference to Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K, filed with the SEC on March 3, 2020).",
+     "note": "Citibank administrative agent of Vertiv Group term loan credit agreement (amended through Aug 2025); amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank administrative agent of Vertiv Group term loan credit agreement (amended through Aug 2025); amount not stated"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "VRT",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-03-03",
+   "sources": [
+    {
+     "doc": "Vertiv 8-K 2026-03-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1674101/000119312526088484/d105148d8k.htm",
+     "accession": "0001193125-26-088484",
+     "date": "2026-03-03",
+     "quote": "On March 3, 2026 (the \u201cClosing Date\u201d), the Company, as borrower, entered into a credit agreement (the \u201cNew Revolving Credit Facility\u201d), with the lenders party thereto and JPMorgan Chase Bank, N.A., as administrative agent.",
+     "note": "JPMorgan administrative agent of New Revolving Credit Facility (2026-03-03); amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan administrative agent of New Revolving Credit Facility (2026-03-03); amount not stated"
+   }
+  },
+  {
+   "source": "VST",
+   "target": "AMZN",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Vistra 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231.htm",
+     "accession": "0001692819-26-000006",
+     "date": "2026-02-27",
+     "quote": "In September 2025, Vistra announced that it had entered into a 20-year PPA (with options to extend for up to an additional 20 years) with AWS, pursuant to which we have agreed to supply to AWS 1,200 MW of carbon-free power from the Comanche Peak Nuclear Power Plant.",
+     "note": "20-year PPA (extendable up to 20 more years) to supply 1,200 MW from Comanche Peak nuclear plant; value not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "20-year PPA (extendable up to 20 more years) to supply 1,200 MW from Comanche Peak nuclear plant; value not stated"
+   }
+  },
+  {
+   "source": "VST",
+   "target": "META",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Vistra 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231.htm",
+     "accession": "0001692819-26-000006",
+     "date": "2026-02-27",
+     "quote": "In January 2026, Vistra announced it had entered into 20-year PPAs with Meta, pursuant to which the Company has agreed to supply Meta with a total of 2,609 MW of carbon-free power and capacity from the Company's PJM nuclear power plants as follows:",
+     "note": "20-year PPAs to supply 2,609 MW carbon-free power from PJM nuclear plants; value not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "20-year PPAs to supply 2,609 MW carbon-free power from PJM nuclear plants; value not stated"
+   }
+  },
+  {
+   "source": "C",
+   "target": "VST",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Vistra 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231.htm",
+     "accession": "0001692819-26-000006",
+     "date": "2026-02-27",
+     "quote": "Credit Agreement, dated as of February 4, 2022, among Vistra Operations Company LLC, as Borrower, Vistra Intermediate Company LLC, as Holdings, Citibank, N.A., as Administrative Agent and as Collateral Agent, and the other lenders party thereto",
+     "note": "Citibank administrative and collateral agent of Vistra Operations credit agreements (commodity-linked credit agreement and revolver, amended repeatedly through June 2026); amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank administrative and collateral agent of Vistra Operations credit agreements (commodity-linked credit agreement and revolver, amended repeatedly through June 2026); amount not stated"
+   }
+  },
+  {
+   "source": "WULF",
+   "target": "FLUIDSTACK",
+   "type": "contract",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "TeraWulf 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000031/wulf-20251231.htm",
+     "accession": "0001083301-26-000031",
+     "date": "2026-02-27",
+     "quote": "Under the Akela Fluidstack Leases, we will provide 378 MW of critical IT load at the Lake Mariner Data Campus.",
+     "note": "Akela leases (Aug 2025) at Lake Mariner plus Abernathy sublease; value not stated in input"
+    }
+   ],
+   "attrs": {
+    "notes": "Akela leases (Aug 2025) at Lake Mariner plus Abernathy sublease; value not stated in input"
+   }
+  },
+  {
+   "source": "GOOGL",
+   "target": "WULF",
+   "type": "equity_holding",
+   "verification": "filed_named",
+   "as_of": "2025-08-14",
+   "sources": [
+    {
+     "doc": "TeraWulf 8-K 2025-08-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925078084/tm2523008d2_8k.htm",
+     "accession": "0001104659-25-078084",
+     "date": "2025-08-14",
+     "quote": "Google providing the Google BackStop, the Company entered into two Warrant Agreements for CB-3 and CB-4, respectively (the \u201cWarrant Agreements\u201d) with Google,",
+     "note": "Two warrant agreements issued to Google for CB-3 and CB-4 in connection with the Google backstop (Aug 2025); share counts not in sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "Two warrant agreements issued to Google for CB-3 and CB-4 in connection with the Google backstop (Aug 2025); share counts not in sentence"
+   }
+  },
+  {
+   "source": "MS",
+   "target": "WULF",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-10-23",
+   "sources": [
+    {
+     "doc": "TeraWulf 8-K 2026-10-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026067100/wulf-20261023.htm",
+     "accession": "0001628280-26-067100",
+     "date": "2026-10-23",
+     "quote": "(\u201cTeraWulf\u201d or the \u201cCompany\u201d) entered into Amendment No. 1 (the \u201cAmendment\u201d) to the Existing Credit Agreement (as defined below), by and among the Company, as borrower, certain of the Company\u2019s subsidiaries, as guarantors, the lenders from time to time party thereto, and Morgan Stanley Senior Funding, Inc., as administrative agent and collateral agent (the \u201cAgent\u201d).",
+     "note": "Morgan Stanley Senior Funding administrative and collateral agent; Amendment No. 1 to existing credit agreement (Oct 2026); amount not stated"
+    }
+   ],
+   "attrs": {
+    "notes": "Morgan Stanley Senior Funding administrative and collateral agent; Amendment No. 1 to existing credit agreement (Oct 2026); amount not stated"
+   }
+  }
+ ]
+}

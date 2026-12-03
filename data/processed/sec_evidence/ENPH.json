@@ -1,0 +1,263 @@
+{
+ "id": "ENPH",
+ "name": "Enphase Energy",
+ "cik": 1463101,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001463101-26-000013",
+  "filingDate": "2026-02-17",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "enph-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 3509792000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001463101-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "equity": {
+   "value": 1087023000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001463101-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "revenue": {
+   "value": 1472985000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001463101-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "cost_of_revenue": {
+   "value": 785981000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001463101-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "operating_income": {
+   "value": 157526000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001463101-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "cash": {
+   "value": 474318000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001463101-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "short_term_investments": {
+   "value": 1038536000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0001463101-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "long_term_debt": {
+   "value": 572194000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001463101-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "current_debt": {
+   "value": 632183000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001463101-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "inventory": {
+   "value": 288047000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001463101-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "receivables": {
+   "value": 229881000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001463101-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "current_liabilities": {
+   "value": 1262150000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001463101-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.1,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:FR"
+   }
+  },
+  {
+   "value": 0.106,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:FR"
+   }
+  },
+  {
+   "value": 0.1,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:FR"
+   }
+  },
+  {
+   "value": 0.1,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:NL"
+   }
+  },
+  {
+   "value": 0.1,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:NL"
+   }
+  },
+  {
+   "value": 0.153,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:NL"
+   }
+  },
+  {
+   "value": 0.31,
+   "end": "2025-12-31",
+   "customer": "enph:CustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.22,
+   "end": "2025-12-31",
+   "customer": "enph:CustomerTwoMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.14,
+   "end": "2025-12-31",
+   "customer": "enph:CustomerThreeMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.43,
+   "end": "2024-12-31",
+   "customer": "enph:CustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.39,
+   "end": "2025-12-31",
+   "customer": "enph:NetRevenuesLargestCustomerMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.48,
+   "end": "2024-12-31",
+   "customer": "enph:NetRevenuesLargestCustomerMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.4,
+   "end": "2023-12-31",
+   "customer": "enph:NetRevenuesLargestCustomerMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "FLEX",
+   "sentences": [
+    "We utilize Flex Ltd. and affiliates (\u201cFlex\u201d), Salcomp Manufacturing India PVT and Sunwoda Electric Co."
+   ]
+  },
+  {
+   "counterparty": "TSLA",
+   "sentences": [
+    "(\u201cTesla\u201d), Sungrow Power Supply Co., Ltd., Growatt New Energy Co., Ltd and other companies offering microinverters and/or string inverters with and without solar optimizers.",
+    "Competitors in the inverter market include, among others, SolarEdge, Huawei, Tesla, Sungrow Power Supply Co., Ltd., Growatt New Energy Co., Ltd and other companies offering string inverters with and without solar optimizers."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "In the years ended December 31, 2025, 2024 and 2023, one customer accounted for approximately 39%, 48% and 40%, respectively, of our net revenues.",
+  "As of December 31, 2025, amounts due from three customers represented approximately 31%, 22% and 14% of the total accounts receivable balance, as compared to one customer represented approximately 43% of the total accounts receivable balance as of December 31, 2024.",
+  "In the years ended December 31, 2025, 2024 and 2023, one customer accounted for approximately 39%, 48% and 40%, respectively, of the Company\u2019s net revenues."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000013/enph-20251231.htm"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "SMFG",
+ "name": "Sumitomo Mitsui Financial Group",
+ "cik": 1022837,
+ "annual": {
+  "form": "20-F",
+  "accession": "0001193125-26-283871",
+  "filingDate": "2026-06-26",
+  "reportDate": "2026-03-31",
+  "primaryDocument": "d118844d20f.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 292165070000000.0,
+   "end": "2025-03-31",
+   "unit": "JPY",
+   "tag": "ifrs-full:Assets",
+   "accession": "0001193125-25-149706",
+   "form": "20-F",
+   "filed": "2025-06-27"
+  },
+  "equity": {
+   "value": 10190106000000.0,
+   "end": "2020-03-31",
+   "unit": "JPY",
+   "tag": "ifrs-full:EquityAttributableToOwnersOfParent",
+   "accession": "0001193125-20-179718",
+   "form": "20-F",
+   "filed": "2020-06-26"
+  },
+  "revenue": null,
+  "cost_of_revenue": null,
+  "operating_income": null,
+  "cash": {
+   "value": 75250124000000.0,
+   "end": "2025-03-31",
+   "unit": "JPY",
+   "tag": "ifrs-full:CashAndCashEquivalents",
+   "accession": "0001193125-25-149706",
+   "form": "20-F",
+   "filed": "2025-06-27"
+  },
+  "short_term_investments": null,
+  "long_term_debt": null,
+  "current_debt": null,
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": null
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Form of Deposit Agreement among the registrant, Citibank, N.A., as Depositary, and all owners and holders from time to time of American Depositary Shares issued thereunder, incorporated by reference from our registration statement on Form 20-F (Commission file number 001-34919) filed on October 20, 2010"
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Additionally, pursuant to the Global Magnitsky Human Rights Accountability Act and Executive Order 13818, the U.S. government has sanctioned a number of Chinese entities and individuals in connection with China\u2019s actions with respect to the Xinjiang Uyghur Autonomous Region (\u201cXinjiang\u201d), and published an advisory warning U.S. and non-U.S. companies with supply chain exposure to Xinjiang of reputational, economic, and legal risks of involvement with entities that engage in human rights abuses, including but not limited to forced labor in the manufacture of goods intended for domestic and international distribution.",
+    "In December 2023, President Biden issued Executive Order 14114, which authorizes the imposition of sanctions on non-U.S. financial institutions that engage in significant transactions involving persons sanctioned by the U.S. government for operating in the technology, defense and related materiel, construction, aerospace, or manufacturing sectors of the Russian Federation economy or involving Russia\u2019s military-industrial base.",
+    "The UFSA mandates prohibitions or strict limitations on the opening or maintaining of correspondent or payable-through accounts in the United States by non-U.S. financial institutions determined by the U.S. government (i) to have knowingly engaged in on or after December 18, 2014 in significant transactions involving certain activities described in the Act, including those involving individuals or entities on whom sanctions are imposed pursuant to the Act for making a significant investment in a project for the extraction of deepwater, Arctic offshore or shale formation crude oil in Russia, or (ii) to have knowingly facilitated, on or after June 16, 2015, a significant financial transaction on behalf of any Russian individual or entity included on the SDN List pursuant to Ukraine-related sanction programs.",
+    "In February 2025, President Trump issued a memorandum concerning his \u201cAmerica First Investment Policy\u201d that, among other things, directed U.S. government agencies to evaluate whether additional sanctions pursuant to Executive Order 13959, as amended, are appropriate.",
+    "In July 2020, several U.S. government agencies jointly published an advisory concerning risks and considerations for businesses with supply chain exposure to entities engaged in forced labor and other human rights abuses in Xinjiang."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526283871/d118844d20f.htm"
+}

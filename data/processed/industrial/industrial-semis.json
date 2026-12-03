@@ -1,0 +1,3451 @@
+{
+ "schema": "fcsim.network/1",
+ "id": "industrial-semis",
+ "title": "Semiconductor supply chain",
+ "description": "Semiconductor supply chain: relationships disclosed in SEC filings (10-K / 20-F / 8-K), each with its verbatim sentence and accession number; balance sheets from XBRL. Unnamed customers stay unnamed; commodity exposures are labelled assumptions.",
+ "as_of": "2026-11",
+ "currency": "USD millions",
+ "provenance": {
+  "datasets": [
+   "curated_relationships",
+   "sec_evidence_summary"
+  ]
+ },
+ "nodes": [
+  {
+   "id": "NVDA",
+   "name": "NVIDIA",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 206803.0,
+    "equity": 157293.0,
+    "revenue": 215938.0,
+    "cogs": 62475.0,
+    "short_term_debt": 999.0,
+    "long_term_debt": 7469.0,
+    "inventory": 21403.0,
+    "receivables": 38466.0,
+    "liquid_assets": 45226.0,
+    "contribution_margin": 0.7106808435754708,
+    "inventory_weeks": 17.814421768707483,
+    "floating_debt": 999.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-01-25 (0001045810-26-000021)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-01-25 (0001045810-26-000021)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2026-01-25 (0001045810-26-000021)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2026-01-25 (0001045810-26-000021)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2026-01-25 (0001045810-26-000021)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2026-01-25 (0001045810-26-000021)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-01-25 (0001045810-26-000021)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-01-25 (0001045810-26-000021)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "AMD",
+   "name": "Advanced Micro Devices",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 76926.0,
+    "equity": 62999.0,
+    "revenue": 34639.0,
+    "cogs": 17487.0,
+    "short_term_debt": 874.0,
+    "long_term_debt": 2348.0,
+    "inventory": 7920.0,
+    "receivables": 6315.0,
+    "liquid_assets": 10552.0,
+    "contribution_margin": 0.4951644100580271,
+    "inventory_weeks": 23.55120946989192,
+    "floating_debt": 874.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-27 (0000002488-26-000018)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-27 (0000002488-26-000018)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-27 (0000002488-26-000018)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-27 (0000002488-26-000018)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-27 (0000002488-26-000018)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-27 (0000002488-26-000018)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-27 (0000002488-26-000018)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-27 (0000002488-26-000018)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "AVGO",
+   "name": "Broadcom",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 171092.0,
+    "equity": 24941.0,
+    "revenue": 20848.0,
+    "cogs": 20593.0,
+    "short_term_debt": 3152.0,
+    "long_term_debt": 39440.0,
+    "inventory": 2270.0,
+    "receivables": 7145.0,
+    "liquid_assets": 16178.0,
+    "contribution_margin": 0.05,
+    "inventory_weeks": 5.732044869615889,
+    "floating_debt": 3152.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-11-02 (0001730168-25-000121)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2019-11-03 (0001730168-19-000144)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2018-11-04 (0001730168-18-000084)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-11-02 (0001730168-25-000121)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-11-02 (0001730168-25-000121)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2021-10-31 (0001730168-21-000153)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-11-02 (0001730168-25-000121)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-11-02 (0001730168-25-000121)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "MRVL",
+   "name": "Marvell Technology",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 22285.3,
+    "equity": 14308.4,
+    "revenue": 8194.6,
+    "cogs": 4013.9,
+    "short_term_debt": 584.4,
+    "long_term_debt": 3970.8,
+    "inventory": 1388.0,
+    "receivables": 2186.6,
+    "liquid_assets": 2638.8,
+    "contribution_margin": 0.5101774339198986,
+    "inventory_weeks": 17.98151423802287,
+    "floating_debt": 584.4
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-01-31 (0001835632-26-000011)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-01-31 (0001835632-26-000011)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2026-01-31 (0001835632-26-000011)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2026-01-31 (0001835632-26-000011)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2023-01-28 (0001835632-23-000013)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2026-01-31 (0001835632-26-000011)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-01-31 (0001835632-26-000011)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-01-31 (0001835632-26-000011)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "QCOM",
+   "name": "Qualcomm",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 60829.0,
+    "equity": 4909.0,
+    "revenue": 43120.0,
+    "cogs": 20222.0,
+    "short_term_debt": 1993.0,
+    "long_term_debt": 12620.0,
+    "inventory": 8640.0,
+    "receivables": 2671.0,
+    "liquid_assets": 7681.0,
+    "contribution_margin": 0.5310296846011132,
+    "inventory_weeks": 22.217387004252796,
+    "floating_debt": 1993.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-09-27 (0000804328-26-000128)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2019-09-29 (0001728949-19-000072)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2026-09-27 (0000804328-26-000128)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2026-09-27 (0000804328-26-000128)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2026-09-27 (0000804328-26-000128)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2026-09-27 (0000804328-26-000128)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-09-27 (0000804328-26-000128)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-09-27 (0000804328-26-000128)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "INTC",
+   "name": "Intel",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 211429.0,
+    "equity": 114281.0,
+    "revenue": 52853.0,
+    "cogs": 34478.0,
+    "short_term_debt": 2499.0,
+    "long_term_debt": 44086.0,
+    "inventory": 11618.0,
+    "receivables": 3839.0,
+    "liquid_assets": 37416.0,
+    "contribution_margin": 0.34766238434904356,
+    "inventory_weeks": 17.522362085967863,
+    "floating_debt": 2499.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-27 (0000050863-26-000011)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-27 (0000050863-26-000011)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-27 (0000050863-26-000011)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-27 (0000050863-26-000011)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-27 (0000050863-26-000011)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-27 (0000050863-26-000011)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-27 (0000050863-26-000011)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-27 (0000050863-26-000011)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "MU",
+   "name": "Micron Technology",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 195888.0,
+    "equity": 138378.0,
+    "revenue": 30391.0,
+    "cogs": 25684.0,
+    "short_term_debt": 224.0,
+    "long_term_debt": 3038.0,
+    "inventory": 10372.0,
+    "receivables": 31793.0,
+    "liquid_assets": 43434.0,
+    "contribution_margin": 0.15488137935573032,
+    "inventory_weeks": 20.999221305092664,
+    "floating_debt": 224.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-09-03 (0000723125-26-000023)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-09-03 (0000723125-26-000023)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2018-08-30 (0000723125-18-000092)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2026-09-03 (0000723125-26-000023)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2012-08-30 (0000723125-12-000156)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2012-08-30 (0000723125-12-000156)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-09-03 (0000723125-26-000023)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-09-03 (0000723125-26-000023)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "TSM",
+   "name": "Taiwan Semiconductor Manufacturing",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 213317.33184571247,
+    "equity": 135296.98756773988,
+    "revenue": 92263.55435129105,
+    "cogs": 40483.07618744023,
+    "inventory": 9176.563595792159,
+    "liquid_assets": 67823.62129423016,
+    "contribution_margin": 0.5612235354243781,
+    "inventory_weeks": 11.787180024852868
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL ifrs-full:Assets FY ending 2024-12-31 (0001193125-25-083423); TWD at convenience translation rate stated in the filing",
+    "equity": "SEC XBRL ifrs-full:EquityAttributableToOwnersOfParent FY ending 2024-12-31 (0001193125-25-083423); TWD at convenience translation rate stated in the filing",
+    "revenue": "SEC XBRL ifrs-full:Revenue FY ending 2024-12-31 (0001193125-25-083423); TWD at convenience translation rate stated in the filing",
+    "cogs": "SEC XBRL ifrs-full:CostOfSales FY ending 2024-12-31 (0001193125-25-083423); TWD at convenience translation rate stated in the filing",
+    "inventory": "SEC XBRL ifrs-full:Inventories FY ending 2024-12-31 (0001193125-25-083423); TWD at convenience translation rate stated in the filing",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)"
+   }
+  },
+  {
+   "id": "ASML",
+   "name": "ASML Holding",
+   "kind": "company",
+   "sector": "semiconductor equipment",
+   "country": "",
+   "attrs": {
+    "total_assets": 59415.755,
+    "equity": 23044.335,
+    "revenue": 38384.0775,
+    "cogs": 18105.9275,
+    "short_term_debt": 1976.2325,
+    "long_term_debt": 3183.075,
+    "inventory": 13429.4275,
+    "receivables": 3552.025,
+    "liquid_assets": 15653.2325,
+    "contribution_margin": 0.5282958799778371,
+    "inventory_weeks": 38.56914979914726,
+    "floating_debt": 1976.2325
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001628280-26-011378); EUR at ECB reference rate",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001628280-26-011378); EUR at ECB reference rate",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-31 (0001628280-26-011378); EUR at ECB reference rate",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-31 (0001628280-26-011378); EUR at ECB reference rate",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001628280-26-011378); EUR at ECB reference rate",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001628280-26-011378); EUR at ECB reference rate",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001628280-26-011378); EUR at ECB reference rate",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001628280-26-011378); EUR at ECB reference rate",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "AMAT",
+   "name": "Applied Materials",
+   "kind": "company",
+   "sector": "semiconductor equipment",
+   "country": "",
+   "attrs": {
+    "total_assets": 36299.0,
+    "equity": 20415.0,
+    "revenue": 14608.0,
+    "cogs": 14560.0,
+    "short_term_debt": 0.0,
+    "long_term_debt": 6455.0,
+    "inventory": 5915.0,
+    "receivables": 5185.0,
+    "liquid_assets": 8573.0,
+    "contribution_margin": 0.05,
+    "inventory_weeks": 21.125,
+    "floating_debt": 0.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-10-26 (0001628280-25-056742)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-10-26 (0001628280-25-056742)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2019-10-27 (0000006951-19-000046)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-10-26 (0001628280-25-056742)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-10-26 (0001628280-25-056742)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-10-26 (0001628280-25-056742)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-10-26 (0001628280-25-056742)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-10-26 (0001628280-25-056742)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "LRCX",
+   "name": "Lam Research",
+   "kind": "company",
+   "sector": "semiconductor equipment",
+   "country": "",
+   "attrs": {
+    "total_assets": 23529.743,
+    "equity": 12470.921,
+    "revenue": 3237.693,
+    "cogs": 1581.123,
+    "short_term_debt": 0.147,
+    "long_term_debt": 3721.914,
+    "inventory": 4276.111,
+    "receivables": 5339.682,
+    "liquid_assets": 8154.118,
+    "contribution_margin": 0.5116513517495328,
+    "inventory_weeks": 52.0,
+    "floating_debt": 0.147
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-06-28 (0000707549-26-000037)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-06-28 (0000707549-26-000037)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2011-06-26 (0001193125-11-227691)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2012-06-24 (0001193125-12-365446)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2026-06-28 (0000707549-26-000037)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2026-06-28 (0000707549-26-000037)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-06-28 (0000707549-26-000037)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-06-28 (0000707549-26-000037)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "KLAC",
+   "name": "KLA",
+   "kind": "company",
+   "sector": "semiconductor equipment",
+   "country": "",
+   "attrs": {
+    "total_assets": 17951.535,
+    "equity": 6349.82,
+    "revenue": 13579.476,
+    "cogs": 5255.06,
+    "short_term_debt": 0.0,
+    "long_term_debt": 3469.67,
+    "inventory": 3648.538,
+    "receivables": 2889.208,
+    "liquid_assets": 3125.7780000000002,
+    "contribution_margin": 0.6130145227989652,
+    "inventory_weeks": 36.103103675314834,
+    "floating_debt": 0.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-06-30 (0000319201-26-000027)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-06-30 (0000319201-26-000027)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2026-06-30 (0000319201-26-000027)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2026-06-30 (0000319201-26-000027)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-06-30 (0000319201-25-000024)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2020-06-30 (0000319201-20-000047)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-06-30 (0000319201-26-000027)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-06-30 (0000319201-26-000027)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "TER",
+   "name": "Teradyne",
+   "kind": "company",
+   "sector": "semiconductor equipment",
+   "country": "",
+   "attrs": {
+    "total_assets": 4183.599,
+    "equity": 2795.752,
+    "revenue": 3190.024,
+    "cogs": 880.408,
+    "short_term_debt": 186.663,
+    "long_term_debt": 171.059,
+    "inventory": 379.552,
+    "receivables": 786.913,
+    "liquid_assets": 880.6329999999999,
+    "contribution_margin": 0.7240121077458979,
+    "inventory_weeks": 22.417679076064736,
+    "floating_debt": 186.663
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001193125-26-059002)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001193125-26-059002)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001193125-26-059002)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2018-12-31 (0001193125-19-059974)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2013-12-31 (0001193125-15-067671)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2012-12-31 (0001193125-14-077218)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001193125-26-059002)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001193125-26-059002)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "ENTG",
+   "name": "Entegris",
+   "kind": "company",
+   "sector": "semiconductor materials",
+   "country": "",
+   "attrs": {
+    "total_assets": 8350.5,
+    "equity": 608.238,
+    "revenue": 3196.6,
+    "cogs": 1776.7,
+    "short_term_debt": 0.0,
+    "long_term_debt": 3697.6,
+    "inventory": 643.2,
+    "liquid_assets": 360.4,
+    "contribution_margin": 0.44419070262153537,
+    "inventory_weeks": 18.825012663927506,
+    "floating_debt": 0.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001101302-26-000012)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2011-12-31 (0001193125-12-078423)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-31 (0001101302-26-000012)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0001101302-26-000012)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2024-12-31 (0001101302-25-000015)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001101302-26-000012)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001101302-26-000012)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "AMKR",
+   "name": "Amkor Technology",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 8136.309,
+    "equity": 4471.106,
+    "revenue": 4052.65,
+    "cogs": 5769.382,
+    "short_term_debt": 162.43,
+    "long_term_debt": 1282.816,
+    "inventory": 437.797,
+    "receivables": 1354.825,
+    "liquid_assets": 1991.385,
+    "contribution_margin": 0.05,
+    "inventory_weeks": 3.945906857961564,
+    "floating_debt": 162.43
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001047127-26-000014)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001047127-26-000014)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2019-12-31 (0001047127-20-000006)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-31 (0001047127-26-000014)",
+    "short_term_debt": "SEC XBRL us-gaap:DebtCurrent FY ending 2025-12-31 (0001047127-26-000014)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001047127-26-000014)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001047127-26-000014)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001047127-26-000014)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "ASX",
+   "name": "ASE Technology",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 28355.108638826907,
+    "equity": 10907.93598979917,
+    "revenue": 20573.40484539369,
+    "cogs": 16933.2112209117,
+    "inventory": 2093.496110934014,
+    "liquid_assets": 2947.684124960153,
+    "contribution_margin": 0.17693685862099848,
+    "inventory_weeks": 6.428892685997423
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL ifrs-full:Assets FY ending 2025-12-31 (0001193125-26-135585); TWD at convenience translation rate stated in the filing",
+    "equity": "SEC XBRL ifrs-full:EquityAttributableToOwnersOfParent FY ending 2025-12-31 (0001193125-26-135585); TWD at convenience translation rate stated in the filing",
+    "revenue": "SEC XBRL ifrs-full:Revenue FY ending 2025-12-31 (0001193125-26-135585); TWD at convenience translation rate stated in the filing",
+    "cogs": "SEC XBRL ifrs-full:CostOfSales FY ending 2025-12-31 (0001193125-26-135585); TWD at convenience translation rate stated in the filing",
+    "inventory": "SEC XBRL ifrs-full:Inventories FY ending 2025-12-31 (0001193125-26-135585); TWD at convenience translation rate stated in the filing",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)"
+   }
+  },
+  {
+   "id": "UMC",
+   "name": "United Microelectronics",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {}
+  },
+  {
+   "id": "GFS",
+   "name": "GlobalFoundries",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 17141.0,
+    "equity": 11928.0,
+    "revenue": 6791.0,
+    "cogs": 5101.0,
+    "inventory": 1577.0,
+    "liquid_assets": 1809.0,
+    "contribution_margin": 0.24885878368428802,
+    "inventory_weeks": 16.07606351695746
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL ifrs-full:Assets FY ending 2025-12-31 (0001709048-26-000022)",
+    "equity": "SEC XBRL ifrs-full:EquityAttributableToOwnersOfParent FY ending 2025-12-31 (0001709048-26-000022)",
+    "revenue": "SEC XBRL ifrs-full:Revenue FY ending 2025-12-31 (0001709048-26-000022)",
+    "cogs": "SEC XBRL ifrs-full:CostOfSales FY ending 2025-12-31 (0001709048-26-000022)",
+    "inventory": "SEC XBRL ifrs-full:Inventories FY ending 2025-12-31 (0001709048-26-000022)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)"
+   }
+  },
+  {
+   "id": "TXN",
+   "name": "Texas Instruments",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 34585.0,
+    "equity": 16273.0,
+    "revenue": 17682.0,
+    "cogs": 6257.0,
+    "short_term_debt": 500.0,
+    "long_term_debt": 13548.0,
+    "inventory": 4804.0,
+    "receivables": 1963.0,
+    "liquid_assets": 4881.0,
+    "contribution_margin": 0.6461373147833955,
+    "inventory_weeks": 39.924564487773694,
+    "floating_debt": 500.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000097476-26-000059)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000097476-26-000059)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-31 (0000097476-26-000059)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2022-12-31 (0000097476-23-000007)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0000097476-26-000059)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0000097476-26-000059)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0000097476-26-000059)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0000097476-26-000059)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "ADI",
+   "name": "Analog Devices",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 51526.674,
+    "equity": 33908.669,
+    "revenue": 6200.942,
+    "cogs": 4954.009,
+    "short_term_debt": 1343.021,
+    "long_term_debt": 9743.889,
+    "inventory": 2083.908,
+    "receivables": 2598.878,
+    "liquid_assets": 5198.165,
+    "contribution_margin": 0.20108767345348497,
+    "inventory_weeks": 21.87384318437855,
+    "floating_debt": 1343.021
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-10-31 (0000006281-26-000089)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-10-31 (0000006281-26-000089)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2018-11-03 (0000006281-18-000126)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2026-10-31 (0000006281-26-000089)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2026-10-31 (0000006281-26-000089)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2026-10-31 (0000006281-26-000089)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-10-31 (0000006281-26-000089)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-10-31 (0000006281-26-000089)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "MCHP",
+   "name": "Microchip Technology",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 14370.1,
+    "equity": 6432.4,
+    "revenue": 5349.5,
+    "cogs": 1992.0,
+    "short_term_debt": 0.0,
+    "long_term_debt": 5496.4,
+    "inventory": 1035.4,
+    "receivables": 894.7,
+    "liquid_assets": 240.3,
+    "contribution_margin": 0.6276287503505,
+    "inventory_weeks": 27.028514056224903,
+    "floating_debt": 0.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-03-31 (0000827054-26-000016)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-03-31 (0000827054-26-000016)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2019-03-31 (0000827054-19-000143)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2026-03-31 (0000827054-26-000016)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2026-03-31 (0000827054-26-000016)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2026-03-31 (0000827054-26-000016)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-03-31 (0000827054-26-000016)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-03-31 (0000827054-26-000016)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "ON",
+   "name": "onsemi",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 12524.1,
+    "equity": 7673.3,
+    "revenue": 5878.3,
+    "cogs": 4011.5,
+    "short_term_debt": 0.0,
+    "long_term_debt": 2980.5,
+    "inventory": 1989.6,
+    "liquid_assets": 2547.6,
+    "contribution_margin": 0.31757480904343094,
+    "inventory_weeks": 25.79065187585691,
+    "floating_debt": 0.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001097864-26-000006)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001097864-26-000006)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2018-12-31 (0001193125-19-045025)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0001097864-26-000006)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2024-12-31 (0001628280-25-004557)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001097864-26-000006)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001097864-26-000006)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "NXPI",
+   "name": "NXP Semiconductors",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 26560.0,
+    "equity": 10056.0,
+    "revenue": 12269.0,
+    "cogs": 5553.0,
+    "short_term_debt": 1250.0,
+    "long_term_debt": 10972.0,
+    "inventory": 2577.0,
+    "receivables": 1055.0,
+    "liquid_assets": 3267.0,
+    "contribution_margin": 0.5473958757844976,
+    "inventory_weeks": 24.13182063749325,
+    "floating_debt": 1250.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001413447-26-000008)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001413447-26-000008)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-31 (0001413447-26-000008)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0001413447-26-000008)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0001413447-26-000008)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001413447-26-000008)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001413447-26-000008)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001413447-26-000008)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "STM",
+   "name": "STMicroelectronics",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 24800.0,
+    "equity": 17828.0,
+    "revenue": 11800.0,
+    "cogs": 7801.0,
+    "short_term_debt": 298.0,
+    "long_term_debt": 1835.0,
+    "inventory": 3136.0,
+    "receivables": 1745.0,
+    "liquid_assets": 2904.0,
+    "contribution_margin": 0.3388983050847458,
+    "inventory_weeks": 20.90398666837585,
+    "floating_debt": 298.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000932787-26-000009)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000932787-26-000009)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2025-12-31 (0000932787-26-000009)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-31 (0000932787-26-000009)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-12-31 (0000932787-26-000009)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0000932787-26-000009)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0000932787-26-000009)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0000932787-26-000009)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "SWKS",
+   "name": "Skyworks Solutions",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 9436.8,
+    "equity": 5715.7,
+    "revenue": 3959.6,
+    "cogs": 2344.7,
+    "short_term_debt": 0.0,
+    "long_term_debt": 2472.8,
+    "inventory": 1070.0,
+    "liquid_assets": 2606.1,
+    "contribution_margin": 0.40784422668956466,
+    "inventory_weeks": 23.730114726830724,
+    "floating_debt": 0.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-10-02 (0000004127-26-000055)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-10-02 (0000004127-26-000055)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2026-10-02 (0000004127-26-000055)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2026-10-02 (0000004127-26-000055)",
+    "short_term_debt": "SEC XBRL us-gaap:DebtCurrent FY ending 2026-10-02 (0000004127-26-000055)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2026-10-02 (0000004127-26-000055)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-10-02 (0000004127-26-000055)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "CRUS",
+   "name": "Cirrus Logic",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 2489.374,
+    "equity": 2127.996,
+    "revenue": 1997.379,
+    "cogs": 943.207,
+    "inventory": 240.871,
+    "receivables": 220.149,
+    "liquid_assets": 906.165,
+    "contribution_margin": 0.5277776526137503,
+    "inventory_weeks": 13.279473116717751
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-03-28 (0000772406-26-000018)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-03-28 (0000772406-26-000018)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2026-03-28 (0000772406-26-000018)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2026-03-28 (0000772406-26-000018)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-03-28 (0000772406-26-000018)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-03-28 (0000772406-26-000018)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)"
+   }
+  },
+  {
+   "id": "WOLF",
+   "name": "Wolfspeed",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 3004.9,
+    "equity": 930.2,
+    "revenue": 1385.982,
+    "cogs": 1158.586,
+    "short_term_debt": 0.0,
+    "long_term_debt": 0.0,
+    "inventory": 234.2,
+    "receivables": 98.2,
+    "liquid_assets": 1088.6,
+    "contribution_margin": 0.16406850882623292,
+    "inventory_weeks": 10.511433764951414,
+    "floating_debt": 0.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-06-28 (0000895419-26-000054)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-06-28 (0000895419-26-000054)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2013-06-30 (0000895419-13-000044)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2015-06-28 (0000895419-16-000167)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2026-06-28 (0000895419-26-000054)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2019-06-30 (0000895419-19-000046)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-06-28 (0000895419-26-000054)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-06-28 (0000895419-26-000054)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "ARM",
+   "name": "Arm Holdings",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {
+    "total_assets": 10703.0,
+    "equity": 8286.0,
+    "revenue": 4920.0,
+    "cogs": 121.0,
+    "receivables": 1300.0,
+    "liquid_assets": 3601.0,
+    "contribution_margin": 0.9
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-03-31 (0001973239-26-000097)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-03-31 (0001973239-26-000097)",
+    "revenue": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax FY ending 2026-03-31 (0001973239-26-000097)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2026-03-31 (0001973239-26-000097)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-03-31 (0001973239-26-000097)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)"
+   }
+  },
+  {
+   "id": "SAMSUNG",
+   "name": "Samsung Electronics",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {}
+  },
+  {
+   "id": "TEL",
+   "name": "Tokyo Electron",
+   "kind": "company",
+   "sector": "semiconductor equipment",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {}
+  },
+  {
+   "id": "FOXCONN",
+   "name": "Hon Hai Precision (Foxconn)",
+   "kind": "company",
+   "sector": "electronics manufacturing",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {}
+  },
+  {
+   "id": "AAPL",
+   "name": "Apple",
+   "kind": "company",
+   "sector": "consumer electronics",
+   "country": "",
+   "attrs": {
+    "total_assets": 404548.0,
+    "equity": 112093.0,
+    "revenue": 265595.0,
+    "cogs": 245232.0,
+    "short_term_debt": 9906.0,
+    "long_term_debt": 68208.0,
+    "inventory": 14541.0,
+    "receivables": 43817.0,
+    "liquid_assets": 56722.0,
+    "contribution_margin": 0.0766693650106365,
+    "inventory_weeks": 3.0833333333333335,
+    "floating_debt": 9906.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-09-26 (0000320193-26-000026)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-09-26 (0000320193-26-000026)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2018-09-29 (0000320193-18-000145)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2026-09-26 (0000320193-26-000026)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2026-09-26 (0000320193-26-000026)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2026-09-26 (0000320193-26-000026)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2026-09-26 (0000320193-26-000026)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2026-09-26 (0000320193-26-000026)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "GM",
+   "name": "General Motors",
+   "kind": "company",
+   "sector": "automotive",
+   "country": "",
+   "attrs": {
+    "total_assets": 281284.0,
+    "equity": 61119.0,
+    "revenue": 185019.0,
+    "cogs": 100544.0,
+    "inventory": 14467.0,
+    "receivables": 13054.0,
+    "liquid_assets": 26911.0,
+    "contribution_margin": 0.45657473016284816,
+    "inventory_weeks": 7.4821371737746665,
+    "commodity_exposure": {
+     "steel": -0.06
+    }
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001467858-26-000013)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001467858-26-000013)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001467858-26-000013)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2021-12-31 (0001467858-22-000034)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001467858-26-000013)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001467858-26-000013)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "commodity_exposure": "hypothetical: typical cost or revenue share of the commodity, not from the filings"
+   }
+  },
+  {
+   "id": "TSLA",
+   "name": "Tesla",
+   "kind": "company",
+   "sector": "automotive",
+   "country": "",
+   "attrs": {
+    "total_assets": 137806.0,
+    "equity": 82137.0,
+    "revenue": 94827.0,
+    "cogs": 77733.0,
+    "short_term_debt": 50.841,
+    "long_term_debt": 0.0,
+    "inventory": 12392.0,
+    "receivables": 4576.0,
+    "liquid_assets": 44059.0,
+    "contribution_margin": 0.18026511436616155,
+    "inventory_weeks": 8.289709647125417,
+    "floating_debt": 50.841
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001628280-26-003952)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001628280-26-003952)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001628280-26-003952)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0001628280-26-003952)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2012-12-31 (0001193125-14-069681)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2013-12-31 (0001193125-14-069681)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001628280-26-003952)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001628280-26-003952)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "CLF",
+   "name": "Cleveland-Cliffs",
+   "kind": "company",
+   "sector": "steel",
+   "country": "",
+   "attrs": {
+    "total_assets": 20012.0,
+    "equity": 6116.0,
+    "revenue": 18610.0,
+    "cogs": 19470.0,
+    "short_term_debt": 34.0,
+    "long_term_debt": 7253.0,
+    "inventory": 4772.0,
+    "receivables": 1442.0,
+    "liquid_assets": 57.0,
+    "contribution_margin": 0.05,
+    "inventory_weeks": 12.744940934771444,
+    "floating_debt": 34.0,
+    "commodity_exposure": {
+     "steel": 0.9
+    }
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000764065-26-000025)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000764065-26-000025)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0000764065-26-000025)",
+    "cogs": "SEC XBRL us-gaap:CostOfGoodsAndServicesSold FY ending 2025-12-31 (0000764065-26-000025)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2020-12-31 (0000764065-22-000037)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0000764065-26-000025)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0000764065-26-000025)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0000764065-26-000025)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon",
+    "commodity_exposure": "hypothetical: typical cost or revenue share of the commodity, not from the filings"
+   }
+  },
+  {
+   "id": "HPQ",
+   "name": "HP Inc",
+   "kind": "company",
+   "sector": "computers",
+   "country": "",
+   "attrs": {
+    "total_assets": 41769.0,
+    "equity": -346.0,
+    "revenue": 55295.0,
+    "cogs": 43903.0,
+    "short_term_debt": 788.0,
+    "long_term_debt": 8821.0,
+    "inventory": 8512.0,
+    "receivables": 5692.0,
+    "liquid_assets": 3695.0,
+    "contribution_margin": 0.20602224432588842,
+    "inventory_weeks": 10.081862287315218,
+    "floating_debt": 788.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-10-31 (0000047217-25-000071)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-10-31 (0000047217-25-000071)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-10-31 (0000047217-25-000071)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-10-31 (0000047217-25-000071)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2025-10-31 (0000047217-25-000071)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-10-31 (0000047217-25-000071)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-10-31 (0000047217-25-000071)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-10-31 (0000047217-25-000071)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "ARW",
+   "name": "Arrow Electronics",
+   "kind": "company",
+   "sector": "electronics distribution",
+   "country": "",
+   "attrs": {
+    "total_assets": 29078.138,
+    "equity": 6584.712,
+    "revenue": 30852.935,
+    "cogs": 27386.216,
+    "short_term_debt": 0.341,
+    "long_term_debt": 3084.715,
+    "inventory": 5081.863,
+    "receivables": 19738.666,
+    "liquid_assets": 306.467,
+    "contribution_margin": 0.11236269742246567,
+    "inventory_weeks": 9.649265747411034,
+    "floating_debt": 0.341
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001104659-26-012765)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001104659-26-012765)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001104659-26-012765)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2025-12-31 (0001104659-26-012765)",
+    "short_term_debt": "SEC XBRL us-gaap:DebtCurrent FY ending 2025-12-31 (0001104659-26-012765)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebtNoncurrent FY ending 2025-12-31 (0001104659-26-012765)",
+    "inventory": "SEC XBRL us-gaap:InventoryNet FY ending 2025-12-31 (0001104659-26-012765)",
+    "receivables": "SEC XBRL us-gaap:AccountsReceivableNetCurrent FY ending 2025-12-31 (0001104659-26-012765)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "inventory_weeks": "derived: inventory / (cost of revenue / 52)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "LENOVO",
+   "name": "Lenovo",
+   "kind": "company",
+   "sector": "computers",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {}
+  },
+  {
+   "id": "ARMCHINA",
+   "name": "Arm China",
+   "kind": "company",
+   "sector": "semiconductors",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {}
+  },
+  {
+   "id": "JPM",
+   "name": "JPMorgan Chase",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 4424900.0,
+    "equity": 362438.0,
+    "revenue": 182447.0,
+    "short_term_debt": 64776.0,
+    "long_term_debt": 267889.0,
+    "liquid_assets": 278793.0,
+    "floating_debt": 64776.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0001628280-26-008131)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0001628280-26-008131)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0001628280-26-008131)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2025-12-31 (0001628280-26-008131)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2013-12-31 (0000019617-14-000289)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "BAC",
+   "name": "Bank of America",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 3411738.0,
+    "equity": 303243.0,
+    "revenue": 113097.0,
+    "short_term_debt": 45999.0,
+    "long_term_debt": 317816.0,
+    "liquid_assets": 161560.0,
+    "floating_debt": 45999.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000070858-26-000157)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000070858-26-000157)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0000070858-26-000157)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2013-12-31 (0000070858-14-000012)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0000070858-26-000157)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "C",
+   "name": "Citigroup",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 2657202.0,
+    "equity": 212291.0,
+    "revenue": 85225.0,
+    "cogs": 17495.0,
+    "short_term_debt": 51878.0,
+    "long_term_debt": 315827.0,
+    "liquid_assets": 188105.0,
+    "contribution_margin": 0.7947198591962452,
+    "floating_debt": 51878.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000831001-26-000011)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000831001-26-000011)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2025-12-31 (0000831001-26-000011)",
+    "cogs": "SEC XBRL us-gaap:CostOfRevenue FY ending 2020-12-31 (0000831001-21-000042)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2025-12-31 (0000831001-26-000011)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0000831001-26-000011)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "contribution_margin": "derived: gross margin from XBRL revenue and cost of revenue (clipped 5-90%)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "WFC",
+   "name": "Wells Fargo",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 2148631.0,
+    "equity": 181117.0,
+    "revenue": 85063.0,
+    "short_term_debt": 18323.0,
+    "long_term_debt": 174712.0,
+    "floating_debt": 18323.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000072971-26-000133)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000072971-26-000133)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2019-12-31 (0000072971-20-000217)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2025-12-31 (0000072971-26-000133)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0000072971-26-000133)",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "MS",
+   "name": "Morgan Stanley",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 1420270.0,
+    "equity": 111632.0,
+    "revenue": 34275.0,
+    "short_term_debt": 24241.0,
+    "long_term_debt": 341681.0,
+    "liquid_assets": 111695.0,
+    "floating_debt": 24241.0
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2025-12-31 (0000895421-26-000086)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2025-12-31 (0000895421-26-000086)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2014-12-31 (0001193125-15-071980)",
+    "short_term_debt": "SEC XBRL us-gaap:LongTermDebtCurrent FY ending 2020-12-31 (0000895421-22-000400)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2025-12-31 (0000895421-26-000086)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "MUFG",
+   "name": "Mitsubishi UFJ Financial Group",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 2668268.6268040785,
+    "equity": 122717.64176563607,
+    "revenue": 74404.16678772015,
+    "short_term_debt": 60766.25564885496,
+    "long_term_debt": 153516.7361007667,
+    "liquid_assets": 17857.204660303203,
+    "floating_debt": 60766.25564885496
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL us-gaap:Assets FY ending 2026-03-31 (0001628280-26-047095); JPY at ECB reference rates (cross via EUR)",
+    "equity": "SEC XBRL us-gaap:StockholdersEquity FY ending 2026-03-31 (0001628280-26-047095); JPY at ECB reference rates (cross via EUR)",
+    "revenue": "SEC XBRL us-gaap:Revenues FY ending 2026-03-31 (0001628280-26-047095); JPY at ECB reference rates (cross via EUR)",
+    "short_term_debt": "SEC XBRL us-gaap:ShortTermBorrowings FY ending 2019-03-31 (0001193125-19-191525); JPY at ECB reference rates (cross via EUR)",
+    "long_term_debt": "SEC XBRL us-gaap:LongTermDebt FY ending 2012-03-31 (0001193125-12-309692); JPY at ECB reference rates (cross via EUR)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments",
+    "floating_debt": "derived proxy: debt due within a year reprices within the stress horizon"
+   }
+  },
+  {
+   "id": "BCS",
+   "name": "Barclays",
+   "kind": "bank",
+   "sector": "bank",
+   "country": "",
+   "attrs": {
+    "total_assets": 2079296.212468485,
+    "equity": 104740.08709603484,
+    "liquid_assets": 345340.3907861563
+   },
+   "attr_sources": {
+    "total_assets": "SEC XBRL ifrs-full:Assets FY ending 2025-12-31 (0000312069-26-000004); GBP at ECB reference rates (cross via EUR)",
+    "equity": "SEC XBRL ifrs-full:EquityAttributableToOwnersOfParent FY ending 2025-12-31 (0000312069-26-000004); GBP at ECB reference rates (cross via EUR)",
+    "liquid_assets": "SEC XBRL cash and equivalents + short-term investments"
+   }
+  },
+  {
+   "id": "ADI:CUSTOMER_A",
+   "name": "Unnamed customer A of Analog Devices",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "ADI:CUSTOMER_B",
+   "name": "Unnamed customer B of Analog Devices",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "AMAT:CUSTOMER_A",
+   "name": "Unnamed customer A of Applied Materials",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "AMAT:CUSTOMER_B",
+   "name": "Unnamed customer B of Applied Materials",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "ARM:CUSTOMER_B",
+   "name": "Unnamed customer B of Arm Holdings",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "ARM:CUSTOMER_C",
+   "name": "Unnamed customer C of Arm Holdings",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "AVGO:CUSTOMER_A",
+   "name": "Unnamed customer A of Broadcom",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "GFS:CUSTOMER_A",
+   "name": "Unnamed customer A of GlobalFoundries",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "KLAC:CUSTOMER_A",
+   "name": "Unnamed customer A of KLA",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "LRCX:CUSTOMER_A",
+   "name": "Unnamed customer A of Lam Research",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "LRCX:CUSTOMER_B",
+   "name": "Unnamed customer B of Lam Research",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "LRCX:CUSTOMER_C",
+   "name": "Unnamed customer C of Lam Research",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "LRCX:CUSTOMER_D",
+   "name": "Unnamed customer D of Lam Research",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "MRVL:CUSTOMER_A",
+   "name": "Unnamed customer A of Marvell Technology",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "MRVL:DISTRIBUTOR_A",
+   "name": "Unnamed customer A of Marvell Technology",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "NVDA:CUSTOMER_A",
+   "name": "Unnamed customer A of NVIDIA",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "NVDA:CUSTOMER_B",
+   "name": "Unnamed customer B of NVIDIA",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "NXPI:CUSTOMER_A",
+   "name": "Unnamed customer A of NXP Semiconductors",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "ON:CUSTOMER_A",
+   "name": "Unnamed customer A of onsemi",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "QCOM:CUSTOMER_A",
+   "name": "Unnamed customer A of Qualcomm",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "QCOM:CUSTOMER_B",
+   "name": "Unnamed customer B of Qualcomm",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "TER:CUSTOMER_A",
+   "name": "Unnamed customer A of Teradyne",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "TXN:CUSTOMER_A",
+   "name": "Unnamed customer A of Texas Instruments",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "WOLF:CUSTOMER_A",
+   "name": "Unnamed customer A of Wolfspeed",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  },
+  {
+   "id": "WOLF:CUSTOMER_B",
+   "name": "Unnamed customer B of Wolfspeed",
+   "kind": "company",
+   "sector": "unnamed customer",
+   "country": "",
+   "attrs": {},
+   "attr_sources": {
+    "identity": "not disclosed in the filing"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "ADI",
+   "target": "ADI:CUSTOMER_A",
+   "type": "supply",
+   "amount": 1550.2355,
+   "share_of_source": 0.25,
+   "verification": "filed_anonymized",
+   "as_of": "2026-10-31",
+   "sources": [
+    {
+     "doc": "Analog Devices 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+     "accession": "0000006281-26-000089",
+     "date": "2026-11-24",
+     "quote": "Sales to third-party distributors accounted for approximately 57% of our revenue in the year ended October 31, 2026, and two distributors accounted for approximately 25% and 17% of our revenue, respectively.",
+     "note": "Distributor 1 (XBRL adi:Distributor1Member), unnamed"
+    }
+   ],
+   "attrs": {
+    "notes": "Distributor 1 (XBRL adi:Distributor1Member), unnamed",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "ADI",
+   "target": "ADI:CUSTOMER_B",
+   "type": "supply",
+   "amount": 1054.1601400000002,
+   "share_of_source": 0.17,
+   "verification": "filed_anonymized",
+   "as_of": "2026-10-31",
+   "sources": [
+    {
+     "doc": "Analog Devices 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+     "accession": "0000006281-26-000089",
+     "date": "2026-11-24",
+     "quote": "Sales to third-party distributors accounted for approximately 57% of our revenue in the year ended October 31, 2026, and two distributors accounted for approximately 25% and 17% of our revenue, respectively.",
+     "note": "Distributor 2 (XBRL adi:Distributor2Member), unnamed"
+    }
+   ],
+   "attrs": {
+    "notes": "Distributor 2 (XBRL adi:Distributor2Member), unnamed",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "ADI",
+   "type": "credit_facility",
+   "amount": 3000.0,
+   "verification": "filed_named",
+   "as_of": "2026-07-02",
+   "sources": [
+    {
+     "doc": "Analog Devices 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+     "accession": "0000006281-26-000089",
+     "date": "2026-11-24",
+     "quote": "Our Fourth Amended and Restated Credit Agreement entered into in April 2025 and our Credit Agreement entered into in July 2026, each with Bank of America N.A. as administrative agent and the other banks identified therein as lenders, provide for a five-year and a 364-day unsecured revolving credit facility, respectively, each in an aggregate principal amount not to exceed $3.0 billion, subject to certain terms and conditions.",
+     "note": "BofA is administrative agent; whole facility, each of two revolvers (5-year Apr 2025 and 364-day Jul 2026) up to $3.0bn; not BofA share"
+    }
+   ],
+   "attrs": {
+    "notes": "BofA is administrative agent; whole facility, each of two revolvers (5-year Apr 2025 and 364-day Jul 2026) up to $3.0bn; not BofA share"
+   }
+  },
+  {
+   "source": "TSM",
+   "target": "ADI",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2026-10-31",
+   "sources": [
+    {
+     "doc": "Analog Devices 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+     "accession": "0000006281-26-000089",
+     "date": "2026-11-24",
+     "quote": "We currently source more than half of our wafer requirements annually from third-party wafer fabrication foundries, such as Taiwan Semiconductor Manufacturing Company (TSMC) and others, and the remainder is sourced internally.",
+     "note": "One of several foundries (TSMC and others); more than half of wafer needs from third-party foundries"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "One of several foundries (TSMC and others); more than half of wafer needs from third-party foundries"
+   }
+  },
+  {
+   "source": "AMAT",
+   "target": "AMAT:CUSTOMER_A",
+   "type": "supply",
+   "amount": 2775.52,
+   "share_of_source": 0.19,
+   "verification": "filed_anonymized",
+   "as_of": "2025-10-26",
+   "sources": [
+    {
+     "doc": "Applied Materials 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+     "accession": "0001628280-25-056742",
+     "date": "2025-12-12",
+     "quote": "During fiscal 2025, two customers accounted for approximately 19% and 15%, respectively, of our net revenue.",
+     "note": "XBRL amat:CustomerOneMember"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL amat:CustomerOneMember",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "AMAT",
+   "target": "AMAT:CUSTOMER_B",
+   "type": "supply",
+   "amount": 2191.2,
+   "share_of_source": 0.15,
+   "verification": "filed_anonymized",
+   "as_of": "2025-10-26",
+   "sources": [
+    {
+     "doc": "Applied Materials 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+     "accession": "0001628280-25-056742",
+     "date": "2025-12-12",
+     "quote": "During fiscal 2025, two customers accounted for approximately 19% and 15%, respectively, of our net revenue.",
+     "note": "XBRL amat:CustomerTwoMember"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL amat:CustomerTwoMember",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "AMAT",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-09-25",
+   "sources": [
+    {
+     "doc": "Applied Materials 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+     "accession": "0001628280-25-056742",
+     "date": "2025-12-12",
+     "quote": "Credit Agreement, dated as of September 25, 2025, among Applied Materials, Inc., Bank of America, N.A., as administrative agent, and the other lenders named therein",
+     "note": "BofA administrative agent; facility size not stated in input; also Credit Agreement dated Feb 24, 2025"
+    }
+   ],
+   "attrs": {
+    "notes": "BofA administrative agent; facility size not stated in input; also Credit Agreement dated Feb 24, 2025"
+   }
+  },
+  {
+   "source": "TSM",
+   "target": "AMD",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-27",
+   "sources": [
+    {
+     "doc": "Advanced Micro Devices 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+     "accession": "0000002488-26-000018",
+     "date": "2026-02-04",
+     "quote": "We rely on Taiwan Semiconductor Manufacturing Company Limited (TSMC) for the production of all wafers for microprocessor and GPU products at 7 nanometer (nm) or smaller nodes, and we rely primarily on GLOBALFOUNDRIES Inc.",
+     "note": "All microprocessor and GPU wafers at 7nm or smaller"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.9,
+    "notes": "All microprocessor and GPU wafers at 7nm or smaller"
+   }
+  },
+  {
+   "source": "GFS",
+   "target": "AMD",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-27",
+   "sources": [
+    {
+     "doc": "Advanced Micro Devices 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+     "accession": "0000002488-26-000018",
+     "date": "2026-02-04",
+     "quote": "We rely on Taiwan Semiconductor Manufacturing Company Limited (TSMC) for the production of all wafers for microprocessor and GPU products at 7 nanometer (nm) or smaller nodes, and we rely primarily on GLOBALFOUNDRIES Inc.",
+     "note": "Relies primarily on GLOBALFOUNDRIES for older-node microprocessor/GPU wafers; sentence truncated in input"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Relies primarily on GLOBALFOUNDRIES for older-node microprocessor/GPU wafers; sentence truncated in input"
+   }
+  },
+  {
+   "source": "UMC",
+   "target": "AMD",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-27",
+   "sources": [
+    {
+     "doc": "Advanced Micro Devices 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+     "accession": "0000002488-26-000018",
+     "date": "2026-02-04",
+     "quote": "Moreover, we rely on TSMC, UMC and our other foundries to produce wafers with competitive performance attributes for our IC products.",
+     "note": ""
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "AMD",
+   "type": "credit_facility",
+   "amount": 5000.0,
+   "verification": "filed_named",
+   "as_of": "2026-05-14",
+   "sources": [
+    {
+     "doc": "Advanced Micro Devices 8-K 2026-05-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526226746/d118163d8k.htm",
+     "accession": "0001193125-26-226746",
+     "date": "2026-05-15",
+     "quote": "The Credit Agreement provides for a five-year, $5.0 billion unsecured revolving credit facility (the \u201cRevolving Facility\u201d) and replaces the Company\u2019s existing Credit Agreement dated as of April 29, 2022, among the Company, the lenders party thereto and Wells Fargo Bank, National Association, as administrative agent (the \u201cExisting Credit Agreement\u201d).",
+     "note": "JPMorgan is administrative agent (per 8-K); whole facility, not JPM share; replaces 2022 Wells Fargo-agented facility"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan is administrative agent (per 8-K); whole facility, not JPM share; replaces 2022 Wells Fargo-agented facility"
+   }
+  },
+  {
+   "source": "AMKR",
+   "target": "AAPL",
+   "type": "supply",
+   "amount": 1207.6897,
+   "share_of_source": 0.298,
+   "verification": "filed_quantified",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Amkor Technology 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+     "accession": "0001047127-26-000014",
+     "date": "2026-02-20",
+     "quote": "Direct sales to Apple and Qualcomm accounted for 29.8% and 11.1% of our net sales, respectively, for the year ended December 31, 2025.",
+     "note": "Direct sales (XBRL amkr:FirstLargestCustomerMember 29.8%)"
+    }
+   ],
+   "attrs": {
+    "notes": "Direct sales (XBRL amkr:FirstLargestCustomerMember 29.8%)",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "AMKR",
+   "target": "QCOM",
+   "type": "supply",
+   "amount": 449.84415,
+   "share_of_source": 0.111,
+   "verification": "filed_quantified",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Amkor Technology 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+     "accession": "0001047127-26-000014",
+     "date": "2026-02-20",
+     "quote": "Direct sales to Apple and Qualcomm accounted for 29.8% and 11.1% of our net sales, respectively, for the year ended December 31, 2025.",
+     "note": "Direct sales (XBRL amkr:SecondLargestCustomerMember 11.1%)"
+    },
+    {
+     "doc": "Qualcomm 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+     "accession": "0000804328-26-000128",
+     "date": "2026-11-04",
+     "quote": "Our primary semiconductor assembly and test suppliers are Amkor Technology, Advanced Semiconductor Engineering, Siliconware Precision Industries and STATS ChipPAC.",
+     "note": "Primary assembly/test supplier"
+    }
+   ],
+   "attrs": {
+    "notes": "Direct sales (XBRL amkr:SecondLargestCustomerMember 11.1%)",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "AMKR",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-05-09",
+   "sources": [
+    {
+     "doc": "Amkor Technology 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+     "accession": "0001047127-26-000014",
+     "date": "2026-02-20",
+     "quote": "Credit Agreement, dated May 9, 2025, among Amkor Technology, Inc, as the Borrower, the Lenders party thereto from time to time, the L/C Issuers party thereto from time to time and Bank of America, N.A., as the Administrative Agent.",
+     "note": "BofA administrative agent; facility size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "BofA administrative agent; facility size not in input"
+   }
+  },
+  {
+   "source": "ARM",
+   "target": "ARMCHINA",
+   "type": "supply",
+   "amount": 787.2,
+   "share_of_source": 0.16,
+   "verification": "filed_quantified",
+   "as_of": "2026-03-31",
+   "sources": [
+    {
+     "doc": "Arm Holdings 20-F FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+     "accession": "0001973239-26-000097",
+     "date": "2026-05-26",
+     "quote": "In particular, our top five customers (including Arm China and SoftBank Group) collectively accounted for approximately 57%, 56% and 54% of our total revenue for the fiscal years ended March 31, 2026, 2025 and 2024, respectively, and our largest customer individually, Arm China, accounted for approximately 16%, 17% and 21% of our total revenue, respectively, during those fiscal years.",
+     "note": "Arm China = largest customer, 16% of FY2026 revenue (17% FY2025); no entity id in candidates"
+    }
+   ],
+   "attrs": {
+    "notes": "Arm China = largest customer, 16% of FY2026 revenue (17% FY2025); no entity id in candidates",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "ARM",
+   "target": "QCOM",
+   "type": "supply",
+   "amount": 442.8,
+   "share_of_source": 0.09,
+   "verification": "filed_quantified",
+   "as_of": "2026-03-31",
+   "sources": [
+    {
+     "doc": "Arm Holdings 20-F FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+     "accession": "0001973239-26-000097",
+     "date": "2026-05-26",
+     "quote": "We can provide no assurances regarding the outcome of either litigation or how the litigation will affect our relationship with or revenue from Qualcomm, which is currently a major customer of ours and accounted for 9% of our total revenue for the fiscal year ended March 31, 2026.",
+     "note": "Qualcomm 9% of FY2026 revenue; relationship in litigation over license agreements"
+    }
+   ],
+   "attrs": {
+    "notes": "Qualcomm 9% of FY2026 revenue; relationship in litigation over license agreements",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "ARM",
+   "target": "ARM:CUSTOMER_B",
+   "type": "supply",
+   "amount": 688.8000000000001,
+   "share_of_source": 0.14,
+   "verification": "filed_anonymized",
+   "as_of": "2026-03-31",
+   "sources": [
+    {
+     "doc": "Arm Holdings 20-F FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+     "accession": "0001973239-26-000097",
+     "date": "2026-05-26",
+     "quote": "For the fiscal year ended March 31, 2026, the Company had three customers that collectively represented 42% of total revenue, with the single largest customer accounting for 16% of total revenue, the second largest customer accounting for 14% of total revenue, and the third largest customer accounting for 12% of total revenue.",
+     "note": "Second largest customer (XBRL SecondLargestCustomerMember 14%); largest (16%) is Arm China per risk factors"
+    }
+   ],
+   "attrs": {
+    "notes": "Second largest customer (XBRL SecondLargestCustomerMember 14%); largest (16%) is Arm China per risk factors",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "ARM",
+   "target": "ARM:CUSTOMER_C",
+   "type": "supply",
+   "amount": 590.4,
+   "share_of_source": 0.12,
+   "verification": "filed_anonymized",
+   "as_of": "2026-03-31",
+   "sources": [
+    {
+     "doc": "Arm Holdings 20-F FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+     "accession": "0001973239-26-000097",
+     "date": "2026-05-26",
+     "quote": "For the fiscal year ended March 31, 2026, the Company had three customers that collectively represented 42% of total revenue, with the single largest customer accounting for 16% of total revenue, the second largest customer accounting for 14% of total revenue, and the third largest customer accounting for 12% of total revenue.",
+     "note": "Third largest customer (XBRL ThirdLargestCustomerMember 12%)"
+    }
+   ],
+   "attrs": {
+    "notes": "Third largest customer (XBRL ThirdLargestCustomerMember 12%)",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "ASX",
+   "target": "TSM",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "ASE Technology 20-F FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
+     "accession": "0001193125-26-135585",
+     "date": "2026-04-01",
+     "quote": "TSMC designates us as its non-exclusive preferred provider of packaging and testing services for semiconductors manufactured by TSMC.",
+     "note": "Strategic alliance since 1997; ASE provides packaging/testing for TSMC-manufactured chips; no amount"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Strategic alliance since 1997; ASE provides packaging/testing for TSMC-manufactured chips; no amount"
+   }
+  },
+  {
+   "source": "LRCX",
+   "target": "ASX",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "ASE Technology 20-F FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
+     "accession": "0001193125-26-135585",
+     "date": "2026-04-01",
+     "quote": "We purchase our packaging equipment from major international manufacturers, including All Ring Tech Co., Ltd., Marketech lnternational Corp., Grand Process Technology Corporation, Tokyo Electron Limited, and Lam Research Corporation.",
+     "note": "Equipment vendor among several"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Equipment vendor among several"
+   }
+  },
+  {
+   "source": "TEL",
+   "target": "ASX",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "ASE Technology 20-F FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
+     "accession": "0001193125-26-135585",
+     "date": "2026-04-01",
+     "quote": "We purchase our packaging equipment from major international manufacturers, including All Ring Tech Co., Ltd., Marketech lnternational Corp., Grand Process Technology Corporation, Tokyo Electron Limited, and Lam Research Corporation.",
+     "note": "Tokyo Electron; equipment vendor among several"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Tokyo Electron; equipment vendor among several"
+   }
+  },
+  {
+   "source": "TER",
+   "target": "ASX",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "ASE Technology 20-F FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
+     "accession": "0001193125-26-135585",
+     "date": "2026-04-01",
+     "quote": "We purchase testers from major international manufacturers, primarily Teradyne, Inc., Tokyo Electron Limited, and Advantest Corporation.",
+     "note": "Testers purchased primarily from Teradyne, Tokyo Electron, Advantest"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Testers purchased primarily from Teradyne, Tokyo Electron, Advantest"
+   }
+  },
+  {
+   "source": "AVGO",
+   "target": "AVGO:CUSTOMER_A",
+   "type": "supply",
+   "amount": 6671.360000000001,
+   "share_of_source": 0.32,
+   "verification": "filed_anonymized",
+   "as_of": "2025-11-02",
+   "sources": [
+    {
+     "doc": "Broadcom 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+     "accession": "0001730168-25-000121",
+     "date": "2025-12-18",
+     "quote": "During fiscal years 2025, 2024 and 2023, one customer accounted for 32%, 28% and 21% of our net revenue, respectively.",
+     "note": "Direct sales to one semiconductor solutions customer that is a distributor; XBRL avgo:MajorCustomerOneMember 32% revenue, 44% receivables"
+    }
+   ],
+   "attrs": {
+    "notes": "Direct sales to one semiconductor solutions customer that is a distributor; XBRL avgo:MajorCustomerOneMember 32% revenue, 44% receivables",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "TSM",
+   "target": "AVGO",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-11-02",
+   "sources": [
+    {
+     "doc": "Broadcom 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+     "accession": "0001730168-25-000121",
+     "date": "2025-12-18",
+     "quote": "During fiscal year 2025, approximately 95% of the wafers manufactured by our CMs were produced by TSMC.",
+     "note": "~95% of wafers made by AVGO contract manufacturers were produced by TSMC"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.9,
+    "notes": "~95% of wafers made by AVGO contract manufacturers were produced by TSMC"
+   }
+  },
+  {
+   "source": "AVGO",
+   "target": "AAPL",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2026-07-06",
+   "sources": [
+    {
+     "doc": "Broadcom 8-K 2026-07-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526295589/d84378d8k.htm",
+     "accession": "0001193125-26-295589",
+     "date": "2026-07-06",
+     "quote": "(\u201cApple\u201d) have agreed to expand their long-standing technology collaboration through 2031 by entering into new multi-year long-term agreements for Broadcom to develop and supply a range of custom ASIC silicon products for use in multiple generations of Apple products.",
+     "note": "Multi-year long-term agreements to develop and supply custom ASIC silicon; no amount"
+    }
+   ],
+   "attrs": {
+    "notes": "Multi-year long-term agreements to develop and supply custom ASIC silicon; no amount"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "AVGO",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-01-13",
+   "sources": [
+    {
+     "doc": "Broadcom 8-K 2025-01-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312525005318/d925244d8k.htm",
+     "accession": "0001193125-25-005318",
+     "date": "2025-01-13",
+     "quote": "On the Closing Date, the Company entered into a credit agreement with the lenders and L/C issuers named therein, Bank of America, N.A., as administrative agent, and the other parties from time to time party thereto (the \u201cCredit Agreement\u201d).",
+     "note": "BofA administrative agent; facility size not in input; replaces Jan-2021 agreement"
+    }
+   ],
+   "attrs": {
+    "notes": "BofA administrative agent; facility size not in input; replaces Jan-2021 agreement"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "CLF",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Cleveland-Cliffs 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000025/clf-20251231.htm",
+     "accession": "0000764065-26-000025",
+     "date": "2026-02-09",
+     "quote": "Asset-Based Revolving Credit Agreement, dated as of March 13, 2020, among Cleveland-Cliffs Inc., the lenders party thereto from time to time and Bank of America, N.A., as administrative agent, as amended as of March 27, 2020, December 9, 2020, December 17, 2021, June 9, 2023, July 31, 2024, and September 13, 2024, and as may be further amended from time to time",
+     "note": "BofA administrative agent of ABL revolver; size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "BofA administrative agent of ABL revolver; size not in input"
+   }
+  },
+  {
+   "source": "CRUS",
+   "target": "AAPL",
+   "type": "supply",
+   "amount": 1817.61489,
+   "share_of_source": 0.91,
+   "verification": "filed_quantified",
+   "as_of": "2026-03-28",
+   "sources": [
+    {
+     "doc": "Cirrus Logic 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm",
+     "accession": "0000772406-26-000018",
+     "date": "2026-05-21",
+     "quote": "For fiscal years 2026, 2025, and 2024, we had one end customer, Apple Inc., who purchased through multiple contract manufacturers and represented approximately 91 percent, 89 percent, and 87 percent, of the Company\u2019s total net sales, respectively.",
+     "note": "End customer; purchases through multiple contract manufacturers (Foxconn 39% and Luxshare 22% of receivables); XBRL AppleIncMember 91% of revenue"
+    }
+   ],
+   "attrs": {
+    "notes": "End customer; purchases through multiple contract manufacturers (Foxconn 39% and Luxshare 22% of receivables); XBRL AppleIncMember 91% of revenue",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "GFS",
+   "target": "CRUS",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2026-03-28",
+   "sources": [
+    {
+     "doc": "Cirrus Logic 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm",
+     "accession": "0000772406-26-000018",
+     "date": "2026-05-21",
+     "quote": "We use a variety of foundries in the production of wafers, primarily supplied by GLOBALFOUNDRIES Inc., (\"GlobalFoundries\") and Taiwan Semiconductor Manufacturing Company, Limited (\"TSMC\").",
+     "note": "Capacity Reservation and Wafer Supply Commitment Agreement through calendar 2026; with TSMC the substantial majority of wafers"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Capacity Reservation and Wafer Supply Commitment Agreement through calendar 2026; with TSMC the substantial majority of wafers"
+   }
+  },
+  {
+   "source": "TSM",
+   "target": "CRUS",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2026-03-28",
+   "sources": [
+    {
+     "doc": "Cirrus Logic 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm",
+     "accession": "0000772406-26-000018",
+     "date": "2026-05-21",
+     "quote": "Although we seek to reduce our dependence on any one subcontractor, the substantial majority of our semiconductor wafers are manufactured by TSMC at fabs in Taiwan, and GlobalFoundries in Singapore and Germany.",
+     "note": "With GlobalFoundries, substantial majority of wafers"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "With GlobalFoundries, substantial majority of wafers"
+   }
+  },
+  {
+   "source": "WFC",
+   "target": "CRUS",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-05-04",
+   "sources": [
+    {
+     "doc": "Cirrus Logic 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm",
+     "accession": "0000772406-26-000018",
+     "date": "2026-05-21",
+     "quote": "On May 4, 2026, subsequent to fiscal 2026 year-end, the Company entered into a third amended and restated credit agreement (the \"Third Amended Credit Agreement\") with Wells Fargo Bank, National Association, as Administrative Agent, and the Lenders party thereto, which amended and restated the Second Amended Credit Agreement.",
+     "note": "Wells Fargo administrative agent; size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "Wells Fargo administrative agent; size not in input"
+   }
+  },
+  {
+   "source": "MS",
+   "target": "ENTG",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2023-09-11",
+   "sources": [
+    {
+     "doc": "Entegris 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
+     "accession": "0001101302-26-000012",
+     "date": "2026-02-11",
+     "quote": "Amendment No. 2, dated as of September 11, 2023, among Entegris, Inc., as borrower, the other credit parties party thereto, the lenders party thereto and Morgan Stanley Senior Funding, Inc., as administrative agent.",
+     "note": "Morgan Stanley Senior Funding is administrative agent (and collateral agent) of senior credit facilities; size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "Morgan Stanley Senior Funding is administrative agent (and collateral agent) of senior credit facilities; size not in input"
+   }
+  },
+  {
+   "source": "GFS",
+   "target": "GFS:CUSTOMER_A",
+   "type": "supply",
+   "amount": 1113.7240000000002,
+   "share_of_source": 0.164,
+   "verification": "filed_anonymized",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "GlobalFoundries 20-F FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm",
+     "accession": "0001709048-26-000022",
+     "date": "2026-02-27",
+     "quote": "The Company earned a substantial portion of revenue from three customers in 2025, 2024 and 2023: Customer A amounted to 16.4%, 15.7% and 17.0% of total wafer revenue, respectively, and Customer B accounted for less than 10% of total wafer revenue in both 2025 and 2023, and 10.7% in 2024.",
+     "note": "Customer A 16.4% of total WAFER revenue in 2025 (not total revenue); Customer B <10% in 2025"
+    }
+   ],
+   "attrs": {
+    "notes": "Customer A 16.4% of total WAFER revenue in 2025 (not total revenue); Customer B <10% in 2025",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "GFS",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2021-10-13",
+   "sources": [
+    {
+     "doc": "GlobalFoundries 20-F FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm",
+     "accession": "0001709048-26-000022",
+     "date": "2026-02-27",
+     "quote": "2021 Amendment to Revolving and L/C Facilities Agreement, dated October 13, 2021, between Registrant and Bank of America, N.A., DBS Bank Ltd., Intesa Sanpaolo S.p.A., London Branch, JPMorgan Chase Bank, N.A., Morgan Stanley Senior Funding, Inc., Citibank, N.A., Deutsche Bank AG, Credit Suisse AG, Cayman Islands Branch, HSBC Bank USA, National Association and First Abu Dhabi Bank PJSC (incorporated by reference to Exhibit 4.13 of Registrant\u2019s Annual Report on Form 20-F (File No.001-40974) filed with the SEC on March ...",
+     "note": "Lender group in revolving and L/C facilities agreement amendments (exhibit list); size and current lender shares not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "Lender group in revolving and L/C facilities agreement amendments (exhibit list); size and current lender shares not in input"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "GFS",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2021-10-13",
+   "sources": [
+    {
+     "doc": "GlobalFoundries 20-F FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm",
+     "accession": "0001709048-26-000022",
+     "date": "2026-02-27",
+     "quote": "2021 Amendment to Revolving and L/C Facilities Agreement, dated October 13, 2021, between Registrant and Bank of America, N.A., DBS Bank Ltd., Intesa Sanpaolo S.p.A., London Branch, JPMorgan Chase Bank, N.A., Morgan Stanley Senior Funding, Inc., Citibank, N.A., Deutsche Bank AG, Credit Suisse AG, Cayman Islands Branch, HSBC Bank USA, National Association and First Abu Dhabi Bank PJSC (incorporated by reference to Exhibit 4.13 of Registrant\u2019s Annual Report on Form 20-F (File No.001-40974) filed with the SEC on March ...",
+     "note": "Lender in revolving and L/C facilities agreement (exhibit list); size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "Lender in revolving and L/C facilities agreement (exhibit list); size not in input"
+   }
+  },
+  {
+   "source": "MS",
+   "target": "GFS",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2021-10-13",
+   "sources": [
+    {
+     "doc": "GlobalFoundries 20-F FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm",
+     "accession": "0001709048-26-000022",
+     "date": "2026-02-27",
+     "quote": "2021 Amendment to Revolving and L/C Facilities Agreement, dated October 13, 2021, between Registrant and Bank of America, N.A., DBS Bank Ltd., Intesa Sanpaolo S.p.A., London Branch, JPMorgan Chase Bank, N.A., Morgan Stanley Senior Funding, Inc., Citibank, N.A., Deutsche Bank AG, Credit Suisse AG, Cayman Islands Branch, HSBC Bank USA, National Association and First Abu Dhabi Bank PJSC (incorporated by reference to Exhibit 4.13 of Registrant\u2019s Annual Report on Form 20-F (File No.001-40974) filed with the SEC on March ...",
+     "note": "Morgan Stanley Senior Funding, lender in revolving and L/C facilities agreement (exhibit list); size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "Morgan Stanley Senior Funding, lender in revolving and L/C facilities agreement (exhibit list); size not in input"
+   }
+  },
+  {
+   "source": "C",
+   "target": "GFS",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2021-10-13",
+   "sources": [
+    {
+     "doc": "GlobalFoundries 20-F FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm",
+     "accession": "0001709048-26-000022",
+     "date": "2026-02-27",
+     "quote": "2021 Amendment to Revolving and L/C Facilities Agreement, dated October 13, 2021, between Registrant and Bank of America, N.A., DBS Bank Ltd., Intesa Sanpaolo S.p.A., London Branch, JPMorgan Chase Bank, N.A., Morgan Stanley Senior Funding, Inc., Citibank, N.A., Deutsche Bank AG, Credit Suisse AG, Cayman Islands Branch, HSBC Bank USA, National Association and First Abu Dhabi Bank PJSC (incorporated by reference to Exhibit 4.13 of Registrant\u2019s Annual Report on Form 20-F (File No.001-40974) filed with the SEC on March ...",
+     "note": "Citibank, lender in revolving and L/C facilities agreement (original 2019 agreement with Citibank London Branch and DBS); size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank, lender in revolving and L/C facilities agreement (original 2019 agreement with Citibank London Branch and DBS); size not in input"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "GM",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "General Motors 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/gm-20251231.htm",
+     "accession": "0001467858-26-000013",
+     "date": "2026-01-27",
+     "quote": "Seventh Amended and Restated 364-Day Revolving Credit Agreement among General Motors Company, General Motors Financial Company, Inc., the subsidiary borrowers from time to time parties thereto, the several lenders from time to time parties thereto, JPMorgan Chase Bank, N.A., as administrative agent, and Citibank, N.A., as syndication agent, incorporated by reference to Exhibit 10.3 to the Current Report on Form 8-K of General Motors Company filed March 26, 2025",
+     "note": "JPMorgan administrative agent of GM revolvers (5-year, 3-year, 364-day); size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan administrative agent of GM revolvers (5-year, 3-year, 364-day); size not in input"
+   }
+  },
+  {
+   "source": "C",
+   "target": "GM",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "General Motors 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/gm-20251231.htm",
+     "accession": "0001467858-26-000013",
+     "date": "2026-01-27",
+     "quote": "Seventh Amended and Restated 364-Day Revolving Credit Agreement among General Motors Company, General Motors Financial Company, Inc., the subsidiary borrowers from time to time parties thereto, the several lenders from time to time parties thereto, JPMorgan Chase Bank, N.A., as administrative agent, and Citibank, N.A., as syndication agent, incorporated by reference to Exhibit 10.3 to the Current Report on Form 8-K of General Motors Company filed March 26, 2025",
+     "note": "Citibank syndication agent of GM revolvers; size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank syndication agent of GM revolvers; size not in input"
+   }
+  },
+  {
+   "source": "INTC",
+   "target": "LENOVO",
+   "type": "supply",
+   "amount": 6342.36,
+   "share_of_source": 0.12,
+   "verification": "filed_quantified",
+   "as_of": "2025-12-27",
+   "sources": [
+    {
+     "doc": "Intel 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+     "accession": "0000050863-26-000011",
+     "date": "2026-01-23",
+     "quote": "Collectively, our three largest customers accounted for 43% of our net revenue in 2025, 45% of our net revenue in 2024 and 40% of our net revenue in 2023.",
+     "note": "Named only via XBRL intc:LenovoGroupLimitedMember 12% of 2025 net revenue; id LENOVO not in candidates"
+    }
+   ],
+   "attrs": {
+    "notes": "Named only via XBRL intc:LenovoGroupLimitedMember 12% of 2025 net revenue; id LENOVO not in candidates",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "INTC",
+   "target": "HPQ",
+   "type": "supply",
+   "amount": 6342.36,
+   "share_of_source": 0.12,
+   "verification": "filed_quantified",
+   "as_of": "2025-12-27",
+   "sources": [
+    {
+     "doc": "Intel 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+     "accession": "0000050863-26-000011",
+     "date": "2026-01-23",
+     "quote": "Collectively, our three largest customers accounted for 43% of our net revenue in 2025, 45% of our net revenue in 2024 and 40% of our net revenue in 2023.",
+     "note": "Named only via XBRL intc:HPInc.Member 12% of 2025 net revenue; id HPQ assumed"
+    }
+   ],
+   "attrs": {
+    "notes": "Named only via XBRL intc:HPInc.Member 12% of 2025 net revenue; id HPQ assumed",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "NVDA",
+   "target": "INTC",
+   "type": "equity_holding",
+   "amount": 5000.0,
+   "verification": "filed_quantified",
+   "as_of": "2025-09-15",
+   "sources": [
+    {
+     "doc": "Intel 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+     "accession": "0000050863-26-000011",
+     "date": "2026-01-23",
+     "quote": "On September 15, 2025, we entered into an agreement to issue and sell 215 million shares of our common stock to NVIDIA at a price of $23.28 per share, representing an aggregate cash purchase price of $5.0 billion.",
+     "note": "215M shares at $23.28 = $5.0bn aggregate cash price"
+    },
+    {
+     "doc": "NVIDIA 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "accession": "0001045810-26-000021",
+     "date": "2026-02-25",
+     "quote": "The change in Other income, net, compared to fiscal year 2025, was primarily driven by unrealized gains in non-marketable and publicly-held equity securities, including gains from our previously announced investment in Intel\u2019s common stock.",
+     "note": "Gains from previously announced investment in Intel common stock ($5.0bn per Intel 10-K)"
+    }
+   ],
+   "attrs": {
+    "notes": "215M shares at $23.28 = $5.0bn aggregate cash price"
+   }
+  },
+  {
+   "source": "ASML",
+   "target": "INTC",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-27",
+   "sources": [
+    {
+     "doc": "Intel 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+     "accession": "0000050863-26-000011",
+     "date": "2026-01-23",
+     "quote": "(ASML) is currently the sole supplier of EUV lithography tools that we are deploying in our Intel 4, Intel 3, Intel 18A and planned future leading-edge manufacturing process nodes.",
+     "note": "Sole supplier of EUV tools for Intel 4/3/18A"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.9,
+    "notes": "Sole supplier of EUV tools for Intel 4/3/18A"
+   }
+  },
+  {
+   "source": "KLAC",
+   "target": "KLAC:CUSTOMER_A",
+   "type": "supply",
+   "amount": 2580.10044,
+   "share_of_source": 0.19,
+   "verification": "filed_anonymized",
+   "as_of": "2026-06-30",
+   "sources": [
+    {
+     "doc": "KLA 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+     "accession": "0000319201-26-000027",
+     "date": "2026-08-06",
+     "quote": "In each of the fiscal years ended June 30, 2026 and 2025, one customer accounted for approximately 19% of total revenues.",
+     "note": "XBRL klac:LargestCustomerMember 19% of FY2026 revenue; unnamed"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL klac:LargestCustomerMember 19% of FY2026 revenue; unnamed",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "KLAC",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-07-03",
+   "sources": [
+    {
+     "doc": "KLA 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+     "accession": "0000319201-26-000027",
+     "date": "2026-08-06",
+     "quote": "Credit Agreement, dated as of July 3, 2025, among KLA Corporation, the lenders party thereto, and JPMorgan Chase Bank, N.A., as administrative agent",
+     "note": "JPMorgan administrative agent; size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan administrative agent; size not in input"
+   }
+  },
+  {
+   "source": "LRCX",
+   "target": "LRCX:CUSTOMER_A",
+   "type": "supply",
+   "amount": 518.03088,
+   "share_of_source": 0.16,
+   "verification": "filed_anonymized",
+   "as_of": "2026-06-28",
+   "sources": [
+    {
+     "doc": "Lam Research 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+     "accession": "0000707549-26-000037",
+     "date": "2026-08-07",
+     "quote": "In fiscal year 2026, four customers accounted for approximately 16%, 15%, 12%, and 12% of total revenues, respectively.",
+     "note": "XBRL lrcx:CustomerOneMember"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL lrcx:CustomerOneMember",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "LRCX",
+   "target": "LRCX:CUSTOMER_B",
+   "type": "supply",
+   "amount": 485.65395,
+   "share_of_source": 0.15,
+   "verification": "filed_anonymized",
+   "as_of": "2026-06-28",
+   "sources": [
+    {
+     "doc": "Lam Research 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+     "accession": "0000707549-26-000037",
+     "date": "2026-08-07",
+     "quote": "In fiscal year 2026, four customers accounted for approximately 16%, 15%, 12%, and 12% of total revenues, respectively.",
+     "note": "XBRL lrcx:CustomerTwoMember"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL lrcx:CustomerTwoMember",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "LRCX",
+   "target": "LRCX:CUSTOMER_C",
+   "type": "supply",
+   "amount": 388.52316,
+   "share_of_source": 0.12,
+   "verification": "filed_anonymized",
+   "as_of": "2026-06-28",
+   "sources": [
+    {
+     "doc": "Lam Research 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+     "accession": "0000707549-26-000037",
+     "date": "2026-08-07",
+     "quote": "In fiscal year 2026, four customers accounted for approximately 16%, 15%, 12%, and 12% of total revenues, respectively.",
+     "note": "XBRL lrcx:CustomerThreeMember"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL lrcx:CustomerThreeMember",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "LRCX",
+   "target": "LRCX:CUSTOMER_D",
+   "type": "supply",
+   "amount": 388.52316,
+   "share_of_source": 0.12,
+   "verification": "filed_anonymized",
+   "as_of": "2026-06-28",
+   "sources": [
+    {
+     "doc": "Lam Research 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+     "accession": "0000707549-26-000037",
+     "date": "2026-08-07",
+     "quote": "In fiscal year 2026, four customers accounted for approximately 16%, 15%, 12%, and 12% of total revenues, respectively.",
+     "note": "XBRL lrcx:CustomerFourMember"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL lrcx:CustomerFourMember",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "LRCX",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-01-27",
+   "sources": [
+    {
+     "doc": "Lam Research 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+     "accession": "0000707549-26-000037",
+     "date": "2026-08-07",
+     "quote": "Third Amended and Restated Credit Agreement dated January 27, 2025, among Lam Research Corporation, JPMorgan Chase Bank, N.A., as administrative agent, and the other agents and lenders listed therein, which is incorporated by reference to Exhibit 10.1 to the Registrant\u2019s Current report on Form 8-K filed on January 29, 2025 (SEC File No. 000-12933).",
+     "note": "JPMorgan administrative agent; size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan administrative agent; size not in input"
+   }
+  },
+  {
+   "source": "MCHP",
+   "target": "ARW",
+   "type": "supply",
+   "amount": 641.9399999999999,
+   "share_of_source": 0.12,
+   "verification": "filed_quantified",
+   "as_of": "2026-03-31",
+   "sources": [
+    {
+     "doc": "Microchip Technology 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000016/mchp-20260331.htm",
+     "accession": "0000827054-26-000016",
+     "date": "2026-05-21",
+     "quote": "With the exception of Arrow Electronics, our largest distributor, which accounted for 12% and 10% of our net sales in fiscal 2026 and in fiscal 2025, respectively, no other distributor or direct customer accounted for more than 10% of our net sales during these periods.",
+     "note": "Arrow Electronics (distributor) 12% of FY2026 net sales (14% of receivables); id ARW not in candidates"
+    }
+   ],
+   "attrs": {
+    "notes": "Arrow Electronics (distributor) 12% of FY2026 net sales (14% of receivables); id ARW not in candidates",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "MCHP",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-03-25",
+   "sources": [
+    {
+     "doc": "Microchip Technology 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000016/mchp-20260331.htm",
+     "accession": "0000827054-26-000016",
+     "date": "2026-05-21",
+     "quote": "Second Amended and Restated Credit Agreement, dated as of March 25, 2025, by and among Microchip Technology Incorporated, the lenders from time to time party thereto and JPMorgan Chase Bank, N.A., as administrative agent",
+     "note": "JPMorgan administrative agent; size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan administrative agent; size not in input"
+   }
+  },
+  {
+   "source": "MRVL",
+   "target": "MRVL:CUSTOMER_A",
+   "type": "supply",
+   "amount": 1147.2440000000001,
+   "share_of_source": 0.14,
+   "verification": "filed_anonymized",
+   "as_of": "2026-01-31",
+   "sources": [
+    {
+     "doc": "Marvell Technology 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+     "accession": "0001835632-26-000011",
+     "date": "2026-03-11",
+     "quote": "For example, during fiscal 2026, there were two customers (one distributor and one direct customer) whose revenues represented 10% or more of total net revenue.",
+     "note": "Direct customer; XBRL mrvl:CustomerAMember 14% of FY2026 net revenue; unnamed"
+    }
+   ],
+   "attrs": {
+    "notes": "Direct customer; XBRL mrvl:CustomerAMember 14% of FY2026 net revenue; unnamed",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "MRVL",
+   "target": "MRVL:DISTRIBUTOR_A",
+   "type": "supply",
+   "amount": 3032.002,
+   "share_of_source": 0.37,
+   "verification": "filed_anonymized",
+   "as_of": "2026-01-31",
+   "sources": [
+    {
+     "doc": "Marvell Technology 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+     "accession": "0001835632-26-000011",
+     "date": "2026-03-11",
+     "quote": "For example, during fiscal 2026, there were two customers (one distributor and one direct customer) whose revenues represented 10% or more of total net revenue.",
+     "note": "Distributor; XBRL mrvl:DistributorAMember 37% of FY2026 net revenue; unnamed"
+    }
+   ],
+   "attrs": {
+    "notes": "Distributor; XBRL mrvl:DistributorAMember 37% of FY2026 net revenue; unnamed",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "NVDA",
+   "target": "MRVL",
+   "type": "equity_holding",
+   "verification": "filed_named",
+   "as_of": "2026-03-31",
+   "sources": [
+    {
+     "doc": "Marvell Technology 8-K 2026-03-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526134462/d113606d8k.htm",
+     "accession": "0001193125-26-134462",
+     "date": "2026-03-31",
+     "quote": "(the \u201cCompany\u201d) completed the issuance and sale of 2,000,000 shares of the Company\u2019s Series A Convertible Preferred Stock, par value $0.002 per share (the \u201cSeries A Preferred Stock\u201d), to NVIDIA Corporation (\u201cNVIDIA\u201d), pursuant to a Securities Purchase Agreement, dated as of March 31, 2026 (the \u201cPurchase Agreement\u201d), between NVIDIA and the Company.",
+     "note": "2,000,000 Series A Convertible Preferred shares sold to NVIDIA; dollar price not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "2,000,000 Series A Convertible Preferred shares sold to NVIDIA; dollar price not in input"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "MRVL",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2026-10-22",
+   "sources": [
+    {
+     "doc": "Marvell Technology 8-K 2026-10-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526430424/d147430d8k.htm",
+     "accession": "0001193125-26-430424",
+     "date": "2026-10-23",
+     "quote": "Third Amended and Restated Revolving Credit Agreement, dated as of October 22, 2026, among Marvell Technology, Inc., the lenders party thereto, and Bank of America, N.A., as the Administrative Agent",
+     "note": "BofA administrative agent; size not in input (prior Jun-2025 revolver was $1.0bn)"
+    }
+   ],
+   "attrs": {
+    "notes": "BofA administrative agent; size not in input (prior Jun-2025 revolver was $1.0bn)"
+   }
+  },
+  {
+   "source": "WFC",
+   "target": "MU",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2025-01-21",
+   "sources": [
+    {
+     "doc": "Micron Technology 8-K 2025-01-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465925004879/tm253757d1_8k.htm",
+     "accession": "0001104659-25-004879",
+     "date": "2025-01-21",
+     "quote": "by and among the Company, Wells Fargo Bank, National Association, as Administrative Agent, Wells Fargo Securities, LLC, Mizuho Bank, Ltd.,",
+     "note": "Wells Fargo administrative agent; size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "Wells Fargo administrative agent; size not in input"
+   }
+  },
+  {
+   "source": "NVDA",
+   "target": "NVDA:CUSTOMER_A",
+   "type": "supply",
+   "amount": 47506.36,
+   "share_of_source": 0.22,
+   "verification": "filed_anonymized",
+   "as_of": "2026-01-25",
+   "sources": [
+    {
+     "doc": "NVIDIA 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "accession": "0001045810-26-000021",
+     "date": "2026-02-25",
+     "quote": "For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue, all of which were primarily attributable to the Compute & Networking segment.",
+     "note": "XBRL nvda:CustomerOneMember 22% of FY2026 revenue (25% of receivables); unnamed"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL nvda:CustomerOneMember 22% of FY2026 revenue (25% of receivables); unnamed",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "NVDA",
+   "target": "NVDA:CUSTOMER_B",
+   "type": "supply",
+   "amount": 30231.320000000003,
+   "share_of_source": 0.14,
+   "verification": "filed_anonymized",
+   "as_of": "2026-01-25",
+   "sources": [
+    {
+     "doc": "NVIDIA 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "accession": "0001045810-26-000021",
+     "date": "2026-02-25",
+     "quote": "For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue, all of which were primarily attributable to the Compute & Networking segment.",
+     "note": "XBRL nvda:CustomerTwoMember 14% of FY2026 revenue (18% of receivables); unnamed"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL nvda:CustomerTwoMember 14% of FY2026 revenue (18% of receivables); unnamed",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "TSM",
+   "target": "NVDA",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2026-01-25",
+   "sources": [
+    {
+     "doc": "NVIDIA 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "accession": "0001045810-26-000021",
+     "date": "2026-02-25",
+     "quote": "We utilize foundries, such as Taiwan Semiconductor Manufacturing Company Limited, or TSMC, and Samsung Electronics Co., Ltd., or Samsung, to produce our semiconductor wafers.",
+     "note": "Foundry for wafers"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Foundry for wafers"
+   }
+  },
+  {
+   "source": "SAMSUNG",
+   "target": "NVDA",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2026-01-25",
+   "sources": [
+    {
+     "doc": "NVIDIA 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "accession": "0001045810-26-000021",
+     "date": "2026-02-25",
+     "quote": "We utilize foundries, such as Taiwan Semiconductor Manufacturing Company Limited, or TSMC, and Samsung Electronics Co., Ltd., or Samsung, to produce our semiconductor wafers.",
+     "note": "Foundry for wafers"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Foundry for wafers"
+   }
+  },
+  {
+   "source": "FOXCONN",
+   "target": "NVDA",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2026-01-25",
+   "sources": [
+    {
+     "doc": "NVIDIA 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "accession": "0001045810-26-000021",
+     "date": "2026-02-25",
+     "quote": "We engage with independent subcontractors and contract manufacturers such as Hon Hai Precision Industry Co., Ltd., Wistron Corporation, and Fabrinet to perform assembly, testing and packaging of our final products.",
+     "note": "Hon Hai, Wistron, Fabrinet for assembly, testing and packaging"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Hon Hai, Wistron, Fabrinet for assembly, testing and packaging"
+   }
+  },
+  {
+   "source": "NXPI",
+   "target": "NXPI:CUSTOMER_A",
+   "type": "supply",
+   "amount": 2821.8700000000003,
+   "share_of_source": 0.23,
+   "verification": "filed_anonymized",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "NXP Semiconductors 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000008/nxpi-20251231.htm",
+     "accession": "0001413447-26-000008",
+     "date": "2026-02-19",
+     "quote": "One of our distributors accounted for 23% of our revenue in 2025, 22% in 2024 and 21% in 2023.",
+     "note": "Distributor, unnamed"
+    }
+   ],
+   "attrs": {
+    "notes": "Distributor, unnamed",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "BCS",
+   "target": "NXPI",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2022-08-26",
+   "sources": [
+    {
+     "doc": "NXP Semiconductors 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000008/nxpi-20251231.htm",
+     "accession": "0001413447-26-000008",
+     "date": "2026-02-19",
+     "quote": "Amended and Restated Revolving Credit Agreement, dated as of August 26, 2022, among NXP B.V., NXP Funding LLC, the several lenders from time to time parties thereto, and Barclays Bank PLC, as administrative agent (incorporated by reference to Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K of NXP Semiconductors N.V. filed on August 29, 2022)",
+     "note": "Barclays Bank PLC administrative agent; size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "Barclays Bank PLC administrative agent; size not in input"
+   }
+  },
+  {
+   "source": "ON",
+   "target": "ON:CUSTOMER_A",
+   "type": "supply",
+   "amount": 646.613,
+   "share_of_source": 0.11,
+   "verification": "filed_anonymized",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "onsemi 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1097864/000109786426000006/on-20251231.htm",
+     "accession": "0001097864-26-000006",
+     "date": "2026-02-09",
+     "quote": "We had one distributor whose revenue accounted for approximately 11% and 10% of the total revenue for the years ended December 31, 2025 and 2024, respectively.",
+     "note": "Distributor, unnamed; XBRL on:OneCustomerMember 11% of 2025 revenue"
+    }
+   ],
+   "attrs": {
+    "notes": "Distributor, unnamed; XBRL on:OneCustomerMember 11% of 2025 revenue",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "ON",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2023-06-22",
+   "sources": [
+    {
+     "doc": "onsemi 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1097864/000109786426000006/on-20251231.htm",
+     "accession": "0001097864-26-000006",
+     "date": "2026-02-09",
+     "quote": "Credit Agreement, dated as of June 22, 2023, by and among ON Semiconductor Corporation, as borrower, the several lenders party thereto, JPMorgan Chase Bank, N.A., as administrative agent, JPMorgan Chase Bank, N.A., Bank of America, N.A., Barclays Bank PLC, BMO Capital Markets, Corp., BNP Paribas Securities Corp., Citibank, N.A., Credit Agricole Corporate and Investment Bank, Deutsche Bank Securities, Inc., Goldman Sachs Bank USA, HSBC Securities (USA) N.A., Morgan Stanley Senior Funding, Inc., MUFG Bank, LTD, PNC B ...",
+     "note": "JPMorgan administrative agent (BofA, Barclays, BMO, BNP, Citi etc. also named); size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan administrative agent (BofA, Barclays, BMO, BNP, Citi etc. also named); size not in input"
+   }
+  },
+  {
+   "source": "QCOM",
+   "target": "QCOM:CUSTOMER_A",
+   "type": "supply",
+   "amount": 9486.4,
+   "share_of_source": 0.22,
+   "verification": "filed_anonymized",
+   "as_of": "2026-09-27",
+   "sources": [
+    {
+     "doc": "Qualcomm 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+     "accession": "0000804328-26-000128",
+     "date": "2026-11-04",
+     "quote": "XBRL fact in the filing: us-gaap:ConcentrationRiskPercentage1 = 0.22 for member qcom:CustomerXMember (SalesRevenueNetMember)",
+     "note": "Customer X, FY2026 revenue; unnamed; quote is a structured XBRL descriptor, not a sentence | verified against the XBRL fact, no sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "Customer X, FY2026 revenue; unnamed; quote is a structured XBRL descriptor, not a sentence | verified against the XBRL fact, no sentence",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "QCOM",
+   "target": "QCOM:CUSTOMER_B",
+   "type": "supply",
+   "amount": 8624.0,
+   "share_of_source": 0.2,
+   "verification": "filed_anonymized",
+   "as_of": "2026-09-27",
+   "sources": [
+    {
+     "doc": "Qualcomm 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+     "accession": "0000804328-26-000128",
+     "date": "2026-11-04",
+     "quote": "XBRL fact in the filing: us-gaap:ConcentrationRiskPercentage1 = 0.2 for member qcom:CustomerYMember (SalesRevenueNetMember)",
+     "note": "Customer Y, FY2026 revenue; unnamed; quote is a structured XBRL descriptor, not a sentence | verified against the XBRL fact, no sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "Customer Y, FY2026 revenue; unnamed; quote is a structured XBRL descriptor, not a sentence | verified against the XBRL fact, no sentence",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "ASX",
+   "target": "QCOM",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2026-09-27",
+   "sources": [
+    {
+     "doc": "Qualcomm 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+     "accession": "0000804328-26-000128",
+     "date": "2026-11-04",
+     "quote": "Our primary semiconductor assembly and test suppliers are Amkor Technology, Advanced Semiconductor Engineering, Siliconware Precision Industries and STATS ChipPAC.",
+     "note": "Advanced Semiconductor Engineering (ASE), primary assembly/test supplier"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Advanced Semiconductor Engineering (ASE), primary assembly/test supplier"
+   }
+  },
+  {
+   "source": "TSM",
+   "target": "QCOM",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2026-09-27",
+   "sources": [
+    {
+     "doc": "Qualcomm 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+     "accession": "0000804328-26-000128",
+     "date": "2026-11-04",
+     "quote": "The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and GlobalFoundries.",
+     "note": "Primary foundry supplier"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Primary foundry supplier"
+   }
+  },
+  {
+   "source": "SAMSUNG",
+   "target": "QCOM",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2026-09-27",
+   "sources": [
+    {
+     "doc": "Qualcomm 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+     "accession": "0000804328-26-000128",
+     "date": "2026-11-04",
+     "quote": "The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and GlobalFoundries.",
+     "note": "Primary foundry supplier"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Primary foundry supplier"
+   }
+  },
+  {
+   "source": "GFS",
+   "target": "QCOM",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2026-09-27",
+   "sources": [
+    {
+     "doc": "Qualcomm 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+     "accession": "0000804328-26-000128",
+     "date": "2026-11-04",
+     "quote": "The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and GlobalFoundries.",
+     "note": "Primary foundry supplier"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Primary foundry supplier"
+   }
+  },
+  {
+   "source": "BAC",
+   "target": "QCOM",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2024-08-08",
+   "sources": [
+    {
+     "doc": "Qualcomm 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+     "accession": "0000804328-26-000128",
+     "date": "2026-11-04",
+     "quote": "Credit Agreement among QUALCOMM Incorporated, the lenders party thereto, the letter of credit issuers party thereto and Bank of America, N.A., as administrative agent, swing line lender and a letter of credit issuer, dated as of August 8, 2024.",
+     "note": "BofA administrative agent, swing line lender, L/C issuer; size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "BofA administrative agent, swing line lender, L/C issuer; size not in input"
+   }
+  },
+  {
+   "source": "STM",
+   "target": "AAPL",
+   "type": "supply",
+   "amount": 2088.6,
+   "share_of_source": 0.177,
+   "verification": "filed_quantified",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "STMicroelectronics 20-F FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/stm-20251231.htm",
+     "accession": "0000932787-26-000009",
+     "date": "2026-02-26",
+     "quote": "In 2025 our largest customer, Apple, accounted for 17.7% of our total revenues.",
+     "note": "XBRL stm:AppleMember; 14.5% in 2024"
+    }
+   ],
+   "attrs": {
+    "notes": "XBRL stm:AppleMember; 14.5% in 2024",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "SWKS",
+   "target": "AAPL",
+   "type": "supply",
+   "amount": 2415.3559999999998,
+   "share_of_source": 0.61,
+   "verification": "filed_quantified",
+   "as_of": "2026-10-02",
+   "sources": [
+    {
+     "doc": "Skyworks Solutions 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+     "accession": "0000004127-26-000055",
+     "date": "2026-11-10",
+     "quote": "During fiscal 2026, fiscal 2025, and fiscal 2024, Apple, through sales to multiple distributors and contract manufacturers for multiple applications including smartphones, tablets, desktop and notebook computers, watches, and other devices, in the aggregate accounted for 61%, 67%, and 69% of the Company\u2019s net revenue, respectively.",
+     "note": "Apple in aggregate through distributors and contract manufacturers; XBRL swks:CompanyMember 61% FY2026 (67% FY2025)"
+    }
+   ],
+   "attrs": {
+    "notes": "Apple in aggregate through distributors and contract manufacturers; XBRL swks:CompanyMember 61% FY2026 (67% FY2025)",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "JPM",
+   "target": "SWKS",
+   "type": "credit_facility",
+   "amount": 750.0,
+   "verification": "filed_named",
+   "as_of": "2021-05-21",
+   "sources": [
+    {
+     "doc": "Skyworks Solutions 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+     "accession": "0000004127-26-000055",
+     "date": "2026-11-10",
+     "quote": "Additionally, on May 21, 2021, the Company entered into a revolving credit agreement with various financial institutions, as lenders, and JPMorgan Chase Bank, N.A., as administrative agent, providing for a $750 million revolving credit facility (the \u201cRevolving Credit Facility\u201d), which was amended in November 2025 to extend its maturity date to November 18, 2030.",
+     "note": "JPMorgan administrative agent; whole $750M revolver (amended Nov 2025 to extend maturity), not JPM share"
+    }
+   ],
+   "attrs": {
+    "notes": "JPMorgan administrative agent; whole $750M revolver (amended Nov 2025 to extend maturity), not JPM share"
+   }
+  },
+  {
+   "source": "TER",
+   "target": "TER:CUSTOMER_A",
+   "type": "supply",
+   "amount": 606.10456,
+   "share_of_source": 0.19,
+   "verification": "filed_anonymized",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Teradyne 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526059002/ter-20251231.htm",
+     "accession": "0001193125-26-059002",
+     "date": "2026-02-19",
+     "quote": "The additional direct customer, a customer of our Semiconductor Test segment, accounted for 19% of consolidated revenues including certain revenues specified by other customers.",
+     "note": "Direct customer (Semiconductor Test), unnamed; 2025"
+    }
+   ],
+   "attrs": {
+    "notes": "Direct customer (Semiconductor Test), unnamed; 2025",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "C",
+   "target": "TSLA",
+   "type": "credit_facility",
+   "verification": "filed_named",
+   "as_of": "2023-01-20",
+   "sources": [
+    {
+     "doc": "Tesla 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+     "accession": "0001628280-26-003952",
+     "date": "2026-01-29",
+     "quote": "Credit Agreement, dated as of January 20, 2023, among Tesla, Inc., the Lenders and Issuing Banks from time to time party thereto, Citibank, N.A., as Administrative Agent and Deutsche Bank Securities, Inc., as Syndication Agent",
+     "note": "Citibank administrative agent (Deutsche Bank syndication agent); size not in input"
+    }
+   ],
+   "attrs": {
+    "notes": "Citibank administrative agent (Deutsche Bank syndication agent); size not in input"
+   }
+  },
+  {
+   "source": "SAMSUNG",
+   "target": "TSLA",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Tesla 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+     "accession": "0001628280-26-003952",
+     "date": "2026-01-29",
+     "quote": "In 2025, we further expanded Cortex, our training cluster at Gigafactory Texas, and announced a new collaboration with Samsung to manufacture advanced semiconductors for AI inference and training in the U.S.",
+     "note": "Samsung to manufacture advanced AI inference/training semiconductors in the U.S.; no amount; borderline collaboration language"
+    }
+   ],
+   "attrs": {
+    "criticality": 0.5,
+    "notes": "Samsung to manufacture advanced AI inference/training semiconductors in the U.S.; no amount; borderline collaboration language"
+   }
+  },
+  {
+   "source": "AMKR",
+   "target": "TSM",
+   "type": "supply",
+   "verification": "filed_named",
+   "as_of": "2024-10-03",
+   "sources": [
+    {
+     "doc": "Taiwan Semiconductor Manufacturing 8-K 2024-10-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000112/amkorandtsmctoexpandpartne.htm",
+     "accession": "0001046179-24-000112",
+     "date": "2024-10-03",
+     "quote": "Under the agreement, TSMC will contract turnkey advanced packaging and test services from Amkor in their planned facility in Peoria, Arizona.",
+     "note": "Turnkey advanced packaging and test services at planned Amkor facility in Peoria, Arizona; no amount"
+    }
+   ],
+   "attrs": {
+    "notes": "Turnkey advanced packaging and test services at planned Amkor facility in Peoria, Arizona; no amount"
+   }
+  },
+  {
+   "source": "TXN",
+   "target": "TXN:CUSTOMER_A",
+   "type": "supply",
+   "amount": 2121.84,
+   "share_of_source": 0.12,
+   "verification": "filed_anonymized",
+   "as_of": "2025-12-31",
+   "sources": [
+    {
+     "doc": "Texas Instruments 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm",
+     "accession": "0000097476-26-000059",
+     "date": "2026-02-06",
+     "quote": "One of our end customers accounted for 12% of revenue in both 2025 and 2024, recognized primarily in our Analog segment.",
+     "note": "End customer, unnamed; primarily Analog segment"
+    }
+   ],
+   "attrs": {
+    "notes": "End customer, unnamed; primarily Analog segment",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "WOLF",
+   "target": "WOLF:CUSTOMER_A",
+   "type": "supply",
+   "amount": 152.45802,
+   "share_of_source": 0.11,
+   "verification": "filed_anonymized",
+   "as_of": "2026-06-28",
+   "sources": [
+    {
+     "doc": "Wolfspeed 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm",
+     "accession": "0000895419-26-000054",
+     "date": "2026-08-20",
+     "quote": "For the period from September 30, 2025 to June 28, 2026, two customers represented 11% and 27% of revenue, respectively.",
+     "note": "Successor period Sep 30 2025-Jun 28 2026 (post-emergence); XBRL wolf:CustomerOneMember 11%; unnamed"
+    }
+   ],
+   "attrs": {
+    "notes": "Successor period Sep 30 2025-Jun 28 2026 (post-emergence); XBRL wolf:CustomerOneMember 11%; unnamed",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "WOLF",
+   "target": "WOLF:CUSTOMER_B",
+   "type": "supply",
+   "amount": 374.21514,
+   "share_of_source": 0.27,
+   "verification": "filed_anonymized",
+   "as_of": "2026-06-28",
+   "sources": [
+    {
+     "doc": "Wolfspeed 10-K FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm",
+     "accession": "0000895419-26-000054",
+     "date": "2026-08-20",
+     "quote": "For the period from September 30, 2025 to June 28, 2026, two customers represented 11% and 27% of revenue, respectively.",
+     "note": "Successor period Sep 30 2025-Jun 28 2026; XBRL wolf:CustomerTwoMember 27%; unnamed"
+    }
+   ],
+   "attrs": {
+    "notes": "Successor period Sep 30 2025-Jun 28 2026; XBRL wolf:CustomerTwoMember 27%; unnamed",
+    "amount_basis": "derived: share of supplier revenue x supplier revenue"
+   }
+  },
+  {
+   "source": "MUFG",
+   "target": "MS",
+   "type": "equity_holding",
+   "verification": "filed_named",
+   "as_of": "2026-03-31",
+   "sources": [
+    {
+     "doc": "Mitsubishi UFJ Financial Group 20-F FY2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/67088/000162828026047095/mufg-20260331.htm",
+     "accession": "0001628280-26-047095",
+     "date": "2026-07-06",
+     "quote": "We apply equity method accounting to our investment in Morgan Stanley in our consolidated financial statements.",
+     "note": "MUFG equity-method investee; ownership percentage not stated in the sentence"
+    }
+   ],
+   "attrs": {
+    "notes": "MUFG equity-method investee; ownership percentage not stated in the sentence"
+   }
+  }
+ ]
+}

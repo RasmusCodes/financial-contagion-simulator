@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>parity: running</title></head>
+<body>
+<pre id="out">running...</pre>
+<script type="module">
+import { runParity } from "./parity_core.js";
+const base = new URL("../data/", import.meta.url);
+const index = await (await fetch(new URL("index.json", base))).json();
+const payloads = {};
+for (const n of index.networks) payloads[n.file] = await (await fetch(new URL("networks/" + n.file, base))).json();
+const vectors = await (await fetch(new URL("./vectors.json", import.meta.url))).json();
+const res = runParity(payloads, vectors);
+const bad = res.filter((r) => !r.ok);
+document.getElementById("out").textContent =
+  `${res.length - bad.length} / ${res.length} passed\n` + bad.map((r) => `FAIL ${r.name} ${r.detail}`).join("\n");
+document.title = bad.length ? `parity: FAIL ${bad.length}` : `parity: PASS ${res.length}`;
+</script>
+</body>
+</html>

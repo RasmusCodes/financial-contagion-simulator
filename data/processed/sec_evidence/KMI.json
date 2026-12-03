@@ -1,0 +1,144 @@
+{
+ "id": "KMI",
+ "name": "Kinder Morgan",
+ "cik": 1506307,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001506307-26-000011",
+  "filingDate": "2026-02-13",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "kmi-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 72748000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001506307-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "equity": {
+   "value": 31162000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001506307-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "revenue": {
+   "value": 16937000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001506307-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "cost_of_revenue": {
+   "value": 9255000000.0,
+   "end": "2022-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001506307-23-000023",
+   "form": "10-K",
+   "filed": "2023-02-08"
+  },
+  "operating_income": {
+   "value": 4724000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001506307-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "cash": {
+   "value": 63000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001506307-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "short_term_investments": {
+   "value": 0.0,
+   "end": "2020-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0001506307-21-000022",
+   "form": "10-K",
+   "filed": "2021-02-05"
+  },
+  "long_term_debt": {
+   "value": 30777000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001506307-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "current_debt": {
+   "value": 1000000000.0,
+   "end": "2015-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001506307-17-000008",
+   "form": "10-K",
+   "filed": "2017-02-10"
+  },
+  "inventory": {
+   "value": 574000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001506307-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "receivables": {
+   "value": 1370000000.0,
+   "end": "2019-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001506307-20-000022",
+   "form": "10-K",
+   "filed": "2020-02-12"
+  },
+  "current_liabilities": {
+   "value": 4322000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001506307-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BCS",
+   "sentences": [
+    "Revolving Credit Agreement, dated August 20, 2021 among KMI, as borrower, Barclays Bank PLC, as administrative agent, and the lenders and issuing banks party thereto (filed as Exhibit 10.1 to KMI\u2019s Current Report on Form 8-K filed August 25, 2021 (File No. 001-35081)).",
+    "First Amendment dated December 15, 2022 to Revolving Credit Agreement dated August 20, 2021 among KMI, as borrower, Barclays Bank PLC, as administrative agent, and the lenders and issuing banks party thereto (filed as Exhibit 10.12 to KMI\u2019s Annual Report on Form 10-K for the year ended December 31, 2022 filed February 8, 2023 (File 001-35081))."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Further, any future disagreement between the U.S. government and other countries over the implementation of trade deals or any failure to obtain required governmental approvals or otherwise reach a final agreement could result in prolonged uncertainty regarding the scope and duration of such trade actions by the U.S. government and other countries."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "For each of the years ended December 31, 2025, 2024, and 2023, no revenues from transactions with a single external customer accounted for 10% or more of our total consolidated revenues."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000011/kmi-20251231.htm"
+}

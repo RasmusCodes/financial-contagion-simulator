@@ -1,0 +1,123 @@
+{
+ "id": "WMB",
+ "name": "Williams Companies",
+ "cik": 107263,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000107263-26-000006",
+  "filingDate": "2026-02-24",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "wmb-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 58573000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000107263-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "equity": {
+   "value": 12807000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000107263-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "revenue": {
+   "value": 11950000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000107263-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 4196000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000107263-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "cash": {
+   "value": 152000000.0,
+   "end": "2022-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000107263-23-000007",
+   "form": "10-K",
+   "filed": "2023-02-27"
+  },
+  "short_term_investments": null,
+  "long_term_debt": null,
+  "current_debt": {
+   "value": 508000000.0,
+   "end": "2010-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:DebtCurrent",
+   "accession": "0000950123-11-018126",
+   "form": "10-K",
+   "filed": "2011-02-25"
+  },
+  "inventory": {
+   "value": 314000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000107263-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 6106000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000107263-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "D",
+   "sentences": [
+    "Dominion Energy Questar Pipeline Note Purchase Agreement (filed on February 21, 2024, as Exhibit 4.39 to The Williams Companies, Inc.\u2019s annual report on Form 10-K (File No. 001-04174) and incorporated herein by reference)."
+   ]
+  },
+  {
+   "counterparty": "DUK",
+   "sentences": [
+    "For the year ended December 31, 2025, Transco\u2019s largest customer was Duke Energy Corporation, which accounted for approximately 9 percent of its operating revenue, and NWP\u2019s largest customer was Puget Sound Energy, Inc., which accounted for approximately 31 percent of its operating revenue."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Collateral or credit security is most often in the form of cash or letters of credit from an investment-grade financial institution, but may also include U.S. government securities."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "Amended and Restated Credit Agreement dated as of October 8, 2021, between The Williams Companies, Inc., Northwest Pipeline LLC, and Transcontinental Gas Pipe Line Company, LLC, as borrowers, the lenders named therein, and Wells Fargo Bank, National Association, as Administrative Agent (filed on October 8, 2021, as Exhibit 10.1 to The Williams Companies, Inc.\u2019s current report on Form 8-K (File No. 001-04174) and incorporated herein by reference).",
+    "Amended and Restated Credit Agreement dated as of October 8, 2021 between The Williams Companies, Inc., Northwest Pipeline LLC, and Transcontinental Gas Pipeline Company, LLC, as co-borrowers, the lenders named therein, and Wells Fargo Bank, National Association, as Administrative Agent (filed on October 8, 2021, as Exhibit 10.1 to The Williams Companies, Inc.\u2019s Current Report on Form 8-K (File No. 001-04174) and incorporated herein by reference).",
+    "Amended and Restated Credit Agreement dated as of October 8, 2021 between The Williams Companies, Inc., Northwest Pipeline LLC, and Transcontinental Gas Pipeline Company, LLC, as borrowers, the lenders named therein, and Wells Fargo Bank, National Association, as Administrative Agent (filed on October 8, 2021, as Exhibit 10.1 to The Williams Companies, Inc.\u2019s current report on Form 8-K (File No. 001-04174) and incorporated herein by reference)."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000006/wmb-20251231.htm"
+}

@@ -1,0 +1,179 @@
+{
+ "schema": "fcsim.experiment-result/1",
+ "experiment_id": "FCS-S2-network-structure",
+ "title": "How network structure changes systemic risk",
+ "kind": "synthetic",
+ "question": "With identical balance sheets, how do ER, scale-free, core-periphery, small-world, ring and complete networks differ in contagion?",
+ "preregistered": false,
+ "verdict": "see rows",
+ "created_at_utc": "2026-11-29T16:19:57Z",
+ "model_version": "fcsim-engine-1.0",
+ "package_version": "1.0.0",
+ "code": {
+  "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+  "dirty": false
+ },
+ "data": [],
+ "params": {
+  "n": 100,
+  "z": 5,
+  "paths": 4000,
+  "pd": 0.02,
+  "rho": 0.2
+ },
+ "seed": 7,
+ "tables": [
+  "structures.csv"
+ ],
+ "result": {
+  "rows": [
+   {
+    "capital_ratio": 0.04,
+    "structure": "erdos_renyi",
+    "density": 0.0498989898989899,
+    "spectral_radius_leverage": 4.9999999999999964,
+    "p_any_contagion": 0.51525,
+    "mean_contagion_defaults": 44.4055,
+    "p_systemic_10pct_assets": 0.461,
+    "es95_lost_assets": 1.0,
+    "single_trigger_mean_contagion": 46.89,
+    "single_trigger_max_contagion": 99
+   },
+   {
+    "capital_ratio": 0.04,
+    "structure": "scale_free",
+    "density": 0.042222222222222223,
+    "spectral_radius_leverage": 4.915039345557885,
+    "p_any_contagion": 0.43975,
+    "mean_contagion_defaults": 27.1975,
+    "p_systemic_10pct_assets": 0.321,
+    "es95_lost_assets": 0.9257858600622236,
+    "single_trigger_mean_contagion": 20.35,
+    "single_trigger_max_contagion": 90
+   },
+   {
+    "capital_ratio": 0.04,
+    "structure": "core_periphery",
+    "density": 0.048484848484848485,
+    "spectral_radius_leverage": 4.890744159665969,
+    "p_any_contagion": 0.16925,
+    "mean_contagion_defaults": 11.75075,
+    "p_systemic_10pct_assets": 0.16575,
+    "es95_lost_assets": 0.9673177581825512,
+    "single_trigger_mean_contagion": 6.18,
+    "single_trigger_max_contagion": 94
+   },
+   {
+    "capital_ratio": 0.04,
+    "structure": "small_world",
+    "density": 0.03939393939393939,
+    "spectral_radius_leverage": 4.999999999999999,
+    "p_any_contagion": 0.5665,
+    "mean_contagion_defaults": 36.97225,
+    "p_systemic_10pct_assets": 0.48625,
+    "es95_lost_assets": 1.0,
+    "single_trigger_mean_contagion": 34.43,
+    "single_trigger_max_contagion": 91
+   },
+   {
+    "capital_ratio": 0.04,
+    "structure": "ring",
+    "density": 0.010101010101010102,
+    "spectral_radius_leverage": 5.000000000000021,
+    "p_any_contagion": 0.6255,
+    "mean_contagion_defaults": 60.5555,
+    "p_systemic_10pct_assets": 0.6255,
+    "es95_lost_assets": 1.0,
+    "single_trigger_mean_contagion": 99.0,
+    "single_trigger_max_contagion": 99
+   },
+   {
+    "capital_ratio": 0.04,
+    "structure": "complete",
+    "density": 1.0,
+    "spectral_radius_leverage": 4.999999999999998,
+    "p_any_contagion": 0.00425,
+    "mean_contagion_defaults": 0.33675,
+    "p_systemic_10pct_assets": 0.02875,
+    "es95_lost_assets": 0.18816019758263627,
+    "single_trigger_mean_contagion": 0.0,
+    "single_trigger_max_contagion": 0
+   },
+   {
+    "capital_ratio": 0.08,
+    "structure": "erdos_renyi",
+    "density": 0.0498989898989899,
+    "spectral_radius_leverage": 2.4999999999999982,
+    "p_any_contagion": 0.412,
+    "mean_contagion_defaults": 16.413,
+    "p_systemic_10pct_assets": 0.21,
+    "es95_lost_assets": 1.0,
+    "single_trigger_mean_contagion": 8.77,
+    "single_trigger_max_contagion": 99
+   },
+   {
+    "capital_ratio": 0.08,
+    "structure": "scale_free",
+    "density": 0.042222222222222223,
+    "spectral_radius_leverage": 2.4575196727789423,
+    "p_any_contagion": 0.37325,
+    "mean_contagion_defaults": 5.3195,
+    "p_systemic_10pct_assets": 0.14975,
+    "es95_lost_assets": 0.8210386785980528,
+    "single_trigger_mean_contagion": 2.02,
+    "single_trigger_max_contagion": 90
+   },
+   {
+    "capital_ratio": 0.08,
+    "structure": "core_periphery",
+    "density": 0.048484848484848485,
+    "spectral_radius_leverage": 2.4453720798329845,
+    "p_any_contagion": 0.16925,
+    "mean_contagion_defaults": 2.09575,
+    "p_systemic_10pct_assets": 0.11475,
+    "es95_lost_assets": 0.33722427340321914,
+    "single_trigger_mean_contagion": 0.82,
+    "single_trigger_max_contagion": 14
+   },
+   {
+    "capital_ratio": 0.08,
+    "structure": "small_world",
+    "density": 0.03939393939393939,
+    "spectral_radius_leverage": 2.499999999999991,
+    "p_any_contagion": 0.4275,
+    "mean_contagion_defaults": 4.15,
+    "p_systemic_10pct_assets": 0.19075,
+    "es95_lost_assets": 0.34672457202967455,
+    "single_trigger_mean_contagion": 2.01,
+    "single_trigger_max_contagion": 13
+   },
+   {
+    "capital_ratio": 0.08,
+    "structure": "ring",
+    "density": 0.010101010101010102,
+    "spectral_radius_leverage": 2.500000000000012,
+    "p_any_contagion": 0.6255,
+    "mean_contagion_defaults": 60.5555,
+    "p_systemic_10pct_assets": 0.6255,
+    "es95_lost_assets": 1.0,
+    "single_trigger_mean_contagion": 99.0,
+    "single_trigger_max_contagion": 99
+   },
+   {
+    "capital_ratio": 0.08,
+    "structure": "complete",
+    "density": 1.0,
+    "spectral_radius_leverage": 2.499999999999999,
+    "p_any_contagion": 0.0,
+    "mean_contagion_defaults": 0.0,
+    "p_systemic_10pct_assets": 0.02875,
+    "es95_lost_assets": 0.12363544752570128,
+    "single_trigger_mean_contagion": 0.0,
+    "single_trigger_max_contagion": 0
+   }
+  ],
+  "headline_metrics": {
+   "max_p_systemic": 0.6255
+  }
+ }
+}

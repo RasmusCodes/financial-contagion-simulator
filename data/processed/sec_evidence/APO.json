@@ -1,0 +1,338 @@
+{
+ "id": "APO",
+ "name": "Apollo Global Management",
+ "cik": 1858681,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001858681-26-000013",
+  "filingDate": "2026-02-25",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "apo-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 460949000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001858681-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "equity": {
+   "value": 23341000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001858681-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "revenue": {
+   "value": 32049000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001858681-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "cost_of_revenue": null,
+  "operating_income": null,
+  "cash": {
+   "value": 8980000000.0,
+   "end": "2022-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001858681-23-000007",
+   "form": "10-K",
+   "filed": "2023-03-01"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 13364000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001858681-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "current_debt": null,
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": null
+ },
+ "concentrations": [
+  {
+   "value": 0.63,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.58,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.66,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.86,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AmericasMember"
+   }
+  },
+  {
+   "value": 0.88,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AmericasMember"
+   }
+  },
+  {
+   "value": 0.91,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AmericasMember"
+   }
+  },
+  {
+   "value": 0.13,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:EMEAMember"
+   }
+  },
+  {
+   "value": 0.11,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:EMEAMember"
+   }
+  },
+  {
+   "value": 0.08,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:EMEAMember"
+   }
+  },
+  {
+   "value": 0.01,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaPacificMember"
+   }
+  },
+  {
+   "value": 0.01,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaPacificMember"
+   }
+  },
+  {
+   "value": 0.01,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaPacificMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "C",
+   "sentences": [
+    "On November 21, 2024, AGM and AMH, as parent borrower and subsidiary borrower, respectively, entered into a $1.25 billion revolving credit facility with Citibank, N.A., as administrative agent, which matures on November 21, 2029 (\u201cAGM credit facility\u201d).",
+    "AHL Credit Facility\u2014On June 30, 2023, AHL, ALRe, Athene USA Corporation (\u201cAUSA\u201d) and AARe entered into a five-year revolving credit agreement with a syndicate of banks and Citibank, N.A. as administrative agent (\u201cAHL credit facility\u201d)."
+   ]
+  },
+  {
+   "counterparty": "MFG",
+   "sentences": [
+    "The Apollo Capital Markets Partnership also has a revolving credit facility with Sumitomo Mitsui Banking Corporation, as lead arranger, administrative agent and letter of credit issuer, Mizuho Bank Ltd., and other lenders party thereto, pursuant to which it may borrow up to $2.5 billion.",
+    "Revolving Credit Facility, among ACMP Holdings, LLC, Apollo Capital Markets Management, L.P., Sumitomo Mitsui Banking Corporation, Mizuho Bank Ltd. and the lenders from time to time party thereto, dated as of April 1, 2022 (incorporated by reference to Exhibit 10.1 to the Registrant's Form 8-K filed with the Securities and Exchange Commission on April 7, 2022 (File No. 001-41197))."
+   ]
+  },
+  {
+   "counterparty": "SMFG",
+   "sentences": [
+    "The Apollo Capital Markets Partnership also has a revolving credit facility with Sumitomo Mitsui Banking Corporation, as lead arranger, administrative agent and letter of credit issuer, Mizuho Bank Ltd., and other lenders party thereto, pursuant to which it may borrow up to $2.5 billion.",
+    "Revolving Credit Facility, among ACMP Holdings, LLC, Apollo Capital Markets Management, L.P., Sumitomo Mitsui Banking Corporation, Mizuho Bank Ltd. and the lenders from time to time party thereto, dated as of April 1, 2022 (incorporated by reference to Exhibit 10.1 to the Registrant's Form 8-K filed with the Securities and Exchange Commission on April 7, 2022 (File No. 001-41197))."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "AHL Liquidity Facility\u2014On June 27, 2025, AHL, AARe, ALRe and AAIA entered into a revolving credit agreement with a syndicate of banks and Wells Fargo Bank, National Association, as administrative agent, (\u201cAHL liquidity facility\u201d), which replaced the previous credit agreement dated as of June 28, 2024 and the commitments under it, which expired on June 27, 2025."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-131833",
+   "filingDate": "2026-03-30",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000119312526131833/d38252d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "In connection with the issuance and sale of the Notes, the Company entered into an underwriting agreement, dated March 25, 2026 (the \u201cUnderwriting Agreement\u201d), with BofA Securities, Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated as of March 25, 2026, among Apollo Global Management, Inc. and BofA Securities, Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-272452",
+   "filingDate": "2025-11-07",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000119312525272452/d88262d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "In connection with the issuance and sale of the Notes, the Company entered into an underwriting agreement, dated November 5, 2025 (the \u201cUnderwriting Agreement\u201d), with BofA Securities, Inc., Citigroup Global Markets Inc., J.P.",
+      "Underwriting Agreement, dated as of November 5, 2025, among BofA Securities, Inc., Citigroup Global Markets Inc., J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-178983",
+   "filingDate": "2025-08-12",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000119312525178983/d847919d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "In connection with the issuance and sale of the Notes, the Company entered into an underwriting agreement, dated August 7, 2025 (the \u201cUnderwriting Agreement\u201d), with Citigroup Global Markets Inc., BofA Securities, Inc., Barclays Capital Inc. and Goldman Sachs & Co.",
+      "Underwriting Agreement, dated as of August 7, 2025, among Apollo Global Management, Inc. and Citigroup Global Markets Inc., BofA Securities, Inc., Barclays Capital Inc. and Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "In connection with the issuance and sale of the Notes, the Company entered into an underwriting agreement, dated August 7, 2025 (the \u201cUnderwriting Agreement\u201d), with Citigroup Global Markets Inc., BofA Securities, Inc., Barclays Capital Inc. and Goldman Sachs & Co.",
+      "Underwriting Agreement, dated as of August 7, 2025, among Apollo Global Management, Inc. and Citigroup Global Markets Inc., BofA Securities, Inc., Barclays Capital Inc. and Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "In connection with the issuance and sale of the Notes, the Company entered into an underwriting agreement, dated August 7, 2025 (the \u201cUnderwriting Agreement\u201d), with Citigroup Global Markets Inc., BofA Securities, Inc., Barclays Capital Inc. and Goldman Sachs & Co.",
+      "Underwriting Agreement, dated as of August 7, 2025, among Apollo Global Management, Inc. and Citigroup Global Markets Inc., BofA Securities, Inc., Barclays Capital Inc. and Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-143928",
+   "filingDate": "2024-05-21",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000119312524143928/d841942d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "In connection with the issuance and sale of the Notes, the Company entered into an underwriting agreement, dated May 16, 2024 (the \u201cUnderwriting Agreement\u201d), with BofA Securities, Inc., Barclays Capital Inc., Citigroup Global Markets Inc. and Morgan Stanley & Co.",
+      "Underwriting Agreement, dated as of May 16, 2024, among Apollo Global Management, Inc. and BofA Securities, Inc., Barclays Capital Inc., Citigroup Global Markets Inc. and Morgan Stanley & Co."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "In connection with the issuance and sale of the Notes, the Company entered into an underwriting agreement, dated May 16, 2024 (the \u201cUnderwriting Agreement\u201d), with BofA Securities, Inc., Barclays Capital Inc., Citigroup Global Markets Inc. and Morgan Stanley & Co.",
+      "Underwriting Agreement, dated as of May 16, 2024, among Apollo Global Management, Inc. and BofA Securities, Inc., Barclays Capital Inc., Citigroup Global Markets Inc. and Morgan Stanley & Co."
+     ]
+    },
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "In connection with the issuance and sale of the Notes, the Company entered into an underwriting agreement, dated May 16, 2024 (the \u201cUnderwriting Agreement\u201d), with BofA Securities, Inc., Barclays Capital Inc., Citigroup Global Markets Inc. and Morgan Stanley & Co.",
+      "Underwriting Agreement, dated as of May 16, 2024, among Apollo Global Management, Inc. and BofA Securities, Inc., Barclays Capital Inc., Citigroup Global Markets Inc. and Morgan Stanley & Co."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000013/apo-20251231.htm"
+}

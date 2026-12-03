@@ -1,0 +1,137 @@
+{
+ "id": "MS",
+ "name": "Morgan Stanley",
+ "cik": 895421,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000895421-26-000086",
+  "filingDate": "2026-02-19",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "ms-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 1420270000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000895421-26-000086",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "equity": {
+   "value": 111632000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000895421-26-000086",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "revenue": {
+   "value": 34275000000.0,
+   "end": "2014-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001193125-15-071980",
+   "form": "10-K",
+   "filed": "2015-03-02"
+  },
+  "cost_of_revenue": null,
+  "operating_income": null,
+  "cash": {
+   "value": 111695000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000895421-26-000086",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 341681000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0000895421-26-000086",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "current_debt": {
+   "value": 24241000000.0,
+   "end": "2020-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000895421-22-000400",
+   "form": "10-K",
+   "filed": "2022-02-24"
+  },
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": null
+ },
+ "concentrations": [
+  {
+   "value": 0.12,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "ms:TradingAssetsToTotalAssetsRatioMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "FinancialInstrumentAxis": "ms:UsTreasuryAndGovernmentAndForeignGovernmentDebtSecuritiesMember"
+   }
+  },
+  {
+   "value": 0.11,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "ms:TradingAssetsToTotalAssetsRatioMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "FinancialInstrumentAxis": "ms:UsTreasuryAndGovernmentAndForeignGovernmentDebtSecuritiesMember"
+   }
+  },
+  {
+   "value": 0.09,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "ms:CollateralReceivedToTotalAssetsRatioMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "FinancialInstrumentAxis": "ms:UsTreasuryAndGovernmentAndForeignGovernmentDebtSecuritiesMember"
+   }
+  },
+  {
+   "value": 0.12,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "ms:CollateralReceivedToTotalAssetsRatioMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "FinancialInstrumentAxis": "ms:UsTreasuryAndGovernmentAndForeignGovernmentDebtSecuritiesMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Deposit Agreement dated as of July 6, 2006 among Morgan Stanley, JPMorgan Chase Bank, N.A. and the holders from time to time of the depositary receipts described therein (Exhibit 4.3 to Morgan Stanley\u2019s quarterly report on Form 10-Q for the quarter ended May 31, 2006).",
+    "Form of Deposit Agreement among Morgan Stanley, JPMorgan Chase Bank, N.A. and the holders from time to time of the depositary receipts representing interests in the Series A Preferred Stock described therein (Exhibit 2.4 to Morgan Stanley\u2019s Registration Statement on Form 8-A dated July 5, 2006)."
+   ]
+  },
+  {
+   "counterparty": "MUFG",
+   "sentences": [
+    "Also included are gains and losses from financial instruments used to economically hedge compensation expense related to certain DCP, income and losses from the equity method investment related to our Japanese securities joint venture with MUFG, as well as Investments and Other revenues that are not directly attributable to Fixed income and Equities businesses.",
+    "(\u201cMUFG\u201d) formed a joint venture in Japan comprising their respective investment banking and securities businesses by forming two joint venture companies, Mitsubishi UFJ Morgan Stanley Securities Co., Ltd.",
+    "The Firm engages in transactions in the ordinary course of business with MUFG and its affiliates; for example, investment banking, financial advisory, sales and trading, including foreign exchange trading and equity transactions for institutional clients and Japanese research, derivatives, investment management, lending, securitization and other financial services transactions."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm"
+}

@@ -1,0 +1,66 @@
+{
+ "schema": "qros.run-manifest/1",
+ "project": "financial-contagion-simulator",
+ "experiment": {
+  "name": "FCS-I-industrial-missing-links",
+  "family": "descriptive",
+  "model": "fcsim",
+  "model_version": "fcsim-engine-1.0",
+  "tags": [
+   "descriptive"
+  ],
+  "notes": "How much do missing relationships change the conclusions?"
+ },
+ "code": {
+  "repo": "https://github.com/RasmusCodes/financial-contagion-simulator",
+  "language": "python",
+  "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+  "dirty": true,
+  "command": "python scripts/run_industrial_research.py",
+  "cwd": "."
+ },
+ "params": {
+  "fractions": [
+   0.1,
+   0.2,
+   0.3,
+   0.5
+  ],
+  "draws": 100
+ },
+ "seed": null,
+ "data": [
+  {
+   "dataset": "curated_relationships",
+   "sha256": "269a68d98a2bf79050606837adac48e112b25a84ec7a98d82892a2d4b2cce180",
+   "source": "sec",
+   "knowledge_time": "2026-12-01T06:19:44Z"
+  },
+  {
+   "dataset": "wrds_revere_universe_links_current",
+   "sha256": "53408d2b996ef2b440194fd6e0b9ca2c7944a7bb43c9608da133220aa5e8378c",
+   "source": "wrds",
+   "knowledge_time": "2026-12-01T14:52:03Z"
+  }
+ ],
+ "results": {
+  "metrics": {
+   "median_tau_verified_vs_all": 0.7130461656215048
+  },
+  "meta": {
+   "verdict": "descriptive"
+  }
+ },
+ "artifacts": [
+  {
+   "name": "result",
+   "path": "result.json"
+  },
+  {
+   "name": "deletion.csv",
+   "path": "deletion.csv"
+  }
+ ],
+ "started_at": "2026-12-03T00:58:13Z",
+ "finished_at": "2026-12-03T00:58:13Z"
+}

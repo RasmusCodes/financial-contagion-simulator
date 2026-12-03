@@ -1,0 +1,289 @@
+{
+ "industrial-semis": {
+  "presets": [
+   {
+    "label": "TSMC loses half its capacity for a quarter",
+    "shocks": [
+     {
+      "type": "supplier_disruption",
+      "targets": [
+       "TSM"
+      ],
+      "severity": 0.5
+     }
+    ],
+    "params": {
+     "disruption_weeks": 13
+    }
+   },
+   {
+    "label": "Semiconductor shortage: every chip maker -30%",
+    "shocks": [
+     {
+      "type": "semiconductor_shortage",
+      "severity": 0.3,
+      "sector": "semiconductors"
+     }
+    ]
+   },
+   {
+    "label": "Intel defaults",
+    "shocks": [
+     {
+      "type": "corporate_bankruptcy",
+      "targets": [
+       "INTC"
+      ]
+     }
+    ]
+   }
+  ],
+  "params": {
+   "lgd": 0.6,
+   "horizon_years": 0.25,
+   "disruption_weeks": 13.0
+  },
+  "notes": [
+   "Companies without a reported capital figure (private firms, unnamed customers) are never declared in default; they still pass shocks on.",
+   "Supply shares a filing does not state use the engine default (5% of inputs, criticality 0.5 unless the filing says sole or single source)."
+  ]
+ },
+ "industrial-ai_infra": {
+  "presets": [
+   {
+    "label": "OpenAI cannot pay its compute commitments",
+    "shocks": [
+     {
+      "type": "corporate_bankruptcy",
+      "targets": [
+       "OPENAI"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "CoreWeave defaults",
+    "shocks": [
+     {
+      "type": "corporate_bankruptcy",
+      "targets": [
+       "CRWV"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "TSMC -50% (GPU supply squeeze)",
+    "shocks": [
+     {
+      "type": "supplier_disruption",
+      "targets": [
+       "TSM"
+      ],
+      "severity": 0.5
+     }
+    ]
+   },
+   {
+    "label": "Credit market freeze",
+    "shocks": [
+     {
+      "type": "credit_market_freeze",
+      "severity": 1.0
+     }
+    ]
+   }
+  ],
+  "params": {
+   "lgd": 0.6,
+   "horizon_years": 0.25,
+   "disruption_weeks": 13.0
+  },
+  "notes": [
+   "Companies without a reported capital figure (private firms, unnamed customers) are never declared in default; they still pass shocks on.",
+   "Supply shares a filing does not state use the engine default (5% of inputs, criticality 0.5 unless the filing says sole or single source)."
+  ]
+ },
+ "industrial-datacenters": {
+  "presets": [
+   {
+    "label": "CoreWeave defaults",
+    "shocks": [
+     {
+      "type": "corporate_bankruptcy",
+      "targets": [
+       "CRWV"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Rates +200bp and a credit freeze",
+    "shocks": [
+     {
+      "type": "interest_rate_shock",
+      "bp": 200
+     },
+     {
+      "type": "credit_market_freeze",
+      "severity": 1.0
+     }
+    ]
+   },
+   {
+    "label": "Natural gas +60%",
+    "shocks": [
+     {
+      "type": "commodity_shock",
+      "commodity": "natural_gas",
+      "severity": 0.6
+     }
+    ]
+   }
+  ],
+  "params": {
+   "lgd": 0.6,
+   "horizon_years": 0.25,
+   "disruption_weeks": 13.0
+  },
+  "notes": [
+   "Companies without a reported capital figure (private firms, unnamed customers) are never declared in default; they still pass shocks on.",
+   "Supply shares a filing does not state use the engine default (5% of inputs, criticality 0.5 unless the filing says sole or single source)."
+  ]
+ },
+ "industrial-aerospace": {
+  "presets": [
+   {
+    "label": "Boeing output halved for a quarter",
+    "shocks": [
+     {
+      "type": "supplier_disruption",
+      "targets": [
+       "BA"
+      ],
+      "severity": 0.5
+     }
+    ]
+   },
+   {
+    "label": "GE Aerospace engine shortfall (-30%)",
+    "shocks": [
+     {
+      "type": "supplier_disruption",
+      "targets": [
+       "GE"
+      ],
+      "severity": 0.3
+     }
+    ]
+   },
+   {
+    "label": "Oil +50%",
+    "shocks": [
+     {
+      "type": "commodity_shock",
+      "commodity": "oil",
+      "severity": 0.5
+     }
+    ]
+   }
+  ],
+  "params": {
+   "lgd": 0.6,
+   "horizon_years": 0.25,
+   "disruption_weeks": 13.0
+  },
+  "notes": [
+   "Companies without a reported capital figure (private firms, unnamed customers) are never declared in default; they still pass shocks on.",
+   "Supply shares a filing does not state use the engine default (5% of inputs, criticality 0.5 unless the filing says sole or single source)."
+  ]
+ },
+ "industrial-industrial": {
+  "presets": [
+   {
+    "label": "Steel +30%",
+    "shocks": [
+     {
+      "type": "commodity_shock",
+      "commodity": "steel",
+      "severity": 0.3
+     }
+    ]
+   },
+   {
+    "label": "Rates +200bp",
+    "shocks": [
+     {
+      "type": "interest_rate_shock",
+      "bp": 200
+     }
+    ]
+   },
+   {
+    "label": "Caterpillar output -40%",
+    "shocks": [
+     {
+      "type": "supplier_disruption",
+      "targets": [
+       "CAT"
+      ],
+      "severity": 0.4
+     }
+    ]
+   }
+  ],
+  "params": {
+   "lgd": 0.6,
+   "horizon_years": 0.25,
+   "disruption_weeks": 13.0
+  },
+  "notes": [
+   "Companies without a reported capital figure (private firms, unnamed customers) are never declared in default; they still pass shocks on.",
+   "Supply shares a filing does not state use the engine default (5% of inputs, criticality 0.5 unless the filing says sole or single source)."
+  ]
+ },
+ "industrial-energy": {
+  "presets": [
+   {
+    "label": "Natural gas +60%",
+    "shocks": [
+     {
+      "type": "commodity_shock",
+      "commodity": "natural_gas",
+      "severity": 0.6
+     }
+    ]
+   },
+   {
+    "label": "GE Vernova turbine delays (-40%)",
+    "shocks": [
+     {
+      "type": "supplier_disruption",
+      "targets": [
+       "GEV"
+      ],
+      "severity": 0.4
+     }
+    ]
+   },
+   {
+    "label": "Rates +200bp",
+    "shocks": [
+     {
+      "type": "interest_rate_shock",
+      "bp": 200
+     }
+    ]
+   }
+  ],
+  "params": {
+   "lgd": 0.6,
+   "horizon_years": 0.25,
+   "disruption_weeks": 13.0
+  },
+  "notes": [
+   "Companies without a reported capital figure (private firms, unnamed customers) are never declared in default; they still pass shocks on.",
+   "Supply shares a filing does not state use the engine default (5% of inputs, criticality 0.5 unless the filing says sole or single source)."
+  ]
+ }
+}

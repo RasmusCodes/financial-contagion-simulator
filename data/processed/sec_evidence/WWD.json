@@ -1,0 +1,374 @@
+{
+ "id": "WWD",
+ "name": "Woodward",
+ "cik": 108312,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001193125-26-468267",
+  "filingDate": "2026-11-19",
+  "reportDate": "2026-09-30",
+  "primaryDocument": "wwd-20260930.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 5340654000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001193125-26-468267",
+   "form": "10-K",
+   "filed": "2026-11-19"
+  },
+  "equity": {
+   "value": 2440275000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001193125-26-468267",
+   "form": "10-K",
+   "filed": "2026-11-19"
+  },
+  "revenue": {
+   "value": 4356925000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001193125-26-468267",
+   "form": "10-K",
+   "filed": "2026-11-19"
+  },
+  "cost_of_revenue": {
+   "value": 3043811000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001193125-26-468267",
+   "form": "10-K",
+   "filed": "2026-11-19"
+  },
+  "operating_income": null,
+  "cash": {
+   "value": 521610000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001193125-26-468267",
+   "form": "10-K",
+   "filed": "2026-11-19"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 1066328000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001193125-26-468267",
+   "form": "10-K",
+   "filed": "2026-11-19"
+  },
+  "current_debt": {
+   "value": 86857000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001193125-26-468267",
+   "form": "10-K",
+   "filed": "2026-11-19"
+  },
+  "inventory": {
+   "value": 707754000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001193125-26-468267",
+   "form": "10-K",
+   "filed": "2026-11-19"
+  },
+  "receivables": {
+   "value": 599061000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001193125-26-468267",
+   "form": "10-K",
+   "filed": "2026-11-19"
+  },
+  "current_liabilities": {
+   "value": 1166047000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001193125-26-468267",
+   "form": "10-K",
+   "filed": "2026-11-19"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.8200000000000001,
+   "end": "2026-09-30",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "wwd:ManufactureMember"
+   }
+  },
+  {
+   "value": 0.81,
+   "end": "2025-09-30",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "wwd:ManufactureMember"
+   }
+  },
+  {
+   "value": 0.8300000000000001,
+   "end": "2024-09-30",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "wwd:ManufactureMember"
+   }
+  },
+  {
+   "value": 0.16,
+   "end": "2026-09-30",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "wwd:MroProductsMember"
+   }
+  },
+  {
+   "value": 0.17,
+   "end": "2025-09-30",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "wwd:MroProductsMember"
+   }
+  },
+  {
+   "value": 0.15,
+   "end": "2024-09-30",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "wwd:MroProductsMember"
+   }
+  },
+  {
+   "value": 0.02,
+   "end": "2026-09-30",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "us-gaap:ServiceMember"
+   }
+  },
+  {
+   "value": 0.02,
+   "end": "2025-09-30",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "us-gaap:ServiceMember"
+   }
+  },
+  {
+   "value": 0.02,
+   "end": "2024-09-30",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "us-gaap:ServiceMember"
+   }
+  },
+  {
+   "value": 0.03,
+   "end": "2026-09-30",
+   "customer": "wwd:DirectSalesToUSGovernmentMember",
+   "benchmark": "wwd:SaleMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.15,
+   "end": "2026-09-30",
+   "customer": "wwd:IndirectSalesToUSGovernmentMember",
+   "benchmark": "wwd:SaleMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.18,
+   "end": "2026-09-30",
+   "customer": "wwd:USGovernmentRelatedMember",
+   "benchmark": "wwd:SaleMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.03,
+   "end": "2025-09-30",
+   "customer": "wwd:DirectSalesToUSGovernmentMember",
+   "benchmark": "wwd:SaleMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.17,
+   "end": "2025-09-30",
+   "customer": "wwd:IndirectSalesToUSGovernmentMember",
+   "benchmark": "wwd:SaleMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.2,
+   "end": "2025-09-30",
+   "customer": "wwd:USGovernmentRelatedMember",
+   "benchmark": "wwd:SaleMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.03,
+   "end": "2024-09-30",
+   "customer": "wwd:DirectSalesToUSGovernmentMember",
+   "benchmark": "wwd:SaleMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.14,
+   "end": "2024-09-30",
+   "customer": "wwd:IndirectSalesToUSGovernmentMember",
+   "benchmark": "wwd:SaleMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.17,
+   "end": "2024-09-30",
+   "customer": "wwd:USGovernmentRelatedMember",
+   "benchmark": "wwd:SaleMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AIRBUS",
+   "sentences": [
+    "Production rates have been impacted by continuing supply chain challenges; however, Boeing and Airbus are increasing their aircraft delivery totals.",
+    "We have announced that Airbus has selected Woodward as the supplier for the electro-hydraulic A350 Spoiler Actuation System.",
+    "The agreement includes the supply of actuation systems for 12 of the 14 aircraft spoilers on the A350, as well as maintenance and repair services for the Woodward-supplied A350 Spoiler Actuation Systems in support of A350 operators and Airbus\u2019 Flight Hour Services business."
+   ]
+  },
+  {
+   "counterparty": "BA",
+   "sentences": [
+    "Production rates have been impacted by continuing supply chain challenges; however, Boeing and Airbus are increasing their aircraft delivery totals."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Third Amended and Restated Credit Agreement, dated as of May 28, 2026, among Woodward, Inc., certain wholly-owned subsidiaries of Woodward, Inc. as borrowers from time to time, the lenders party thereto, Wells Fargo Bank, National Association, as administrative agent, Wells Fargo Securities, LLC, JPMorgan Chase Bank, N.A., Citibank, N.A. and BOFA Securities, Inc., as joint lead arrangers and book runners, HSBC Bank USA, N.A., PNC Bank, National Association, and U.S."
+   ]
+  },
+  {
+   "counterparty": "CAT",
+   "sentences": [
+    "OEM customers with internal capabilities for similar products include Caterpillar, Cummins, GE Vernova, Rolls-Royce Power Systems, and W\u00e4rtsil\u00e4."
+   ]
+  },
+  {
+   "counterparty": "CMI",
+   "sentences": [
+    "OEM customers with internal capabilities for similar products include Caterpillar, Cummins, GE Vernova, Rolls-Royce Power Systems, and W\u00e4rtsil\u00e4."
+   ]
+  },
+  {
+   "counterparty": "GE",
+   "sentences": [
+    "Similarly, GE Aerospace has a joint venture with Parker Hannifin for the supply of fuel nozzles.",
+    "We have also partnered with our customers in the past, such as our strategic joint venture with one of our largest customers, GE Aerospace.",
+    "The JV agreement does not restrict Woodward from entering into any market; however, consolidation in the aircraft engine market is increasingly prevalent, resulting in fewer engine manufacturers, and thus it may become more difficult for Woodward to secure new business with GE Aerospace competitors on similar product applications both within and outside the specific markets the JV operates.",
+    "Purchase and Sale Agreement between Woodward, Inc. and General Electric Company dated January 4, 2016 filed as Exhibit 2.1 to Current Report on Form 8-K filed January 8, 2016"
+   ]
+  },
+  {
+   "counterparty": "GEV",
+   "sentences": [
+    "OEM customers with internal capabilities for similar products include Caterpillar, Cummins, GE Vernova, Rolls-Royce Power Systems, and W\u00e4rtsil\u00e4."
+   ]
+  },
+  {
+   "counterparty": "HON",
+   "sentences": [
+    "Several competitors are also customers for our products, such as Honeywell, Parker Hannifin, and RTX Corporation."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Term Loan Credit Agreement, dated as of May 28, 2026, among Woodward, Inc., the lenders party thereto, Wells Fargo Bank, National Association, as administrative agent, Wells Fargo Securities, LLC, JPMorgan Chase Bank, N.A. and BOFA Securities, Inc., as joint lead arrangers and book runners, HSBC Bank USA, N.A., PNC Bank, National Association, and U.S.",
+    "Third Amended and Restated Credit Agreement, dated as of May 28, 2026, among Woodward, Inc., certain wholly-owned subsidiaries of Woodward, Inc. as borrowers from time to time, the lenders party thereto, Wells Fargo Bank, National Association, as administrative agent, Wells Fargo Securities, LLC, JPMorgan Chase Bank, N.A., Citibank, N.A. and BOFA Securities, Inc., as joint lead arrangers and book runners, HSBC Bank USA, N.A., PNC Bank, National Association, and U.S."
+   ]
+  },
+  {
+   "counterparty": "PH",
+   "sentences": [
+    "Several competitors are also customers for our products, such as Honeywell, Parker Hannifin, and RTX Corporation.",
+    "Similarly, GE Aerospace has a joint venture with Parker Hannifin for the supply of fuel nozzles."
+   ]
+  },
+  {
+   "counterparty": "RTX",
+   "sentences": [
+    "Several competitors are also customers for our products, such as Honeywell, Parker Hannifin, and RTX Corporation.",
+    "For example, Pratt & Whitney, one of our customers, is affiliated with RTX Corporation, one of our competitors."
+   ]
+  },
+  {
+   "counterparty": "SAFRAN",
+   "sentences": [
+    "In addition, Woodward acquired Safran\u2019s electromechanical actuation business and Valve Research & Manufacturing Company."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "The Cybersecurity Maturity Model Certification program was also recently finalized, which will result in various compliance and contractual obligations in relation to our Department of Defense and related customers."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "Woodward is a party to the Third Amended and Restated Revolving Credit Agreement with certain foreign subsidiaries party thereto from time to time as borrowers, a syndicate of lenders, and Wells Fargo Bank, National Association, as administrative agent.",
+    "Term Loan Credit Agreement, dated as of May 28, 2026, among Woodward, Inc., the lenders party thereto, Wells Fargo Bank, National Association, as administrative agent, Wells Fargo Securities, LLC, JPMorgan Chase Bank, N.A. and BOFA Securities, Inc., as joint lead arrangers and book runners, HSBC Bank USA, N.A., PNC Bank, National Association, and U.S.",
+    "Second Amended and Restated Credit Agreement dated October 21, 2022, by and among the Company, certain foreign subsidiaries borrowers of the Company from time to time parties thereto, the institutions from time-to-time party thereto, as lenders, and Wells Fargo Bank, National Association, as administrative agent filed as Exhibit 10.31 to Annual Report on Form 10-K, filed on November 18, 2022",
+    "Third Amended and Restated Credit Agreement, dated as of May 28, 2026, among Woodward, Inc., certain wholly-owned subsidiaries of Woodward, Inc. as borrowers from time to time, the lenders party thereto, Wells Fargo Bank, National Association, as administrative agent, Wells Fargo Securities, LLC, JPMorgan Chase Bank, N.A., Citibank, N.A. and BOFA Securities, Inc., as joint lead arrangers and book runners, HSBC Bank USA, N.A., PNC Bank, National Association, and U.S."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Sales to our five largest customers represented approximately 38% of our consolidated net sales for the fiscal year ended September 30, 2026 and 36% in the fiscal year ended September 30, 2025.",
+  "For the fiscal year ended September 30, 2026, sales to our largest five customers represented approximately 38% of our consolidated net sales and approximately 36% of our accounts receivable."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm"
+}

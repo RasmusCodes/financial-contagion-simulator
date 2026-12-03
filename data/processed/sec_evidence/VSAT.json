@@ -1,0 +1,216 @@
+{
+ "id": "VSAT",
+ "name": "Viasat",
+ "cik": 797721,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001193125-26-248290",
+  "filingDate": "2026-05-29",
+  "reportDate": "2026-03-31",
+  "primaryDocument": "vsat-20260331.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 15226596000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001193125-26-248290",
+   "form": "10-K",
+   "filed": "2026-05-29"
+  },
+  "equity": {
+   "value": 4660301000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001193125-26-248290",
+   "form": "10-K",
+   "filed": "2026-05-29"
+  },
+  "revenue": {
+   "value": 4640280000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001193125-26-248290",
+   "form": "10-K",
+   "filed": "2026-05-29"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 108125000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001193125-26-248290",
+   "form": "10-K",
+   "filed": "2026-05-29"
+  },
+  "cash": {
+   "value": 1746835000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001193125-26-248290",
+   "form": "10-K",
+   "filed": "2026-05-29"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 1392903000.0,
+   "end": "2019-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001564590-19-020649",
+   "form": "10-K",
+   "filed": "2019-05-29"
+  },
+  "current_debt": {
+   "value": 57753000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001193125-26-248290",
+   "form": "10-K",
+   "filed": "2026-05-29"
+  },
+  "inventory": {
+   "value": 281220000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001193125-26-248290",
+   "form": "10-K",
+   "filed": "2026-05-29"
+  },
+  "receivables": {
+   "value": 753430000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001193125-26-248290",
+   "form": "10-K",
+   "filed": "2026-05-29"
+  },
+  "current_liabilities": {
+   "value": 1297099000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001193125-26-248290",
+   "form": "10-K",
+   "filed": "2026-05-29"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.16,
+   "end": "2026-03-31",
+   "customer": "vsat:USGovernmentAsAnIndividualCustomerMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GovernmentContractsConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.18,
+   "end": "2025-03-31",
+   "customer": "vsat:USGovernmentAsAnIndividualCustomerMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GovernmentContractsConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.17,
+   "end": "2024-03-31",
+   "customer": "vsat:USGovernmentAsAnIndividualCustomerMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GovernmentContractsConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.14,
+   "end": "2026-03-31",
+   "customer": "vsat:USGovernmentAsAnIndividualCustomerMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2025-03-31",
+   "customer": "vsat:USGovernmentAsAnIndividualCustomerMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.19,
+   "end": "2026-03-31",
+   "customer": "vsat:FiveLargestCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.18,
+   "end": "2025-03-31",
+   "customer": "vsat:FiveLargestCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.16,
+   "end": "2024-03-31",
+   "customer": "vsat:FiveLargestCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Credit Agreement, dated as of March 4, 2022, by and among Viasat, Inc., Bank of America, N.A.",
+    "Amendment and Restatement Agreement, dated as of September 22, 2023, by and among Viasat, Inc., Bank of America, N.A.",
+    "Finco LLC, the subsidiary loan parties party thereto, Barclays Bank PLC, as existing administrative agent and collateral agent, Bank of America, N.A., as successor administrative agent and collateral agent, and the lenders party thereto"
+   ]
+  },
+  {
+   "counterparty": "BCS",
+   "sentences": [
+    "Finco LLC, Barclays Bank PLC (as administrative agent and collateral agent), and the other lenders party thereto",
+    "Finco LLC, the subsidiary loan parties party thereto, Barclays Bank PLC, as existing administrative agent and collateral agent, Bank of America, N.A., as successor administrative agent and collateral agent, and the lenders party thereto"
+   ]
+  },
+  {
+   "counterparty": "MUFG",
+   "sentences": [
+    "Second Amendment to Credit Agreement and Other Loan Documents dated as of May 24, 2016, by and among Viasat, Inc., MUFG Union Bank, N.A.",
+    "Third Amendment to Credit Agreement dated as of May 24, 2018 by and among Viasat, Inc., MUFG Union Bank, N.A.",
+    "Fourth Amendment to Credit Agreement dated as of January 18, 2019, by and among Viasat, Inc., MUFG Union Bank, N.A.",
+    "Fifth Amendment to Credit Agreement, dated as of November 23, 2021, by and among Viasat, Inc., MUFG Union Bank, N.A.",
+    "Sixth Amendment to Credit Agreement, dated as of March 4, 2022, by and among Viasat, Inc., MUFG Union Bank, N.A.",
+    "Seventh Amendment to Credit Agreement, dated as of August 24, 2023, by and among Viasat, Inc., MUFG Bank, Ltd."
+   ]
+  },
+  {
+   "counterparty": "RTX",
+   "sentences": [
+    "The government businesses in both of our segments compete with government communications service providers and manufacturers of defense electronics products, systems or subsystems, such as BAE Systems, Collins Aerospace, EchoStar (Hughes Network Systems), Eutelsat, General Dynamics, Iridium, L3Harris, OneWeb, SES, SpaceX, Telesat and similar companies."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Government as an individual customer comprised approximately 16%, 18% and 17% of total revenues for fiscal years 2026, 2025 and 2024, respectively.",
+  "None of our other customers comprised 10% or more of total revenues in fiscal years 2026, 2025 or 2024.",
+  "Government as an individual customer comprised approximately 16%, 18% and 17% of total revenues for fiscal years 2026, 2025 and 2024, respectively.",
+  "In addition, none of the Company\u2019s commercial customers comprised 10% or more of total revenues for fiscal years 2026, 2025 and 2024.",
+  "Government as an individual customer comprised approximately 16%, 18% and 17% of total revenues for fiscal years 2026, 2025 and 2024, respectively."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/797721/000119312526248290/vsat-20260331.htm"
+}

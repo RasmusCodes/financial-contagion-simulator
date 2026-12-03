@@ -1,0 +1,162 @@
+{
+ "id": "MSFT",
+ "name": "Microsoft",
+ "cik": 789019,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001193125-26-323660",
+  "filingDate": "2026-07-29",
+  "reportDate": "2026-06-30",
+  "primaryDocument": "msft-20260630.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 758376000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001193125-26-323660",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  },
+  "equity": {
+   "value": 442387000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001193125-26-323660",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  },
+  "revenue": {
+   "value": 62484000000.0,
+   "end": "2010-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001193125-10-171791",
+   "form": "10-K",
+   "filed": "2010-07-30"
+  },
+  "cost_of_revenue": {
+   "value": 34261000000.0,
+   "end": "2017-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001564590-17-014900",
+   "form": "10-K",
+   "filed": "2017-08-02"
+  },
+  "operating_income": {
+   "value": 155237000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001193125-26-323660",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  },
+  "cash": {
+   "value": 20935000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001193125-26-323660",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  },
+  "short_term_investments": {
+   "value": 55908000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001193125-26-323660",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  },
+  "long_term_debt": {
+   "value": 31067000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001193125-26-323660",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  },
+  "current_debt": {
+   "value": 9227000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001193125-26-323660",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  },
+  "inventory": {
+   "value": 1397000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001193125-26-323660",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  },
+  "receivables": {
+   "value": 80876000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001193125-26-323660",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  },
+  "current_liabilities": {
+   "value": 168825000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001193125-26-323660",
+   "form": "10-K",
+   "filed": "2026-07-29"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "OPENAI",
+   "sentences": [
+    "Other income (expense), net included $6.5 billion of net gains and $4.8 billion of net losses for fiscal years 2026 and 2025, respectively, from investments in OpenAI, primarily net recognized gains (losses) on our equity method investment reflected in Other, net.",
+    "In October 2025, we signed a new definitive agreement with OpenAI that extends this partnership.",
+    "Other income (expense), net included $6.5 billion of net gains, $4.8 billion of net losses, and $1.5 billion of net losses for fiscal years 2026, 2025, and 2024, respectively, from investments in OpenAI, primarily net recognized gains (losses) on our equity method investment reflected in Other, net."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "A significant part of our investment portfolio consists of U.S. government securities.",
+    "If global financial markets decline for long periods, or if there is a downgrade of the U.S. government credit rating due to an actual or threatened default on government debt, our investment portfolio could be adversely affected and we could determine that more of our investments have experienced a decline in fair value, requiring impairment charges that could adversely affect our financial condition and results of operations."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "No sales to an individual customer or country other than the United States accounted for more than 10% of revenue for fiscal years 2026, 2025, or 2024."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-275524",
+   "filingDate": "2024-12-11",
+   "items": "5.07,7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312524275524/d865252d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GM",
+     "sentences": [
+      "In January 2021, Microsoft announced a minority investment in Cruise, an autonomous vehicle company which is a majority-owned subsidiary of General Motors Company (\u201cGM\u201d)."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+}

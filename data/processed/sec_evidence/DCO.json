@@ -1,0 +1,388 @@
+{
+ "id": "DCO",
+ "name": "Ducommun",
+ "cik": 30305,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-26-011952",
+  "filingDate": "2026-02-26",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "dco-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 1186225000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-011952",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "equity": {
+   "value": 662110000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-26-011952",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "revenue": {
+   "value": 824730000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001628280-26-011952",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "cost_of_revenue": {
+   "value": 603115000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001628280-26-011952",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "operating_income": {
+   "value": -32304000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-26-011952",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "cash": {
+   "value": 45289000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001628280-26-011952",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 300000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001628280-26-011952",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "current_debt": {
+   "value": 5000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001628280-26-011952",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "inventory": {
+   "value": 182788000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001628280-26-011952",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "receivables": {
+   "value": 124442000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001628280-26-011952",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "current_liabilities": {
+   "value": 179098000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001628280-26-011952",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.133,
+   "end": "2025-12-31",
+   "customer": "dco:BoeingMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.139,
+   "end": "2024-12-31",
+   "customer": "dco:BoeingMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.146,
+   "end": "2023-12-31",
+   "customer": "dco:BoeingMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.042,
+   "end": "2025-12-31",
+   "customer": "dco:LockheedMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.053,
+   "end": "2024-12-31",
+   "customer": "dco:LockheedMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.04,
+   "end": "2023-12-31",
+   "customer": "dco:LockheedMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.057999999999999996,
+   "end": "2025-12-31",
+   "customer": "dco:NorthropMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.064,
+   "end": "2024-12-31",
+   "customer": "dco:NorthropMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.055,
+   "end": "2023-12-31",
+   "customer": "dco:NorthropMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.179,
+   "end": "2025-12-31",
+   "customer": "dco:RTXCompanyMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.16399999999999998,
+   "end": "2024-12-31",
+   "customer": "dco:RTXCompanyMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.142,
+   "end": "2023-12-31",
+   "customer": "dco:RTXCompanyMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.04,
+   "end": "2025-12-31",
+   "customer": "dco:ViasatIncMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.03,
+   "end": "2024-12-31",
+   "customer": "dco:ViasatIncMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.055,
+   "end": "2023-12-31",
+   "customer": "dco:ViasatIncMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.6070000000000001,
+   "end": "2025-12-31",
+   "customer": "dco:TopTenCustomersMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.601,
+   "end": "2024-12-31",
+   "customer": "dco:TopTenCustomersMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.5870000000000001,
+   "end": "2023-12-31",
+   "customer": "dco:TopTenCustomersMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.073,
+   "end": "2025-12-31",
+   "customer": "dco:BoeingMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12400000000000001,
+   "end": "2024-12-31",
+   "customer": "dco:BoeingMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.015,
+   "end": "2025-12-31",
+   "customer": "dco:LockheedMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.019,
+   "end": "2024-12-31",
+   "customer": "dco:LockheedMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.133,
+   "end": "2025-12-31",
+   "customer": "dco:NorthropMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.027000000000000003,
+   "end": "2024-12-31",
+   "customer": "dco:NorthropMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.147,
+   "end": "2025-12-31",
+   "customer": "dco:RTXCompanyMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.147,
+   "end": "2024-12-31",
+   "customer": "dco:RTXCompanyMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.05,
+   "end": "2025-12-31",
+   "customer": "dco:ViasatIncMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.031000000000000003,
+   "end": "2024-12-31",
+   "customer": "dco:ViasatIncMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AIRBUS",
+   "sentences": [
+    "Due to the effects from supply chain issues or regulatory compliance requirements, while Boeing and Airbus expect improved build rates, it will take longer to reach pre-COVID-19 pandemic levels.",
+    "Revenue growth with our other commercial customers, including Airbus SE (\u201cAirbus\u201d), and continued solid demand from defense OEMs (also known as prime contractors) have helped to mitigate a significant portion of this risk for the time being."
+   ]
+  },
+  {
+   "counterparty": "BA",
+   "sentences": [
+    "Further, one of our largest customers, The Boeing Company (\u201cBoeing\u201d), was notified by the Federal Aviation Administration (\u201cFAA\u201d) in early January 2024 it initiated an investigation into Boeing\u2019s quality control system.",
+    "In July 2024, Boeing also pled guilty to conspiracy fraud charges, which resulted in additional external oversight on its manufacturing and quality control process.",
+    "Overall, Boeing is experiencing strong demand from their airplane customers globally.",
+    "Due to the effects from supply chain issues or regulatory compliance requirements, while Boeing and Airbus expect improved build rates, it will take longer to reach pre-COVID-19 pandemic levels.",
+    "For 2025, Boeing and RTX Corporation (f/k/a Raytheon Technologies Corporation) (\u201cRTX\u201d) were our largest customers, with Boeing generating 13% and RTX generating 18% of our 2025 net revenues.",
+    "Revenues from our top 10 customers, including Boeing and RTX, were 61% of total net revenues during 2025."
+   ]
+  },
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "The 2025 Revolving Credit Facility bears interest, at our option, at a rate equal to either (i) Term SOFR plus an applicable margin ranging from 1.250% to 2.125% per year or (ii) Base Rate (defined as the highest of [a] Federal Funds Rate plus 0.50%, [b] Bank of America\u2019s prime rate, and [c] Term SOFR plus 1.00%, and if the Base Rate is less than zero percent, it will be deemed zero percent) plus an applicable margin ranging from 0.250% to 1.125% per year, in each case based upon the consolidated total net adjusted leverage ratio.",
+    "10.1 Credit Agreement, dated as of July 14, 2022, by and among Ducommun Incorporated, as Borrower, the subsidiaries of the Borrower party thereto as Guarantors, Bank of America, N.A., as Administrative Agent, Swingline Lender and an L/C Issuer, and the lender party thereto.",
+    "*10.33 First Amendment to Credit Agreement, Security Agreement and Pledge Agreement, dated as of November 24, 2025., by and among Ducommun Incorporated as Borrower, the subsidiaries of the Borrower party thereto, as Guarantors, Bank of America N.A., as Administrative Agent, Swingline Lender and an L/C Issuer, and the lenders party thereto, Incorporated by reference to Exhibit 10.1 to Form 8-K dated December 1, 2025."
+   ]
+  },
+  {
+   "counterparty": "RTX",
+   "sentences": [
+    "For 2025, Boeing and RTX Corporation (f/k/a Raytheon Technologies Corporation) (\u201cRTX\u201d) were our largest customers, with Boeing generating 13% and RTX generating 18% of our 2025 net revenues.",
+    "Revenues from our top 10 customers, including Boeing and RTX, were 61% of total net revenues during 2025.",
+    "Net revenues from our top ten customers, including The Boeing Company (\u201cBoeing\u201d), Lockheed Martin Corporation (\u201cLockheed\u201d), Northrop Grumman Corporation (\u201cNorthrop\u201d), RTX Corporation (f/k/a Raytheon Technologies Corporation) (\u201cRTX\u201d), and Viasat, Inc."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "\u2022a significant portion of our business depends on the U.S. government defense spending, which could be impacted by a prolonged U.S. federal government shutdown;"
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Our revenues from our top ten customers, which represented 61% of our total 2025 net revenues, were diversified over a number of different aerospace and defense products."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/30305/000162828026011952/dco-20251231.htm"
+}

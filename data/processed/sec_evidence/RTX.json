@@ -1,0 +1,147 @@
+{
+ "id": "RTX",
+ "name": "RTX",
+ "cik": 101829,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000101829-26-000006",
+  "filingDate": "2026-02-06",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "rtx-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 171079000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000101829-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "equity": {
+   "value": 65245000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000101829-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "revenue": {
+   "value": 80738000000.0,
+   "end": "2024-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000101829-25-000005",
+   "form": "10-K",
+   "filed": "2025-02-03"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 9300000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000101829-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "cash": {
+   "value": 7435000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000101829-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "short_term_investments": {
+   "value": 750000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0000101829-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "long_term_debt": {
+   "value": 41078000000.0,
+   "end": "2024-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0000101829-25-000005",
+   "form": "10-K",
+   "filed": "2025-02-03"
+  },
+  "current_debt": {
+   "value": 204000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermBorrowings",
+   "accession": "0000101829-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "inventory": {
+   "value": 13364000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000101829-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 58784000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000101829-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "AIRBUS",
+   "sentences": [
+    "Collins\u2019 largest commercial customers are Boeing and Airbus with combined sales, prior to discounts and incentives, of 16%, 16%, and 19% of total Collins segment sales in 2025, 2024, and 2023, respectively.",
+    "Pratt & Whitney\u2019s largest commercial customer by sales is Airbus, with sales, prior to discounts and incentives, of 29%, 31%, and 48% of total Pratt & Whitney segment sales in 2025, 2024, and 2023, respectively.",
+    "In addition, because we have significant business with Airbus and Boeing, our aerospace businesses could be adversely affected by challenges faced by these or other individual customers.",
+    "Additionally, Pratt & Whitney, JAEC, and MTU are participants in the International Aero Engines, LLC (IAE LLC) collaboration, whose business purpose is to coordinate the design, development, manufacturing, and product support for the PW1100G-JM engine for the Airbus A320neo family of aircraft."
+   ]
+  },
+  {
+   "counterparty": "BA",
+   "sentences": [
+    "Collins\u2019 largest commercial customers are Boeing and Airbus with combined sales, prior to discounts and incentives, of 16%, 16%, and 19% of total Collins segment sales in 2025, 2024, and 2023, respectively.",
+    "In addition, because we have significant business with Airbus and Boeing, our aerospace businesses could be adversely affected by challenges faced by these or other individual customers."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Bridge Credit Agreement, dated as of October 24, 2023, among RTX Corporation, as borrower, the lenders from time to time party thereto and Citibank, N.A., as administrative agent, incorporated by reference to Exhibit 10.2 of the Company\u2019s Current Report on Form 8-K (Commission file number 1-812) filed with the SEC on October 25, 2023.",
+    "Term Loan Credit Agreement, dated November 7, 2023, among RTX Corporation, as borrower, the lenders from time to time party thereto and Citibank, N.A., as administrative agent, incorporated by reference to Exhibit 10.1 of the Company\u2019s Current Report on Form 8-K (Commission file number 1-812) filed with the SEC on November 8, 2023."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "In addition, customers (including the U.S. government and other governments) may purchase parts from suppliers other than the original equipment manufacturer, which affects spare parts sales.",
+    "The U.S. government and foreign governments have licenses to certain of our intellectual property, including certain patents, which are developed or used in the performance of government contracts.",
+    "The U.S. government is our largest customer, representing a substantial majority of our total defense sales.",
+    "Our U.S. government contracts generally are subject to the Federal Acquisition Regulation (FAR), which sets forth policies, procedures, and requirements for the acquisition of goods and services by the U.S. government; department-specific regulations that implement or supplement the FAR, such as the DoW\u2019s Defense Federal Acquisition Regulation Supplement (DFARS); and other applicable laws and regulations.",
+    "These regulations provide the U.S. government with various rights, including a broad right to unilaterally terminate contracts for convenience.",
+    "A contractor\u2019s failure to comply with these regulations and requirements could result in reductions to the value of contracts, contract modifications or termination, cash withholds on contract payments, forfeiture of profits, and/or the assessment of civil or criminal penalties and fines, and could lead to suspension or debarment, for cause, from U.S. government contracting or subcontracting for a period of time."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm"
+}

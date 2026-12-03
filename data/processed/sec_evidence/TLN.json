@@ -1,0 +1,288 @@
+{
+ "id": "TLN",
+ "name": "Talen Energy",
+ "cik": 1622536,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001622536-26-000017",
+  "filingDate": "2026-02-26",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "tln-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 10905000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001622536-26-000017",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "equity": {
+   "value": 1093000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001622536-26-000017",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "revenue": {
+   "value": 2581000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001622536-26-000017",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": -90000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001622536-26-000017",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "cash": {
+   "value": 689000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001622536-26-000017",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 6782000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001622536-26-000017",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "current_debt": {
+   "value": 29000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001622536-26-000017",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "inventory": {
+   "value": 278000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001622536-26-000017",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "receivables": {
+   "value": 160000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001622536-26-000017",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "current_liabilities": {
+   "value": 1050000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001622536-26-000017",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.8300000000000001,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "tln:TotalNetCreditExposureMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {
+    "FairValueConcentrationOfRiskDisclosureItemsAxis": "tln:TenLargestSingleNetCreditExposuresMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "Our baseload fleet has historically generated revenues primarily from energy sales into the PJM wholesale market, PJM capacity sales, and strategic hedging; however, as discussed further below, in June 2025, we and AWS entered into an expanded power purchase agreement for the long-term, fixed-price supply of up to 1,920 MW of power annually from Susquehanna to the adjacent AWS data center campus through 2042.",
+    "See \u201c\u2014Our Key Markets and Revenue Streams\u2014Contracted Revenues\u2014AWS PPA\u201d for additional information.",
+    "In addition, our Susquehanna facility is party to the AWS PPA for the supply of power from Susquehanna to AWS through long-term, fixed-price power commitments that increase over time.",
+    "See \u201c\u2014Contracted Revenues\u201d for additional information on both the RMR arrangements and the AWS PPA.",
+    "The AWS PPA requires Talen to deliver carbon-free power to AWS over a significant contract term at anticipated premium prices.",
+    "At the full contract quantity, we will provide AWS with 1,920 MW of carbon-free nuclear power through 2042 (with options to further extend its duration) for operations at the AWS Data Campus adjacent to Susquehanna (with the ability to deliver to other sites throughout Pennsylvania)."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Indenture, dated as of October 27, 2025, by and among Talen Energy Supply, LLC, the subsidiary guarantors party thereto, and Citibank, N.A., as trustee (relating to the 6.250% Senior Notes due 2034).",
+    "First Supplemental Indenture, dated as of November 25, 2025, by and among Talen Energy Supply, LLC, the subsidiary guarantors party thereto and Citibank, N.A., as trustee (relating to the 6.250% Senior Notes due 2034).",
+    "Indenture, dated as of October 27, 2025, by and among Talen Energy Supply, LLC, the subsidiary guarantors party thereto, and Citibank, N.A., as trustee (relating to the 6.500% Senior Notes due 2036).",
+    "First Supplemental Indenture, dated as of November 25, 2025, by and among Talen Energy Supply, LLC, the subsidiary guarantors party thereto and Citibank, N.A., as trustee (relating to the 6.500% Senior Notes due 2036).",
+    "Credit Agreement, dated as of May 17, 2023, by and among Talen Energy Supply, LLC, the lending institutions from time to time parties thereto, Citibank, N.A., as administrative agent and collateral agent, and Citibank, N.A., BMO Capital Markets Corp., Deutsche Bank Securities Inc., Goldman Sachs Bank USA, RBC Capital Markets, LLC, MUFG Bank, Ltd., Credit Suisse Loan Funding LLC and Morgan Stanley Senior Funding, Inc., as joint lead arrangers and joint bookrunners.",
+    "Amendment No. 1 to Credit Agreement, dated as of August 9, 2023, by and among Talen Energy Supply, LLC, as borrower, the subsidiary guarantors party thereto, the persons identified on the signature pages thereto as a 2023-1 Incremental Term B Lender and Citibank, N.A., as administrative agent and as collateral agent."
+   ]
+  },
+  {
+   "counterparty": "GS",
+   "sentences": [
+    "Credit Agreement, dated as of May 17, 2023, by and among Talen Energy Supply, LLC, the lending institutions from time to time parties thereto, Citibank, N.A., as administrative agent and collateral agent, and Citibank, N.A., BMO Capital Markets Corp., Deutsche Bank Securities Inc., Goldman Sachs Bank USA, RBC Capital Markets, LLC, MUFG Bank, Ltd., Credit Suisse Loan Funding LLC and Morgan Stanley Senior Funding, Inc., as joint lead arrangers and joint bookrunners."
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "Credit Agreement, dated as of May 17, 2023, by and among Talen Energy Supply, LLC, the lending institutions from time to time parties thereto, Citibank, N.A., as administrative agent and collateral agent, and Citibank, N.A., BMO Capital Markets Corp., Deutsche Bank Securities Inc., Goldman Sachs Bank USA, RBC Capital Markets, LLC, MUFG Bank, Ltd., Credit Suisse Loan Funding LLC and Morgan Stanley Senior Funding, Inc., as joint lead arrangers and joint bookrunners."
+   ]
+  },
+  {
+   "counterparty": "MUFG",
+   "sentences": [
+    "Credit Agreement, dated as of May 17, 2023, by and among Talen Energy Supply, LLC, the lending institutions from time to time parties thereto, Citibank, N.A., as administrative agent and collateral agent, and Citibank, N.A., BMO Capital Markets Corp., Deutsche Bank Securities Inc., Goldman Sachs Bank USA, RBC Capital Markets, LLC, MUFG Bank, Ltd., Credit Suisse Loan Funding LLC and Morgan Stanley Senior Funding, Inc., as joint lead arrangers and joint bookrunners."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "In May 2023, an existing settlement agreement between Susquehanna and the U.S. government was extended through the end of 2025."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001622536-26-000048",
+   "filingDate": "2026-06-15",
+   "items": "1.01,2.01,2.03,3.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000048/tln-20260615.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On June 15, 2026, Talen Energy Supply, LLC (\u201cTES\u201d), a wholly owned subsidiary of the Company, entered into Amendment No. 7 to the Credit Agreement, by and among TES, as Borrower, the Subsidiary Guarantors party thereto, the 2026-1 Additional Stand-Alone L/C Issuers party thereto, the Stand-Alone L/C Issuers party thereto, the 2026-1 Additional Revolving Lenders party thereto and Citibank, N.A., as Administrative Agent and Collateral Agent (the \u201cSeventh Amendment to Credit Agreement\u201d) which amends that certain Credit Agreement, dated as of May 17, 2023, by and among TES, as borrower, Citibank, N.A., as Administrative Agent and Collateral Agent and each Lender from time to time party thereto (as further amended, restated, amended and restated, supplemented and/or otherwise modified from time to time, the \u201cAmended Credit Agreement\u201d).",
+      "Amendment No. 7 to Credit Agreement, dated as of June 15, 2026, by and among Talen Energy Supply, LLC, as Borrower, the Subsidiary Guarantors party thereto, the 2026-1 Additional Revolving Lenders party thereto, the 2026-1 Additional Stand-Alone L/C Issuers party thereto, each other Stand-Alone L/C Issuer party thereto and Citibank, N.A., as Administrative Agent and Collateral Agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001622536-26-000042",
+   "filingDate": "2026-05-21",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000042/tln-20260520.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Amendment No. 6 to the Credit Agreement, dated as of May 20, 2026, among Talen Energy Supply, LLC, as borrower, the subsidiary guarantors party thereto, the lenders party thereto and Citibank N.A., as administrative agent and collateral agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001622536-25-000037",
+   "filingDate": "2025-11-25",
+   "items": "1.01,2.01,2.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253625000037/tln-20251125.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On the Closing Date, Talen Energy Supply, LLC (\u201cTES\u201d), a direct wholly owned subsidiary of the Company, entered into Amendment No. 5 to the Credit Agreement, by and among TES, as borrower, the subsidiary guarantors party thereto, the lenders party thereto and Citibank, N.A., as administrative agent and collateral agent (the \u201cFifth Amendment to Credit Agreement\u201d) which amends that certain Credit Agreement, dated as of May 17, 2023, by and among TES, as borrower, Citibank, N.A., as administrative agent and collateral agent, and each lender from time to time party thereto (as further amended, restated, amended and restated, supplemented and/or otherwise modified from time to time, the \u201cAmended Credit Agreement\u201d).",
+      "First Supplemental Indenture, dated November 25, 2025, by and among Talen Energy Supply, LLC, as Issuer, the subsidiary guarantors party thereto, and Citibank, N.A., as trustee (relating to the 6.250% Senior Notes due 2034).",
+      "First Supplemental Indenture, dated November 25, 2025, by and among Talen Energy Supply, LLC, as Issuer, the subsidiary guarantors party thereto, and Citibank, N.A., as trustee (relating to the 6.500% Senior Notes due 2036).",
+      "Amendment No. 5 to Credit Agreement, dated as of November 25, 2025, by and among Talen Energy Supply, LLC as Borrower, the subsidiary guarantors party thereto, the lenders party thereto and Citibank, N.A., as administrative agent and collateral agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001622536-25-000023",
+   "filingDate": "2025-10-27",
+   "items": "1.01,2.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253625000023/tln-20251027.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Indenture, dated October 27, 2025, by and among Talen Energy Supply, LLC, the guarantors party thereto, and Citibank, N.A., as trustee (relating to the 2034 Notes).",
+      "Indenture, dated October 27, 2025, by and among Talen Energy Supply, LLC, the guarantors party thereto, and Citibank, N.A., as trustee (relating to the 2036 Notes)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001628280-25-035201",
+   "filingDate": "2025-07-17",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828025035201/tln-20250717.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "In connection with the Acquisitions, Talen Energy Supply, LLC (\u201cTES\u201d), a wholly-owned subsidiary of the Company, entered into debt commitment letters, dated July 17, 2025 (the \u201cDebt Commitment Letters\u201d) with Citigroup Global Markets Inc. and RBC Capital Markets (collectively, the \u201cCommitment Parties\u201d), pursuant to which the Commitment Parties have agreed to provide TES with: (i) senior secured bridge facilities in an aggregate principal amount of up to $1.2 billion; and (ii) senior unsecured bridge facilities in an aggregate principal amount of up to $2.57 billion (collectively, the \u201cDebt Commitment Financing\u201d)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001628280-24-052154",
+   "filingDate": "2024-12-20",
+   "items": "1.01,1.02,2.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828024052154/tln-20241220.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "Concurrently with entry into the Amended Credit Agreement, the Borrower also (i) repaid the Term C Loans and permanently terminated the associated letter of credit commitments and (ii) permanently terminated the $75 million senior secured bilateral letter of credit facility under that certain Letter of Credit Facility Agreement, dated as of May 17, 2023, by and among the Borrower, Barclays Bank PLC, as administrative agent and LC issuer, and Citibank, N.A., as collateral agent (the \u201cBarclays Facility\u201d)."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Concurrently with entry into the Amended Credit Agreement, the Borrower also (i) repaid the Term C Loans and permanently terminated the associated letter of credit commitments and (ii) permanently terminated the $75 million senior secured bilateral letter of credit facility under that certain Letter of Credit Facility Agreement, dated as of May 17, 2023, by and among the Borrower, Barclays Bank PLC, as administrative agent and LC issuer, and Citibank, N.A., as collateral agent (the \u201cBarclays Facility\u201d).",
+      "Amendment No. 4 to the Credit Agreement, dated as of December 20, 2024, among Talen Energy Supply, LLC, as borrower, the subsidiary guarantors party thereto, the lenders party thereto and Citibank N.A., as administrative agent and collateral agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001628280-24-051218",
+   "filingDate": "2024-12-13",
+   "items": "1.01,2.03,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828024051218/tln-20241213.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Amendment No. 3 to the Credit Agreement, dated as of December 13, 2024, among Talen Energy Supply, LLC, as borrower, the subsidiary guarantors party thereto, the lenders party thereto and Citibank N.A., as administrative agent and collateral agent."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000017/tln-20251231.htm"
+}

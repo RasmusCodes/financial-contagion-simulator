@@ -1,0 +1,251 @@
+{
+ "id": "TKR",
+ "name": "Timken",
+ "cik": 98362,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000098362-26-000012",
+  "filingDate": "2026-02-13",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "tkr-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 6676800000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000098362-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "equity": {
+   "value": 3184600000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000098362-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "revenue": {
+   "value": 80100000.0,
+   "end": "2013-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000098362-14-000045",
+   "form": "10-K",
+   "filed": "2014-02-28"
+  },
+  "cost_of_revenue": {
+   "value": 3188500000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000098362-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "operating_income": {
+   "value": 540600000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000098362-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "cash": {
+   "value": 364400000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000098362-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "short_term_investments": {
+   "value": 25800000.0,
+   "end": "2019-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000098362-20-000045",
+   "form": "10-K",
+   "filed": "2020-02-14"
+  },
+  "long_term_debt": {
+   "value": 1883100000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000098362-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "current_debt": {
+   "value": 14400000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000098362-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "inventory": {
+   "value": 1243300000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000098362-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "receivables": {
+   "value": 689400000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000098362-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "current_liabilities": {
+   "value": 922100000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000098362-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.6,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ContractWithCustomerSalesChannelAxis": "us-gaap:SalesChannelDirectlyToConsumerMember"
+   }
+  },
+  {
+   "value": 0.55,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ContractWithCustomerSalesChannelAxis": "us-gaap:SalesChannelDirectlyToConsumerMember"
+   }
+  },
+  {
+   "value": 0.6,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ContractWithCustomerSalesChannelAxis": "us-gaap:SalesChannelDirectlyToConsumerMember"
+   }
+  },
+  {
+   "value": 0.4,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ContractWithCustomerSalesChannelAxis": "us-gaap:SalesChannelThroughIntermediaryMember"
+   }
+  },
+  {
+   "value": 0.45,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ContractWithCustomerSalesChannelAxis": "us-gaap:SalesChannelThroughIntermediaryMember"
+   }
+  },
+  {
+   "value": 0.4,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ContractWithCustomerSalesChannelAxis": "us-gaap:SalesChannelThroughIntermediaryMember"
+   }
+  },
+  {
+   "value": 0.09,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "TimingOfTransferOfGoodOrServiceAxis": "us-gaap:TransferredOverTimeMember"
+   }
+  },
+  {
+   "value": 0.1,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "TimingOfTransferOfGoodOrServiceAxis": "us-gaap:TransferredOverTimeMember"
+   }
+  },
+  {
+   "value": 0.09,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "TimingOfTransferOfGoodOrServiceAxis": "us-gaap:TransferredOverTimeMember"
+   }
+  },
+  {
+   "value": 0.07,
+   "end": "2024-12-31",
+   "customer": "tkr:U.S.GovernmentMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.06,
+   "end": "2023-12-31",
+   "customer": "tkr:U.S.GovernmentMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Fifth Amended and Restated Credit Agreement, dated as of December 5, 2022, among The Timken Company, Bank of America, N.A. and KeyBank National Association, as Co-Administrative Agents, and the Lenders party thereto, was filed on December 6, 2022 with Form 8-K (Commission File no. 1-1169) and is incorporated herein by reference.*"
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "\u2022For U.S. government contracts, the customer is allowed to unilaterally terminate the contract for convenience, and is required to pay the Company for costs incurred plus a reasonable margin and can take control of any work in process.",
+    "Under the payment terms of certain of these U.S. government fixed-price contracts, the customer pays the Company performance-based payments, which are interim payments of up to 90% of the costs incurred to date based on quantifiable measures of performance or on the achievement of specified events or milestones.",
+    "Because the customer retains a portion of the contract price until completion of such contracts, certain of these U.S. government fixed-price contracts result in revenue recognized in excess of billings, which is presented within \"Unbilled receivables\" on the Consolidated Balance Sheets.",
+    "Performance obligations having a duration of more than one year are concentrated in contracts for certain products and services provided to the U.S. government or its contractors."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/98362/000009836226000012/tkr-20251231.htm"
+}

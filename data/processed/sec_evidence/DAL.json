@@ -1,0 +1,146 @@
+{
+ "id": "DAL",
+ "name": "Delta Air Lines",
+ "cik": 27904,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000027904-26-000013",
+  "filingDate": "2026-02-11",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "dal-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 81317000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000027904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "equity": {
+   "value": 20853000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000027904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "revenue": {
+   "value": 41244000000.0,
+   "end": "2017-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000027904-18-000006",
+   "form": "10-K",
+   "filed": "2018-02-23"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 5822000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000027904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "cash": {
+   "value": 4310000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000027904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "short_term_investments": {
+   "value": 0.0,
+   "end": "2024-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000027904-25-000004",
+   "form": "10-K",
+   "filed": "2025-02-11"
+  },
+  "long_term_debt": {
+   "value": 11936000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000027904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "current_debt": {
+   "value": 1372000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000027904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": {
+   "value": 27624000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000027904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "AIRBUS",
+   "sentences": [
+    "On January 27, 2026, we entered into a definitive agreement with Airbus S.A.S. to purchase 16 Airbus A330-900 aircraft and 15 Airbus A350-900 aircraft, with an option to purchase up to an additional 20 widebody aircraft.",
+    "Airbus A330-900neo Aircraft and A350-900 Aircraft Purchase Agreement dated as of November 24, 2014 between Airbus S.A.S and Delta Air Lines, Inc.",
+    "Amendment No. 3, dated May 10, 2017, to Airbus A330-900 Aircraft and A350-900 Aircraft Purchase Agreement dated as of November 24, 2014 between Airbus S.A.S. and Delta Air Lines, Inc.",
+    "Amendment No. 8, dated as of October 30, 2018, to Airbus A330-900 Aircraft and A350-900 Aircraft Purchase Agreement dated as of November 24, 2014 between Airbus S.A.S. and Delta Air Lines, Inc.",
+    "Amendment No 11, dated as of July 30, 2020 to Airbus A330-900 Aircraft and A350-900 Aircraft Purchase Agreement, dated as of November 24, 2014 between Airbus S.A.S. and Delta Air Lines, Inc.",
+    "Amended and Restated Letter Agreement No. 1, dated as of July 30, 2020, relating to Airbus A330-900 Aircraft and A350-900 Aircraft Purchase Agreement dated as of November 24, 2014 (Filed as Exhibit 10.1(b) to Delta's Quarterly Report on Form 10-Q for the quarter ended September 30, 2020).*/**"
+   ]
+  },
+  {
+   "counterparty": "BA",
+   "sentences": [
+    "In addition to the aircraft purchase commitments above, on January 12, 2026, we entered into a definitive agreement with The Boeing Company to acquire 30 Boeing 787-10 aircraft, with an option to purchase up to an additional 30 of the same aircraft.",
+    "On January 12, 2026, we entered into a definitive agreement with The Boeing Company to acquire 30 Boeing 787-10 aircraft, with an option to purchase up to an additional 30 of the same aircraft.",
+    "Purchase Agreement Number PA-04696, dated July 18, 2022, between The Boeing Company and Delta Air Lines, Inc. relating to Boeing Model 737-10 Aircraft (Filed as Exhibit 10.1 to Delta's Quarterly Report on Form 10-Q for the quarter ended September 30, 2022).*/**",
+    "Supplemental Agreement No. 3, dated September 18, 2024, to Purchase Agreement Number PA-04696, dated July 18, 2022, between The Boeing Company and Delta Air Lines, Inc. relating to Boeing Model 737-10 Aircraft (\"Supplemental Agreement No. 3\") (Filed as Exhibit 10.2(a) to Delta's Quarterly Report on Form 10-Q for the quarter ended September 30, 2024).*/**",
+    "Supplemental Agreement No. 4, dated December 29, 2025, to Purchase Agreement Number PA-04696, dated July 18, 2022, between The Boeing Company and Delta Air Lines, Inc. relating to Boeing Model 737-10 Aircraft (\"Supplemental Agreement No. 4\").**"
+   ]
+  },
+  {
+   "counterparty": "BCS",
+   "sentences": [
+    "Term Loan Credit and Guaranty Agreement, dated as of September 23, 2020, among Delta Air Lines, Inc., SkyMiles IP Ltd., the guarantors party thereto, Barclays Bank PLC, as administrative agent, U.S.",
+    "First Amendment to Term Loan Credit and Guaranty Agreement dated as of December 4, 2022 among SkyMiles IP Ltd., Delta Air Lines, Inc. and Barclays Bank PLC, as administrative agent (Filed as Exhibit 10.6(b) to Delta's Annual Report on form 10-K for the year ended December 31, 2022).*",
+    "Second Amendment to Term Loan Credit and Guaranty Agreement, dated as of September 30, 2025, among SkyMiles IP Ltd., Delta Air Lines, Inc. and Barclays Bank PLC, as lender and as administrative agent (Filed as Exhibit 10.1 to Delta's Quarterly Report on Form 10-Q for the quarter ended September 30, 2025).*"
+   ]
+  },
+  {
+   "counterparty": "GE",
+   "sentences": [
+    "The B-787-10 aircraft will include GEnx engines manufactured by General Electric."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Amended and Restated Credit Agreement, dated as of November 6, 2023, among Delta Air Lines, Inc., as borrower, the lenders party thereto and JPMorgan Chase Bank, N.A., as administrative agent (Filed as Exhibit 10.1 to Delta's Annual Report on Form 10-K for the year ended December 31, 2023).*"
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm"
+}

@@ -1,0 +1,110 @@
+{
+ "id": "GS",
+ "name": "Goldman Sachs",
+ "cik": 886982,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000886982-26-000091",
+  "filingDate": "2026-02-25",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "gs-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 1809320000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000886982-26-000091",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "equity": {
+   "value": 124972000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000886982-26-000091",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "revenue": null,
+  "cost_of_revenue": null,
+  "operating_income": null,
+  "cash": {
+   "value": 164259000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000886982-26-000091",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 236027000000.0,
+   "end": "2018-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001193125-19-050198",
+   "form": "10-K",
+   "filed": "2019-02-26"
+  },
+  "current_debt": {
+   "value": 69709000000.0,
+   "end": "2024-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermBorrowings",
+   "accession": "0000886982-25-000005",
+   "form": "10-K",
+   "filed": "2025-02-27"
+  },
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": null
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "AAPL",
+   "sentences": [
+    "Substantially all of the revenues in Platform Solutions are from activities related to issuing credit cards to and raising deposits from Apple Card customers and related to businesses that have been exited.",
+    "In December 2025, we entered into an agreement to transition the Apple Card program to another issuer.",
+    "The decrease in net revenues in Platform Solutions reflected a reduction in net revenues of $2.26 billion from markdowns on the outstanding credit card portfolio related to the transfer of the Apple Card loan portfolio to held for sale and contract termination obligations in connection with the agreement to transition the program to another issuer, which was more than offset by a related reserve reduction in provision for credit losses.",
+    "Commissions and fees in the consolidated statements of earnings were $4.04 billion for 2025, essentially unchanged compared with 2024, primarily reflecting a reduction in revenues related to contract termination obligations in connection with the agreement to transition the Apple Card program to another issuer, offset by higher commissions and fees in Equities, reflecting generally higher market volumes and increased transaction fees.",
+    "Net revenues in Platform Solutions were $151 million for 2025, compared with $2.13 billion in 2024, with the decrease reflecting a reduction in net revenues of $2.26 billion from markdowns on the outstanding credit card portfolio related to the transfer of the Apple Card loan portfolio to held for sale and contract termination obligations in connection with the agreement to transition the program to another issuer, which was more than offset by a related reserve reduction in provision for credit losses.",
+    "\u2022Consumer deposits consist of deposits from both Marcus and Apple Card customers."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "As of December 2025, total assets in our consolidated balance sheets were $1.81 trillion, an increase of $133.35 billion from December 2024, primarily reflecting increases in trading assets of $86.24 billion (primarily due to increases in equity securities, government and agency obligations and corporate debt, reflecting the impact of our and our clients\u2019 activities), customer and other receivables of $52.13 billion (reflecting our clients\u2019 activities), loans of $41.53 billion (primarily due to increases in other collateralized lending and real estate loans) and investments of $9.75 billion (reflecting a net increase in U.S. government obligations, due to increases in securities accounted for as available-for-sale, partially offset by securities accounted for as held-to-maturity), partially offset by decreases in collateralized agreements of $40.49 billion (reflecting our and our clients\u2019 activities) and cash and cash equivalents of $17.83 billion (primarily reflecting our activities).",
+    "The net cash used for investing activities primarily reflected net purchases of U.S. government obligations accounted for as available-for-sale securities and an increase in net lending activities (reflecting increases in other collateralized loans).",
+    "The financial instruments purchased or sold in resale and repurchase agreements typically include U.S. government and agency obligations, and investment-grade sovereign obligations.",
+    "The firm receives cash and securities (e.g., U.S. government and agency obligations, other sovereign and corporate obligations, as well as equity securities) as collateral, primarily in connection with resale agreements, securities borrowed, derivative transactions and customer margin loans."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0000886982-26-000004",
+   "filingDate": "2026-01-08",
+   "items": "2.02,8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000004/gs-20260107.htm",
+   "candidates": [
+    {
+     "counterparty": "AAPL",
+     "sentences": [
+      "the following information: The firm has entered into an agreement to transition the Apple Card program and",
+      "\u2022Activities related to issuing credit cards to and raising deposits from Apple Card customers, as well as results"
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000091/gs-20251231.htm"
+}

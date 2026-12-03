@@ -1,0 +1,360 @@
+{
+ "id": "BE",
+ "name": "Bloom Energy",
+ "cik": 1664703,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-26-006516",
+  "filingDate": "2026-02-09",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "be-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 4396711000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-006516",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "equity": {
+   "value": 768641000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-26-006516",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "revenue": {
+   "value": 2023994000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001628280-26-006516",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "cost_of_revenue": {
+   "value": 1436594000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001628280-26-006516",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "operating_income": {
+   "value": 72802000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-26-006516",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "cash": {
+   "value": 2454108000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001628280-26-006516",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "short_term_investments": {
+   "value": 0.0,
+   "end": "2019-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001664703-20-000013",
+   "form": "10-K",
+   "filed": "2020-03-31"
+  },
+  "long_term_debt": {
+   "value": 2613726000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001628280-26-006516",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "current_debt": {
+   "value": 4153000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001628280-26-006516",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "inventory": {
+   "value": 643306000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001628280-26-006516",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "receivables": {
+   "value": 371796000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001628280-26-006516",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "current_liabilities": {
+   "value": 623832000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001628280-26-006516",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.81,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaPacificMember"
+   }
+  },
+  {
+   "value": 0.74,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaPacificMember"
+   }
+  },
+  {
+   "value": 0.7000000000000001,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaPacificMember"
+   }
+  },
+  {
+   "value": 0.41000000000000003,
+   "end": "2025-12-31",
+   "customer": "be:CustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.17,
+   "end": "2025-12-31",
+   "customer": "be:CustomerTwoMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.15,
+   "end": "2025-12-31",
+   "customer": "be:CustomerThreeMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.28,
+   "end": "2024-12-31",
+   "customer": "be:CustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.28,
+   "end": "2024-12-31",
+   "customer": "be:CustomerTwoMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.2,
+   "end": "2024-12-31",
+   "customer": "be:CustomerThreeMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.43,
+   "end": "2025-12-31",
+   "customer": "be:CustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.13,
+   "end": "2025-12-31",
+   "customer": "be:CustomerTwoMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2025-12-31",
+   "customer": "be:CustomerThreeMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.23,
+   "end": "2024-12-31",
+   "customer": "be:CustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.16,
+   "end": "2024-12-31",
+   "customer": "be:CustomerTwoMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.14,
+   "end": "2024-12-31",
+   "customer": "be:CustomerThreeMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.37,
+   "end": "2023-12-31",
+   "customer": "be:CustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.26,
+   "end": "2023-12-31",
+   "customer": "be:CustomerTwoMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AEP",
+   "sentences": [
+    "Bloom Energy and American Electric Power (AEP) entered into a strategic partnership under a landmark supply agreement announced in November 2024, under which AEP is expected to procure up to 1\u202fGW of Bloom\u2019s solid oxide fuel cells to support high-demand commercial applications such as AI data centers.",
+    "We entered into multiple agreements with utilities in 2024, including a landmark 1 GW supply agreement with American Electric Power (AEP) that included a 100 MW order in 2024."
+   ]
+  },
+  {
+   "counterparty": "INTC",
+   "sentences": [
+    "On August 10, 2023, we acquired all of Solar TC Corp\u2019s (\u201cIntel\u201d) interest in PPA V, as set forth in the Purchase and Sale Agreement (the \u201c2023 PPA V Buyout\u201d)."
+   ]
+  },
+  {
+   "counterparty": "ORCL",
+   "sentences": [
+    "In addition, in October 2025, in connection with our partnership with Oracle Corporation (\u201cOracle\u201d) to provide on-site solid state power for AI data centers, subject to the negotiation of a warrant mutually acceptable to us and Oracle, we agreed to issue to Oracle a warrant (the \u201cOracle Warrant\u201d) to purchase up to an aggregate of 3,531,073 shares of our common stock, with an exercise price of $113.28 per share, which was the closing market price of our common stock on October 28, 2025.",
+    "We and Oracle agreed that (i) the expiration date of the Oracle Warrant will be six (6) months from the date of the issuance of the Oracle Warrant, (ii) the Oracle Warrant will include customary anti-dilution adjustments, transfer restrictions and exercise procedures, and (iii) the Oracle Warrant will not entitle the holder to any voting rights, dividends or other rights as a stockholder of the Company prior to the exercise and settlement of the Oracle Warrant.",
+    "The Oracle Warrant and the shares underlying the Oracle Warrant are expected to be issued in reliance on the exemption from registration pursuant to Section 4(a)(2) of the Securities Act of 1933, as amended.",
+    "Assuming the issuance and exercise of the Oracle Warrant, the common stock underlying such warrant would represent approximately 1.3% of the shares outstanding as of December 31, 2025 on a pro forma basis.",
+    "The sale of a substantial number of the remaining shares of our common stock held by SK ecoplant, or (assuming the issuance of the Oracle Warrant) the exercise by Oracle of the Oracle Warrant and any subsequent sale of some or all of the common stock issuable upon such exercise, or the perception that any such sales could occur by either of such parties, or any potential significant sale of our common stock by other current or future holders, could adversely affect the market price of our common stock.",
+    "In October 2025, in connection with our partnership with Oracle to provide on-site solid state power for AI data centers, subject to the negotiation of a warrant mutually acceptable to us and Oracle, we agreed to issue to Oracle a warrant to purchase up to an aggregate of 3,531,073 shares of our common stock, with an exercise price of $113.28 per share, which was the closing market price of our common stock on October 28, 2025."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "Credit Agreement, dated as of December 19, 2025, among the Company, as the Parent Borrower, Wells Fargo Bank, National Association, as Administrative Agent, Collateral Agent, and L/C Issuer, and the lenders party thereto"
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "During the year ended December 31, 2025, revenue from three of these customers and distributors, the first of which is related party, accounted for approximately 43%, 13% and 12% of our total revenue.",
+  "Credit Risk\u2014As of December 31, 2025, three customers*, the first of which is our related party (see Note 12\u2014Related Party Transactions in this Annual Report on Form 10-K), accounted for approximately 41%, 17%, and 15% of accounts receivable.",
+  "As of December 31, 2024, three customers, the first of which was our related party, accounted for approximately 28%, 28%, and 20% of accounts receivable.",
+  "Customer Risk\u2014During the year ended December 31, 2025, revenue from three customers*, the first of which is our related party (see Note 12\u2014Related Party Transactions in this Annual Report on Form 10-K), accounted for approximately 43%, 13% and 12% of our total revenue.",
+  "During the year ended December 31, 2024, three customers, the first of which was our related party, represented approximately 23%, 16%, and 14% of our total revenue.",
+  "During the year ended December 31, 2023, revenue from two customers, the first of which was our related party, accounted for approximately 37% and 26% of our total revenue."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001628280-26-024896",
+   "filingDate": "2026-04-13",
+   "items": "1.01,3.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026024896/be-20260413.htm",
+   "candidates": [
+    {
+     "counterparty": "ORCL",
+     "sentences": [
+      "As previously disclosed in Bloom Energy Corporation\u2019s (the \u201cCompany\u201d) Current Report on Form 8-K filed on October 30, 2025, in connection with the partnership between the Company and Oracle Corporation (\u201cOracle\u201d) to provide on-site solid state power for AI data centers, subject to the negotiation of a warrant mutually acceptable to the Company and Oracle, the Company agreed to issue to Oracle a warrant (the \u201cWarrant\u201d) to purchase up to an aggregate of 3,531,073 shares (the \u201cWarrant Shares\u201d) of Class A Common Stock, par value $0.0001 per share (the \u201cClass A Common Stock\u201d), of the Company, with an exercise price of $113.28 per share, the closing price of the Class A Common Stock on the New York Stock Exchange on October 28, 2025.",
+      "On April 9, 2026, the Company issued the Warrant to Oracle.",
+      "The Warrant includes customary anti-dilution adjustments and provides Oracle with certain registration rights with respect to the Warrant Shares.",
+      "Warrant to Purchase Shares of Class A Common Stock, dated April 9, 2026, between Bloom Energy Corporation and Oracle Corporation"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001628280-25-058618",
+   "filingDate": "2025-12-23",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828025058618/be-20251219.htm",
+   "candidates": [
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "On December 19, 2025, Bloom Energy Corporation (the \u201cCompany\u201d) entered into a Credit Agreement (the \u201cCredit Agreement\u201d) with Wells Fargo Bank, National Association, as administrative agent and collateral agent, the letter of credit issuer party thereto, and the financial institutions party thereto as lenders.",
+      "Credit Agreement dated as of December 19, 2025 among Bloom Energy Corporation, as Parent Borrower, Wells Fargo Bank, National Association, as Administrative and Collateral Agent, the lenders party thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001628280-25-047228",
+   "filingDate": "2025-10-30",
+   "items": "1.01,3.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828025047228/be-20251028.htm",
+   "candidates": [
+    {
+     "counterparty": "ORCL",
+     "sentences": [
+      "On October 28, 2025, in connection with the partnership between the Company and Oracle Corporation (\u201cOracle\u201d) to provide on-site solid state power for AI data centers, subject to the negotiation of a warrant mutually acceptable to the Company and Oracle, the Company agreed to issue to Oracle a warrant (the \u201cWarrant\u201d) to purchase up to an aggregate of 3,531,073 shares of Class A Common Stock, par value $0.0001 per share (the \u201cClass A Common Stock\u201d), with an exercise price of $113.28 per share, closing market price on October 28, 2025.",
+      "The Company and Oracle agreed that (i) the expiration date of the Warrant will be six (6) months from the date of the issuance of the Warrant, (ii) the Warrant will include customary anti-dilution adjustments, transfer restrictions and exercise procedures, and (iii) the Warrant will not entitle the holder to any voting rights, dividends or other rights as a stockholder of the Company prior to the exercise and settlement of the Warrant."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm"
+}

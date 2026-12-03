@@ -1,0 +1,336 @@
+{
+ "id": "AMAT",
+ "name": "Applied Materials",
+ "cik": 6951,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-25-056742",
+  "filingDate": "2025-12-12",
+  "reportDate": "2025-10-26",
+  "primaryDocument": "amat-20251026.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 36299000000.0,
+   "end": "2025-10-26",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-25-056742",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "equity": {
+   "value": 20415000000.0,
+   "end": "2025-10-26",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-25-056742",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "revenue": {
+   "value": 14608000000.0,
+   "end": "2019-10-27",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000006951-19-000046",
+   "form": "10-K",
+   "filed": "2019-12-13"
+  },
+  "cost_of_revenue": {
+   "value": 14560000000.0,
+   "end": "2025-10-26",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001628280-25-056742",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "operating_income": {
+   "value": 8289000000.0,
+   "end": "2025-10-26",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-25-056742",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "cash": {
+   "value": 7241000000.0,
+   "end": "2025-10-26",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001628280-25-056742",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "short_term_investments": {
+   "value": 1332000000.0,
+   "end": "2025-10-26",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001628280-25-056742",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "long_term_debt": {
+   "value": 6455000000.0,
+   "end": "2025-10-26",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001628280-25-056742",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "current_debt": {
+   "value": 0.0,
+   "end": "2025-10-26",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001628280-25-056742",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "inventory": {
+   "value": 5915000000.0,
+   "end": "2025-10-26",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001628280-25-056742",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "receivables": {
+   "value": 5185000000.0,
+   "end": "2025-10-26",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001628280-25-056742",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "current_liabilities": {
+   "value": 7999000000.0,
+   "end": "2025-10-26",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001628280-25-056742",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.19,
+   "end": "2025-10-26",
+   "customer": "amat:CustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.15,
+   "end": "2025-10-26",
+   "customer": "amat:CustomerTwoMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2024-10-27",
+   "customer": "amat:CustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2024-10-27",
+   "customer": "amat:CustomerTwoMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.19,
+   "end": "2023-10-29",
+   "customer": "amat:CustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.15,
+   "end": "2023-10-29",
+   "customer": "amat:CustomerTwoMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.67,
+   "end": "2025-10-26",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amat:FoundryLogicAndOtherMember",
+    "StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+   }
+  },
+  {
+   "value": 0.68,
+   "end": "2024-10-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amat:FoundryLogicAndOtherMember",
+    "StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+   }
+  },
+  {
+   "value": 0.77,
+   "end": "2023-10-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amat:FoundryLogicAndOtherMember",
+    "StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+   }
+  },
+  {
+   "value": 0.26,
+   "end": "2025-10-26",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amat:DynamicRandomAccessMemoryMember",
+    "StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+   }
+  },
+  {
+   "value": 0.28,
+   "end": "2024-10-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amat:DynamicRandomAccessMemoryMember",
+    "StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+   }
+  },
+  {
+   "value": 0.17,
+   "end": "2023-10-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amat:DynamicRandomAccessMemoryMember",
+    "StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+   }
+  },
+  {
+   "value": 0.07,
+   "end": "2025-10-26",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amat:FlashMemoryMember",
+    "StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+   }
+  },
+  {
+   "value": 0.04,
+   "end": "2024-10-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amat:FlashMemoryMember",
+    "StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+   }
+  },
+  {
+   "value": 0.06,
+   "end": "2023-10-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amat:FlashMemoryMember",
+    "StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2025-10-26",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2024-10-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2023-10-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Credit Agreement, dated as of February 24, 2025, among Applied Materials, Inc., Bank of America, N.A., as administrative agent, and the other lenders named therein",
+    "Credit Agreement, dated as of September 25, 2025, among Applied Materials, Inc., Bank of America, N.A., as administrative agent, and the other lenders named therein"
+   ]
+  },
+  {
+   "counterparty": "GM",
+   "sentences": [
+    "Dickerson started his semiconductor career in manufacturing and engineering management at General Motors\u2019 Delco Electronics Division and then AT&T Technologies."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "We could see increased competition from domestic equipment manufacturers in China resulting from local government incentives and funding as well as export controls established by the United States government to restrict the sale of certain technologies to customers in China.",
+    "Export controls enacted by the United States government that restrict the sale of certain technologies to customers in China may also provide an advantage to our international competitors.",
+    "The U.S. government may also revise or expand existing requirements or issue guidance clarifying the scope and application of these requirements, which could change the impact of these rules on our business and manufacturing operations.",
+    "The U.S. government may also continue to add customers to its \u201cEntity List,\u201d promulgate additional restrictions, or take measures that could disrupt our product shipments or the provision of services to certain customers.",
+    "The United States government has implemented export regulations for U.S. semiconductor technology sold or provided to customers in China, which have limited our ability to provide certain products and services to customers in China, over the past several years.",
+    "The U.S. government continues to issue new export licensing requirements, and additional updates and other requirements that have had the effect of further limiting our ability to provide certain products and services to customers outside the U.S., including in China."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "During fiscal 2025, two customers accounted for approximately 19% and 15%, respectively, of our net revenue.",
+  "During fiscal 2025, two customers accounted for approximately 19% and 15%, respectively, of our net revenue.",
+  "During fiscal 2024, two customers accounted for approximately 12% and 11%, respectively, of our net revenue.",
+  "During fiscal 2023, two customers accounted for approximately 19% and 15%, respectively, of our net revenue."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm"
+}

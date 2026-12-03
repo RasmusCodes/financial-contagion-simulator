@@ -1,0 +1,559 @@
+{
+ "id": "URI",
+ "name": "United Rentals",
+ "cik": 1067701,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001067701-26-000007",
+  "filingDate": "2026-01-28",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "uri-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 29866000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001067701-26-000007",
+   "form": "10-K",
+   "filed": "2026-01-28"
+  },
+  "equity": {
+   "value": 8968000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001067701-26-000007",
+   "form": "10-K",
+   "filed": "2026-01-28"
+  },
+  "revenue": {
+   "value": 16099000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001067701-26-000007",
+   "form": "10-K",
+   "filed": "2026-01-28"
+  },
+  "cost_of_revenue": {
+   "value": 9955000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001067701-26-000007",
+   "form": "10-K",
+   "filed": "2026-01-28"
+  },
+  "operating_income": {
+   "value": 3973000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001067701-26-000007",
+   "form": "10-K",
+   "filed": "2026-01-28"
+  },
+  "cash": {
+   "value": 459000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001067701-26-000007",
+   "form": "10-K",
+   "filed": "2026-01-28"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 14302000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001067701-26-000007",
+   "form": "10-K",
+   "filed": "2026-01-28"
+  },
+  "current_debt": {
+   "value": 1577000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:DebtCurrent",
+   "accession": "0001067701-26-000007",
+   "form": "10-K",
+   "filed": "2026-01-28"
+  },
+  "inventory": {
+   "value": 240000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001067701-26-000007",
+   "form": "10-K",
+   "filed": "2026-01-28"
+  },
+  "receivables": {
+   "value": 2510000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001067701-26-000007",
+   "form": "10-K",
+   "filed": "2026-01-28"
+  },
+  "current_liabilities": {
+   "value": 3819000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001067701-26-000007",
+   "form": "10-K",
+   "filed": "2026-01-28"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.68,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "uri:GeneralRentalsSegmentMember"
+   }
+  },
+  {
+   "value": 0.91,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.6900000000000001,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:OwnedEquipmentRentalsMember"
+   }
+  },
+  {
+   "value": 0.77,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:EquipmentRentalRevenueMember"
+   }
+  },
+  {
+   "value": 0.77,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:EquipmentRentalRevenueMember"
+   }
+  },
+  {
+   "value": 0.39,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:GeneralConstructionAndIndustrialEquipmentMember",
+    "StatementBusinessSegmentsAxis": "uri:GeneralRentalsSegmentMember"
+   }
+  },
+  {
+   "value": 0.4,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:GeneralConstructionAndIndustrialEquipmentMember",
+    "StatementBusinessSegmentsAxis": "uri:GeneralRentalsSegmentMember"
+   }
+  },
+  {
+   "value": 0.42,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:GeneralConstructionAndIndustrialEquipmentMember",
+    "StatementBusinessSegmentsAxis": "uri:GeneralRentalsSegmentMember"
+   }
+  },
+  {
+   "value": 0.22,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:AerialWorkPlatformsMember",
+    "StatementBusinessSegmentsAxis": "uri:GeneralRentalsSegmentMember"
+   }
+  },
+  {
+   "value": 0.23,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:AerialWorkPlatformsMember",
+    "StatementBusinessSegmentsAxis": "uri:GeneralRentalsSegmentMember"
+   }
+  },
+  {
+   "value": 0.25,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:AerialWorkPlatformsMember",
+    "StatementBusinessSegmentsAxis": "uri:GeneralRentalsSegmentMember"
+   }
+  },
+  {
+   "value": 0.09,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:GeneralToolsAndLightEquipmentMember",
+    "StatementBusinessSegmentsAxis": "uri:GeneralRentalsSegmentMember"
+   }
+  },
+  {
+   "value": 0.09,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:GeneralToolsAndLightEquipmentMember",
+    "StatementBusinessSegmentsAxis": "uri:GeneralRentalsSegmentMember"
+   }
+  },
+  {
+   "value": 0.08,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:GeneralToolsAndLightEquipmentMember",
+    "StatementBusinessSegmentsAxis": "uri:GeneralRentalsSegmentMember"
+   }
+  },
+  {
+   "value": 0.11,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:PowerAndHvacEquipmentMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.11,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:PowerAndHvacEquipmentMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.1,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:PowerAndHvacEquipmentMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.05,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:TrenchSafetyEquipmentMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.05,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:TrenchSafetyEquipmentMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.05,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:TrenchSafetyEquipmentMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.07,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:FluidSolutionsEquipmentMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.07,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:FluidSolutionsEquipmentMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.07,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:FluidSolutionsEquipmentMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.03,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:MobileStorageEquipmentAndModularOfficeSpaceMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.03,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:MobileStorageEquipmentAndModularOfficeSpaceMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.03,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:MobileStorageEquipmentAndModularOfficeSpaceMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.04,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:SurfaceProtectionMatsMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.02,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "uri:OperatingLeasesIncomeStatementLeaseRevenueMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:SurfaceProtectionMatsMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.35200000000000004,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:EquipmentRentalsOperatingLeaseMember",
+    "StatementBusinessSegmentsAxis": "uri:GeneralRentalsSegmentMember"
+   }
+  },
+  {
+   "value": 0.436,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:EquipmentRentalsOperatingLeaseMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.38,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:EquipmentRentalsOperatingLeaseMember"
+   }
+  },
+  {
+   "value": 0.36100000000000004,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:EquipmentRentalsOperatingLeaseMember",
+    "StatementBusinessSegmentsAxis": "uri:GeneralRentalsSegmentMember"
+   }
+  },
+  {
+   "value": 0.48100000000000004,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:EquipmentRentalsOperatingLeaseMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.399,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:EquipmentRentalsOperatingLeaseMember"
+   }
+  },
+  {
+   "value": 0.36600000000000005,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:EquipmentRentalsOperatingLeaseMember",
+    "StatementBusinessSegmentsAxis": "uri:GeneralRentalsSegmentMember"
+   }
+  },
+  {
+   "value": 0.489,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:EquipmentRentalsOperatingLeaseMember",
+    "StatementBusinessSegmentsAxis": "uri:SpecialtySegmentMember"
+   }
+  },
+  {
+   "value": 0.399,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:EquipmentRentalsOperatingLeaseMember"
+   }
+  },
+  {
+   "value": 0.77,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "uri:EquipmentRentalRevenueMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Fifth Amended and Restated Credit Agreement, dated as of July 10, 2025, among United Rentals, Inc., United Rentals (North America), Inc., certain subsidiaries of United Rentals, Inc. and United Rentals (North America), Inc., United Rentals of Canada, Inc., United Rentals International B.V., United Rentals S.A.S., United Rentals Australia Pty Ltd, United Rentals New Zealand, Bank of America N.A., and the other financial institutions named therein (incorporated by reference to Exhibit 10.1 of the United Rentals, Inc.",
+    "Security Agreement, dated as of July 10, 2025, among United Rentals, Inc., United Rentals (North America), Inc., certain subsidiaries of United Rentals, Inc. and United Rentals (North America), Inc. and Bank of America, N.A., as agent (incorporated by reference to Exhibit 10.2 of the United Rentals, Inc.",
+    "Guarantee Agreement, dated as of February 15, 2019, among United Rentals, Inc., United Rentals (North America), Inc., certain subsidiaries of United Rentals, Inc. and United Rentals (North America), Inc. named or referred to therein in favor of Bank of America, N.A., as agent (incorporated by reference to Exhibit 10.3 of the United Rentals, Inc. and United Rentals (North America), Inc.",
+    "Fifth Amended and Restated Canadian Security Agreement, dated as of July 10, 2025, among United Rentals of Canada, Inc. and Bank of America, N.A., as agent (incorporated by reference to Exhibit 10.3 of the United Rentals, Inc.",
+    "Third Amended and Restated Canadian Guarantee Agreement, dated as of February 15, 2019, by United Rentals of Canada, Inc. in favor of Bank of America, N.A., as agent (incorporated by reference to Exhibit 10.5 of the United Rentals, Inc. and United Rentals (North America), Inc.",
+    "Assignment and Acceptance Agreement and Amendment No. 1 to Third Amended and Restated Receivables Purchase Agreement, dated as of February 1, 2013, among United Rentals Receivables LLC II, United Rentals, Inc., Liberty Street Funding LLC, Market Street Funding LLC, Gotham Funding Corporation, The Bank of Nova Scotia, PNC Bank National Association, The Bank of Tokyo-Mitsubishi UFJ, Ltd., New York Branch and Bank of America, N.A."
+   ]
+  },
+  {
+   "counterparty": "MUFG",
+   "sentences": [
+    "Amendment No. 8 to Third Amended and Restated Receivables Purchase Agreement and Amendment No. 5 to Third Amended and Restated Purchase and Contribution Agreement, dated as of June 29, 2018, by and among United Rentals (North America), Inc., United Rentals Receivables LLC II, United Rentals, Inc., Liberty Street Funding LLC, Gotham Funding Corporation, Fairway Finance Company, LLC, The Bank of Nova Scotia, PNC Bank, National Association, SunTrust Bank, MUFG Bank, Ltd.",
+    "Amendment No. 9 to Third Amended and Restated Receivables Purchase Agreement, dated as of December 31, 2018, by and among United Rentals (North America), Inc., United Rentals Receivables LLC II, United Rentals, Inc., Liberty Street Funding LLC, Gotham Funding Corporation, Fairway Finance Company, LLC, The Bank of Nova Scotia, PNC Bank, National Association, SunTrust Bank, MUFG Bank, Ltd., Bank of Montreal and The Toronto-Dominion Bank.",
+    "Assignment and Acceptance Agreement and Amendment No. 10 to Third Amended and Restated Receivables Purchase Agreement and Amendment No. 6 to Third Amended and Restated Purchase and Contribution Agreement, dated as of June 28, 2019, by and among United Rentals (North America), Inc., United Rentals Receivables LLC II, United Rentals, Inc., Liberty Street Funding LLC, Gotham Funding Corporation, Fairway Finance Company, LLC, The Bank of Nova Scotia, PNC Bank, National Association, SunTrust Bank, MUFG Bank, Ltd.",
+    "Amendment No. 11 to Third Amended and Restated Receivables Purchase Agreement, dated as of April 27, 2020, by and among United Rentals (North America), Inc., United Rentals Receivables LLC II, United Rentals, Inc., Liberty Street Funding LLC, Gotham Funding Corporation, The Bank of Nova Scotia, PNC Bank, National Association, Truist Bank (successor by merger to SunTrust Bank), MUFG Bank, Ltd.",
+    "Amendment No. 12 to Third Amended and Restated Receivables Purchase Agreement and Amendment No. 7 to Third Amended and Restated Purchase and Contribution Agreement, dated as of June 26, 2020, by and among United Rentals (North America), Inc., United Rentals Receivables LLC II, United Rentals, Inc., Liberty Street Funding LLC, Gotham Funding Corporation, The Bank of Nova Scotia, PNC Bank, National Association, Truist Bank, National Association, MUFG Bank, Ltd., and The Toronto-Dominion Bank (incorporated by reference to Exhibit 10.1 of the United Rentals, Inc. and United Rentals (North America), Inc.",
+    "Amendment No. 13 to Third Amended and Restated Receivables Purchase Agreement, dated as of June 25, 2021, by and among United Rentals (North America), Inc., United Rentals Receivables LLC II, United Rentals, Inc., Liberty Street Funding LLC, Gotham Funding Corporation, The Bank of Nova Scotia, PNC Bank, National Association, Truist Bank, National Association, MUFG Bank, Ltd., and The Toronto-Dominion Bank (incorporated by reference to Exhibit 10.1 to the Current Report on Form 8-K filed by United Rentals, Inc. on June 25, 2021)"
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "Second Amended and Restated Security Agreement, dated as of November 4, 2019 and effective as of November 20, 2019, by and among United Rentals, Inc., United Rentals (North America), Inc., certain subsidiaries of United Rentals, Inc. and United Rentals (North America), Inc. and Wells Fargo Bank, N.A., as Note Trustee and Collateral Agent (incorporated by reference to Exhibit 10.1 of the United Rentals, Inc."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1067701/000106770126000007/uri-20251231.htm"
+}

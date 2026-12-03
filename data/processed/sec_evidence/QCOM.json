@@ -1,0 +1,392 @@
+{
+ "id": "QCOM",
+ "name": "Qualcomm",
+ "cik": 804328,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000804328-26-000128",
+  "filingDate": "2026-11-04",
+  "reportDate": "2026-09-27",
+  "primaryDocument": "qcom-20260927.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 60829000000.0,
+   "end": "2026-09-27",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000804328-26-000128",
+   "form": "10-K",
+   "filed": "2026-11-04"
+  },
+  "equity": {
+   "value": 4909000000.0,
+   "end": "2019-09-29",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001728949-19-000072",
+   "form": "10-K",
+   "filed": "2019-11-06"
+  },
+  "revenue": {
+   "value": 43120000000.0,
+   "end": "2026-09-27",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000804328-26-000128",
+   "form": "10-K",
+   "filed": "2026-11-04"
+  },
+  "cost_of_revenue": {
+   "value": 20222000000.0,
+   "end": "2026-09-27",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0000804328-26-000128",
+   "form": "10-K",
+   "filed": "2026-11-04"
+  },
+  "operating_income": {
+   "value": 8658000000.0,
+   "end": "2026-09-27",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000804328-26-000128",
+   "form": "10-K",
+   "filed": "2026-11-04"
+  },
+  "cash": {
+   "value": 4636000000.0,
+   "end": "2026-09-27",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000804328-26-000128",
+   "form": "10-K",
+   "filed": "2026-11-04"
+  },
+  "short_term_investments": {
+   "value": 3045000000.0,
+   "end": "2026-09-27",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0000804328-26-000128",
+   "form": "10-K",
+   "filed": "2026-11-04"
+  },
+  "long_term_debt": {
+   "value": 12620000000.0,
+   "end": "2026-09-27",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000804328-26-000128",
+   "form": "10-K",
+   "filed": "2026-11-04"
+  },
+  "current_debt": {
+   "value": 1993000000.0,
+   "end": "2026-09-27",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000804328-26-000128",
+   "form": "10-K",
+   "filed": "2026-11-04"
+  },
+  "inventory": {
+   "value": 8640000000.0,
+   "end": "2026-09-27",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000804328-26-000128",
+   "form": "10-K",
+   "filed": "2026-11-04"
+  },
+  "receivables": {
+   "value": 2671000000.0,
+   "end": "2026-09-27",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000804328-26-000128",
+   "form": "10-K",
+   "filed": "2026-11-04"
+  },
+  "current_liabilities": {
+   "value": 11978000000.0,
+   "end": "2026-09-27",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000804328-26-000128",
+   "form": "10-K",
+   "filed": "2026-11-04"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.22,
+   "end": "2026-09-27",
+   "customer": "qcom:CustomerXMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.21,
+   "end": "2025-09-28",
+   "customer": "qcom:CustomerXMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.22,
+   "end": "2024-09-29",
+   "customer": "qcom:CustomerXMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.2,
+   "end": "2026-09-27",
+   "customer": "qcom:CustomerYMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.2,
+   "end": "2025-09-28",
+   "customer": "qcom:CustomerYMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.19,
+   "end": "2024-09-29",
+   "customer": "qcom:CustomerYMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.13,
+   "end": "2025-09-28",
+   "customer": "qcom:CustomerZMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2024-09-29",
+   "customer": "qcom:CustomerZMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.42,
+   "end": "2026-09-27",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.46,
+   "end": "2025-09-28",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.46,
+   "end": "2024-09-29",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.25,
+   "end": "2026-09-27",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.24,
+   "end": "2025-09-28",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.25,
+   "end": "2024-09-29",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.22,
+   "end": "2026-09-27",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:KR"
+   }
+  },
+  {
+   "value": 0.21,
+   "end": "2025-09-28",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:KR"
+   }
+  },
+  {
+   "value": 0.2,
+   "end": "2024-09-29",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:KR"
+   }
+  },
+  {
+   "value": 0.11,
+   "end": "2026-09-27",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "qcom:OtherForeignMember"
+   }
+  },
+  {
+   "value": 0.09,
+   "end": "2025-09-28",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "qcom:OtherForeignMember"
+   }
+  },
+  {
+   "value": 0.09,
+   "end": "2024-09-29",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "qcom:OtherForeignMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2026-09-27",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2025-09-28",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2024-09-29",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AAPL",
+   "sentences": [
+    "Device share in the mobile industry, particularly at the premium tier, is concentrated among a few companies, including Apple, Samsung and certain Chinese original equipment manufacturers (OEMs), many of whom are or have in the past been our largest customers.",
+    "For example, Apple has historically purchased our modem products for use in its devices and has historically been one of our largest customers, but we expect that Apple will primarily use its own internally developed modem products, rather than our products, in its devices going forward.",
+    "In addition, although Apple has historically purchased our modem products for use in its devices and has historically been one of our largest customers, we expect that Apple will primarily use its own internally developed modem products, rather than our products, in its devices going forward, which will have a significant negative impact on our QCT revenues, results of operations and cash flows.",
+    "\u2022We expect continued intense competition, including from vertical integration by certain of our customers (for example, Apple and Samsung)."
+   ]
+  },
+  {
+   "counterparty": "AMKR",
+   "sentences": [
+    "Our primary semiconductor assembly and test suppliers are Amkor Technology, Advanced Semiconductor Engineering, Siliconware Precision Industries and STATS ChipPAC."
+   ]
+  },
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "In September 2026, we issued a warrant to an affiliate of Amazon Data Services, Inc. to acquire up to an aggregate of 25 million shares (Warrant Shares) of our common stock at an exercise price of $161.26 per share."
+   ]
+  },
+  {
+   "counterparty": "ASX",
+   "sentences": [
+    "Our primary semiconductor assembly and test suppliers are Amkor Technology, Advanced Semiconductor Engineering, Siliconware Precision Industries and STATS ChipPAC."
+   ]
+  },
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Credit Agreement among QUALCOMM Incorporated, the lenders party thereto, the letter of credit issuers party thereto and Bank of America, N.A., as administrative agent, swing line lender and a letter of credit issuer, dated as of August 8, 2024."
+   ]
+  },
+  {
+   "counterparty": "GFS",
+   "sentences": [
+    "The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and GlobalFoundries."
+   ]
+  },
+  {
+   "counterparty": "SAMSUNG",
+   "sentences": [
+    "The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and GlobalFoundries.",
+    "Device share in the mobile industry, particularly at the premium tier, is concentrated among a few companies, including Apple, Samsung and certain Chinese original equipment manufacturers (OEMs), many of whom are or have in the past been our largest customers.",
+    "Certain of our largest mobile handset customers (for example, Samsung and Xiaomi) have developed their own integrated circuit products, which they have in the past used, and/or currently use, in certain of their devices.",
+    "\u2022We expect continued intense competition, including from vertical integration by certain of our customers (for example, Apple and Samsung)."
+   ]
+  },
+  {
+   "counterparty": "TSM",
+   "sentences": [
+    "The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and GlobalFoundries."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+}

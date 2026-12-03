@@ -1,0 +1,72 @@
+{
+ "id": "MFG",
+ "name": "Mizuho Financial Group",
+ "cik": 1335730,
+ "annual": {
+  "form": "20-F",
+  "accession": "0001193125-26-283791",
+  "filingDate": "2026-06-26",
+  "reportDate": "2026-03-31",
+  "primaryDocument": "d119090d20f.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 294895707000000.0,
+   "end": "2026-03-31",
+   "unit": "JPY",
+   "tag": "us-gaap:Assets",
+   "accession": "0001193125-26-283791",
+   "form": "20-F",
+   "filed": "2026-06-26"
+  },
+  "equity": {
+   "value": 10859633000000.0,
+   "end": "2026-03-31",
+   "unit": "JPY",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001193125-26-283791",
+   "form": "20-F",
+   "filed": "2026-06-26"
+  },
+  "revenue": {
+   "value": 8794500000000.0,
+   "end": "2026-03-31",
+   "unit": "JPY",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001193125-26-283791",
+   "form": "20-F",
+   "filed": "2026-06-26"
+  },
+  "cost_of_revenue": null,
+  "operating_income": null,
+  "cash": {
+   "value": 48734096000000.0,
+   "end": "2021-03-31",
+   "unit": "JPY",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001193125-21-206987",
+   "form": "20-F",
+   "filed": "2021-07-02"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 20838501000000.0,
+   "end": "2026-03-31",
+   "unit": "JPY",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001193125-26-283791",
+   "form": "20-F",
+   "filed": "2026-06-26"
+  },
+  "current_debt": null,
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": null
+ },
+ "concentrations": [],
+ "candidates": [],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1335730/000119312526283791/d119090d20f.htm"
+}

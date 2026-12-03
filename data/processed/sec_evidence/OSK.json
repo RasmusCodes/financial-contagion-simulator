@@ -1,0 +1,201 @@
+{
+ "id": "OSK",
+ "name": "Oshkosh",
+ "cik": 775158,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001193125-26-054061",
+  "filingDate": "2026-02-17",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "osk-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 10072400000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001193125-26-054061",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "equity": {
+   "value": 4530500000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001193125-26-054061",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "revenue": {
+   "value": 7705500000.0,
+   "end": "2018-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000775158-18-000147",
+   "form": "10-K",
+   "filed": "2018-11-20"
+  },
+  "cost_of_revenue": {
+   "value": 6349800000.0,
+   "end": "2018-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0000775158-18-000147",
+   "form": "10-K",
+   "filed": "2018-11-20"
+  },
+  "operating_income": {
+   "value": 939500000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001193125-26-054061",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "cash": {
+   "value": 479800000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001193125-26-054061",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 1100300000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001193125-26-054061",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "current_debt": {
+   "value": 0.0,
+   "end": "2018-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000775158-18-000147",
+   "form": "10-K",
+   "filed": "2018-11-20"
+  },
+  "inventory": {
+   "value": 2375000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001193125-26-054061",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 2664400000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001193125-26-054061",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.92,
+   "end": "2025-12-31",
+   "customer": "osk:USGovernmentMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "osk:TransportMember"
+   }
+  },
+  {
+   "value": 0.92,
+   "end": "2025-12-31",
+   "customer": "osk:USGovernmentMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "osk:TransportMember"
+   }
+  },
+  {
+   "value": 0.96,
+   "end": "2024-12-31",
+   "customer": "osk:USGovernmentMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "osk:TransportMember"
+   }
+  },
+  {
+   "value": 0.84,
+   "end": "2023-12-31",
+   "customer": "osk:USGovernmentMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "osk:TransportMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Borrowings under the Credit Agreement bear interest for dollar-denominated loans at a variable rate equal to (i) Term SOFR (the forward-looking secured overnight financing rate) plus a specified margin, which may be adjusted upward or downward depending on whether certain criteria are satisfied, or (ii) the base rate (which is the highest of (x) Bank of America, N.A.\u2019s prime rate, (y) the federal funds rate plus 0.50% or (z) the sum of 1.00% plus one-month Term SOFR) plus a specified margin, which may be adjusted upward or downward depending on whether certain criteria are satisfied.",
+    "Second Amendment to Third Amended and Restated Credit Agreement and Revolving Credit Facility Increase Agreement, dated as of April 3, 2024, among Oshkosh Corporation, the various lenders party thereto, and Bank of America, N.A., as administrative agent (incorporated by reference to Exhibit 4.1 to the Company\u2019s Current Report on Form 8-K dated April 3, 2024 (File No. 1-31371))."
+   ]
+  },
+  {
+   "counterparty": "CMI",
+   "sentences": [
+    "Prior to joining the Company, he previously served as Vice President - Cummins Inc., a designer, manufacturer, and distributor of a broad portfolio of power solutions, including as President - Components at Cummins Inc. from 2021 to October 2023.",
+    "Cummins Emission Solutions is a designer, integrator, manufacturer and distributor of exhaust aftermarket systems and components."
+   ]
+  },
+  {
+   "counterparty": "CNH",
+   "sentences": [
+    "Prior to joining the Company, she served as Chief Technology and Quality Officer - CNH Industrial N.V., a designer, manufacturer and marketer of agricultural machinery and construction equipment, from 2019 to January 2022."
+   ]
+  },
+  {
+   "counterparty": "F",
+   "sentences": [
+    "Field worked at Ford Motor Company, an automobile manufacturer, for over 20 years."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Department of Defense contracts; the Company\u2019s ability to attract and retain production labor in a timely manner; the Company's ability to increase production rates in its municipal fire apparatus and delivery vehicle businesses; the strength of the U.S. dollar and its impact on Company exports, translation of foreign sales and the cost of purchased materials; the impact of severe weather, war, natural disasters or pandemics that may affect the Company, its suppliers or its customers; budget uncertainty for the U.S. federal government, including risks of future budget cuts, the impact of continuing resolution funding mechanisms or a prolonged federal government shutdown; the impact of any U.S.",
+    "Department of Defense solicitation for competition for future contracts to produce military vehicles; risks related to the collectability of receivables, particularly for those businesses with exposure to construction markets; the cost of any warranty campaigns related to the Company\u2019s products; risks associated with international operations and sales, including compliance with the Foreign Corrupt Practices Act; the Company\u2019s ability to comply with complex laws and regulations applicable to U.S. government contractors; cybersecurity risks and costs of defending against, mitigating and responding to data security threats and breaches impacting the Company; the Company\u2019s ability to successfully identify, complete and integrate acquisitions and to realize the anticipated benefits associated with the same; and risks related to the Company\u2019s ability to successfully execute on its strategic road map and meet its long-term financial goals.",
+    "Department of Defense (DoD) and approved foreign customers.",
+    "The U.S. government has become more aggressive in seeking to acquire the design rights to the Company\u2019s current and potential future programs to facilitate competition for manufacturing our vehicles.",
+    "Competition for DoD programs currently supplied by the Company could result in the U.S. government awarding future contracts to another manufacturer or the U.S. government awarding the contracts to the Company at lower prices and operating margins than the Company experiences under current contracts.",
+    "Approximately 20% of the Company's sales for 2025 were made to the U.S. government, a substantial majority of which were under multi-year contracts and programs in the defense vehicle market."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "Oshkosh Corporation KEESA Rabbi Trust Agreement, dated as of January 31, 2013, between Oshkosh Corporation and Wells Fargo Bank, National Association, as Trustee (incorporated by reference to Exhibit 10.1 to the Company\u2019s Quarterly Report on Form 10-Q for the quarter ended March 31, 2013 (File No. 1-31371)).*",
+    "Oshkosh Corporation Supplemental Retirement Plans Rabbi Trust Agreement, dated as of January 31, 2013, between Oshkosh Corporation and Wells Fargo Bank, National Association, as Trustee (incorporated by reference to Exhibit 10.2 to the Company\u2019s Quarterly Report on Form 10-Q for the quarter ended March 31, 2013 (File No. 1-31371)).*"
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "No other single customer accounted for more than 10% of the Company\u2019s net sales for this period.",
+  "No other customer represented more than 10% of sales."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/775158/000119312526054061/osk-20251231.htm"
+}

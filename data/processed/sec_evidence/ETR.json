@@ -1,0 +1,458 @@
+{
+ "id": "ETR",
+ "name": "Entergy",
+ "cik": 65984,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000065984-26-000174",
+  "filingDate": "2026-02-19",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "etr-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 71890730000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000065984-26-000174",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "equity": {
+   "value": 16923076000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000065984-26-000174",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "revenue": {
+   "value": 12946686000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000065984-26-000174",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 3202278000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000065984-26-000174",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "cash": {
+   "value": 1928916000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000065984-26-000174",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 27902021000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000065984-26-000174",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "current_debt": {
+   "value": 2375140000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000065984-26-000174",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "inventory": null,
+  "receivables": {
+   "value": 1393455000.0,
+   "end": "2023-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000065984-24-000012",
+   "form": "10-K",
+   "filed": "2024-02-23"
+  },
+  "current_liabilities": {
+   "value": 7822968000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000065984-26-000174",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "In March 2024, Entergy Mississippi executed a large customer supply and service agreement to serve two data center campuses located in Madison County, Mississippi in which Amazon Web Services is investing.",
+    "In February 2025, Entergy Mississippi also executed a large customer supply and service agreement to serve a data center campus located in Warren County, Mississippi in which Amazon Web Services is investing.",
+    "In March 2024, Entergy Mississippi executed a large customer supply and service agreement to serve two data centers campuses located in Madison County, Mississippi in which Amazon Web Services is investing."
+   ]
+  },
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Fourth Amended and Restated Credit Agreement dated as of June 18, 2024, among Entergy New Orleans, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Bank of America, N.A., as Administrative Agent and LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto (4 to Form 8-K filed June 18, 2024 in 1-35747).",
+    "Participation Agreement, dated as of December 9, 2025, by and among Entergy Texas, as Lessee and Construction Agent, BA Leasing BSC, LLC, as Lessor, Bank of America, N.A., acting in the capacity as Administrative Agent, and the persons named on Schedule II thereto, as \u201cRent Assignees\u201d (10.1 to Form 8-K filed December 11, 2025 in 1-34360)."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Corporation, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent and LC Issuing Bank, MUFG Bank, Ltd., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto (4.1 to Form 8-K filed June 13, 2024 in 1-11299).",
+    "Extension to the Fourth Amended and Restated Credit Agreement dated as of June 27, 2025, among Entergy Corporation, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, each LC Issuing Bank, and Citibank, N.A., as Administrative Agent (4(a) to Form 10-Q for the quarter ended June 30, 2025 in 1-11299).",
+    "Global Assignment and Assumption effective June 27, 2025, among the Assignors and Assignees identified therein, relating to, among other things, the Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Arkansas, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent, JPMorgan Chase Bank, N.A., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto.",
+    "Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Arkansas, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent, JPMorgan Chase Bank, N.A., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto (4.2 to Form 8-K filed June 13, 2024 in 1-10764).",
+    "Extension to the Fourth Amended and Restated Credit Agreement dated as of June 27, 2025, among Entergy Arkansas, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, each LC Issuing Bank, and Citibank, N.A., as Administrative Agent (4(b) to Form 10-Q for the quarter ended June 30, 2025 in 1-10764).",
+    "Global Assignment and Assumption effective June 27, 2025, among the Assignors and Assignees identified therein, relating to, among other things, the Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Arkansas, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent, JPMorgan Chase Bank, N.A., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto (filed herewith as Exhibit 4(a)15)."
+   ]
+  },
+  {
+   "counterparty": "GOOGL",
+   "sentences": [
+    "In September 2025, Entergy Arkansas filed an application with the APSC seeking approval of a long-term special rate contract between Altitude, LLC, a subsidiary of Alphabet, Inc.",
+    "In December 2025 the APSC issued an order approving the special rate contract but denying the requested ratemaking treatment of Google\u2019s upfront payments and deferring a decision on the treatment under the contract pricing providing for the deferral and amortization of the investment tax credits from the Arkansas Cypress Solar facility (discussed below).",
+    "In January 2026 the APSC issued an order maintaining its position on the ratemaking treatment of Google\u2019s upfront payments but reversing itself on the treatment of the Arkansas Cypress Solar facility investment tax credits and allowing those to be used in the pricing of the Arkansas Cypress Solar facility to Google as provided for in the contract.",
+    "support of its long-term special rate contract with Google.",
+    "ratemaking treatment of Google\u2019s upfront payments but reversing itself on the treatment of the Arkansas Cypress Solar facility investment tax credits and allowing those to be used in the pricing of the Arkansas Cypress Solar facility to Google as provided for in the contract.",
+    "Entergy Arkansas is seeking public interest and prudence findings from the APSC no later than 180 days from the filing, pursuant to Act 373 of 2025, to construct the Arkansas Cypress Solar facility in support of its long-term special rate contract with Google."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Global Assignment and Assumption effective June 27, 2025, among the Assignors and Assignees identified therein, relating to, among other things, the Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Arkansas, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent, JPMorgan Chase Bank, N.A., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto.",
+    "Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Arkansas, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent, JPMorgan Chase Bank, N.A., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto (4.2 to Form 8-K filed June 13, 2024 in 1-10764).",
+    "Global Assignment and Assumption effective June 27, 2025, among the Assignors and Assignees identified therein, relating to, among other things, the Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Arkansas, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent, JPMorgan Chase Bank, N.A., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto (filed herewith as Exhibit 4(a)15).",
+    "First Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Mississippi, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent, JPMorgan Chase Bank, N.A., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto (4.4 to Form 8-K filed June 13, 2024 in 1-31508).",
+    "Global Assignment and Assumption effective June 27, 2025, among the Assignors and Assignees identified therein, relating to, among other things, the First Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Mississippi, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent, JPMorgan Chase Bank, N.A., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto (filed herewith as Exhibit 4(a)15).",
+    "Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Texas, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent, JPMorgan Chase Bank, N.A., BNP Paribas, Mizuho Bank, Ltd. and The Bank of Nova Scotia, as LC Issuing Banks, and the other LC Issuing Banks from time to time parties thereto (4.5 to Form 8-K filed June 13, 2024 in 1-34360)."
+   ]
+  },
+  {
+   "counterparty": "META",
+   "sentences": [
+    "In October 2024, Entergy Louisiana filed an application with the LPSC seeking approval of a variety of generation and transmission resources proposed in connection with establishing service to a new data center to be developed by a subsidiary of Meta Platforms, Inc. in north Louisiana, for which an electric service agreement has been executed."
+   ]
+  },
+  {
+   "counterparty": "MFG",
+   "sentences": [
+    "Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Texas, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent, JPMorgan Chase Bank, N.A., BNP Paribas, Mizuho Bank, Ltd. and The Bank of Nova Scotia, as LC Issuing Banks, and the other LC Issuing Banks from time to time parties thereto (4.5 to Form 8-K filed June 13, 2024 in 1-34360).",
+    "Global Assignment and Assumption effective June 27, 2025, among the Assignors and Assignees identified therein, relating to, among other things, the Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Texas, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent, JPMorgan Chase Bank, N.A., BNP Paribas, Mizuho Bank, Ltd. and The Bank of Nova Scotia, as LC Issuing Banks, and the other LC Issuing Banks from time to time parties thereto (filed herewith as Exhibit 4(a)15)."
+   ]
+  },
+  {
+   "counterparty": "MUFG",
+   "sentences": [
+    "Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Corporation, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent and LC Issuing Bank, MUFG Bank, Ltd., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto (4.1 to Form 8-K filed June 13, 2024 in 1-11299)."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Louisiana, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent, Wells Fargo Bank, National Association and BNP Paribas, as LC Issuing Banks, and the other LC Issuing Banks from time to time parties thereto (4.3 to Form 8-K filed June 13, 2024 in 1-32718).",
+    "Global Assignment and Assumption effective June 27, 2025, among the Assignors and Assignees identified therein, relating to, among other things, the Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Louisiana, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent, Wells Fargo Bank, National Association and BNP Paribas, as LC Issuing Banks, and the other LC Issuing Banks from time to time parties thereto (filed herewith as Exhibit 4(a)15)."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-211827",
+   "filingDate": "2026-05-07",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000119312526211827/d52765d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "On May 5, 2026, the Company entered into forward sale agreements with each of Wells Fargo Bank, National Association, Citibank, N.A., Barclays Bank PLC and The Bank of Nova Scotia (each, a \u201cForward Purchaser\u201d), relating to an aggregate of 19,247,788 shares of Common Stock (each, a \u201cForward Sale Agreement\u201d).",
+      "In connection with the Forward Sale Agreements, the Company entered into an Underwriting Agreement (the \u201cUnderwriting Agreement\u201d) with Wells Fargo Securities, LLC, Citigroup Global Markets Inc., Barclays Capital Inc. and Scotia Capital (USA) Inc., as the representatives of the underwriters named therein (the \u201cUnderwriters\u201d), and Wells Fargo Securities, LLC, Citigroup Global Markets Inc., Barclays Capital Inc. and Scotia Capital (USA) Inc. as forward sellers (the \u201cForward Sellers\u201d), pursuant to which the Forward Sellers sold to the Underwriters an aggregate of 19,247,788 shares of Common Stock."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On May 5, 2026, the Company entered into forward sale agreements with each of Wells Fargo Bank, National Association, Citibank, N.A., Barclays Bank PLC and The Bank of Nova Scotia (each, a \u201cForward Purchaser\u201d), relating to an aggregate of 19,247,788 shares of Common Stock (each, a \u201cForward Sale Agreement\u201d).",
+      "In connection with the Forward Sale Agreements, the Company entered into an Underwriting Agreement (the \u201cUnderwriting Agreement\u201d) with Wells Fargo Securities, LLC, Citigroup Global Markets Inc., Barclays Capital Inc. and Scotia Capital (USA) Inc., as the representatives of the underwriters named therein (the \u201cUnderwriters\u201d), and Wells Fargo Securities, LLC, Citigroup Global Markets Inc., Barclays Capital Inc. and Scotia Capital (USA) Inc. as forward sellers (the \u201cForward Sellers\u201d), pursuant to which the Forward Sellers sold to the Underwriters an aggregate of 19,247,788 shares of Common Stock."
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "On May 5, 2026, the Company entered into forward sale agreements with each of Wells Fargo Bank, National Association, Citibank, N.A., Barclays Bank PLC and The Bank of Nova Scotia (each, a \u201cForward Purchaser\u201d), relating to an aggregate of 19,247,788 shares of Common Stock (each, a \u201cForward Sale Agreement\u201d).",
+      "In connection with the Forward Sale Agreements, the Company entered into an Underwriting Agreement (the \u201cUnderwriting Agreement\u201d) with Wells Fargo Securities, LLC, Citigroup Global Markets Inc., Barclays Capital Inc. and Scotia Capital (USA) Inc., as the representatives of the underwriters named therein (the \u201cUnderwriters\u201d), and Wells Fargo Securities, LLC, Citigroup Global Markets Inc., Barclays Capital Inc. and Scotia Capital (USA) Inc. as forward sellers (the \u201cForward Sellers\u201d), pursuant to which the Forward Sellers sold to the Underwriters an aggregate of 19,247,788 shares of Common Stock."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-061358",
+   "filingDate": "2026-02-20",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000119312526061358/d315033d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "On February 20, 2026, Entergy Corporation, a Delaware corporation (the \u201cCompany\u201d or \u201cEntergy\u201d), pursuant to Section 3(y) of the Equity Distribution Sales Agreement, dated January 11, 2021 (the \u201cOriginal Sales Agreement\u201d), as amended and supplemented, including by the First Amendment to Equity Distribution Sales Agreement, dated May 6, 2024 (the \u201cAmendment\u201d) (as so amended and supplemented, including by the Amendment, the \u201cExisting Sales Agreement\u201d), entered into a Joinder, dated February 20, 2026, with Barclays Capital Inc., as agent and forward seller, and Barclays Bank PLC, as forward purchaser (the \u201cJoinder\u201d) (the Existing Sales Agreement, as so supplemented by the Joinder, the \u201cSales Agreement\u201d), between the Company, and each of Barclays Capital Inc., BNP Paribas Securities Corp., BofA Securities, Inc., Citigroup Global Markets Inc., J.P.",
+      "The foregoing descriptions of the Sales Agreement and the Master Forward Confirmations do not purport to be complete and are qualified in their entirety by reference to (i) the Joinder, which is filed as Exhibit 1.01 hereto, including the form of Master Forward Confirmation attached as Appendix I thereto, (ii) the Master Forward Confirmation executed by Barclays Bank PLC (through its agent Barclays Capital Inc.), which is filed as Exhibit 99.01 hereto, (iii) the Original Sales Agreement, which was filed as Exhibit 1.01 to the Company\u2019s Form 8-K filed on January 11, 2021 (the \u201cOriginal 8-K\u201d), (iv) the Amendment, which was filed as Exhibit 1.01 to the Company\u2019s Form 8-K filed on May 6, 2024 (the \u201cAmendment 8-K\u201d), and (v) the separate Master Forward Confirmations executed by the Forward Purchasers other than Barclays Bank PLC, which were filed as Exhibits 99.01 - 99.05 to the Original 8-K and Exhibits 99.01 and 99.03 - 99.05 to the Amendment 8-K."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On February 20, 2026, Entergy Corporation, a Delaware corporation (the \u201cCompany\u201d or \u201cEntergy\u201d), pursuant to Section 3(y) of the Equity Distribution Sales Agreement, dated January 11, 2021 (the \u201cOriginal Sales Agreement\u201d), as amended and supplemented, including by the First Amendment to Equity Distribution Sales Agreement, dated May 6, 2024 (the \u201cAmendment\u201d) (as so amended and supplemented, including by the Amendment, the \u201cExisting Sales Agreement\u201d), entered into a Joinder, dated February 20, 2026, with Barclays Capital Inc., as agent and forward seller, and Barclays Bank PLC, as forward purchaser (the \u201cJoinder\u201d) (the Existing Sales Agreement, as so supplemented by the Joinder, the \u201cSales Agreement\u201d), between the Company, and each of Barclays Capital Inc., BNP Paribas Securities Corp., BofA Securities, Inc., Citigroup Global Markets Inc., J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0000065984-25-000189",
+   "filingDate": "2025-12-11",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598425000189/etr-20251209.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "\u2022a Participation Agreement (the \u201cParticipation Agreement\u201d) among Entergy Texas, as Lessee and Construction Agent, BA Leasing BSC, LLC (\u201cBAL\u201d), as Lessor, Bank of America, N.A., acting in the capacity as Administrative Agent, and the persons named on Schedule II thereto, as \u201cRent Assignees\u201d (together with BAL, the \u201cParticipants\u201d);",
+      "Participation Agreement, dated as of December 9, 2025, by and among Entergy Texas, as Lessee and Construction Agent, BA Leasing BSC, LLC, as Lessor, Bank of America, N.A., acting in the capacity as Administrative Agent, and the persons named on Schedule II thereto, as \u201cRent Assignees.\u201d"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0000065984-25-000054",
+   "filingDate": "2025-05-13",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598425000054/etr-20250513.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "As previously disclosed, Entergy Corporation (the \u201cCompany\u201d) is a party to the Equity Distribution Sales Agreement, dated January 11, 2021, as amended and supplemented by the First Amendment to Equity Distribution Sales Agreement, dated May 6, 2024 (as so amended and supplemented, the \u201cSales Agreement\u201d), with BNP Paribas Securities Corp., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "As previously disclosed, Entergy Corporation (the \u201cCompany\u201d) is a party to the Equity Distribution Sales Agreement, dated January 11, 2021, as amended and supplemented by the First Amendment to Equity Distribution Sales Agreement, dated May 6, 2024 (as so amended and supplemented, the \u201cSales Agreement\u201d), with BNP Paribas Securities Corp., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-059966",
+   "filingDate": "2025-03-21",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000119312525059966/d906346d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "LLC, Bank of America, N.A., JPMorgan Chase Bank, National Association, New York Branch and Mizuho Markets Americas LLC (with Mizuho Securities USA LLC acting as agent) (each, a \u201cForward Purchaser\u201d), relating to the Shares (each, an \u201cAdditional Forward Sale Agreement\u201d)."
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "LLC, Bank of America, N.A., JPMorgan Chase Bank, National Association, New York Branch and Mizuho Markets Americas LLC (with Mizuho Securities USA LLC acting as agent) (each, a \u201cForward Purchaser\u201d), relating to the Shares (each, an \u201cAdditional Forward Sale Agreement\u201d)."
+     ]
+    },
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "LLC, Bank of America, N.A., JPMorgan Chase Bank, National Association, New York Branch and Mizuho Markets Americas LLC (with Mizuho Securities USA LLC acting as agent) (each, a \u201cForward Purchaser\u201d), relating to the Shares (each, an \u201cAdditional Forward Sale Agreement\u201d)."
+     ]
+    },
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "Entergy Corporation (the \u201cCompany\u201d) filed a Current Report on Form 8-K on March 19, 2025 (the \u201cPrior 8-K\u201d) to report, among other things, that on March 17, 2025, the Company entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Morgan Stanley & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-057702",
+   "filingDate": "2025-03-19",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000119312525057702/d891263d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "LLC, Bank of America, N.A., JPMorgan Chase Bank, National Association, New York Branch and Mizuho Markets Americas LLC (with Mizuho Securities USA LLC acting as agent) (each, a \u201cForward Purchaser\u201d), relating to an aggregate of 15,568,863 shares of Common Stock (each, a \u201cForward Sale Agreement\u201d)."
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "LLC, Bank of America, N.A., JPMorgan Chase Bank, National Association, New York Branch and Mizuho Markets Americas LLC (with Mizuho Securities USA LLC acting as agent) (each, a \u201cForward Purchaser\u201d), relating to an aggregate of 15,568,863 shares of Common Stock (each, a \u201cForward Sale Agreement\u201d)."
+     ]
+    },
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "LLC, Bank of America, N.A., JPMorgan Chase Bank, National Association, New York Branch and Mizuho Markets Americas LLC (with Mizuho Securities USA LLC acting as agent) (each, a \u201cForward Purchaser\u201d), relating to an aggregate of 15,568,863 shares of Common Stock (each, a \u201cForward Sale Agreement\u201d)."
+     ]
+    },
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "In connection with the Forward Sale Agreements, the Company entered into an Underwriting Agreement (the \u201cUnderwriting Agreement\u201d) with Morgan Stanley, BofA Securities, Inc., J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0000065984-25-000018",
+   "filingDate": "2025-02-20",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598425000018/etr-20250220.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On February 18, 2025, Entergy Corporation (the \u201cCompany\u201d or \u201cEntergy\u201d) delivered a notice pursuant to Section 3(x) of its Equity Distribution Sales Agreement, dated January 11, 2021, as amended and supplemented by the First Amendment to Equity Distribution Sales Agreement, dated May 6, 2024 (as so amended and supplemented, the \u201cSales Agreement\u201d), with BNP Paribas Securities Corp., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "On February 18, 2025, Entergy Corporation (the \u201cCompany\u201d or \u201cEntergy\u201d) delivered a notice pursuant to Section 3(x) of its Equity Distribution Sales Agreement, dated January 11, 2021, as amended and supplemented by the First Amendment to Equity Distribution Sales Agreement, dated May 6, 2024 (as so amended and supplemented, the \u201cSales Agreement\u201d), with BNP Paribas Securities Corp., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0000065984-24-000062",
+   "filingDate": "2024-06-13",
+   "items": "2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598424000062/etr-20240611.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On June 11, 2024, Entergy Corporation (\u201cEntergy\u201d), as borrower, amended and restated its existing credit agreement by entering into the Fourth Amended and Restated Credit Agreement (the \"Entergy Credit Agreement\u201d), with the banks named therein (the \u201cBanks\u201d), Citibank, N.A.",
+      "(\u201cCitibank\u201d), as Administrative Agent and LC Issuing Bank, MUFG Bank, Ltd., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto.",
+      "On June 11, 2024, Entergy Arkansas, LLC (\u201cEntergy Arkansas\u201d), as borrower, amended and restated its existing credit agreement by entering into the Fourth Amended and Restated Credit Agreement (the \u201cEntergy Arkansas Credit Agreement\u201d), with the Banks, Citibank, as Administrative Agent, JPMorgan Chase Bank, N.A., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto.",
+      "On June 11, 2024, Entergy Louisiana LLC (\u201cEntergy Louisiana\u201d), as borrower, amended and restated its existing credit agreement by entering into the Fourth Amended and Restated Credit Agreement (the \u201cEntergy Louisiana Credit Agreement\u201d), with the Banks, Citibank, as Administrative Agent, Wells Fargo Bank, National Association and BNP Paribas, as LC Issuing Banks, and the other LC Issuing Banks from time to time parties thereto."
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "On June 11, 2024, Entergy Arkansas, LLC (\u201cEntergy Arkansas\u201d), as borrower, amended and restated its existing credit agreement by entering into the Fourth Amended and Restated Credit Agreement (the \u201cEntergy Arkansas Credit Agreement\u201d), with the Banks, Citibank, as Administrative Agent, JPMorgan Chase Bank, N.A., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto.",
+      "On June 11, 2024, Entergy Mississippi, LLC (\u201cEntergy Mississippi\u201d), as borrower, amended and restated its existing credit agreement by entering into the First Amended and Restated Credit Agreement (the \u201cEntergy Mississippi Credit Agreement\u201d), with the Banks, Citibank, as Administrative Agent, JPMorgan Chase Bank, N.A., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto.",
+      "(\u201cEntergy Texas\u201d), as borrower, amended and restated its existing credit agreement by entering into the Fourth Amended and Restated Credit Agreement (the \u201cEntergy Texas Credit Agreement\u201d), with the Banks, Citibank, as Administrative Agent, JPMorgan Chase Bank, N.A., BNP Paribas, Mizuho Bank, Ltd. and The Bank of Nova Scotia, as LC Issuing Banks, and the LC Issuing Banks from time to time parties thereto.",
+      "Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Arkansas, LLC, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent, JPMorgan Chase Bank, N.A., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto."
+     ]
+    },
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "(\u201cEntergy Texas\u201d), as borrower, amended and restated its existing credit agreement by entering into the Fourth Amended and Restated Credit Agreement (the \u201cEntergy Texas Credit Agreement\u201d), with the Banks, Citibank, as Administrative Agent, JPMorgan Chase Bank, N.A., BNP Paribas, Mizuho Bank, Ltd. and The Bank of Nova Scotia, as LC Issuing Banks, and the LC Issuing Banks from time to time parties thereto.",
+      "Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Texas, Inc., as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent , JPMorgan Chase Bank, N.A., BNP Paribas, Mizuho Bank, Ltd. and The Bank of Nova Scotia, as LC Issuing Banks, and the other LC Issuing Banks from time to time parties thereto."
+     ]
+    },
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "(\u201cCitibank\u201d), as Administrative Agent and LC Issuing Bank, MUFG Bank, Ltd., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto.",
+      "Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Corporation, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent and LC Issuing Bank, MUFG Bank, Ltd., as LC Issuing Bank, and the other LC Issuing Banks from time to time parties thereto."
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "On June 11, 2024, Entergy Louisiana LLC (\u201cEntergy Louisiana\u201d), as borrower, amended and restated its existing credit agreement by entering into the Fourth Amended and Restated Credit Agreement (the \u201cEntergy Louisiana Credit Agreement\u201d), with the Banks, Citibank, as Administrative Agent, Wells Fargo Bank, National Association and BNP Paribas, as LC Issuing Banks, and the other LC Issuing Banks from time to time parties thereto.",
+      "Fourth Amended and Restated Credit Agreement dated as of June 11, 2024, among Entergy Louisiana, LLC, as Borrower, the banks and other financial institutions listed on the signature pages thereof, as Lenders, Citibank, N.A., as Administrative Agent, Wells Fargo Bank, National Association and BNP Paribas, as LC Issuing Banks, and the other LC Issuing Banks from time to time parties thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-131927",
+   "filingDate": "2024-05-06",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000119312524131927/d776443d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "Morgan Securities LLC, Mizuho Securities USA LLC and Wells Fargo Securities, LLC (the \u201cExisting Agents\u201d), as sales agents and as forward sellers, and Bank of America, N.A., Citibank, N.A., JPMorgan Chase Bank, National Association, New York Branch, Mizuho Markets Americas LLC (with Mizuho Securities USA LLC acting as agent) and Wells Fargo Bank, National Association (the \u201cExisting Forward Purchasers), as forward purchasers (the \u201cOriginal Sales Agreement\u201d and, as so amended and supplemented by the Sales Agreement Amendment, the \u201cSales Agreement\u201d), to, among other things, (i) increase by $1,000,000,000 the aggregate gross sales price authorized under the Company\u2019s at the market equity distribution program (the \u201cProgram\u201d) and (ii) include the Additional Agents, as Agents and Forward Sellers, and the Additional Forward Purchasers, as Forward Purchasers, as parties to the Sales Agreement."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "LLC, MUFG Securities EMEA plc and The Bank of Nova Scotia (the \u201cAdditional Forward Purchasers\u201d) and the Existing Forward Purchasers (as defined below), as forward purchasers (in such capacity, the \u201cForward Purchasers\u201d), to the Equity Distribution Sales Agreement, dated January 11, 2021, by and among the Company and BofA Securities, Inc., Citigroup Global Markets Inc., J.P.",
+      "Morgan Securities LLC, Mizuho Securities USA LLC and Wells Fargo Securities, LLC (the \u201cExisting Agents\u201d), as sales agents and as forward sellers, and Bank of America, N.A., Citibank, N.A., JPMorgan Chase Bank, National Association, New York Branch, Mizuho Markets Americas LLC (with Mizuho Securities USA LLC acting as agent) and Wells Fargo Bank, National Association (the \u201cExisting Forward Purchasers), as forward purchasers (the \u201cOriginal Sales Agreement\u201d and, as so amended and supplemented by the Sales Agreement Amendment, the \u201cSales Agreement\u201d), to, among other things, (i) increase by $1,000,000,000 the aggregate gross sales price authorized under the Company\u2019s at the market equity distribution program (the \u201cProgram\u201d) and (ii) include the Additional Agents, as Agents and Forward Sellers, and the Additional Forward Purchasers, as Forward Purchasers, as parties to the Sales Agreement.",
+      "First Amendment to Equity Distribution Sales Agreement, dated May 6, 2024, by and among Entergy Corporation and BNP Paribas Securities Corp., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "On May 6, 2024, Entergy Corporation (the \u201cCompany\u201d or \u201cEntergy\u201d) entered into the First Amendment to Equity Distribution Sales Agreement, dated May 6, 2024 and attached hereto as Exhibit 1.01 (the \u201cSales Agreement Amendment\u201d), with (i) BNP Paribas Securities Corp., Goldman Sachs & Co.",
+      "First Amendment to Equity Distribution Sales Agreement, dated May 6, 2024, by and among Entergy Corporation and BNP Paribas Securities Corp., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "Morgan Securities LLC, Mizuho Securities USA LLC and Wells Fargo Securities, LLC (the \u201cExisting Agents\u201d), as sales agents and as forward sellers, and Bank of America, N.A., Citibank, N.A., JPMorgan Chase Bank, National Association, New York Branch, Mizuho Markets Americas LLC (with Mizuho Securities USA LLC acting as agent) and Wells Fargo Bank, National Association (the \u201cExisting Forward Purchasers), as forward purchasers (the \u201cOriginal Sales Agreement\u201d and, as so amended and supplemented by the Sales Agreement Amendment, the \u201cSales Agreement\u201d), to, among other things, (i) increase by $1,000,000,000 the aggregate gross sales price authorized under the Company\u2019s at the market equity distribution program (the \u201cProgram\u201d) and (ii) include the Additional Agents, as Agents and Forward Sellers, and the Additional Forward Purchasers, as Forward Purchasers, as parties to the Sales Agreement."
+     ]
+    },
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "Morgan Securities LLC, Mizuho Securities USA LLC and Wells Fargo Securities, LLC (the \u201cExisting Agents\u201d), as sales agents and as forward sellers, and Bank of America, N.A., Citibank, N.A., JPMorgan Chase Bank, National Association, New York Branch, Mizuho Markets Americas LLC (with Mizuho Securities USA LLC acting as agent) and Wells Fargo Bank, National Association (the \u201cExisting Forward Purchasers), as forward purchasers (the \u201cOriginal Sales Agreement\u201d and, as so amended and supplemented by the Sales Agreement Amendment, the \u201cSales Agreement\u201d), to, among other things, (i) increase by $1,000,000,000 the aggregate gross sales price authorized under the Company\u2019s at the market equity distribution program (the \u201cProgram\u201d) and (ii) include the Additional Agents, as Agents and Forward Sellers, and the Additional Forward Purchasers, as Forward Purchasers, as parties to the Sales Agreement."
+     ]
+    },
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "LLC, MUFG Securities EMEA plc and The Bank of Nova Scotia (the \u201cAdditional Forward Purchasers\u201d) and the Existing Forward Purchasers (as defined below), as forward purchasers (in such capacity, the \u201cForward Purchasers\u201d), to the Equity Distribution Sales Agreement, dated January 11, 2021, by and among the Company and BofA Securities, Inc., Citigroup Global Markets Inc., J.P."
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "Morgan Securities LLC, Mizuho Securities USA LLC and Wells Fargo Securities, LLC (the \u201cExisting Agents\u201d), as sales agents and as forward sellers, and Bank of America, N.A., Citibank, N.A., JPMorgan Chase Bank, National Association, New York Branch, Mizuho Markets Americas LLC (with Mizuho Securities USA LLC acting as agent) and Wells Fargo Bank, National Association (the \u201cExisting Forward Purchasers), as forward purchasers (the \u201cOriginal Sales Agreement\u201d and, as so amended and supplemented by the Sales Agreement Amendment, the \u201cSales Agreement\u201d), to, among other things, (i) increase by $1,000,000,000 the aggregate gross sales price authorized under the Company\u2019s at the market equity distribution program (the \u201cProgram\u201d) and (ii) include the Additional Agents, as Agents and Forward Sellers, and the Additional Forward Purchasers, as Forward Purchasers, as parties to the Sales Agreement."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000174/etr-20251231.htm"
+}

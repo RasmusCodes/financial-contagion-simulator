@@ -1,0 +1,375 @@
+{
+ "id": "TXN",
+ "name": "Texas Instruments",
+ "cik": 97476,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000097476-26-000059",
+  "filingDate": "2026-02-06",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "txn-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 34585000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000097476-26-000059",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "equity": {
+   "value": 16273000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000097476-26-000059",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "revenue": {
+   "value": 17682000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0000097476-26-000059",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "cost_of_revenue": {
+   "value": 6257000000.0,
+   "end": "2022-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0000097476-23-000007",
+   "form": "10-K",
+   "filed": "2023-02-03"
+  },
+  "operating_income": {
+   "value": 6023000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000097476-26-000059",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "cash": {
+   "value": 3225000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000097476-26-000059",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "short_term_investments": {
+   "value": 1656000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000097476-26-000059",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "long_term_debt": {
+   "value": 13548000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000097476-26-000059",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "current_debt": {
+   "value": 500000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000097476-26-000059",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "inventory": {
+   "value": 4804000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000097476-26-000059",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "receivables": {
+   "value": 1963000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000097476-26-000059",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "current_liabilities": {
+   "value": 3159000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000097476-26-000059",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.38,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.38,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.33,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.21,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.19,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.19,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.11,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "txn:RestOfAsiaMember"
+   }
+  },
+  {
+   "value": 0.11,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "txn:RestOfAsiaMember"
+   }
+  },
+  {
+   "value": 0.1,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "txn:RestOfAsiaMember"
+   }
+  },
+  {
+   "value": 0.21,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:EMEAMember"
+   }
+  },
+  {
+   "value": 0.22,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:EMEAMember"
+   }
+  },
+  {
+   "value": 0.26,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:EMEAMember"
+   }
+  },
+  {
+   "value": 0.07,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:JP"
+   }
+  },
+  {
+   "value": 0.08,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:JP"
+   }
+  },
+  {
+   "value": 0.1,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:JP"
+   }
+  },
+  {
+   "value": 0.02,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "txn:RestOfWorldMember"
+   }
+  },
+  {
+   "value": 0.02,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "txn:RestOfWorldMember"
+   }
+  },
+  {
+   "value": 0.02,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "txn:RestOfWorldMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.1,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:DE"
+   }
+  },
+  {
+   "value": 0.11,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:DE"
+   }
+  },
+  {
+   "value": 0.13,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerProductAndServiceBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:DE"
+   }
+  },
+  {
+   "value": 0.12,
+   "end": "2024-12-31",
+   "customer": "txn:CustomerNumberOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [],
+ "concentration_sentences": [
+  "Revenue from end customers headquartered in China represented about 20% of our revenue in 2025, while revenue from products shipped into China represented about 50% of our revenue in 2025.",
+  "One of our end customers accounted for 12% of revenue in both 2025 and 2024, recognized primarily in our Analog segment.",
+  "No end customer accounted for 10% or more of revenue in 2023."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm"
+}

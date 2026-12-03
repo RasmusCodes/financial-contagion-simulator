@@ -1,0 +1,164 @@
+{
+ "id": "NVT",
+ "name": "nVent",
+ "cik": 1720635,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-26-008608",
+  "filingDate": "2026-02-17",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "nvt-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 6851900000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-008608",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "equity": {
+   "value": 3730200000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+   "accession": "0001628280-26-008608",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "revenue": {
+   "value": 3893100000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001628280-26-008608",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "cost_of_revenue": {
+   "value": 2424000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001628280-26-008608",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "operating_income": {
+   "value": 616800000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-26-008608",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "cash": {
+   "value": 185100000.0,
+   "end": "2023-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001720635-24-000012",
+   "form": "10-K",
+   "filed": "2024-02-20"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 1546000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001628280-26-008608",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "current_debt": {
+   "value": 13800000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001628280-26-008608",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "inventory": {
+   "value": 471900000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001628280-26-008608",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 1003500000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001628280-26-008608",
+   "form": "10-K",
+   "filed": "2026-02-17"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.11,
+   "end": "2025-12-31",
+   "customer": "nvt:OneCustomerMember",
+   "benchmark": "nvt:AccountsReceivableBenchmarkMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.05,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "nvt:IncomeTaxesPaidBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CH"
+   }
+  },
+  {
+   "value": 0.11,
+   "end": "2025-12-31",
+   "customer": "nvt:OneCustomerMember",
+   "benchmark": "nvt:NetSalesBenchmarkMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [],
+ "concentration_sentences": [
+  "Our net sales to our largest customer represented approximately 11% of our consolidated net sales in 2025.",
+  "While we do not have any other customers that accounted for more than 10% of our consolidated net sales in 2025, we have other customers that are key to the success of our business.",
+  "Revenue from products and services transferred to customers at a point in time accounted for 65%, 76% and 79% of our revenue for the years ended",
+  "Revenue from products and services transferred to customers over time accounted for 35%, 24% and 21% of our revenue for the years ended December 31, 2025, 2024 and 2023, respectively.",
+  "Accounts receivable from one customer represented approximately 11% of total accounts receivable as of December 31, 2025.",
+  "One customer within our Systems Protection segment represented approximately 11% of consolidated net sales for the year ended December 31, 2025.",
+  "No customer accounted for more than 10% of net sales in 2024 or 2023."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-108250",
+   "filingDate": "2026-09-16",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720635/000110465926108250/tm2625115d7_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "into an Underwriting Agreement (the \u201cUnderwriting Agreement\u201d) with BofA Securities, Inc., Citigroup Global Markets Inc. and",
+      "Underwriting Agreement, dated September 15, 2026, among nVent Electric plc, nVent Finance S.\u00e0 r.l., Hoffman Schroff Holdings, Inc., BofA Securities, Inc., Citigroup Global Markets Inc. and J.P."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1720635/000162828026008608/nvt-20251231.htm"
+}

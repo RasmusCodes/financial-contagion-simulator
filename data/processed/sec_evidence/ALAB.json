@@ -1,0 +1,347 @@
+{
+ "id": "ALAB",
+ "name": "Astera Labs",
+ "cik": 1736297,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001736297-26-000010",
+  "filingDate": "2026-02-20",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "alab-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 1531823000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001736297-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "equity": {
+   "value": 1363634000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001736297-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "revenue": {
+   "value": 852525000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001736297-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "cost_of_revenue": {
+   "value": 207264000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001736297-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "operating_income": {
+   "value": 173423000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001736297-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "cash": {
+   "value": 167611000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001736297-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "short_term_investments": {
+   "value": 1021205000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+   "accession": "0001736297-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "long_term_debt": null,
+  "current_debt": null,
+  "inventory": {
+   "value": 58979000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001736297-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "receivables": {
+   "value": 83202000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001736297-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "current_liabilities": {
+   "value": 133042000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001736297-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.2,
+   "end": "2025-12-31",
+   "customer": "alab:CustomerAMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.2,
+   "end": "2025-12-31",
+   "customer": "alab:CustomerBMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2024-12-31",
+   "customer": "alab:CustomerBMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.17,
+   "end": "2025-12-31",
+   "customer": "alab:CustomerCMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.16,
+   "end": "2025-12-31",
+   "customer": "alab:CustomerDMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.24,
+   "end": "2024-12-31",
+   "customer": "alab:CustomerDMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.37,
+   "end": "2023-12-31",
+   "customer": "alab:CustomerDMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2025-12-31",
+   "customer": "alab:CustomerEMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.36,
+   "end": "2024-12-31",
+   "customer": "alab:CustomerFMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.24,
+   "end": "2023-12-31",
+   "customer": "alab:CustomerFMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.18,
+   "end": "2023-12-31",
+   "customer": "alab:CustomerGMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.22,
+   "end": "2024-12-31",
+   "customer": "alab:CustomerBMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.14,
+   "end": "2025-12-31",
+   "customer": "alab:CustomerCMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.27,
+   "end": "2025-12-31",
+   "customer": "alab:CustomerDMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.13,
+   "end": "2024-12-31",
+   "customer": "alab:CustomerDMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.28,
+   "end": "2025-12-31",
+   "customer": "alab:CustomerEMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.31,
+   "end": "2024-12-31",
+   "customer": "alab:CustomerEMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.24,
+   "end": "2024-12-31",
+   "customer": "alab:CustomerFMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.2,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:PropertyPlantAndEquipmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.73,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:PropertyPlantAndEquipmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TW"
+   }
+  },
+  {
+   "value": 0.17,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:PropertyPlantAndEquipmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.8200000000000001,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:PropertyPlantAndEquipmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TW"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "In October 2022, the Company issued a warrant to Amazon NV Investment Holdings LLC (\u201cHolder\u201d) to purchase an aggregate of up to 1,484,230 shares of Common Stock at an exercise price of $20.34 per share (the \u201cCustomer Warrant\u201d).",
+    "On February 5, 2026, the Company entered into a Warrant Agreement with Amazon.com NV Investment Holdings LLC, to acquire up to an aggregate of 3,262,299 shares of common stock at an exercise price of $142.82 per share (the \u201c2026 Warrant\u201d).",
+    "Warrant Agreement with Amazon.com NV Investment Holdings, LLC, dated October 14, 2022, as amended by Amendment No. 1 to Warrant Agreement, signed October 31, 2023."
+   ]
+  },
+  {
+   "counterparty": "TSM",
+   "sentences": [
+    "We use a fabless manufacturing model and partner with TSMC to fabricate all of our ICs.",
+    "We currently partner with TSMC to manufacture our integrated circuits.",
+    "TSMC is our sole manufacturing partner for our integrated circuits and we currently have not qualified another source.",
+    "In particular, if TSMC is unable to supply us with sufficient quantities of wafers to meet all of our requirements, we could have difficulties fulfilling our customer orders and our revenue could decline.",
+    "For example, the foundry used by our primary manufacturer, TSMC, as well as our primary distributor, is located in Taiwan."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Due to the U.S. government restricting sales to certain customers in China, sales to some of our customers may require licenses in order for us to export our products; however, there can be no assurances that requests for licenses will be approved by the U.S. government.",
+    "Further, augmentation of restricted or prohibited persons lists maintained by the U.S. government could reduce our ability to sell to certain customers.",
+    "Any violation of the FCPA, other applicable anti-corruption laws, or anti-money laundering laws could result in whistleblower complaints, adverse media coverage, investigations, prosecutions, loss of export privileges, suspension or debarment from U.S. government contracts, substantial diversion of management\u2019s attention, significant legal fees and fines, settlements, damages, severe criminal or civil sanctions, penalties or injunctions against us, our officers, or our employees, disgorgement of profits, and other sanctions, enforcement actions, and remedial measures, and prohibitions on the conduct of our business, any of which could have a materially adverse effect on our reputation, business, trading price, results of operations, financial condition, and prospects."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "2025, our top three end customers represented an aggregate of approximately 86% of our revenue.",
+  "In 2025, one end customer represented more than 70% of our revenue; the top three end customers represented an aggregate of approximately 86% of our revenue.",
+  "The Company had the following customers that individually comprised 10% or more of its revenue:",
+  "The Company had the following customers that individually comprised 10% or more of its accounts receivable, net:"
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-012606",
+   "filingDate": "2026-02-10",
+   "items": "1.01,3.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1736297/000110465926012606/tm265461d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "AMZN",
+     "sentences": [
+      "entered into a Warrant Agreement with Amazon.com NV Investment Holdings LLC (\u201cWarrantholder\u201d), to acquire up to an aggregate",
+      "Warrant Agreement with Amazon.com NV Investment Holdings, LLC, dated February 5, 2026*",
+      "Transaction Agreement, dated as of February 5, 2026, by and between the Company and Amazon, Inc.*"
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000010/alab-20251231.htm"
+}

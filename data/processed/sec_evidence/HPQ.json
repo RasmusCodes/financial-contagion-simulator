@@ -1,0 +1,245 @@
+{
+ "id": "HPQ",
+ "name": "HP Inc",
+ "cik": 47217,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000047217-25-000071",
+  "filingDate": "2025-12-10",
+  "reportDate": "2025-10-31",
+  "primaryDocument": "hpq-20251031.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 41769000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000047217-25-000071",
+   "form": "10-K",
+   "filed": "2025-12-10"
+  },
+  "equity": {
+   "value": -346000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000047217-25-000071",
+   "form": "10-K",
+   "filed": "2025-12-10"
+  },
+  "revenue": {
+   "value": 55295000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000047217-25-000071",
+   "form": "10-K",
+   "filed": "2025-12-10"
+  },
+  "cost_of_revenue": {
+   "value": 43903000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0000047217-25-000071",
+   "form": "10-K",
+   "filed": "2025-12-10"
+  },
+  "operating_income": {
+   "value": 3174000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000047217-25-000071",
+   "form": "10-K",
+   "filed": "2025-12-10"
+  },
+  "cash": {
+   "value": 3690000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000047217-25-000071",
+   "form": "10-K",
+   "filed": "2025-12-10"
+  },
+  "short_term_investments": {
+   "value": 5000000.0,
+   "end": "2021-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+   "accession": "0000047217-21-000060",
+   "form": "10-K",
+   "filed": "2021-12-09"
+  },
+  "long_term_debt": {
+   "value": 8821000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000047217-25-000071",
+   "form": "10-K",
+   "filed": "2025-12-10"
+  },
+  "current_debt": {
+   "value": 788000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000047217-25-000071",
+   "form": "10-K",
+   "filed": "2025-12-10"
+  },
+  "inventory": {
+   "value": 8512000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000047217-25-000071",
+   "form": "10-K",
+   "filed": "2025-12-10"
+  },
+  "receivables": {
+   "value": 5692000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000047217-25-000071",
+   "form": "10-K",
+   "filed": "2025-12-10"
+  },
+  "current_liabilities": {
+   "value": 29258000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000047217-25-000071",
+   "form": "10-K",
+   "filed": "2025-12-10"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.47000000000000003,
+   "end": "2025-10-31",
+   "customer": "hpq:TenLargestDistributorMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.38,
+   "end": "2024-10-31",
+   "customer": "hpq:TenLargestDistributorMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.126,
+   "end": "2025-10-31",
+   "customer": "hpq:TDSynnexCorpMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.09699999999999999,
+   "end": "2024-10-31",
+   "customer": "hpq:TDSynnexCorpMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.9400000000000001,
+   "end": "2025-10-31",
+   "customer": "hpq:ThreeLargestOutsourcedManufacturerMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.89,
+   "end": "2024-10-31",
+   "customer": "hpq:ThreeLargestOutsourcedManufacturerMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2025-10-31",
+   "customer": "hpq:OneCustomerMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AMD",
+   "sentences": [
+    "We also rely on Intel, AMD, and NVIDIA, or other suppliers to provide us with a sufficient supply of processors for the majority of our PCs and workstations."
+   ]
+  },
+  {
+   "counterparty": "GOOGL",
+   "sentences": [
+    "Many of our products and services, including those which incorporate AI capabilities, are dependent on third-party software, including from Microsoft and Google, to function as intended, and product issues also sometimes result from the interaction between our products and software and third-party products and software."
+   ]
+  },
+  {
+   "counterparty": "HPE",
+   "sentences": [
+    "We and Hewlett Packard Enterprise entered into a separation and distribution agreement and various other agreements in connection with the separation of the two businesses.",
+    "The separation and distribution agreement provides for cross-indemnities between HP and Hewlett Packard Enterprise for liabilities allocated to the respective party pursuant to the terms of such agreement.",
+    "Pursuant to the separation and distribution agreement entered into with Hewlett Packard Enterprise Company (\u201cHewlett Packard Enterprise\u201d), HP shares responsibility with Hewlett Packard Enterprise for certain matters, as indicated below, and Hewlett Packard Enterprise has agreed to indemnify HP in whole or in part with respect to certain matters.",
+    "separation and distribution agreement, Hewlett Packard Enterprise has agreed to indemnify HP in part, based on the extent to which any liability arises from the products and spare parts of Hewlett Packard Enterprise\u2019s businesses.",
+    "Pursuant to the terms of the separation and distribution agreement, HP and Hewlett Packard Enterprise will share equally in any recovery.",
+    "Separation and Distribution Agreement, dated as of October 31, 2015, by and among Hewlett-Packard Company, Hewlett Packard Enterprise Company and the Other Parties Thereto.**"
+   ]
+  },
+  {
+   "counterparty": "INTC",
+   "sentences": [
+    "We also rely on Intel, AMD, and NVIDIA, or other suppliers to provide us with a sufficient supply of processors for the majority of our PCs and workstations."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Five-Year Credit Agreement dated August 1, 2024, by and among the Registrant, the lenders party thereto and JPMorgan Chase Bank, N.A., as Administrative Agent."
+   ]
+  },
+  {
+   "counterparty": "MSFT",
+   "sentences": [
+    "Many of our products and services, including those which incorporate AI capabilities, are dependent on third-party software, including from Microsoft and Google, to function as intended, and product issues also sometimes result from the interaction between our products and software and third-party products and software."
+   ]
+  },
+  {
+   "counterparty": "NVDA",
+   "sentences": [
+    "We also rely on Intel, AMD, and NVIDIA, or other suppliers to provide us with a sufficient supply of processors for the majority of our PCs and workstations."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "For example, sales to governments (particularly, sales to the U.S. government) are often stronger in the third calendar quarter, and many customers whose fiscal year is the calendar year spend their remaining capital budget authorizations in the fourth calendar quarter.",
+    "Moreover, U.S. government contracts are subject to congressional funding, which at times has been and may in the future be unavailable or delayed, which could impact our business."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "The ten largest distributor and reseller receivable balances, which were concentrated primarily in North America and Europe, collectively represented approximately 47% and 38% of gross accounts receivable as of October 31, 2025 and 2024, respectively.",
+  "One customer, TD Synnex Corp, accounted for 12.6% of gross accounts receivable as of October 31, 2025 and 9.7% of gross accounts receivable as of October 31, 2024.",
+  "One customer, TD Synnex Corp, accounted for 12% of HP\u2019s net revenue for fiscal year 2025.",
+  "No single customer represented 10% or more of HP\u2019s net revenue in fiscal year 2024 or 2023."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm"
+}

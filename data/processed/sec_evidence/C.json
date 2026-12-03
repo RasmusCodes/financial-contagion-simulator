@@ -1,0 +1,114 @@
+{
+ "id": "C",
+ "name": "Citigroup",
+ "cik": 831001,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000831001-26-000011",
+  "filingDate": "2026-02-20",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "c-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 2657202000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000831001-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "equity": {
+   "value": 212291000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000831001-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "revenue": {
+   "value": 85225000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000831001-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "cost_of_revenue": {
+   "value": 17495000000.0,
+   "end": "2020-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0000831001-21-000042",
+   "form": "10-K",
+   "filed": "2021-02-26"
+  },
+  "operating_income": null,
+  "cash": {
+   "value": 188105000000.0,
+   "end": "2018-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000831001-19-000027",
+   "form": "10-K",
+   "filed": "2019-02-22"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 315827000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0000831001-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "current_debt": {
+   "value": 51878000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermBorrowings",
+   "accession": "0000831001-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": null
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "AAL",
+   "sentences": [
+    "(3)Includes additional guarantees entered into as part of the extension and amendment of the American Airlines co-branded credit card partnership agreement, executed in December 2024."
+   ]
+  },
+  {
+   "counterparty": "GE",
+   "sentences": [
+    "In 2000, Travelers Life & Annuity (Travelers), then a subsidiary of Citi, entered into a reinsurance agreement to transfer the risks and rewards of its long-term care (LTC) business to GE Life (now Genworth Financial Inc., or Genworth), then a subsidiary of the General Electric Company (GE)."
+   ]
+  },
+  {
+   "counterparty": "GS",
+   "sentences": [
+    "Prior to joining Citi, he spent nine years at Credit Suisse, where he was Vice Chairman of the Investment Banking and Capital Markets Division for the EMEA region, Head of M&A and CEO of Credit Suisse Australia, and over 16 years at the Goldman Sachs Group, Inc. in a variety of senior roles in the investment banking division."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Prior to her current role, she spent almost three decades at JPMorgan Chase, where she most recently served as chief financial officer for its commercial and investment banking unit since March 2024.",
+    "Prior to joining Citi, he was Head of Global Investment Banking at JPMorgan, after previously having served as Co-Head of Global Investment and Corporate Banking since 2020."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/c-20251231.htm"
+}

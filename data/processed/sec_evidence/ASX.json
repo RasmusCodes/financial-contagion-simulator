@@ -1,0 +1,209 @@
+{
+ "id": "ASX",
+ "name": "ASE Technology",
+ "cik": 1122411,
+ "annual": {
+  "form": "20-F",
+  "accession": "0001193125-26-135585",
+  "filingDate": "2026-04-01",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "d50802d20f.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 889499758000.0,
+   "end": "2025-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:Assets",
+   "accession": "0001193125-26-135585",
+   "form": "20-F",
+   "filed": "2026-04-01"
+  },
+  "equity": {
+   "value": 342181952000.0,
+   "end": "2025-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:EquityAttributableToOwnersOfParent",
+   "accession": "0001193125-26-135585",
+   "form": "20-F",
+   "filed": "2026-04-01"
+  },
+  "revenue": {
+   "value": 645387710000.0,
+   "end": "2025-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:Revenue",
+   "accession": "0001193125-26-135585",
+   "form": "20-F",
+   "filed": "2026-04-01"
+  },
+  "cost_of_revenue": {
+   "value": 531194836000.0,
+   "end": "2025-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:CostOfSales",
+   "accession": "0001193125-26-135585",
+   "form": "20-F",
+   "filed": "2026-04-01"
+  },
+  "operating_income": {
+   "value": 51420826000.0,
+   "end": "2025-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:ProfitLossFromOperatingActivities",
+   "accession": "0001193125-26-135585",
+   "form": "20-F",
+   "filed": "2026-04-01"
+  },
+  "cash": {
+   "value": 92468851000.0,
+   "end": "2025-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:CashAndCashEquivalents",
+   "accession": "0001193125-26-135585",
+   "form": "20-F",
+   "filed": "2026-04-01"
+  },
+  "short_term_investments": null,
+  "long_term_debt": null,
+  "current_debt": null,
+  "inventory": {
+   "value": 65672973000.0,
+   "end": "2025-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:Inventories",
+   "accession": "0001193125-26-135585",
+   "form": "20-F",
+   "filed": "2026-04-01"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 248479145000.0,
+   "end": "2025-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:CurrentLiabilities",
+   "accession": "0001193125-26-135585",
+   "form": "20-F",
+   "filed": "2026-04-01"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "ADI",
+   "sentences": [
+    "Examples of mergers and acquisitions by and among semiconductor design companies, integrated device and chips manufacturers, and software business providers include Intel\u2019s acquisition of Altera, ON Semiconductor\u2019s acquisition of Fairchild, NXP Semiconductors\u2019s acquisition of Freescale Semiconductor, Avago Technologies\u2019s acquisition of Broadcom, Infineon\u2019s acquisition of Cypress, NXP Semiconductors\u2019s acquisition of Marvell\u2019s Wi-Fi Connectivity Business, NVIDIA\u2019s acquisition of ARM Limited, Analog Devices\u2019s acquisition of Maxim Integrated Products, AMD\u2019s acquisition of Xilinx, Broadcom\u2019s acquisition of VMware, Silver Lake\u2019s acquisition of Altera, and Qualcomm\u2019s acquisition of Alphawave Semi.",
+    "For example, in 2023, we acquired HCC Group to expand our automotive wireless business, in 2024, we acquired Infineon Group\u2019s manufacturing subsidiaries in the Philippines and South Korea to expand power chip module packaging and testing and lead frame packaging, and in March 2026, the board of directors of ASE Malaysia resolved to acquire Analog Devices\u2019s manufacturing subsidiaries in Malaysia to enhance supply chain resilience and manufacturing diversity."
+   ]
+  },
+  {
+   "counterparty": "AMD",
+   "sentences": [
+    "Examples of mergers and acquisitions by and among semiconductor design companies, integrated device and chips manufacturers, and software business providers include Intel\u2019s acquisition of Altera, ON Semiconductor\u2019s acquisition of Fairchild, NXP Semiconductors\u2019s acquisition of Freescale Semiconductor, Avago Technologies\u2019s acquisition of Broadcom, Infineon\u2019s acquisition of Cypress, NXP Semiconductors\u2019s acquisition of Marvell\u2019s Wi-Fi Connectivity Business, NVIDIA\u2019s acquisition of ARM Limited, Analog Devices\u2019s acquisition of Maxim Integrated Products, AMD\u2019s acquisition of Xilinx, Broadcom\u2019s acquisition of VMware, Silver Lake\u2019s acquisition of Altera, and Qualcomm\u2019s acquisition of Alphawave Semi."
+   ]
+  },
+  {
+   "counterparty": "AVGO",
+   "sentences": [
+    "Examples of mergers and acquisitions by and among semiconductor design companies, integrated device and chips manufacturers, and software business providers include Intel\u2019s acquisition of Altera, ON Semiconductor\u2019s acquisition of Fairchild, NXP Semiconductors\u2019s acquisition of Freescale Semiconductor, Avago Technologies\u2019s acquisition of Broadcom, Infineon\u2019s acquisition of Cypress, NXP Semiconductors\u2019s acquisition of Marvell\u2019s Wi-Fi Connectivity Business, NVIDIA\u2019s acquisition of ARM Limited, Analog Devices\u2019s acquisition of Maxim Integrated Products, AMD\u2019s acquisition of Xilinx, Broadcom\u2019s acquisition of VMware, Silver Lake\u2019s acquisition of Altera, and Qualcomm\u2019s acquisition of Alphawave Semi."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "\u201cDeposit Agreement\u201d are to the deposit agreement, dated April 30, 2018, by and among ASE Technology Holding Co., Ltd., a company organized under the laws of the R.O.C. and previously known as \u201cASE Industrial Holding Co., Ltd.,\u201d Citibank, N.A., as Depositary, and the Holders and Beneficial Owners of American Depositary Shares issued thereunder;",
+    "Fluctuations will also affect the U.S. dollar conversion by the depositary under our ADS deposit agreement referred to below of cash dividends paid in NT dollars on, and the NT dollar proceeds received by, the depositary from any sale of Common Shares represented by ADSs, in each case, according to the terms of the deposit agreement dated April 30, 2018, Citibank N.A. as depositary, and the holders and beneficial owners from time to time of ADSs, which we refer to as the deposit agreement.",
+    "As of February 28, 2026, 314,328,442 Common Shares were registered in the name of a nominee of Citibank, N.A., the depositary under our ADS deposit agreement.",
+    "Deposit Agreement dated April 30, 2018 by and among ASE Technology Holding Co., Ltd., a company organized under the laws of the Republic of China and previously known as \u201cASE Industrial Holding Co., Ltd.,\u201d Citibank, N.A., as Depositary, and the Holders and Beneficial Owners of American Depositary Shares issued thereunder (incorporated by reference to Exhibit 2(a) to our annual report on Form 20-F (File No. 001-16125) for the year ended December 31, 2019 filed on March 31, 2020, as amended).",
+    "Syndicated Loan Agreement in the amount of NT$24,750 million dated March 3, 2008 among ASE, Citibank, N.A., Taipei Branch and the banks and banking institutions listed on Schedule I thereto relating to our acquisition of all the outstanding ordinary shares of, and the privatization of, ASE Test (incorporated by reference to Exhibit 4(l) to our annual report on Form 20-F (File No. 001-16125) for the year ended December 31, 2008 filed on June 24, 2009).",
+    "Syndicated Loan Agreement in the amount of US$200 million dated May 29, 2008 among ASE, Citibank, N.A., Taipei Branch and the banks and banking institutions listed on Schedule I thereto relating to our acquisition of all the outstanding ordinary shares of, and the privatization of, ASE Test (incorporated by reference to Exhibit 4(n) to our annual report on Form 20-F (File No. 001-16125) for the year ended December 31, 2008 filed on June 24, 2009)."
+   ]
+  },
+  {
+   "counterparty": "INTC",
+   "sentences": [
+    "Examples of mergers and acquisitions by and among semiconductor design companies, integrated device and chips manufacturers, and software business providers include Intel\u2019s acquisition of Altera, ON Semiconductor\u2019s acquisition of Fairchild, NXP Semiconductors\u2019s acquisition of Freescale Semiconductor, Avago Technologies\u2019s acquisition of Broadcom, Infineon\u2019s acquisition of Cypress, NXP Semiconductors\u2019s acquisition of Marvell\u2019s Wi-Fi Connectivity Business, NVIDIA\u2019s acquisition of ARM Limited, Analog Devices\u2019s acquisition of Maxim Integrated Products, AMD\u2019s acquisition of Xilinx, Broadcom\u2019s acquisition of VMware, Silver Lake\u2019s acquisition of Altera, and Qualcomm\u2019s acquisition of Alphawave Semi."
+   ]
+  },
+  {
+   "counterparty": "LRCX",
+   "sentences": [
+    "We purchase our packaging equipment from major international manufacturers, including All Ring Tech Co., Ltd., Marketech lnternational Corp., Grand Process Technology Corporation, Tokyo Electron Limited, and Lam Research Corporation."
+   ]
+  },
+  {
+   "counterparty": "MRVL",
+   "sentences": [
+    "Examples of mergers and acquisitions by and among semiconductor design companies, integrated device and chips manufacturers, and software business providers include Intel\u2019s acquisition of Altera, ON Semiconductor\u2019s acquisition of Fairchild, NXP Semiconductors\u2019s acquisition of Freescale Semiconductor, Avago Technologies\u2019s acquisition of Broadcom, Infineon\u2019s acquisition of Cypress, NXP Semiconductors\u2019s acquisition of Marvell\u2019s Wi-Fi Connectivity Business, NVIDIA\u2019s acquisition of ARM Limited, Analog Devices\u2019s acquisition of Maxim Integrated Products, AMD\u2019s acquisition of Xilinx, Broadcom\u2019s acquisition of VMware, Silver Lake\u2019s acquisition of Altera, and Qualcomm\u2019s acquisition of Alphawave Semi."
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "Tang worked at privately-held and publicly-held investment firms, including Morgan Stanley in New York."
+   ]
+  },
+  {
+   "counterparty": "NVDA",
+   "sentences": [
+    "Examples of mergers and acquisitions by and among semiconductor design companies, integrated device and chips manufacturers, and software business providers include Intel\u2019s acquisition of Altera, ON Semiconductor\u2019s acquisition of Fairchild, NXP Semiconductors\u2019s acquisition of Freescale Semiconductor, Avago Technologies\u2019s acquisition of Broadcom, Infineon\u2019s acquisition of Cypress, NXP Semiconductors\u2019s acquisition of Marvell\u2019s Wi-Fi Connectivity Business, NVIDIA\u2019s acquisition of ARM Limited, Analog Devices\u2019s acquisition of Maxim Integrated Products, AMD\u2019s acquisition of Xilinx, Broadcom\u2019s acquisition of VMware, Silver Lake\u2019s acquisition of Altera, and Qualcomm\u2019s acquisition of Alphawave Semi."
+   ]
+  },
+  {
+   "counterparty": "NXPI",
+   "sentences": [
+    "Examples of mergers and acquisitions by and among semiconductor design companies, integrated device and chips manufacturers, and software business providers include Intel\u2019s acquisition of Altera, ON Semiconductor\u2019s acquisition of Fairchild, NXP Semiconductors\u2019s acquisition of Freescale Semiconductor, Avago Technologies\u2019s acquisition of Broadcom, Infineon\u2019s acquisition of Cypress, NXP Semiconductors\u2019s acquisition of Marvell\u2019s Wi-Fi Connectivity Business, NVIDIA\u2019s acquisition of ARM Limited, Analog Devices\u2019s acquisition of Maxim Integrated Products, AMD\u2019s acquisition of Xilinx, Broadcom\u2019s acquisition of VMware, Silver Lake\u2019s acquisition of Altera, and Qualcomm\u2019s acquisition of Alphawave Semi.",
+    "Equity Interests Transfer Agreement dated August 6, 2007 by and among NXP B.V., NXP Semiconductors Suzhou Ltd. and J&R Holding Limited relating to our acquisition of 60% of ASEN, our joint venture with NXP Semiconductors (incorporated by reference to Exhibit 4(j) to our annual report on Form 20-F (File No. 001-16125) for the year ended December 31, 2008 filed on June 24, 2009)."
+   ]
+  },
+  {
+   "counterparty": "ON",
+   "sentences": [
+    "Examples of mergers and acquisitions by and among semiconductor design companies, integrated device and chips manufacturers, and software business providers include Intel\u2019s acquisition of Altera, ON Semiconductor\u2019s acquisition of Fairchild, NXP Semiconductors\u2019s acquisition of Freescale Semiconductor, Avago Technologies\u2019s acquisition of Broadcom, Infineon\u2019s acquisition of Cypress, NXP Semiconductors\u2019s acquisition of Marvell\u2019s Wi-Fi Connectivity Business, NVIDIA\u2019s acquisition of ARM Limited, Analog Devices\u2019s acquisition of Maxim Integrated Products, AMD\u2019s acquisition of Xilinx, Broadcom\u2019s acquisition of VMware, Silver Lake\u2019s acquisition of Altera, and Qualcomm\u2019s acquisition of Alphawave Semi."
+   ]
+  },
+  {
+   "counterparty": "QCOM",
+   "sentences": [
+    "Examples of mergers and acquisitions by and among semiconductor design companies, integrated device and chips manufacturers, and software business providers include Intel\u2019s acquisition of Altera, ON Semiconductor\u2019s acquisition of Fairchild, NXP Semiconductors\u2019s acquisition of Freescale Semiconductor, Avago Technologies\u2019s acquisition of Broadcom, Infineon\u2019s acquisition of Cypress, NXP Semiconductors\u2019s acquisition of Marvell\u2019s Wi-Fi Connectivity Business, NVIDIA\u2019s acquisition of ARM Limited, Analog Devices\u2019s acquisition of Maxim Integrated Products, AMD\u2019s acquisition of Xilinx, Broadcom\u2019s acquisition of VMware, Silver Lake\u2019s acquisition of Altera, and Qualcomm\u2019s acquisition of Alphawave Semi."
+   ]
+  },
+  {
+   "counterparty": "TEL",
+   "sentences": [
+    "We purchase our packaging equipment from major international manufacturers, including All Ring Tech Co., Ltd., Marketech lnternational Corp., Grand Process Technology Corporation, Tokyo Electron Limited, and Lam Research Corporation.",
+    "We purchase testers from major international manufacturers, primarily Teradyne, Inc., Tokyo Electron Limited, and Advantest Corporation."
+   ]
+  },
+  {
+   "counterparty": "TER",
+   "sentences": [
+    "We purchase testers from major international manufacturers, primarily Teradyne, Inc., Tokyo Electron Limited, and Advantest Corporation."
+   ]
+  },
+  {
+   "counterparty": "TSM",
+   "sentences": [
+    "Since 1997, we have maintained a strategic alliance with Taiwan Semiconductor Manufacturing Company Limited, or TSMC, one of the largest dedicated semiconductor foundries in the world.",
+    "TSMC designates us as its non-exclusive preferred provider of packaging and testing services for semiconductors manufactured by TSMC.",
+    "our long-term relationships with providers of complementary semiconductor manufacturing services, including our strategic alliance with TSMC.",
+    "Since 1997, we have maintained a strategic alliance with TSMC, which designates us as their non-exclusive preferred provider of packaging and testing services for semiconductors manufactured by TSMC.",
+    "Through our strategic alliance with and close geographic proximity to TSMC, we are able to offer our customers a total semiconductor manufacturing solution that includes access to foundry services in addition to our packaging, testing, and direct shipment services."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "The U.S. government has also enacted trade measures, including licensing requirements on exporting certain advanced computing and semiconductor manufacturing items, as well as AI-related items to the P.R.C. or other designated countries."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "One customer (including other customers for whom OEM services were provided on its behalf) accounted for more than 10.0% of our operating revenues in 2023, 2024, and 2025.",
+  "As of December 31, 2024 and 2025, the Group\u2019s ten largest customers accounted for 47% and 50% of trade receivables, respectively.",
+  "single customer accounted for 10% or more of the total operating revenues of the Group for the years ended December 31, 2023, 2024 and 2025."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm"
+}

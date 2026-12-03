@@ -1,0 +1,104 @@
+{
+ "id": "CCJ",
+ "name": "Cameco",
+ "cik": 1009001,
+ "annual": {
+  "form": "40-F",
+  "accession": "0001193125-26-116229",
+  "filingDate": "2026-03-19",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "d34605d40f.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 10301282000.0,
+   "end": "2025-12-31",
+   "unit": "CAD",
+   "tag": "ifrs-full:Assets",
+   "accession": "0001193125-26-116229",
+   "form": "40-F",
+   "filed": "2026-03-19"
+  },
+  "equity": {
+   "value": 6903363000.0,
+   "end": "2025-12-31",
+   "unit": "CAD",
+   "tag": "ifrs-full:EquityAttributableToOwnersOfParent",
+   "accession": "0001193125-26-116229",
+   "form": "40-F",
+   "filed": "2026-03-19"
+  },
+  "revenue": {
+   "value": 3481933000.0,
+   "end": "2025-12-31",
+   "unit": "CAD",
+   "tag": "ifrs-full:Revenue",
+   "accession": "0001193125-26-116229",
+   "form": "40-F",
+   "filed": "2026-03-19"
+  },
+  "cost_of_revenue": {
+   "value": 2511660000.0,
+   "end": "2025-12-31",
+   "unit": "CAD",
+   "tag": "ifrs-full:CostOfSales",
+   "accession": "0001193125-26-116229",
+   "form": "40-F",
+   "filed": "2026-03-19"
+  },
+  "operating_income": {
+   "value": 618142000.0,
+   "end": "2025-12-31",
+   "unit": "CAD",
+   "tag": "ifrs-full:ProfitLossFromOperatingActivities",
+   "accession": "0001193125-26-116229",
+   "form": "40-F",
+   "filed": "2026-03-19"
+  },
+  "cash": {
+   "value": 1114860000.0,
+   "end": "2025-12-31",
+   "unit": "CAD",
+   "tag": "ifrs-full:CashAndCashEquivalents",
+   "accession": "0001193125-26-116229",
+   "form": "40-F",
+   "filed": "2026-03-19"
+  },
+  "short_term_investments": null,
+  "long_term_debt": null,
+  "current_debt": null,
+  "inventory": {
+   "value": 843989000.0,
+   "end": "2025-12-31",
+   "unit": "CAD",
+   "tag": "ifrs-full:Inventories",
+   "accession": "0001193125-26-116229",
+   "form": "40-F",
+   "filed": "2026-03-19"
+  },
+  "receivables": {
+   "value": 360312000.0,
+   "end": "2025-12-31",
+   "unit": "CAD",
+   "tag": "ifrs-full:TradeAndOtherCurrentReceivables",
+   "accession": "0001193125-26-116229",
+   "form": "40-F",
+   "filed": "2026-03-19"
+  },
+  "current_liabilities": {
+   "value": 1070186000.0,
+   "end": "2025-12-31",
+   "unit": "CAD",
+   "tag": "ifrs-full:CurrentLiabilities",
+   "accession": "0001193125-26-116229",
+   "form": "40-F",
+   "filed": "2026-03-19"
+  }
+ },
+ "concentrations": [],
+ "candidates": [],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526116229/d34605d40f.htm"
+}

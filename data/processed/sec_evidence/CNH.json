@@ -1,0 +1,104 @@
+{
+ "id": "CNH",
+ "name": "CNH Industrial",
+ "cik": 1567094,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001567094-26-000006",
+  "filingDate": "2026-02-26",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "cnhi-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 42747000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001567094-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "equity": {
+   "value": 7772000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+   "accession": "0001567094-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "revenue": {
+   "value": 18095000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001567094-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "cost_of_revenue": {
+   "value": 12389000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001567094-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "operating_income": {
+   "value": 1663000000.0,
+   "end": "2017-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-19-002353",
+   "form": "20-F",
+   "filed": "2019-03-01"
+  },
+  "cash": {
+   "value": 2578000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001567094-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 50000000.0,
+   "end": "2015-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001564590-17-003197",
+   "form": "20-F",
+   "filed": "2017-03-02"
+  },
+  "current_debt": null,
+  "inventory": {
+   "value": 4651000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001567094-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "receivables": null,
+  "current_liabilities": null
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Credit Agreement, dated April 19, 2024, by and among CNH Industrial N.V., Citibank Europe PLC, UK Branch, as Facility Agent, and the banks listed therein (Previously filed as Exhibit 10.9 to the Annual Report on Form 10-K for the year ended December 31, 2024 and incorporated herein by reference)",
+    "Extension Letter Agreement, dated March 24, 2024, to the Credit Agreement dated April 19, 2024, by and between CNH Industrial N.V., Citibank Europe plc, UK Branch, as Facility Agent, and the banks listed therein (Previously filed as Exhibit 10.1 to the report on Form 8-K of the registrant on March 28, 2025 (File No. 001-36085) and incorporated herein by reference)"
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1567094/000156709426000006/cnhi-20251231.htm"
+}

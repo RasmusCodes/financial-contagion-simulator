@@ -1,0 +1,259 @@
+{
+ "id": "SANM",
+ "name": "Sanmina",
+ "cik": 897723,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000897723-26-000048",
+  "filingDate": "2026-11-17",
+  "reportDate": "2026-10-03",
+  "primaryDocument": "sanm-20261003.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 10739730000.0,
+   "end": "2026-10-03",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000897723-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  },
+  "equity": {
+   "value": 1861269000.0,
+   "end": "2022-10-01",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000897723-22-000029",
+   "form": "10-K",
+   "filed": "2022-11-10"
+  },
+  "revenue": {
+   "value": 7890475000.0,
+   "end": "2022-10-01",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000897723-22-000029",
+   "form": "10-K",
+   "filed": "2022-11-10"
+  },
+  "cost_of_revenue": {
+   "value": 13130234000.0,
+   "end": "2026-10-03",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000897723-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  },
+  "operating_income": {
+   "value": 681517000.0,
+   "end": "2026-10-03",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000897723-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  },
+  "cash": {
+   "value": 1675641000.0,
+   "end": "2026-10-03",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000897723-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 1915528000.0,
+   "end": "2026-10-03",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000897723-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  },
+  "current_debt": {
+   "value": 172000000.0,
+   "end": "2026-10-03",
+   "unit": "USD",
+   "tag": "us-gaap:DebtCurrent",
+   "accession": "0000897723-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  },
+  "inventory": {
+   "value": 3609268000.0,
+   "end": "2026-10-03",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000897723-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  },
+  "receivables": {
+   "value": 1001543000.0,
+   "end": "2012-09-29",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000897723-12-000027",
+   "form": "10-K",
+   "filed": "2012-11-21"
+  },
+  "current_liabilities": {
+   "value": 5322857000.0,
+   "end": "2026-10-03",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000897723-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.167,
+   "end": "2026-10-03",
+   "customer": "sanm:CustomerAMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.10099999999999999,
+   "end": "2026-10-03",
+   "customer": "sanm:CustomerBMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.10099999999999999,
+   "end": "2025-09-27",
+   "customer": "sanm:CustomerCMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.10099999999999999,
+   "end": "2024-09-28",
+   "customer": "sanm:CustomerDMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AMD",
+   "sentences": [
+    "As part of the ZT acquisition, we entered into a strategic relationship with AMD to be its preferred NPI manufacturing partner for AMD\u2019s rack and cluster-scale AI solutions.",
+    "For example, in October 2025, we acquired the data center infrastructure manufacturing business of ZT Systems from Advanced Micro Devices, Inc., and in October 2022, we entered into a joint venture with a wholly owned subsidiary of Reliance Strategic Business Ventures Limited.",
+    "As mentioned above, in connection with the ZT Acquisition, we entered into a strategic relationship with AMD to become the preferred NPI manufacturing partner for AMD\u2019s rack and cluster-scale AI solutions.",
+    "(\u201cZT Systems\u201d) and our related initiative with AMD; expected restructuring costs and benefits; the adequacy of our current liquidity and the availability of additional sources of liquidity; the potential impact of any future pandemics on our business, results of operations and financial condition; the potential impact of supply chain shortages and inflation on our business; the future impact of tariffs, export controls and evolving trade policies on our business; future tax rates and tax policies and our expectations concerning developments in the audit by the Internal Revenue Service (\u201cIRS\u201d) of certain tax returns filed by us, including the potential impact of the IRS revenue agent\u2019s report received by us in November 2023; the expected impact of accounting pronouncements not yet adopted; future repurchases of our common stock; our expectations or beliefs; and assumptions underlying any of the foregoing.",
+    "On October 27, 2025 (the \u201cClosing Date\u201d), we acquired the data center infrastructure manufacturing business, excluding certain research and development functions, of ZT Systems, from AMD Design, LLC, a wholly owned subsidiary of Advanced Micro Devices, Inc (\u201cAMD\u201d) for an aggregate consideration of $1.62 billion consisting of cash of $1.356 billion, net of $295 million cash acquired, and 1,151,052 shares of our common stock valued at $155 million, which we released out of treasury stock, plus $450 million contingent cash consideration upon the achievement of certain gross profit and revenue metrics during the three-year period following the Closing Date (the \u201cZT Acquisition\u201d).",
+    "On June 6, 2025, the Company amended the Existing Credit Facility to permit the acquisition of ZT Systems (the \u201cZT Acquisition\u201d) from AMD."
+   ]
+  },
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Credit Agreement dated as of July 29, 2025 among Sanmina Corporation, certain subsidiaries of Sanmina Corporation designated therein, Bank of America, N.A. and the other lenders party thereto.",
+    "Amendment No. 1 dated as of October 20, 2025 to Credit Agreement dated as of July 29, 2025 among Sanmina Corporation, certain subsidiaries of Sanmina Corporation designated therein, Bank of America, N.A. and the other lenders party thereto.",
+    "Amendment No. 2 dated as of October 27, 2025 to Credit Agreement dated as of July 29, 2025 among Sanmina Corporation, certain subsidiaries of Sanmina Corporation designated therein, Bank of America, N.A. and the other lenders party thereto.",
+    "Amendment No. 3 dated as of May 27, 2026 to Credit Agreement dated as of July 29, 2025 among Sanmina Corporation, certain subsidiaries of Sanmina Corporation designated therein, Bank of America, N.A. and the other lenders party thereto."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "SCI\u2019s customers include U.S. government agencies, U.S. allies and major defense and aerospace prime contractors.",
+    "We must also comply with regulations relating to the award, administration and performance of U.S. government contracts and subcontracts with respect to our defense business, including regulations that govern price negotiations, cost accounting standards, procurement practices, termination at the election of the government and many other aspects of performance under government contracts and subcontracts.",
+    "Should we be found to have violated one or more of such regulations, we could become subject to civil damages (which in some cases can be trebled) or criminal penalties and administrative sanctions, including fines, penalties, appointment of government monitors, termination of our government contracts and, ultimately, debarment from doing further business with the U.S. government.",
+    "We are subject to a number of laws and regulations relating to the export of U.S. technology, anti-corruption and the award, administration and performance of U.S. government contracts and subcontracts.",
+    "Should we be found to have violated one or more government contracting laws or regulations, we could become subject to civil damages (which in some cases could be trebled) or criminal penalties and administrative sanctions, including appointment of government monitors, termination of our government contracts and, ultimately, debarment from doing further business with the U.S. government.",
+    "If we and our cloud infrastructure vendors are not successful in preventing such outages and cyberattacks, our operations could be disrupted, we could incur losses, including losses relating to claims by our customers, employees or privacy regulators relating to loss of personal or confidential business information, the willingness of customers to do business with us may be damaged and, in the case of our defense business, we could be barred from future participation in U.S. government programs."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Sales to our ten largest customers represented 63% of our net sales in 2026.",
+  "In fiscal 2025 and 2024, a different single customer represented 10.1% of our net sales in each respective year.",
+  "Two customers each represented 10% or more of the Company\u2019s gross accounts receivable as of October 3, 2026 and September 27, 2025."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0000897723-26-000044",
+   "filingDate": "2026-11-09",
+   "items": "2.02,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/897723/000089772326000044/sanm-20261027.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "As previously disclosed, on July 29, 2025, the Company entered into a senior secured credit agreement with Bank of America, N.A., as administrative agent, and the lenders and other parties thereto (as amended from time to time, including by Amendment No. 1, dated as of October 20, 2025, Amendment No. 2, dated as of October 27, 2025, Amendment No. 3, dated as of May 27, 2026 and Amendment No. 4, dated as of October 19, 2026, the \u201cCredit Agreement\u201d).",
+      "On October 27, 2026, the Company, Bank of America, N.A., as administrative agent, and the lenders and other parties thereto entered into Amendment No. 5 to the Credit Agreement (\u201cAmendment No. 5\u201d and the Credit Agreement as amended by Amendment No. 5, the \u201cAmended Credit Agreement\u201d)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-25-104927",
+   "filingDate": "2025-10-31",
+   "items": "1.01,1.02,2.01,2.03,3.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/897723/000110465925104927/tm2529655d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "AMD",
+     "sentences": [
+      "Systems\u201d) and its subsidiaries from AMD Design, LLC pursuant to that certain Equity Purchase Agreement, dated May 18, 2025"
+     ]
+    },
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "2022, by and among the Company, the lenders party thereto, and Bank of America, N.A., as administrative agent, has been refinanced in"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-25-071964",
+   "filingDate": "2025-07-30",
+   "items": "1.01,2.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/897723/000110465925071964/tm2522057d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "initial borrower, one of its subsidiaries named therein as a guarantor, Bank of America, N.A., as administrative agent (in such capacity,",
+      "Loan Agreement\u201d), by and among the Company, the lenders party thereto, and Bank of America, N.A., as administrative agent, remains"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-25-050437",
+   "filingDate": "2025-05-19",
+   "items": "1.01,3.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/897723/000110465925050437/tm2515499d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "AMD",
+     "sentences": [
+      "\u201cAgreement\u201d) with Advanced Micro Devices, Inc.",
+      "and execute a series of commercial agreements with AMD, including arrangements related to design services, datacenter support and manufacturing,"
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm"
+}

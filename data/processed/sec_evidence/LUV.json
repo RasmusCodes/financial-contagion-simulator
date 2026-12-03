@@ -1,0 +1,202 @@
+{
+ "id": "LUV",
+ "name": "Southwest Airlines",
+ "cik": 92380,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000092380-26-000004",
+  "filingDate": "2026-02-05",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "luv-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 29061000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000092380-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  },
+  "equity": {
+   "value": 7981000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000092380-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  },
+  "revenue": {
+   "value": 21171000000.0,
+   "end": "2017-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000092380-18-000031",
+   "form": "10-K",
+   "filed": "2018-02-07"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 428000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000092380-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  },
+  "cash": {
+   "value": 3231000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000092380-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  },
+  "short_term_investments": {
+   "value": 0.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000092380-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  },
+  "long_term_debt": {
+   "value": 2883000000.0,
+   "end": "2012-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001193125-13-041608",
+   "form": "10-K",
+   "filed": "2013-02-07"
+  },
+  "current_debt": {
+   "value": 271000000.0,
+   "end": "2012-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001193125-13-041608",
+   "form": "10-K",
+   "filed": "2013-02-07"
+  },
+  "inventory": null,
+  "receivables": {
+   "value": 98000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000092380-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  },
+  "current_liabilities": {
+   "value": 10921000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000092380-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-05"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.84,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:WorkforceSubjectToCollectiveBargainingArrangementsMember",
+   "risk_type": "us-gaap:UnionizedEmployeesConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AER",
+   "sentences": [
+    "In first quarter 2023, the Company completed the purchase of eight -700 aircraft from an aircraft sale agreement with AerCap Ireland Limited (\u201cAerCap\u201d) to purchase a total of 39 -700 aircraft, all of which were already in the Company's fleet under finance lease terms."
+   ]
+  },
+  {
+   "counterparty": "BA",
+   "sentences": [
+    "In the second and fourth quarters of 2025, the Company entered into supplemental agreements (the \u201cSupplements\u201d) to its purchase agreement with The Boeing Company (\u201cBoeing\u201d) relating to the Company's purchase of -8 and Boeing 737-7 (\"-7\", and, together with -8, the \"MAX aircraft\").",
+    "For further information regarding the Company\u2019s aircraft contractual order book see \u201cProperties\u201d and \u201cManagement\u2019s Discussion and Analysis of Financial Condition and Results of Operations.\u201d The delivery schedule for the -7 is dependent on the Federal Aviation Administration (\u201cFAA\u201d) issuing required certifications and approvals to Boeing and the Company.",
+    "\u2022The Company is currently dependent on Boeing as the sole manufacturer of the Company\u2019s aircraft.",
+    "The Company is currently dependent on Boeing as the sole manufacturer of the Company's aircraft.",
+    "Boeing has in the past, and may continue to, experience delays in fulfilling its commitments with regards to delivery of the -8 to the Company as a result of manufacturing challenges.",
+    "Further, the Company\u2019s contractual delivery schedule for the -7 is dependent on the FAA issuing required certifications and approvals to Boeing and the Company."
+   ]
+  },
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "$1,000,000,000 Revolving Credit Facility Agreement among the Company, the Banks party thereto, Barclays Bank PLC, as Syndication Agent, Bank of America, N.A., BNP Paribas, Goldman Sachs Bank USA, Morgan Stanley Senior Funding, Inc., U.S."
+   ]
+  },
+  {
+   "counterparty": "BCS",
+   "sentences": [
+    "$1,000,000,000 Revolving Credit Facility Agreement among the Company, the Banks party thereto, Barclays Bank PLC, as Syndication Agent, Bank of America, N.A., BNP Paribas, Goldman Sachs Bank USA, Morgan Stanley Senior Funding, Inc., U.S."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "First Amendment to Revolving Credit Facility Agreement dated as of August 3, 2016, among Southwest Airlines Co., the banks party thereto, JPMorgan Chase Bank, N.A., as Paying Agent and Collateral Agent, and JPMorgan Chase Bank, N.A. and Citibank, N.A., as Co-Administrative Agents, dated as of March 30, 2020 (incorporated by reference to Exhibit 10.3 to the Company's Quarterly Report on Form 10-Q for the quarter ended March 31, 2020 (File No. 1-7259)).",
+    "Second Amendment to Revolving Credit Facility Agreement dated as of August 3, 2016, as amended by the First Amendment dated as of March 30, 2020, among Southwest Airlines Co., the banks party thereto, JP Morgan Chase Bank, N.A., as Paying Agent and Collateral Agent, and JPMorgan Chase Bank, N.A., and Citibank, N.A., as Co-Administrative Agents, dated as of November 23, 2020 (incorporated by reference to Exhibit 10.16 to the Company's Annual Report on Form 10-K for the year ended December 31, 2020 (File No. 1-7259)).",
+    "Third Amendment to Revolving Credit Facility Agreement dated as of August 3, 2016, as amended by the First Amendment dated as of March 30, 2020, and the Second Amendment dated as of November 23, 2020, among Southwest Airlines Co., the banks party thereto, JPMorgan Chase Bank, N.A., as Paying Agent and Collateral Agent, and JPMorgan Chase Bank, N.A. and Citibank, N.A., as Co-Administrative Agents, dated as of July 28, 2021 (incorporated by reference to Exhibit 10.1 to the Company's Quarterly Report on Form 10-Q for the quarter ended September 30, 2021 (File No. 1-7259)).",
+    "Fourth Amendment to Revolving Credit Facility Agreement dated as of August 3, 2016, as amended by the First Amendment dated as of March 30, 2020, the Second Amendment dated as of November 23, 2020, and the Third Amendment dated as of July 28, 2021, among Southwest Airlines Co., the banks party thereto, JPMorgan Chase Bank, N.A., as Paying Agent and Collateral Agent, and JPMorgan Chase Bank N.A. and Citibank, N.A., as Co-Administrative Agents, dated as of July 19, 2022 (incorporated by reference to Exhibit 10.1 to the Company's Quarterly Report on Form 10-Q for the quarter ended September 30, 2022 (File No. 1-7259)).",
+    "Fifth Amendment to Revolving Credit Facility Agreement dated as of August 3, 2016, as amended by the First Amendment dated as of March 30, 2020, the Second Amendment dated as of November 23, 2020, the Third Amendment dated as of July 28, 2021, and the Fourth Amendment dated as of July 19, 2022, among Southwest Airlines Co., the banks party thereto, JPMorgan Chase Bank, N.A., as Paying Agent, Wells Fargo Bank, N.A., as Documentation Agent, and JPMorgan Chase Bank N.A. and Citibank, N.A., as Co-Administrative Agents, dated as of August 4, 2023 (incorporated by reference to Exhibit 10.1 to the Company's Quarterly Report on Form 10-Q for the quarter ended September 30, 2023 (File No. 1-7259))."
+   ]
+  },
+  {
+   "counterparty": "GOOGL",
+   "sentences": [
+    "\u2022Marketing & Distribution Evolution: In order to attract new Customers and reach them where they are performing travel searches today, Southwest expanded into new channels such as Expedia, Priceline, Google Flights, Kayak, and Skyscanner to broaden its Customer base and begin to engage them in its loyalty program."
+   ]
+  },
+  {
+   "counterparty": "GS",
+   "sentences": [
+    "$1,000,000,000 Revolving Credit Facility Agreement among the Company, the Banks party thereto, Barclays Bank PLC, as Syndication Agent, Bank of America, N.A., BNP Paribas, Goldman Sachs Bank USA, Morgan Stanley Senior Funding, Inc., U.S."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "\u2022Amended its co-brand credit card agreement with JPMorgan Chase Bank, N.A.",
+    "In 2025, the Company reached an amended co-brand agreement with JPMorgan Chase Bank USA, N.A.",
+    "First Amendment to Revolving Credit Facility Agreement dated as of August 3, 2016, among Southwest Airlines Co., the banks party thereto, JPMorgan Chase Bank, N.A., as Paying Agent and Collateral Agent, and JPMorgan Chase Bank, N.A. and Citibank, N.A., as Co-Administrative Agents, dated as of March 30, 2020 (incorporated by reference to Exhibit 10.3 to the Company's Quarterly Report on Form 10-Q for the quarter ended March 31, 2020 (File No. 1-7259)).",
+    "Second Amendment to Revolving Credit Facility Agreement dated as of August 3, 2016, as amended by the First Amendment dated as of March 30, 2020, among Southwest Airlines Co., the banks party thereto, JP Morgan Chase Bank, N.A., as Paying Agent and Collateral Agent, and JPMorgan Chase Bank, N.A., and Citibank, N.A., as Co-Administrative Agents, dated as of November 23, 2020 (incorporated by reference to Exhibit 10.16 to the Company's Annual Report on Form 10-K for the year ended December 31, 2020 (File No. 1-7259)).",
+    "Third Amendment to Revolving Credit Facility Agreement dated as of August 3, 2016, as amended by the First Amendment dated as of March 30, 2020, and the Second Amendment dated as of November 23, 2020, among Southwest Airlines Co., the banks party thereto, JPMorgan Chase Bank, N.A., as Paying Agent and Collateral Agent, and JPMorgan Chase Bank, N.A. and Citibank, N.A., as Co-Administrative Agents, dated as of July 28, 2021 (incorporated by reference to Exhibit 10.1 to the Company's Quarterly Report on Form 10-Q for the quarter ended September 30, 2021 (File No. 1-7259)).",
+    "Fourth Amendment to Revolving Credit Facility Agreement dated as of August 3, 2016, as amended by the First Amendment dated as of March 30, 2020, the Second Amendment dated as of November 23, 2020, and the Third Amendment dated as of July 28, 2021, among Southwest Airlines Co., the banks party thereto, JPMorgan Chase Bank, N.A., as Paying Agent and Collateral Agent, and JPMorgan Chase Bank N.A. and Citibank, N.A., as Co-Administrative Agents, dated as of July 19, 2022 (incorporated by reference to Exhibit 10.1 to the Company's Quarterly Report on Form 10-Q for the quarter ended September 30, 2022 (File No. 1-7259))."
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "$1,000,000,000 Revolving Credit Facility Agreement among the Company, the Banks party thereto, Barclays Bank PLC, as Syndication Agent, Bank of America, N.A., BNP Paribas, Goldman Sachs Bank USA, Morgan Stanley Senior Funding, Inc., U.S."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "The airline industry has also been particularly susceptible to detrimental events such as U.S. government shutdowns, economic recessions, jet fuel price volatility, unscheduled maintenance disruptions, outbreaks of disease and/or pandemics, supply chain challenges, acts of terrorism or war, geopolitical unrest, severe weather, and natural disasters."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "Fifth Amendment to Revolving Credit Facility Agreement dated as of August 3, 2016, as amended by the First Amendment dated as of March 30, 2020, the Second Amendment dated as of November 23, 2020, the Third Amendment dated as of July 28, 2021, and the Fourth Amendment dated as of July 19, 2022, among Southwest Airlines Co., the banks party thereto, JPMorgan Chase Bank, N.A., as Paying Agent, Wells Fargo Bank, N.A., as Documentation Agent, and JPMorgan Chase Bank N.A. and Citibank, N.A., as Co-Administrative Agents, dated as of August 4, 2023 (incorporated by reference to Exhibit 10.1 to the Company's Quarterly Report on Form 10-Q for the quarter ended September 30, 2023 (File No. 1-7259))."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/luv-20251231.htm"
+}

@@ -1,0 +1,3 @@
+source,target,type,reason
+CSCO,SPR,ownership,"wrong entity: Cisco's 2024 8-K is about Splunk; its merger subsidiary was named Spirit Merger Corp (not Spirit AeroSystems)"
+GE,AER,equity_holding,"not evidence of a current holding: the quote is a gain/loss table label for a past investment"

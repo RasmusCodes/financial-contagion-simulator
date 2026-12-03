@@ -1,0 +1,244 @@
+{
+ "id": "MTZ",
+ "name": "MasTec",
+ "cik": 15615,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000015615-26-000020",
+  "filingDate": "2026-02-26",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "mtz-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 9923542000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000015615-26-000020",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "equity": {
+   "value": 3259309000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000015615-26-000020",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "revenue": {
+   "value": 14299171000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000015615-26-000020",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "cost_of_revenue": null,
+  "operating_income": null,
+  "cash": {
+   "value": 396030000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000015615-26-000020",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 494900000.0,
+   "end": "2011-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001193125-12-089522",
+   "form": "10-K",
+   "filed": "2012-02-29"
+  },
+  "current_debt": {
+   "value": 34191000.0,
+   "end": "2011-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:DebtCurrent",
+   "accession": "0001193125-12-089522",
+   "form": "10-K",
+   "filed": "2012-02-29"
+  },
+  "inventory": {
+   "value": 112465000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000015615-26-000020",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "receivables": {
+   "value": 1540263000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000015615-26-000020",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "current_liabilities": {
+   "value": 3271045000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000015615-26-000020",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.44,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "mtz:MasterServiceAndOtherServiceAgreementsMember"
+   }
+  },
+  {
+   "value": 0.41000000000000003,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "mtz:MasterServiceAndOtherServiceAgreementsMember"
+   }
+  },
+  {
+   "value": 0.4,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "mtz:MasterServiceAndOtherServiceAgreementsMember"
+   }
+  },
+  {
+   "value": 0.01,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "mtz:MasterServiceAndOtherServiceAgreementsMember",
+    "TimingOfTransferOfGoodOrServiceAxis": "us-gaap:TransferredAtPointInTimeMember"
+   }
+  },
+  {
+   "value": 0.02,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "mtz:MasterServiceAndOtherServiceAgreementsMember",
+    "TimingOfTransferOfGoodOrServiceAxis": "us-gaap:TransferredAtPointInTimeMember"
+   }
+  },
+  {
+   "value": 0.01,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:NonUsMember"
+   }
+  },
+  {
+   "value": 0.1,
+   "end": "2025-12-31",
+   "customer": "mtz:ATTMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.13,
+   "end": "2024-12-31",
+   "customer": "mtz:GovernmentTransactionsMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2023-12-31",
+   "customer": "mtz:GovernmentTransactionsMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.1,
+   "end": "2025-12-31",
+   "customer": "mtz:OneCustomerMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.34,
+   "end": "2025-12-31",
+   "customer": "mtz:TenLargestCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.35000000000000003,
+   "end": "2024-12-31",
+   "customer": "mtz:TenLargestCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.38,
+   "end": "2023-12-31",
+   "customer": "mtz:TenLargestCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AAPL",
+   "sentences": [
+    "Employment Agreement, effective as of January 1, 2010, between MasTec, Inc. and Robert Apple, filed as Exhibit 10.2 to our Current Report on Form 8-K filed with the SEC on January 28, 2010 and incorporated by reference herein.",
+    "First Amendment to the Employment Agreement between MasTec, Inc. and Robert Apple, dated March 31, 2014, filed as Exhibit 10.4 to our Current Report on Form 8-K filed with the SEC on April 4, 2014 and incorporated by reference herein."
+   ]
+  },
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "The Base Rate equals the highest of (i) the Federal Funds Rate, as defined in the Credit Facility, plus 0.50%, (ii) Bank of America\u2019s prime rate, and (iii) Term SOFR plus 1.00%.",
+    "Amended and Restated Credit Agreement, dated as of June 26, 2025, by and among MasTec, Inc. and MasTec North America, Inc. as Borrowers, Bank of America, N.A., as Administrative Agent, Swing Line Lender and L/C Issuer, and the other lenders party thereto, filed as Exhibit 10.1 to our Current Report on Form 8-K filed with the SEC on June 27, 2025 and incorporated by reference herein.",
+    "Term Loan Agreement, dated as of June 26, 2025, by and among MasTec, Inc. and MasTec North America, Inc., as Borrowers, Bank of America, N.A., as Administrative Agent, and the other lenders party thereto, filed as Exhibit 10.2 to our Current Report on Form 8-K filed with the SEC on June 27, 2025 and incorporated by reference herein."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "As of each of December 31, 2025, 2024 and 2023, amounts due from customers from which foreign revenue was derived accounted for approximately 1% of the Company\u2019s consolidated net accounts receivable position, which is calculated as accounts receivable, net, less deferred revenue.",
+  "No customer represented greater than 10% of the Company\u2019s total consolidated revenue in either of the years ended December 31, 2024 and 2023.",
+  "As of December 31, 2025, one customer accounted for approximately 10% of the Company\u2019s consolidated net accounts receivable position, which is calculated as accounts receivable, net, less deferred revenue.",
+  "As of December 31, 2024, no customer represented greater than 10% of the Company\u2019s consolidated net accounts receivable position."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/15615/000001561526000020/mtz-20251231.htm"
+}

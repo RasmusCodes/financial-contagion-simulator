@@ -1,0 +1,102 @@
+{
+ "id": "PCAR",
+ "name": "PACCAR",
+ "cik": 75362,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001193125-26-057025",
+  "filingDate": "2026-02-18",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "pcar-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 44336200000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001193125-26-057025",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "equity": {
+   "value": 19264000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001193125-26-057025",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "revenue": {
+   "value": 28444800000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001193125-26-057025",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "cost_of_revenue": {
+   "value": 22736700000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001193125-26-057025",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "operating_income": null,
+  "cash": {
+   "value": 3435900000.0,
+   "end": "2018-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001564590-19-003670",
+   "form": "10-K",
+   "filed": "2019-02-21"
+  },
+  "short_term_investments": null,
+  "long_term_debt": null,
+  "current_debt": null,
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": null
+ },
+ "concentrations": [
+  {
+   "value": 0.05,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "AccountsNotesLoansAndFinancingReceivableByReceivableTypeAxis": "us-gaap:FinanceReceivablesMember",
+    "StatementBusinessSegmentsAxis": "pcar:FinancialServicesMember",
+    "RangeAxis": "srt:MaximumMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "CMI",
+   "sentences": [
+    "Engines not manufactured by the Company are purchased from Cummins Inc.",
+    "The Company has long-term agreements with Cummins, Eaton, ZF and Magna to provide for continuity of supply.",
+    "A loss of supply from Cummins, Eaton, ZF or Magna, and the resulting interruption in the production of trucks, would have a material effect on the Company\u2019s results.",
+    "Battery Manufacturing - PACCAR, Cummins, Daimler Trucks and EVE Energy have partnered to produce state-of-the-art commercial vehicle batteries in a 21-gigawatt hour (GWh) factory in Marshall County, Mississippi."
+   ]
+  },
+  {
+   "counterparty": "ETN",
+   "sentences": [
+    "The Company has long-term agreements with Cummins, Eaton, ZF and Magna to provide for continuity of supply.",
+    "A loss of supply from Cummins, Eaton, ZF or Magna, and the resulting interruption in the production of trucks, would have a material effect on the Company\u2019s results."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/75362/000119312526057025/pcar-20251231.htm"
+}

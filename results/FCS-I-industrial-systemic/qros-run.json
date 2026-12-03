@@ -1,0 +1,87 @@
+{
+ "schema": "qros.run-manifest/1",
+ "project": "financial-contagion-simulator",
+ "experiment": {
+  "name": "FCS-I-industrial-systemic",
+  "family": "descriptive",
+  "model": "fcsim",
+  "model_version": "fcsim-engine-1.0",
+  "tags": [
+   "descriptive"
+  ],
+  "notes": "Who is systemically important in the industrial networks?"
+ },
+ "code": {
+  "repo": "https://github.com/RasmusCodes/financial-contagion-simulator",
+  "language": "python",
+  "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+  "dirty": true,
+  "command": "python scripts/run_industrial_research.py",
+  "cwd": "."
+ },
+ "params": {
+  "grid": {
+   "lgd": [
+    0.4,
+    0.6,
+    0.8
+   ],
+   "horizon_years": [
+    0.25,
+    0.5
+   ],
+   "default_input_share": [
+    0.05,
+    0.15
+   ],
+   "default_criticality": [
+    0.3,
+    0.7
+   ]
+  }
+ },
+ "seed": null,
+ "data": [
+  {
+   "dataset": "curated_relationships",
+   "sha256": "269a68d98a2bf79050606837adac48e112b25a84ec7a98d82892a2d4b2cce180",
+   "source": "sec",
+   "knowledge_time": "2026-12-01T06:19:44Z"
+  },
+  {
+   "dataset": "sec_evidence_summary",
+   "sha256": "ad9b4be3b247d803f462eb8f6ad07beb9f196478308380f17cb4fd1d39810615",
+   "source": "sec",
+   "knowledge_time": "2026-12-01T01:09:23Z"
+  }
+ ],
+ "results": {
+  "metrics": {
+   "aerospace_rank_stability": 0.9808114035087719,
+   "ai_infra_rank_stability": 0.9487280563439503,
+   "datacenters_rank_stability": 0.9380390664637238,
+   "energy_rank_stability": 0.9634353741496599,
+   "industrial_rank_stability": 0.9931972789115645,
+   "semis_rank_stability": 0.9767033302780325
+  },
+  "meta": {
+   "verdict": "descriptive"
+  }
+ },
+ "artifacts": [
+  {
+   "name": "result",
+   "path": "result.json"
+  },
+  {
+   "name": "networks.csv",
+   "path": "networks.csv"
+  },
+  {
+   "name": "top_nodes.csv",
+   "path": "top_nodes.csv"
+  }
+ ],
+ "started_at": "2026-12-03T00:56:39Z",
+ "finished_at": "2026-12-03T00:56:39Z"
+}

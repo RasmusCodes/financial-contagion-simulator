@@ -1,0 +1,328 @@
+{
+ "id": "ALSN",
+ "name": "Allison Transmission",
+ "cik": 1411207,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001193125-26-065627",
+  "filingDate": "2026-02-24",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "alsn-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 6082000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001193125-26-065627",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "equity": {
+   "value": 1867000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001193125-26-065627",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "revenue": {
+   "value": 3010000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001193125-26-065627",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "cost_of_revenue": {
+   "value": 1547000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001193125-26-065627",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "operating_income": {
+   "value": 880000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001193125-26-065627",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "cash": {
+   "value": 1495000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001193125-26-065627",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 2885000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001193125-26-065627",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "current_debt": {
+   "value": 5000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001193125-26-065627",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "inventory": {
+   "value": 316000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001193125-26-065627",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "receivables": {
+   "value": 333000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001193125-26-065627",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "current_liabilities": {
+   "value": 460000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001193125-26-065627",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.76,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:NorthAmericaMember"
+   }
+  },
+  {
+   "value": 0.87,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:NumberOfEmployeesGeographicAreaMember",
+   "risk_type": "us-gaap:LaborForceConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.89,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:NumberOfEmployeesGeographicAreaMember",
+   "risk_type": "us-gaap:LaborForceConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.49,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:WorkforceSubjectToCollectiveBargainingArrangementsMember",
+   "risk_type": "us-gaap:UnionizedEmployeesConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.5,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:WorkforceSubjectToCollectiveBargainingArrangementsMember",
+   "risk_type": "us-gaap:UnionizedEmployeesConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.18,
+   "end": "2025-12-31",
+   "customer": "alsn:DaimlerAgMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.2,
+   "end": "2024-12-31",
+   "customer": "alsn:DaimlerAgMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.18,
+   "end": "2023-12-31",
+   "customer": "alsn:DaimlerAgMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2025-12-31",
+   "customer": "alsn:PACCARIncMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.13,
+   "end": "2024-12-31",
+   "customer": "alsn:PACCARIncMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2023-12-31",
+   "customer": "alsn:PACCARIncMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.1,
+   "end": "2025-12-31",
+   "customer": "alsn:TratonSeMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2024-12-31",
+   "customer": "alsn:TratonSeMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2023-12-31",
+   "customer": "alsn:TratonSeMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.14,
+   "end": "2025-12-31",
+   "customer": "alsn:DaimlerAgMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.2,
+   "end": "2024-12-31",
+   "customer": "alsn:DaimlerAgMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2025-12-31",
+   "customer": "alsn:TratonSeMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2024-12-31",
+   "customer": "alsn:TratonSeMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Second Amended and Restated Credit Agreement, dated as of March 29, 2019, among Allison Transmission Holdings, Inc., Allison Transmission, Inc., as Borrower, the several banks and other financial institutions or entities from time to time parties thereto as lenders and Citibank, N.A., as Administrative Agent (incorporated by reference to Exhibit 10.1 to the Registrant\u2019s Current Report on Form 8-K filed March 29, 2019)",
+    "Amendment No. 1 dated October 11, 2019, to the Second Amended and Restated Credit Agreement, dated as of March 29, 2019, among Allison Transmission Holdings, Inc., Allison Transmission, Inc., as Borrower, the several banks and other financial institutions or entities from time to time parties thereto as lenders, Citibank, N.A as Administrative Agent and as the 2019 refinancing term lender and the other agents and arrangers party thereto (incorporated by reference to Exhibit 10.1 to the Registrant\u2019s Current Report on Form 8-K filed October 15, 2019)",
+    "Amendment No. 2 dated as of November 19, 2020, by and among Allison Transmission Holdings, Inc., Allison Transmission, Inc., as Borrower, the several banks and other financial institutions party thereto, as 2020 Revolving Credit Lenders and Citibank, N.A., as Administrative Agent amending the Second Amended and Restated Credit Agreement, dated as of March 29, 2019, among Allison Transmission Holdings, Inc., Allison Transmission, Inc., the several banks and other financial institutions or entities from time to time parties thereto as lenders, Citibank, N.A., as Administrative Agent and Citicorp North America, Inc., as Collateral Agent (incorporated by reference to Exhibit 10.1 to the Registrant\u2019s Current Report on Form 8-K filed November 19, 2020)",
+    "Amendment No. 3 to Credit Agreement, dated February 28, 2023, by and among Allison Transmission Inc., Allison Transmission Holdings, Inc., and Citibank N.A., as administrative agent, to the Second Amended and Restated Credit Agreement, dated as of March 29, 2019, among Allison Transmission Holdings, Inc., Allison Transmission, Inc., as borrower, the several banks and other financial institutions or entities from time to time parties thereto as lenders and Citibank, N.A., as administrative agent (incorporated by reference to Exhibit 10.1 to the Registrant\u2019s Current Report on Form 8-K filed March 6, 2023)",
+    "Amendment No. 4 to Credit Agreement, dated March 13, 2024, by and among Allison Transmission Inc., Allison Transmission Holdings, Inc., and Citibank N.A., as administrative agent, to the Second Amended and Restated Credit Agreement, dated as of March 29, 2019, among Allison Transmission Holdings, Inc., Allison Transmission, Inc., as borrower, the several banks and other financial institutions or entities from time to time parties thereto as lenders and Citibank, N.A., as administrative agent (incorporated by reference to Exhibit 10.1 to the Registrant's Current Report on Form 8-K filed March 18, 2024)",
+    "Amendment No. 5 to Credit Agreement, dated as of January 2, 2026, by and among Allison Transmission Inc., Allison Transmission Holdings, Inc., and Citibank N.A., as administrative agent, to the Second Amended and Restated Credit Agreement, dated as of March 29, 2019, among Allison Transmission Holdings, Inc., Allison Transmission, Inc., as borrower, the several banks and other financial institutions or entities from time to time parties thereto as lenders and Citibank, N.A., as administrative agent (incorporated by reference to Exhibit 10.1 to the Registrant's Current Report on Form 8-K filed January 2, 2026)"
+   ]
+  },
+  {
+   "counterparty": "CAT",
+   "sentences": [
+    "Our primary competitors were Caterpillar, Danyang Winstar Auto Parts Co., Ltd., Twin Disc and manufacturers of electrified solutions in energy applications;",
+    "Our primary off-highway competitors for 2025 were Caterpillar, Volvo and Komatsu, all of which are vertically integrated manufacturers of off-highway mining vehicles, including the specific fully automatic transmission used in their mining"
+   ]
+  },
+  {
+   "counterparty": "F",
+   "sentences": [
+    "We often compete in this market against (i) independent manufacturers of manual transmissions, AMTs and electric hybrid and fully electric propulsion solutions, (ii) fully automatic transmissions manufactured by Ford Motor Company (\u201cFord\u201d), ZF Friedrichshafen AG (\u201cZF\u201d) and Driventic GmbH (\u201cDriventic\u201d) and (iii) vertically integrated OEMs in certain weight classes that use their own internally manufactured transmissions in certain vehicles."
+   ]
+  },
+  {
+   "counterparty": "GM",
+   "sentences": [
+    "General Motors Company (\u201cGM\u201d) has granted us an irrevocable, perpetual, royalty-free, worldwide license under a large number of U.S. and foreign patents and patent applications, as well as certain unpatented technology and know-how, to design, develop, manufacture, use and sell fully automatic transmissions and electric hybrid propulsion solutions for use in certain vocational vehicles, defense vehicles and off-road products."
+   ]
+  },
+  {
+   "counterparty": "PCAR",
+   "sentences": [
+    "Our top three customers, Daimler AG, PACCAR Inc. and Traton SE, accounted for approximately 18%, 11% and 10%, respectively, of our net sales during 2025."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "U.S. government contracts are subject to modification, curtailment or termination by the U.S. government without prior written notice, either for convenience or for default as a result of our failure to perform under the applicable contract.",
+    "Additionally, we cannot assign prime U.S. government contracts without the prior consent of the U.S. government contracting officer, and we are required to register with the Central Contractor Registration Database.",
+    "Furthermore, the U.S. government periodically audits our governmental contract costs, which could result in fines, penalties or adjustment of costs and prices under the contracts.",
+    "Of the available cash and cash equivalents, $1,361 million was deposited in operating accounts and $134 million was invested primarily in U.S. government backed securities and time deposits as of December 31, 2025, compared to $117 million deposited in operating accounts and $664 million invested primarily in U.S. government backed securities as of December 31, 2024.",
+    "Under the terms of certain previous U.S. government contracts, there were price reduction clauses and provisions for potential price reductions which were estimated at the time of sale based upon history and experience, and finalized after completion of U.S. government audits.",
+    "The Company\u2019s cash equivalents are invested in U.S. government backed securities and recorded at fair value in the Consolidated Balance Sheets."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "For the years ended December 31, 2025, 2024 and 2023, our top five OEM customers accounted for approximately 52%, 55% and 52% of our net sales, respectively.",
+  "Our top three customers, Daimler AG, PACCAR Inc. and Traton SE, accounted for approximately 18%, 11% and 10%, respectively, of our net sales during 2025.",
+  "Three customers accounted for 10% or more of the Company's net sales within the last three years presented.",
+  "Two customers accounted for 10% or more of the Company's outstanding accounts receivable within the last two years presented."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1411207/000119312526065627/alsn-20251231.htm"
+}

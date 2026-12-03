@@ -1,0 +1,524 @@
+{
+ "id": "CRWV",
+ "name": "CoreWeave",
+ "cik": 1769628,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001769628-26-000104",
+  "filingDate": "2026-03-02",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "crwv-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 49302000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001769628-26-000104",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  },
+  "equity": {
+   "value": 3335000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001769628-26-000104",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  },
+  "revenue": {
+   "value": 5131000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001769628-26-000104",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  },
+  "cost_of_revenue": {
+   "value": 1453000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001769628-26-000104",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  },
+  "operating_income": {
+   "value": -46000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001769628-26-000104",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  },
+  "cash": {
+   "value": 3127000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001769628-26-000104",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  },
+  "short_term_investments": {
+   "value": 34000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0001769628-26-000104",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  },
+  "long_term_debt": {
+   "value": 14665000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001769628-26-000104",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  },
+  "current_debt": {
+   "value": 6708000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001769628-26-000104",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  },
+  "inventory": null,
+  "receivables": {
+   "value": 3169000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001769628-26-000104",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  },
+  "current_liabilities": {
+   "value": 16440000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001769628-26-000104",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.67,
+   "end": "2025-12-31",
+   "customer": "crwv:CustomerAMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.62,
+   "end": "2024-12-31",
+   "customer": "crwv:CustomerAMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.35000000000000003,
+   "end": "2023-12-31",
+   "customer": "crwv:CustomerAMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.15,
+   "end": "2024-12-31",
+   "customer": "crwv:CustomerCMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.17,
+   "end": "2023-12-31",
+   "customer": "crwv:CustomerCMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.21,
+   "end": "2023-12-31",
+   "customer": "crwv:CustomerBMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.68,
+   "end": "2025-12-31",
+   "customer": "crwv:CustomerAMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2025-12-31",
+   "customer": "crwv:CustomerDMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.66,
+   "end": "2024-12-31",
+   "customer": "crwv:CustomerAMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.88,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "crwv:LongLivedAssetsBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.9,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "crwv:LongLivedAssetsBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AMD",
+   "sentences": [
+    "CoreWeave clusters also use cutting edge CPUs, including AMD and Intel chips, to power compute-intensive projects and to help our customers get more out of GPU compute."
+   ]
+  },
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "Key competitors that offer general purpose cloud computing services as part of a broader, diversified product portfolio include Amazon (AWS), Google (Google Cloud Platform), Microsoft (Azure), and Oracle, a number of which are also our current customers."
+   ]
+  },
+  {
+   "counterparty": "GOOGL",
+   "sentences": [
+    "Key competitors that offer general purpose cloud computing services as part of a broader, diversified product portfolio include Amazon (AWS), Google (Google Cloud Platform), Microsoft (Azure), and Oracle, a number of which are also our current customers."
+   ]
+  },
+  {
+   "counterparty": "INTC",
+   "sentences": [
+    "CoreWeave clusters also use cutting edge CPUs, including AMD and Intel chips, to power compute-intensive projects and to help our customers get more out of GPU compute."
+   ]
+  },
+  {
+   "counterparty": "MAGNETAR",
+   "sentences": [
+    "In October 2022, the Company executed a note issuance agreement and a note purchase agreement (the \"2022 Senior Secured Notes\") and between October 2022 and April 2023, the Company issued $125 million of 2022 Senior Secured Notes with maturity dates between October 2025 and April 2026 to funds or accounts managed or advised by Magnetar, along with warrants to purchase 12 million shares of the Company's Class A common stock.",
+    "In June 2024, the Company contributed $50 million to a fund managed by Magnetar in connection with the fund's purchase of a third-party's preferred stock.",
+    "Form of Regular Warrant between CoreWeave, Inc. and funds or accounts managed or advised by Magnetar",
+    "Form of Penny Warrant between CoreWeave, Inc. and funds or accounts managed or advised by Magnetar",
+    "Amended and Restated Registration Rights Agreement between CoreWeave, Inc. and funds or accounts managed or advised by Magnetar, as amended"
+   ]
+  },
+  {
+   "counterparty": "META",
+   "sentences": [
+    "Similarly, in September 2025, we entered into an order form under an existing master services agreement pursuant to which Meta Platforms, Inc.",
+    "(\"Meta\") initially committed to pay us up to approximately $14.2 billion through December 2031 and, as a result, we also expect Meta to be a significant customer in future periods.",
+    "Other significant customers include Microsoft and Meta.",
+    "Master Services Agreement between CoreWeave, Inc. and Meta Platforms, Inc., dated December 10, 2023"
+   ]
+  },
+  {
+   "counterparty": "MSFT",
+   "sentences": [
+    "We recognized an aggregate of approximately 67% of our revenue from our top customer, Microsoft, for the year ended December 31, 2025.",
+    "Key competitors that offer general purpose cloud computing services as part of a broader, diversified product portfolio include Amazon (AWS), Google (Google Cloud Platform), Microsoft (Azure), and Oracle, a number of which are also our current customers.",
+    "Other significant customers include Microsoft and Meta.",
+    "Master Services Agreement between CoreWeave, Inc. and Microsoft Corporation, dated February 22, 2023"
+   ]
+  },
+  {
+   "counterparty": "MUFG",
+   "sentences": [
+    "Bank National Association, as depository bank, MUFG Bank, Ltd., as administrative agent, U.S."
+   ]
+  },
+  {
+   "counterparty": "NVDA",
+   "sentences": [
+    "deploy the industry's most advanced hardware and architectures first\u2014including NVIDIA GB200 and GB300 NVL72 systems for mission-critical AI\u2014gives our customers a measurable edge in performance, efficiency, and scale.",
+    "As compute density continues to increase, these same design principles position our data centers to support future chip generations, and looking ahead, CoreWeave is expected to be among the first cloud providers to deploy the NVIDIA Rubin platform, offering customers greater flexibility and choice as AI systems scale.",
+    "For example, as a result of our obligations in our current customer contracts, all of the GPUs used in our infrastructure today are NVIDIA GPUs.",
+    "Additionally, our current customers have contractually specified our use of NVIDIA GPUs.",
+    "For example, NVIDIA relies on suppliers such as Taiwan Semiconductor Manufacturing Company for semiconductor fabrication and other manufacturers for compute and networking components.",
+    "services and add new and upgraded components of our platform (such as our expected deployment of the NVIDIA Rubin platform in the second half of 2026), we face the risk that customers may not value or be willing to adopt these newer offerings, and may forgo adopting one or more newer generations of our existing offerings."
+   ]
+  },
+  {
+   "counterparty": "OPENAI",
+   "sentences": [
+    "In May 2025, we entered into a master services agreement with OpenAI OpCo, LLC (\"OpenAI\") and in September 2025, we entered into an order form under this master services agreement pursuant to which OpenAI has committed to pay us up to approximately $6.5 billion through May 31, 2031 and, as a result, we expect OpenAI to be a significant customer in future periods.",
+    "For example, in March 2025, we entered into a master services agreement with OpenAI, a private company, pursuant to which OpenAI has committed to pay us up to approximately $11.9 billion through October 2030.",
+    "Master Services Agreement between CoreWeave, Inc. and OpenAI OpCo, LLC, dated March 7, 2025",
+    "Master Services Agreement between CoreWeave, Inc. and OpenAI OpCo, LLC, dated May 8, 2025",
+    "Stock Issuance Agreement between CoreWeave, Inc. and OpenAI OpCo, LLC, dated March 7, 2025"
+   ]
+  },
+  {
+   "counterparty": "ORCL",
+   "sentences": [
+    "Key competitors that offer general purpose cloud computing services as part of a broader, diversified product portfolio include Amazon (AWS), Google (Google Cloud Platform), Microsoft (Azure), and Oracle, a number of which are also our current customers."
+   ]
+  },
+  {
+   "counterparty": "TSM",
+   "sentences": [
+    "For example, NVIDIA relies on suppliers such as Taiwan Semiconductor Manufacturing Company for semiconductor fabrication and other manufacturers for compute and networking components."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "\u2022general global macroeconomic and political conditions, both domestically and in our foreign markets that could impact some or all regions where we operate, including global economic slowdowns, domestic and foreign regulatory uncertainty, changes in trade policies, including the imposition of tariffs, trade controls and other trade barriers, actual or perceived global banking and finance related issues, increased risk of inflation, stagflation, potential uncertainty with respect to the federal debt ceiling and budget and potential government shutdowns related thereto, such as the United States government shutdown in October and November of 2025, interest rate volatility, supply chain disruptions, labor shortages, increases in energy costs and potential global recession;",
+    "\u2022general global macroeconomic and political conditions, both domestically and in our foreign markets that could impact some or all regions where we operate, including global economic slowdowns, domestic and foreign regulatory uncertainty, changes in trade policies, including the imposition of tariffs, trade controls and other trade barriers, actual or perceived global banking and finance related issues, increased risk of inflation, stagflation, potential uncertainty with respect to the federal debt ceiling and budget and potential government shutdowns related thereto, such as the United States government shutdown in October and November of 2025, interest rate volatility, supply chain disruptions, labor shortages, and potential global recessions; and",
+    "Noncompliance with these laws could subject us to investigations, severe criminal or civil sanctions, settlements, prosecution, loss of export privileges, suspension or debarment from U.S. government contracts, other enforcement actions, disgorgement of profits, significant fines, damages, other civil and criminal penalties or injunctions, whistleblower complaints, adverse media coverage, and other consequences.",
+    "\u2022the global political, economic, and macroeconomic climate, including but not limited to, actual or perceived instability in the banking industry, potential uncertainty with respect to the federal debt ceiling and budget and potential government shutdowns related thereto, such as the United States government shutdown in October and November of 2025, domestic and foreign regulatory uncertainty, changes in trade policies, including the imposition of tariffs, trade controls and other trade barriers or retaliation for those measures by other governments, labor shortages, supply chain disruptions, potential recession, inflation and stagflation, and rising interest rates;"
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "None of our other customers represented 10% or more of our revenue for the year ended December 31, 2025.",
+  "The following customers accounted for 10% or more of the Company's revenue for the years ended December 31, 2025, 2024, and 2023:",
+  "Customer A and D accounted for 68% and 11% of accounts receivable, net, respectively, as of December 31, 2025.",
+  "Customer A accounted for 66% of accounts receivable, net as of December 31, 2024.",
+  "Revenue recognized related to customer commitments, including revenue from delivering capacity prior to commitment start dates, represented 98%, 96%, and 88% of total revenue for the years ended December 31, 2025, 2024, and 2023, respectively."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001769628-26-000432",
+   "filingDate": "2026-09-22",
+   "items": "1.01,3.02,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000432/crwv-20260917.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "On September 17, 2026, in connection with the pricing of the offering of the Notes, CoreWeave entered into privately negotiated capped call transactions (the \u201cBase Capped Call Transactions\u201d) with each of Barclays Bank PLC, represented by Barclays Capital Inc. as its agent, Cr\u00e9dit Agricole Corporate and Investment Bank, represented by Credit Agricole Securities (USA) Inc. as its agent, Citibank, N.A., Deutsche Bank AG, London Branch, through its agent Banco Santander, S.A., The Bank of Nova Scotia, Deutsche Bank Securities Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On September 17, 2026, in connection with the pricing of the offering of the Notes, CoreWeave entered into privately negotiated capped call transactions (the \u201cBase Capped Call Transactions\u201d) with each of Barclays Bank PLC, represented by Barclays Capital Inc. as its agent, Cr\u00e9dit Agricole Corporate and Investment Bank, represented by Credit Agricole Securities (USA) Inc. as its agent, Citibank, N.A., Deutsche Bank AG, London Branch, through its agent Banco Santander, S.A., The Bank of Nova Scotia, Deutsche Bank Securities Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "On September 17, 2026, in connection with the pricing of the offering of the Notes, CoreWeave entered into privately negotiated capped call transactions (the \u201cBase Capped Call Transactions\u201d) with each of Barclays Bank PLC, represented by Barclays Capital Inc. as its agent, Cr\u00e9dit Agricole Corporate and Investment Bank, represented by Credit Agricole Securities (USA) Inc. as its agent, Citibank, N.A., Deutsche Bank AG, London Branch, through its agent Banco Santander, S.A., The Bank of Nova Scotia, Deutsche Bank Securities Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001769628-26-000429",
+   "filingDate": "2026-09-17",
+   "items": "7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000429/crwv-20260917.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "On September 17, 2026, the Company entered into an Equity Distribution Agreement (the \u201cEquity Distribution Agreement\u201d) with Deutsche Bank Securities Inc., Goldman Sachs & Co.",
+      "(each, in its capacity as purchaser under any Collared Forward Sale Agreement (as defined below), a \u201cForward Purchaser\u201d and collectively, the \u201cForward Purchasers\u201d) and Deutsche Bank Securities Inc., Goldman Sachs & Co.",
+      "Equity Distribution Agreement, dated September 17, 2026, by and among CoreWeave, Inc. and Deutsche Bank Securities Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001769628-26-000357",
+   "filingDate": "2026-08-10",
+   "items": "1.01,2.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/crwv-20260807.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "On August 7, 2026, CoreWeave Financing DDTL V-V, LLC (the \u201cBorrower\u201d), a Delaware limited liability company and an indirect subsidiary of CoreWeave, Inc., a Delaware corporation (the \u201cParent\u201d), entered into a credit agreement (the \u201cCredit Agreement\u201d) with, inter alios, JPMorgan Chase Bank, N.A., as administrative agent, U.S.",
+      "Bank National Association, as depositary bank, JPMorgan Chase Bank, N.A., as administrative agent, U.S."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001769628-26-000236",
+   "filingDate": "2026-05-18",
+   "items": "1.01,2.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000236/crwv-20260515.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "On May 15, 2026, CoreWeave Financing DDTL V, LLC (the \u201cBorrower\u201d), a Delaware limited liability company and an indirect subsidiary of CoreWeave, Inc., a Delaware corporation (the \u201cParent\u201d), entered into a credit agreement (the \u201cCredit Agreement\u201d) with Morgan Stanley Senior Funding, Inc., as administrative agent, U.S.",
+      "Bank National Association, as depository bank, Morgan Stanley Senior Funding, Inc., as administrative agent, U.S."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001769628-26-000154",
+   "filingDate": "2026-04-09",
+   "items": "7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000154/crwv-20260331.htm",
+   "candidates": [
+    {
+     "counterparty": "META",
+     "sentences": [
+      "(\u201cMeta\u201d) entered into a new order form (the \u201cOrder Form\u201d) under the existing Master Services Agreement (\u201cMSA\u201d) dated as of December 10, 2023, pursuant to which the Company provides Meta access to cloud computing capacity through fulfillment of reserved capacity orders submitted to the Company by Meta and as may be amended upon the Company\u2019s and Meta\u2019s mutual agreement."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001769628-26-000129",
+   "filingDate": "2026-03-31",
+   "items": "1.01,2.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000129/crwv-20260330.htm",
+   "candidates": [
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "VIII, LLC (\u201cCCAC VIII\u201d or the \u201cBorrower\u201d), a Delaware limited liability company and an indirect subsidiary of CoreWeave, Inc., a Delaware corporation (the \u201cParent\u201d), entered into a credit agreement (the \u201cCredit Agreement\u201d) with MUFG Bank, Ltd., as administrative agent, U.S.",
+      "Bank National Association, as depository bank, MUFG Bank, Ltd., as administrative agent, U.S."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001769628-26-000044",
+   "filingDate": "2026-01-26",
+   "items": "3.02,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000044/crwv-20260123.htm",
+   "candidates": [
+    {
+     "counterparty": "NVDA",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into a Securities Purchase Agreement (the \u201cPurchase Agreement\u201d) with NVIDIA Corporation (\u201cNVIDIA\u201d).",
+      "The joint press release issued by the Company and NVIDIA, dated January 26, 2026, announcing, among other things, the private placement pursuant to the Purchase Agreement and a collaboration framework to expand their long-standing complementary relationship to advance AI adoption at global scale is furnished as Exhibit 99.1 to this Current Report on Form 8-K."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001769628-26-000003",
+   "filingDate": "2026-01-02",
+   "items": "1.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000003/crwv-20251231.htm",
+   "candidates": [
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "V, LLC, a Delaware limited liability company and a direct subsidiary of the Parent as the co-borrower, MUFG Bank, Ltd. as administrative agent, U.S."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0000950103-25-014006",
+   "filingDate": "2025-10-31",
+   "items": "1.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000095010325014006/dp236631_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "CORZ",
+     "sentences": [
+      "At the Special Meeting, the requisite Core Scientific stockholders did not approve the Merger Agreement Proposal.",
+      "on October 30, 2025, pursuant to and in accordance with the Merger Agreement, Core Scientific terminated the Merger Agreement, effective"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001769628-25-000050",
+   "filingDate": "2025-09-30",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000050/crwv-20250925.htm",
+   "candidates": [
+    {
+     "counterparty": "META",
+     "sentences": [
+      "(\u201cMeta\u201d) entered into a new order form (the \u201cOrder Form\u201d) under the existing Master Services Agreement (\u201cMSA\u201d) dated as of December 10, 2023, pursuant to which the Company provides Meta access to cloud computing capacity through fulfillment of reserved capacity orders submitted to the Company by Meta and as may be amended upon the Company\u2019s and Meta\u2019s mutual agreement.",
+      "Master Services Agreement between CoreWeave, Inc. and Meta Platforms, Inc., dated December 10, 2023."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-216497",
+   "filingDate": "2025-09-25",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525216497/d17274d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "OPENAI",
+     "sentences": [
+      "(the \u201cCompany\u201d) and OpenAI OpCo, LLC (\u201cOpenAI\u201d) entered into a new order form (the \u201cOrder Form\u201d) under the existing Master Services Agreement (\u201cMSA\u201d) dated as of May 8, 2025, pursuant to which the Company provides OpenAI access to cloud computing capacity through fulfillment of reserved capacity orders submitted to the Company by OpenAI and as may be amended upon the Company\u2019s and OpenAI\u2019s mutual agreement.",
+      "Master Services Agreement between CoreWeave, Inc. and OpenAI OpCo, LLC, dated May 8, 2025."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001769628-25-000047",
+   "filingDate": "2025-09-15",
+   "items": "1.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm",
+   "candidates": [
+    {
+     "counterparty": "NVDA",
+     "sentences": [
+      "(the \u201cCompany\u201d) and NVIDIA Corporation (\u201cNVIDIA\u201d) entered into a new order form (the \u201cOrder Form\u201d) under the existing Master Services Agreement (\u201cMSA\u201d) dated as of April 10, 2023, which has an initial value of $6.3 billion, that establishes an arrangement with respect to the sale by the Company of reserved cloud computing capacity to its customers and provides NVIDIA access to any residual unsold cloud computing capacity.",
+      "Under the terms of agreement, in instances where the Company\u2019s datacenter capacity is not fully utilized by its own customers, NVIDIA is obligated to purchase the residual unsold capacity through April 13, 2032, subject to any termination described below and satisfaction of delivery and availability of service requirements.",
+      "In addition to the MSA, NVIDIA supplies the Company with NVIDIA GPUs and is a stockholder of the Company."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm"
+}

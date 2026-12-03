@@ -35,11 +35,12 @@ entities:
   - {ticker: TXN, name: Texas Instruments, sector: semiconductors, networks: [semis], aliases: [Texas Instruments]}
   - {ticker: ADI, name: Analog Devices, sector: semiconductors, networks: [semis], aliases: [Analog Devices]}
   - {ticker: MCHP, name: Microchip Technology, sector: semiconductors, networks: [semis], aliases: [Microchip Technology]}
-  - {ticker: ON, name: onsemi, sector: semiconductors, networks: [semis], aliases: [onsemi, ON Semiconductor]}
+  - {ticker: "ON", name: onsemi, sector: semiconductors, networks: [semis], aliases: [onsemi, ON Semiconductor]}
   - {ticker: NXPI, name: NXP Semiconductors, sector: semiconductors, networks: [semis], aliases: [NXP]}
   - {ticker: STM, name: STMicroelectronics, sector: semiconductors, networks: [semis], aliases: [STMicroelectronics]}
-  - {ticker: SWKS, name: Skyworks Solutions, sector: semiconductors, networks: [semis], aliases: [Skyworks]}
-  - {ticker: QRVO, name: Qorvo, sector: semiconductors, networks: [semis], aliases: [Qorvo]}
+  # Skyworks completed its combination with Qorvo before its FY2026 10-K (filed 2026-11-10); Qorvo is no longer
+  # a separate registrant, so mentions of Qorvo map to the combined company.
+  - {ticker: SWKS, name: Skyworks Solutions, sector: semiconductors, networks: [semis], aliases: [Skyworks, Qorvo]}
   - {ticker: CRUS, name: Cirrus Logic, sector: semiconductors, networks: [semis], aliases: [Cirrus Logic]}
   - {ticker: WOLF, name: Wolfspeed, sector: semiconductors, networks: [semis], aliases: [Wolfspeed]}
   - {ticker: ARM, name: Arm Holdings, sector: semiconductors, networks: [semis], aliases: [Arm Holdings, Arm Limited]}
@@ -112,7 +113,9 @@ entities:
   # ---------------------------------------------------------------- aerospace
   - {ticker: BA, name: Boeing, sector: aerospace, networks: [aerospace], aliases: [Boeing]}
   - {id: AIRBUS, name: Airbus, kind: company, sector: aerospace, networks: [aerospace], sec: false, aliases: [Airbus]}
-  - {ticker: SPR, name: Spirit AeroSystems, sector: aerostructures, networks: [aerospace], aliases: [Spirit AeroSystems, Spirit]}
+  # Boeing's FY2025 10-K: Boeing became the ultimate parent of Spirit AeroSystems (Spirit Acquisition); Spirit no
+  # longer files on its own, so it enters as a Boeing subsidiary without separate financials.
+  - {id: SPR, name: Spirit AeroSystems (Boeing subsidiary), kind: company, sector: aerostructures, networks: [aerospace], sec: false, aliases: [Spirit AeroSystems, Spirit]}
   - {ticker: GE, name: GE Aerospace, sector: aircraft engines, networks: [aerospace], aliases: [GE Aerospace, General Electric]}
   - {ticker: RTX, name: RTX, sector: aerospace and defense, networks: [aerospace], aliases: [RTX, Raytheon, Pratt & Whitney, Collins Aerospace]}
   - {ticker: HWM, name: Howmet Aerospace, sector: aerospace components, networks: [aerospace], aliases: [Howmet]}
@@ -129,7 +132,7 @@ entities:
   - {ticker: LUV, name: Southwest Airlines, sector: airline, networks: [aerospace], aliases: [Southwest Airlines]}
   - {ticker: ALK, name: Alaska Air, sector: airline, networks: [aerospace], aliases: [Alaska Airlines, Alaska Air]}
   - {ticker: AER, name: AerCap, sector: aircraft lessor, networks: [aerospace], aliases: [AerCap]}
-  - {ticker: AL, name: Air Lease, sector: aircraft lessor, networks: [aerospace], aliases: [Air Lease]}
+  # Air Lease (AL) was dropped: it no longer appears in SEC's ticker list (taken private), so no current filings.
   - {ticker: FTAI, name: FTAI Aviation, sector: aircraft engines aftermarket, networks: [aerospace], aliases: [FTAI]}
   - {id: SAFRAN, name: Safran, kind: company, sector: aircraft engines, networks: [aerospace], sec: false, aliases: [Safran, CFM International]}
   # ---------------------------------------------------------------- industrial equipment
@@ -160,6 +163,19 @@ entities:
   - {ticker: LNG, name: Cheniere Energy, sector: LNG, networks: [energy], aliases: [Cheniere]}
   - {ticker: EQT, name: EQT, sector: natural gas, networks: [energy], aliases: [EQT Corporation]}
   - {ticker: CCJ, name: Cameco, sector: uranium, networks: [energy], aliases: [Cameco]}
+  # ---------------------------------------------------------------- counterparties named in the reviewed filings
+  - {ticker: LMT, name: Lockheed Martin, sector: aerospace and defense, networks: [aerospace], aliases: [Lockheed Martin]}
+  - {ticker: NOC, name: Northrop Grumman, sector: aerospace and defense, networks: [aerospace], aliases: [Northrop Grumman]}
+  - {ticker: VSAT, name: Viasat, sector: satellite communications, networks: [aerospace], aliases: [Viasat]}
+  - {ticker: T, name: AT&T, sector: telecommunications, networks: [energy], aliases: [AT&T]}
+  - {ticker: SANM, name: Sanmina, sector: electronics manufacturing, networks: [ai_infra], aliases: [Sanmina]}
+  - {ticker: HPQ, name: HP Inc, sector: computers, networks: [semis], aliases: [HP Inc]}
+  - {ticker: ARW, name: Arrow Electronics, sector: electronics distribution, networks: [semis], aliases: [Arrow Electronics]}
+  - {id: LENOVO, name: Lenovo, kind: company, sector: computers, networks: [semis], sec: false, aliases: [Lenovo]}
+  - {id: ARMCHINA, name: Arm China, kind: company, sector: semiconductors, networks: [semis], sec: false, aliases: [Arm China]}
+  - {id: DIGICOMM, name: Digicomm International, kind: company, sector: electronics distribution, networks: [ai_infra], sec: false, aliases: [Digicomm]}
+  - {id: DAIMLER, name: Daimler Truck, kind: company, sector: automotive, networks: [industrial], sec: false, aliases: [Daimler Truck, Daimler]}
+  - {id: TRATON, name: Traton, kind: company, sector: automotive, networks: [industrial], sec: false, aliases: [Traton, TRATON]}
   # ---------------------------------------------------------------- lenders, funds, governments
   - {ticker: JPM, name: JPMorgan Chase, kind: bank, sector: bank, networks: [ai_infra, datacenters, aerospace, industrial, energy, semis], aliases: [JPMorgan, JPMorgan Chase]}
   - {ticker: BAC, name: Bank of America, kind: bank, sector: bank, networks: [ai_infra, datacenters, aerospace, industrial, energy, semis], aliases: [Bank of America]}

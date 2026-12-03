@@ -1,0 +1,555 @@
+{
+ "id": "CLS",
+ "name": "Celestica",
+ "cik": 1030894,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001030894-26-000011",
+  "filingDate": "2026-02-27",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "cls-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 7213100000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001030894-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "equity": {
+   "value": 2216300000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001030894-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "revenue": {
+   "value": 12390900000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001030894-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "cost_of_revenue": {
+   "value": 10896800000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001030894-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "operating_income": {
+   "value": 1040700000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001030894-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "cash": {
+   "value": 595600000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001030894-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "short_term_investments": null,
+  "long_term_debt": null,
+  "current_debt": null,
+  "inventory": {
+   "value": 2188000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001030894-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 3939600000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001030894-26-000011",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.26,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "cls:SegmentConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "cls:ATSSegmentMember"
+   }
+  },
+  {
+   "value": 0.33,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "cls:SegmentConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "cls:ATSSegmentMember"
+   }
+  },
+  {
+   "value": 0.42,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "cls:SegmentConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "cls:ATSSegmentMember"
+   }
+  },
+  {
+   "value": 0.5700000000000001,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "cls:SegmentConcentrationRiskMember",
+   "other_dims": {
+    "SubsegmentsAxis": "cls:CCSCommunicationsMember",
+    "StatementBusinessSegmentsAxis": "cls:CCSSegmentMember"
+   }
+  },
+  {
+   "value": 0.41000000000000003,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "cls:SegmentConcentrationRiskMember",
+   "other_dims": {
+    "SubsegmentsAxis": "cls:CCSCommunicationsMember",
+    "StatementBusinessSegmentsAxis": "cls:CCSSegmentMember"
+   }
+  },
+  {
+   "value": 0.33,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "cls:SegmentConcentrationRiskMember",
+   "other_dims": {
+    "SubsegmentsAxis": "cls:CCSCommunicationsMember",
+    "StatementBusinessSegmentsAxis": "cls:CCSSegmentMember"
+   }
+  },
+  {
+   "value": 0.17,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "cls:SegmentConcentrationRiskMember",
+   "other_dims": {
+    "SubsegmentsAxis": "cls:CCSEnterpriseMember",
+    "StatementBusinessSegmentsAxis": "cls:CCSSegmentMember"
+   }
+  },
+  {
+   "value": 0.26,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "cls:SegmentConcentrationRiskMember",
+   "other_dims": {
+    "SubsegmentsAxis": "cls:CCSEnterpriseMember",
+    "StatementBusinessSegmentsAxis": "cls:CCSSegmentMember"
+   }
+  },
+  {
+   "value": 0.25,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "cls:SegmentConcentrationRiskMember",
+   "other_dims": {
+    "SubsegmentsAxis": "cls:CCSEnterpriseMember",
+    "StatementBusinessSegmentsAxis": "cls:CCSSegmentMember"
+   }
+  },
+  {
+   "value": 0.74,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "cls:SegmentConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "cls:CCSSegmentMember"
+   }
+  },
+  {
+   "value": 0.67,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "cls:SegmentConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "cls:CCSSegmentMember"
+   }
+  },
+  {
+   "value": 0.58,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "cls:SegmentConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "cls:CCSSegmentMember"
+   }
+  },
+  {
+   "value": 0.59,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TH"
+   }
+  },
+  {
+   "value": 0.53,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TH"
+   }
+  },
+  {
+   "value": 0.46,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TH"
+   }
+  },
+  {
+   "value": 0.1,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.1,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:MY"
+   }
+  },
+  {
+   "value": 0.11,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:MY"
+   }
+  },
+  {
+   "value": 0.36,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "cls:PropertyPlantAndEquipmentAndOperatingLeaseRightOfUseAssetBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TH"
+   }
+  },
+  {
+   "value": 0.3,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "cls:PropertyPlantAndEquipmentAndOperatingLeaseRightOfUseAssetBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TH"
+   }
+  },
+  {
+   "value": 0.18,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "cls:PropertyPlantAndEquipmentAndOperatingLeaseRightOfUseAssetBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.22,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "cls:PropertyPlantAndEquipmentAndOperatingLeaseRightOfUseAssetBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.14,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "cls:PropertyPlantAndEquipmentAndOperatingLeaseRightOfUseAssetBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:MY"
+   }
+  },
+  {
+   "value": 0.12,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "cls:PropertyPlantAndEquipmentAndOperatingLeaseRightOfUseAssetBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:MY"
+   }
+  },
+  {
+   "value": 0.1,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "cls:PropertyPlantAndEquipmentAndOperatingLeaseRightOfUseAssetBenchmarkMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:MX"
+   }
+  },
+  {
+   "value": 0.32,
+   "end": "2025-12-31",
+   "customer": "cls:CustomerOneMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementBusinessSegmentsAxis": "cls:CCSSegmentMember"
+   }
+  },
+  {
+   "value": 0.14,
+   "end": "2025-12-31",
+   "customer": "cls:CustomerTwoMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementBusinessSegmentsAxis": "cls:CCSSegmentMember"
+   }
+  },
+  {
+   "value": 0.12,
+   "end": "2025-12-31",
+   "customer": "cls:CustomerThreeMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementBusinessSegmentsAxis": "cls:CCSSegmentMember"
+   }
+  },
+  {
+   "value": 0.28,
+   "end": "2024-12-31",
+   "customer": "cls:CustomerOneMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementBusinessSegmentsAxis": "cls:CCSSegmentMember"
+   }
+  },
+  {
+   "value": 0.11,
+   "end": "2024-12-31",
+   "customer": "cls:CustomerTwoMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementBusinessSegmentsAxis": "cls:CCSSegmentMember"
+   }
+  },
+  {
+   "value": 0.22,
+   "end": "2023-12-31",
+   "customer": "cls:CustomerOneMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementBusinessSegmentsAxis": "cls:CCSSegmentMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AMAT",
+   "sentences": [
+    "Our ATS segment customers include Applied Materials, Inc., LAM Research and Honeywell Inc."
+   ]
+  },
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "Our CCS segment customers include Amazon Fulfillment Services, Inc., Meta Platforms, Inc., Google Inc., Ciena Corporation, Dell Technologies, Hewlett-Packard Enterprise, and IBM Corporation, Inc."
+   ]
+  },
+  {
+   "counterparty": "ANET",
+   "sentences": [
+    "In some markets, particularly in data center switching, we also face competition from OEMs (including Arista Networks, Inc., Cisco Systems, Inc. and others), where customers may decide between the use of customized (ODM) and off-the-shelf (OEM) solutions, which may include considerations of cost, software, after-market services, and the degree of customization necessary, among others."
+   ]
+  },
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "We are party to a credit agreement (Credit Facility) with Bank of America, N.A., as Administrative Agent, and the other lenders party thereto, which as of the June 2024 Amendment, includes a term loan in the original principal amount of $250.0 million (Term A Loan), a term loan in the original principal amount of $500.0 million (Term B Loan, and collectively with the Term A Loan, the Term Loans), and a $750.0 million revolving credit facility (Revolver).",
+    "Amended and Restated Credit Agreement, dated as of June 20, 2024, made by and among Celestica Inc., an Ontario corporation, Celestica International LP, an Ontario limited partnership, and Celestica (USA) Inc., a Delaware corporation, as Borrowers, certain subsidiaries of Celestica Inc. from time to time party thereto, as Guarantors, each Lender from time to time party thereto, and Bank of America, N.A., as Administrative Agent, Swing Line Lender, and an L/C issuer\u2020",
+    "First Omnibus Amendment to Amended and Restated Credit Agreement and Omnibus Deed of Pledge, dated as of February 17, 2026, made by and between Celestica Inc., Celestica International LP and Celestica (USA) Inc., as Borrowers, certain subsidiaries of Celestica Inc. party thereto, as Guarantors, each Lender party thereto, and Bank of America, N.A., as Administrative Agent\u2020",
+    "We are party to a credit agreement (Credit Facility) with Bank of America, N.A., as Administrative Agent, and the other lenders party thereto, which as of a June 2024 amendment (June 2024 Amendment), includes a term loan in the original principal amount of $250.0 (Term A Loan), a term loan in the original principal amount of $500.0 (Term B Loan, and collectively with the Term A Loan, the Term Loans), and a $750.0 revolving credit facility (Revolver)."
+   ]
+  },
+  {
+   "counterparty": "CIEN",
+   "sentences": [
+    "Our CCS segment customers include Amazon Fulfillment Services, Inc., Meta Platforms, Inc., Google Inc., Ciena Corporation, Dell Technologies, Hewlett-Packard Enterprise, and IBM Corporation, Inc."
+   ]
+  },
+  {
+   "counterparty": "CSCO",
+   "sentences": [
+    "In some markets, particularly in data center switching, we also face competition from OEMs (including Arista Networks, Inc., Cisco Systems, Inc. and others), where customers may decide between the use of customized (ODM) and off-the-shelf (OEM) solutions, which may include considerations of cost, software, after-market services, and the degree of customization necessary, among others."
+   ]
+  },
+  {
+   "counterparty": "DELL",
+   "sentences": [
+    "Our CCS segment customers include Amazon Fulfillment Services, Inc., Meta Platforms, Inc., Google Inc., Ciena Corporation, Dell Technologies, Hewlett-Packard Enterprise, and IBM Corporation, Inc."
+   ]
+  },
+  {
+   "counterparty": "GOOGL",
+   "sentences": [
+    "Our CCS segment customers include Amazon Fulfillment Services, Inc., Meta Platforms, Inc., Google Inc., Ciena Corporation, Dell Technologies, Hewlett-Packard Enterprise, and IBM Corporation, Inc."
+   ]
+  },
+  {
+   "counterparty": "HON",
+   "sentences": [
+    "Our ATS segment customers include Applied Materials, Inc., LAM Research and Honeywell Inc."
+   ]
+  },
+  {
+   "counterparty": "META",
+   "sentences": [
+    "Our CCS segment customers include Amazon Fulfillment Services, Inc., Meta Platforms, Inc., Google Inc., Ciena Corporation, Dell Technologies, Hewlett-Packard Enterprise, and IBM Corporation, Inc."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "If our security measures are compromised, or the security, confidentiality, integrity or availability of, our IT, software, services, communications or data is compromised, limited or fails, it could result in: damage to our system infrastructure; significant business interruption, delays or outages, either internally or at our third-party providers; significant data loss or leakage (including exposure to unauthorized persons or the public of sensitive data, including our IP, trade secrets or personal information of our employees, customers or other business partners); significant extra expense to restore data or systems; reputational loss; significant fines, penalties and liability; breach or triggering of data protection laws, privacy policies and/or data protection obligations (discussed below); loss of customers or sales, and in the case of our defense business, debarment from future participation in U.S. government programs.",
+    "Because we generate a portion of our revenue from contracts with the U.S. government and its contractors, our results of operations could be adversely affected by relevant spending caps or changes in budgetary priorities, as well as by delays in the budget process, program starts, or the award of contracts or orders.",
+    "A significant decline in overall U.S. government spending, a significant shift in spending priorities, the substantial reduction or elimination of particular defense-related programs, or significant budget-related delays in contract or task order awards for programs could adversely affect future revenue and limit growth prospects in certain of our business.",
+    "In addition, the U.S. government has imposed and may continue to impose additional export controls, including on certain advanced computing semiconductor chips, integrated circuits, semiconductor manufacturing items and related transactions and controls on cross-border technology/data access with respect to China and other countries.",
+    "If an audit or investigation reveals a failure to comply with regulations, we could become subject to civil or criminal penalties and administrative sanctions by either the government or the prime customer, including government pre-approval of our government contracting activities, termination of the contract, payment of fines and suspension or debarment from doing further business with the U.S. government.",
+    "Any of these actions could increase our expenses, reduce our revenue and damage our reputation as a reliable U.S. government supplier."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "In the aggregate, our top 10 customers represented 79% of total revenue for 2025, 73% for 2024 and 64% for 2023.",
+  "In 2025, three customers (all in our CCS segment) individually represented 10% or more of total revenue (32%, 14% and 12%).",
+  "In 2024, two customers (each in our CCS segment) individually represented 10% or more of total revenue (28% and 11%).",
+  "In 2023, one customer (in our CCS segment) individually represented 10% or more of total revenue (22%).",
+  "In the aggregate, our top 10 customers represented 79% of total revenue for 2025, 73% for 2024 and 64% for 2023.",
+  "In 2025, three customers in our CCS segment individually represented 10% or more of total revenue (32%, 14% and 12%).",
+  "HPS revenue for 2025 accounted for 41% of our total revenue and increased 81% compared to 2024, driven by accelerating volumes in our ramping networking switch programs with hyperscaler customers.",
+  "HPS revenue for 2025 increased 81% (to $5.0 billion) compared to 2024, and accounted for 41% of our total 2025 revenue (compared to 29% of our total 2024 revenue), driven by accelerating volumes in our ramping networking switch programs with hyperscaler customers.",
+  "HPS revenue for 2024 increased 63% (to $2.8 billion) compared to 2023, and accounted for 29% of our total 2024 revenue (compared to 21% of our total 2023 revenue), driven by strong demand for networking products from hyperscaler customers.",
+  "In the aggregate, our top 10 customers represented 79% of total revenue for 2025, 73% for 2024 and 64% for 2023.",
+  "Three customers (all in our CCS segment) individually represented 10% or more of total revenue in 2025 (32%, 14%, and 12%).",
+  "Two customers (both in our CCS segment) individually represented 10% or more of total revenue in 2024 (28% and 11%)."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-092676",
+   "filingDate": "2026-08-07",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1030894/000110465926092676/tm2621135d2_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "\u201cCompany\u201d) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Citigroup Global Markets"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-049818",
+   "filingDate": "2026-04-28",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1030894/000110465926049818/tm2612871d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "amended its existing senior credit agreement (the \u201cApril 2026 Amendment\u201d) with Bank of America, N.A., as Administrative Agent,",
+      "syndicate of lenders, with Bank of America, N.A. acting as Administrative Agent.",
+      "Second Amendment to Amended and Restated Credit Agreement, dated as of April 27, 2026, made by and among Celestica Inc., Celestica International LP and Celestica (USA) Inc., as Borrowers, certain subsidiaries of Celestica Inc. party thereto, as Guarantors, each Lender party thereto, and Bank of America, N.A., as Administrative Agent, Swing Line Lender and an L/C Issuer"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001104659-24-074818",
+   "filingDate": "2024-06-25",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1030894/000110465924074818/tm2418075d1_6k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "Amended and Restated Credit Agreement, dated as of June 20, 2024, made by and among Celestica Inc., an Ontario corporation, Celestica International LP, an Ontario limited partnership, and Celestica (USA) Inc., a Delaware corporation, as Borrowers, certain subsidiaries of Celestica Inc. from time to time party thereto, as Guarantors, each Lender from time to time party thereto, and Bank of America, N.A., as Administrative Agent, Swing Line Lender, and an L/C issuer."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000011/cls-20251231.htm"
+}

@@ -1,0 +1,136 @@
+{
+ "id": "ROK",
+ "name": "Rockwell Automation",
+ "cik": 1024478,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001024478-26-000048",
+  "filingDate": "2026-11-12",
+  "reportDate": "2026-09-30",
+  "primaryDocument": "rok-20260930.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 11268000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001024478-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-12"
+  },
+  "equity": {
+   "value": 3552000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001024478-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-12"
+  },
+  "revenue": {
+   "value": 6666000000.0,
+   "end": "2018-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001024478-18-000032",
+   "form": "10-K",
+   "filed": "2018-11-09"
+  },
+  "cost_of_revenue": {
+   "value": 4494000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001024478-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-12"
+  },
+  "operating_income": {
+   "value": 1703000000.0,
+   "end": "2025-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001024478-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-12"
+  },
+  "cash": {
+   "value": 433000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001024478-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-12"
+  },
+  "short_term_investments": {
+   "value": 300000.0,
+   "end": "2024-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001024478-24-000107",
+   "form": "10-K",
+   "filed": "2024-11-12"
+  },
+  "long_term_debt": {
+   "value": 2569000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001024478-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-12"
+  },
+  "current_debt": {
+   "value": 2000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001024478-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-12"
+  },
+  "inventory": {
+   "value": 1316000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001024478-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-12"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 3768000000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001024478-26-000048",
+   "form": "10-K",
+   "filed": "2026-11-12"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BA",
+   "sentences": [
+    "Agreement and Plan of Distribution dated as of December 6, 1996, among Rockwell International Corporation (renamed Boeing North American, Inc.), the Company (formerly named New Rockwell International Corporation), Allen-Bradley Company, Inc., Rockwell Collins, Inc., Rockwell Semiconductor Systems, Inc., Rockwell Light Vehicle Systems, Inc. and Rockwell Heavy Vehicle Systems, Inc., filed as Exhibit l0-b to the Company\u2019s Quarterly Report on Form 10-Q for the quarter ended December 31, 1996, is hereby incorporated by reference.",
+    "Post-Closing Covenants Agreement dated as of December 6, 1996, among Rockwell International Corporation (renamed Boeing North American, Inc.), The Boeing Company, Boeing NA, Inc. and the Company (formerly named New Rockwell International Corporation), filed as Exhibit 10-c to the Company\u2019s Quarterly Report on Form 10-Q for the quarter ended December 31, 1996, is hereby incorporated by reference.",
+    "Tax Allocation Agreement dated as of December 6, 1996, among Rockwell International Corporation (renamed Boeing North American, Inc.), the Company (formerly named New Rockwell International Corporation) and The Boeing Company, filed as Exhibit 10-d to the Company\u2019s Quarterly Report on Form 10-Q for the quarter ended December 31, 1996, is hereby incorporated by reference."
+   ]
+  },
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "$1,500,000,000 Five-Year Credit Agreement dated as of November 18, 2025, among the Company, the Banks listed on the signature pages thereof and Bank of America, N.A., as Administrative Agent, filed as Exhibit 99 to the Company\u2019s Current Report on Form 8-K dated November 21, 2025, is hereby incorporated by reference.",
+    "$500,000,000 364-Day Term Loan Agreement dated as of May 16, 2025, among the Company, the Banks listed on the signature pages thereto, Bank of America, N.A., as Administrative Agent, U.S."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447826000048/rok-20260930.htm"
+}

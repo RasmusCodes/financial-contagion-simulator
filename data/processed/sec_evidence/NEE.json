@@ -1,0 +1,138 @@
+{
+ "id": "NEE",
+ "name": "NextEra Energy",
+ "cik": 753308,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000753308-26-000015",
+  "filingDate": "2026-02-13",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "nee-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 212721000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000753308-26-000015",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "equity": {
+   "value": 54608000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000753308-26-000015",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "revenue": {
+   "value": 14256000000.0,
+   "end": "2012-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000753308-13-000023",
+   "form": "10-K",
+   "filed": "2013-02-28"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 8280000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000753308-26-000015",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "cash": {
+   "value": 2812000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000753308-26-000015",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 89556000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000753308-26-000015",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "current_debt": {
+   "value": 3500000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000753308-26-000015",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "inventory": {
+   "value": 2420000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000753308-26-000015",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "receivables": {
+   "value": 4018000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000753308-26-000015",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "current_liabilities": {
+   "value": 22817000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000753308-26-000015",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.9,
+   "end": "2025-12-31",
+   "customer": "nee:RetailCustomerMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "nee:FloridaPowerLightCompanyMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "He was previously Managing Director, Global Energy & Power Investment Banking for Bank of America from January 2012 to March 2022."
+   ]
+  },
+  {
+   "counterparty": "GS",
+   "sentences": [
+    "He previously was Partner Managing Director, Head of Natural Resources Investment Banking (Americas) for Goldman Sachs & Co."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "In 2025, 2024 and 2023, annual operating revenues from wholesale and industrial electric customers combined represented approximately 5% of FPL's total operating revenues."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm"
+}

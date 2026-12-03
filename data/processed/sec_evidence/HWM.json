@@ -1,0 +1,219 @@
+{
+ "id": "HWM",
+ "name": "Howmet Aerospace",
+ "cik": 4281,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000004281-26-000012",
+  "filingDate": "2026-02-12",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "hwm-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 11179000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000004281-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "equity": {
+   "value": 5353000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000004281-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "revenue": {
+   "value": 8252000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0000004281-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 2046000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000004281-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "cash": {
+   "value": 742000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000004281-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 2859000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000004281-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "current_debt": {
+   "value": 191000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000004281-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "inventory": {
+   "value": 1849000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000004281-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "receivables": {
+   "value": 779000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000004281-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "current_liabilities": {
+   "value": 1771000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000004281-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.7000000000000001,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "hwm:AerospaceCommercialAndDefenseMember"
+   }
+  },
+  {
+   "value": 0.68,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "hwm:AerospaceCommercialAndDefenseMember"
+   }
+  },
+  {
+   "value": 0.64,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "hwm:AerospaceCommercialAndDefenseMember"
+   }
+  },
+  {
+   "value": 0.7000000000000001,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "hwm:AerospaceMember"
+   }
+  },
+  {
+   "value": 0.68,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "hwm:AerospaceMember"
+   }
+  },
+  {
+   "value": 0.64,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "hwm:AerospaceMember"
+   }
+  },
+  {
+   "value": 0.11,
+   "end": "2025-12-31",
+   "customer": "hwm:GeneralElectricCompanyMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "hwm:AerospaceMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "C",
+   "sentences": [
+    "On February 9, 2026 , the Company entered into (i) the Third Amended and Restated Five-Year Revolving Credit Agreement (as so amended and restated, the \u201c5-Year Revolving Credit Agreement\u201d) by and among the Company, a syndicate of lenders and issuers named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent, which amended and restated the Company\u2019s Second Amended and Restated Five-Year Revolving Credit Agreement (the \"Second Amended 5-Year Revolving Credit Agreement\"), dated as of July 27, 2023, and (ii) the 364-Day Revolving Credit Agreement (the \u201c364-Day Revolving Credit Agreement\u201d) by and among the Company, a syndicate of lenders named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent.",
+    "On July 27, 2023, the Company entered into the Second Amended and Restated Five-Year Revolving Credit Agreement (as so amended and restated, the \u201cCredit Agreement\u201d) by and among the Company, a syndicate of lenders and issuers named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent.",
+    "On February 9, 2026, the Company entered into the Third Amended and Restated Five-Year Revolving Credit Agreement by and among the Company, a syndicate of lenders and issuers named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent, which amended and restated the Credit Agreement.",
+    "On February 9, 2026, the Company entered into the Third Amended and Restated Five-Year Revolving Credit Agreement (as so amended and restated, the \u201c5-Year Revolving Credit Agreement\u201d) by and among the Company, a syndicate of lenders and issuers named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent, which amended and restated the Credit Agreement.",
+    "In addition, on February 9, 2026, the Company entered into the 364-Day Revolving Credit Agreement (the \u201c364-Day Revolving Credit Agreement\u201d) by and among the Company, a syndicate of lenders named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent.",
+    "On February 9, 2026 , the Company entered into (i) the Third Amended and Restated Five-Year Revolving Credit Agreement (as so amended and restated, the \u201c5-Year Revolving Credit Agreement\u201d) by and among the Company, a syndicate of lenders and issuers named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent, which amended and restated the Company's Second Amended and Restated Five-Year Revolving Credit Agreement, dated as of July 27, 2023, and (ii) the 364-Day Revolving Credit Agreement (the \u201c364-Day Revolving Credit Agreement\u201d) by and among the Company, a syndicate of lenders named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent."
+   ]
+  },
+  {
+   "counterparty": "GE",
+   "sentences": [
+    "Prior to joining Howmet, from 2015 to April 2018, he was Vice President of Supply Chain for General Electric\u2019s Power Division.",
+    "Chanatry served as General Manager of Supply Chain for General Electric Appliances from 2013 to 2015; and General Electric Aviation Systems from 2009 to 2013."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "On February 9, 2026 , the Company entered into (i) the Third Amended and Restated Five-Year Revolving Credit Agreement (as so amended and restated, the \u201c5-Year Revolving Credit Agreement\u201d) by and among the Company, a syndicate of lenders and issuers named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent, which amended and restated the Company\u2019s Second Amended and Restated Five-Year Revolving Credit Agreement (the \"Second Amended 5-Year Revolving Credit Agreement\"), dated as of July 27, 2023, and (ii) the 364-Day Revolving Credit Agreement (the \u201c364-Day Revolving Credit Agreement\u201d) by and among the Company, a syndicate of lenders named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent.",
+    "On July 27, 2023, the Company entered into the Second Amended and Restated Five-Year Revolving Credit Agreement (as so amended and restated, the \u201cCredit Agreement\u201d) by and among the Company, a syndicate of lenders and issuers named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent.",
+    "On February 9, 2026, the Company entered into the Third Amended and Restated Five-Year Revolving Credit Agreement by and among the Company, a syndicate of lenders and issuers named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent, which amended and restated the Credit Agreement.",
+    "On February 9, 2026, the Company entered into the Third Amended and Restated Five-Year Revolving Credit Agreement (as so amended and restated, the \u201c5-Year Revolving Credit Agreement\u201d) by and among the Company, a syndicate of lenders and issuers named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent, which amended and restated the Credit Agreement.",
+    "In addition, on February 9, 2026, the Company entered into the 364-Day Revolving Credit Agreement (the \u201c364-Day Revolving Credit Agreement\u201d) by and among the Company, a syndicate of lenders named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent.",
+    "On February 9, 2026 , the Company entered into (i) the Third Amended and Restated Five-Year Revolving Credit Agreement (as so amended and restated, the \u201c5-Year Revolving Credit Agreement\u201d) by and among the Company, a syndicate of lenders and issuers named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent, which amended and restated the Company's Second Amended and Restated Five-Year Revolving Credit Agreement, dated as of July 27, 2023, and (ii) the 364-Day Revolving Credit Agreement (the \u201c364-Day Revolving Credit Agreement\u201d) by and among the Company, a syndicate of lenders named therein, Citibank, N.A., as administrative agent for the lenders and issuers, and JPMorgan Chase Bank, N.A., as syndication agent."
+   ]
+  },
+  {
+   "counterparty": "SMFG",
+   "sentences": [
+    "Term Loan Agreement, dated as of November 22, 2023, among Howmet Aerospace Inc, the lenders named therein, and Sumitomo Mitsui Banking Corporation, as administrative agent, incorporated by reference to Exhibit 10(c) to the Company\u2019s Annual Report on Form 10-K for the year ended December 31, 2023."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm"
+}

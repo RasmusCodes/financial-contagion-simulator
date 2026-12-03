@@ -1,0 +1,10 @@
+{
+ "what": "Hand check of 50 random WRDS supply-chain links (reported customer name vs linked Compustat company), sample drawn with random_state=20261129 by fcsim.research.study_c",
+ "checked_on": "2026-11-29",
+ "n": 50,
+ "correct": 49,
+ "ambiguous": 1,
+ "wrong": 0,
+ "rules": "A subsidiary or a renamed successor linked to its parent / same legal entity counts as correct (e.g. a carrier's operating subsidiary linked to the group). An alliance of two companies linked to one of them counts as ambiguous.",
+ "note": "Names are licensed WRDS content and are not published; only these counts are."
+}

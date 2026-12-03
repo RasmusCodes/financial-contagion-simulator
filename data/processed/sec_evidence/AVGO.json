@@ -1,0 +1,284 @@
+{
+ "id": "AVGO",
+ "name": "Broadcom",
+ "cik": 1730168,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001730168-25-000121",
+  "filingDate": "2025-12-18",
+  "reportDate": "2025-11-02",
+  "primaryDocument": "avgo-20251102.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 171092000000.0,
+   "end": "2025-11-02",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001730168-25-000121",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "equity": {
+   "value": 24941000000.0,
+   "end": "2019-11-03",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001730168-19-000144",
+   "form": "10-K",
+   "filed": "2019-12-20"
+  },
+  "revenue": {
+   "value": 20848000000.0,
+   "end": "2018-11-04",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001730168-18-000084",
+   "form": "10-K",
+   "filed": "2018-12-21"
+  },
+  "cost_of_revenue": {
+   "value": 20593000000.0,
+   "end": "2025-11-02",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001730168-25-000121",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "operating_income": {
+   "value": 25484000000.0,
+   "end": "2025-11-02",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001730168-25-000121",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "cash": {
+   "value": 16178000000.0,
+   "end": "2025-11-02",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001730168-25-000121",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 39440000000.0,
+   "end": "2021-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001730168-21-000153",
+   "form": "10-K",
+   "filed": "2021-12-17"
+  },
+  "current_debt": {
+   "value": 3152000000.0,
+   "end": "2025-11-02",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001730168-25-000121",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "inventory": {
+   "value": 2270000000.0,
+   "end": "2025-11-02",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001730168-25-000121",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "receivables": {
+   "value": 7145000000.0,
+   "end": "2025-11-02",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001730168-25-000121",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "current_liabilities": {
+   "value": 18514000000.0,
+   "end": "2025-11-02",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001730168-25-000121",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.32,
+   "end": "2025-11-02",
+   "customer": "avgo:MajorCustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.28,
+   "end": "2024-11-03",
+   "customer": "avgo:MajorCustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.21,
+   "end": "2023-10-29",
+   "customer": "avgo:MajorCustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.44,
+   "end": "2025-11-02",
+   "customer": "avgo:MajorCustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.18,
+   "end": "2024-11-03",
+   "customer": "avgo:MajorCustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BCS",
+   "sentences": [
+    "Registration Rights Agreement, dated April 18, 2022, between the Company and Barclays Capital Inc., BBVA Securities Inc., BNP Paribas Securities Corp. and J.P."
+   ]
+  },
+  {
+   "counterparty": "TSM",
+   "sentences": [
+    "The majority of our front-end wafer manufacturing operations is outsourced to external foundries, including Taiwan Semiconductor Manufacturing Company Limited (\u201cTSMC\u201d).",
+    "During fiscal year 2025, approximately 95% of the wafers manufactured by our CMs were produced by TSMC.",
+    "However, TSMC also fabricates wafers for other companies, including some of our competitors, and could choose or be required to materially prioritize capacity for other customers or reduce or eliminate deliveries to us on short notice.",
+    "In addition, TSMC has raised, and may in the future raise, their prices to manufacture our wafers."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "The U.S. government continues to add companies to its restricted entity list and/or technologies to its list of prohibited exports to specific countries and impose other restrictions or requirements, which have had and may in the future have an adverse effect on our revenue, supply chain and our ability to manufacture or sell our products."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Sales to distributors accounted for 48% of our net revenue for each of the fiscal years 2025 and 2024.",
+  "We believe aggregate sales to our top five end customers, through all channels, accounted for approximately 40% of our net revenue for each of the fiscal years 2025 and 2024.",
+  "For fiscal year 2025, sales to distributors accounted for 48% of our net revenue.",
+  "We believe aggregate sales, through all channels, to our top five end customers accounted for approximately 40% of our net revenue for fiscal year 2025.",
+  "Sales to distributors accounted for 48% of our net revenue in fiscal year 2025 and are subject to a number of risks, including:",
+  "Direct sales to one semiconductor solutions customer, which is a distributor, accounted for 32% and 28% of our net revenue for fiscal years 2025 and 2024, respectively.",
+  "We believe aggregate sales to our top five end customers, through all channels, accounted for approximately 40% of our net revenue for each of the fiscal years 2025 and 2024.",
+  "During fiscal years 2025, 2024 and 2023, one customer accounted for 32%, 28% and 21% of our net revenue, respectively.",
+  "One customer accounted for 44% and 18% of our net accounts receivable balance as of November 2, 2025 and November 3, 2024, respectively."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-295589",
+   "filingDate": "2026-07-06",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526295589/d84378d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "AAPL",
+     "sentences": [
+      "(\u201cApple\u201d) have agreed to expand their long-standing technology collaboration through 2031 by entering into new multi-year long-term agreements for Broadcom to develop and supply a range of custom ASIC silicon products for use in multiple generations of Apple products."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-144028",
+   "filingDate": "2026-04-06",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526144028/d87999d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "ANTHROPIC",
+     "sentences": [
+      "The consumption of such expanded AI compute capacity by Anthropic is dependent on Anthropic\u2019s continued commercial success."
+     ]
+    },
+    {
+     "counterparty": "GOOGL",
+     "sentences": [
+      "(\u201cBroadcom\u201d) and Google LLC (\u201cGoogle\u201d) have entered into a Long Term Agreement for Broadcom to develop and supply custom Tensor Processing Units (\u201cTPUs\u201d) for Google\u2019s future generations of TPUs and a Supply Assurance Agreement for Broadcom to supply networking and other components to be used in Google\u2019s next-generation AI racks through up to 2031."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-158202",
+   "filingDate": "2025-07-11",
+   "items": "1.02,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312525158202/d89787d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "(the \u201cCompany\u201d) repaid all outstanding obligations under the credit agreement, dated as of August 15, 2023 (as previously amended, supplemented or modified, the \u201cExisting Credit Agreement\u201d), among the Company, the lenders named therein, Bank of America, N.A., as administrative agent, and the other parties from time to time party thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-005318",
+   "filingDate": "2025-01-13",
+   "items": "1.02,8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312525005318/d925244d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "In connection with Broadcom Inc.\u2019s (the \u201cCompany\u201d) entry into the Credit Agreement (as defined and discussed in more detail in Item 8.01 below), on January 13, 2025 (the \u201cClosing Date\u201d) the Company terminated all outstanding commitments and repaid all outstanding obligations under the credit agreement, dated as of January 19, 2021 (as previously amended, supplemented or modified, the \u201cExisting Credit Agreement\u201d), among the Company, the lenders and L/C issuers named therein, Bank of America, N.A., as administrative agent, and the other parties from time to time party thereto.",
+      "On the Closing Date, the Company entered into a credit agreement with the lenders and L/C issuers named therein, Bank of America, N.A., as administrative agent, and the other parties from time to time party thereto (the \u201cCredit Agreement\u201d)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-004476",
+   "filingDate": "2025-01-10",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312525004476/d880789d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Wells Fargo Securities, LLC, Citigroup Global Markets Inc., PNC Capital Markets LLC and Scotia Capital (USA) Inc., acting for themselves and as representatives of the several underwriters named therein (collectively, the \u201cUnderwriters\u201d), pursuant to which the Company agreed to issue and sell to the Underwriters $3,000,000,000 aggregate principal amount of its senior notes, consisting of $1,100,000,000 aggregate principal amount of its 4.800% senior notes due 2028 (the \u201c2028 Notes\u201d), $800,000,000 aggregate principal amount of its 5.050% senior notes due 2030 (the \u201c2030 Notes\u201d) and $1,100,000,000 aggregate principal amount of its 5.200% senior notes due 2032 (the \u201c2032 Notes\u201d and together with the 2028 Notes and the 2030 Notes, the \u201cNotes\u201d).",
+      "Underwriting Agreement, dated January 6, 2025, by and among Broadcom Inc., Wells Fargo Securities, LLC, Citigroup Global Markets Inc., PNC Capital Markets LLC and Scotia Capital (USA) Inc."
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Wells Fargo Securities, LLC, Citigroup Global Markets Inc., PNC Capital Markets LLC and Scotia Capital (USA) Inc., acting for themselves and as representatives of the several underwriters named therein (collectively, the \u201cUnderwriters\u201d), pursuant to which the Company agreed to issue and sell to the Underwriters $3,000,000,000 aggregate principal amount of its senior notes, consisting of $1,100,000,000 aggregate principal amount of its 4.800% senior notes due 2028 (the \u201c2028 Notes\u201d), $800,000,000 aggregate principal amount of its 5.050% senior notes due 2030 (the \u201c2030 Notes\u201d) and $1,100,000,000 aggregate principal amount of its 5.200% senior notes due 2032 (the \u201c2032 Notes\u201d and together with the 2028 Notes and the 2030 Notes, the \u201cNotes\u201d).",
+      "Underwriting Agreement, dated January 6, 2025, by and among Broadcom Inc., Wells Fargo Securities, LLC, Citigroup Global Markets Inc., PNC Capital Markets LLC and Scotia Capital (USA) Inc."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+}

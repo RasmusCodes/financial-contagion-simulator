@@ -99,6 +99,9 @@ def main() -> None:
         rows.append(rec)
     summ = pd.DataFrame(rows)
     p = OUT / "_summary.csv"
+    if args.only and p.exists():  # partial run: replace only the processed rows
+        old = pd.read_csv(p, dtype={"id": str})
+        summ = pd.concat([old[~old["id"].isin(summ["id"])], summ], ignore_index=True)
     write_csv_lf(summ, p)
     record("sec_evidence_summary", p, source="sec", kind="derived", notes=f"{len(summ)} registrants")
 

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/RasmusCodes/financial-contagion-simulator/schemas/scenario-result.schema.json",
+  "title": "fcsim.scenario-result/1",
+  "description": "One deterministic scenario (fcsim.networks.payload.simulate; CLI `fcsim simulate`; API POST /api/v1/simulate). Money in millions of the network currency; shares as fractions.",
+  "type": "object",
+  "required": ["schema", "run_id", "created_at_utc", "model_version", "package_version", "result_type", "network", "request",
+               "params", "system", "nodes", "units"],
+  "properties": {
+    "schema": {"const": "fcsim.scenario-result/1"},
+    "run_id": {"type": "string", "pattern": "^scenario-[0-9a-f]{16}$", "description": "hash of the request, the network file hash and the model version: same id = same numbers"},
+    "created_at_utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"},
+    "model_version": {"type": "string"},
+    "package_version": {"type": "string"},
+    "result_type": {"const": "simulation", "description": "data class: a model simulation on the stated network, not an observed outcome"},
+    "network": {"$ref": "#/$defs/networkRef"},
+    "request": {"type": "object", "required": ["shocks", "params"]},
+    "params": {"type": "object"},
+    "extra_capital": {"type": "number"},
+    "asset_prices": {"type": "object", "additionalProperties": {"type": "number"}},
+    "system": {
+      "type": "object",
+      "required": ["n_nodes", "n_defaults", "initial_defaults", "contagion_defaults", "defaults_by_round", "equity_loss",
+                   "equity_loss_pct", "defaulted_assets", "defaulted_assets_pct", "liquidity_shortfall", "fire_sale_volume",
+                   "min_price", "rounds", "loss_by_channel"],
+      "properties": {
+        "n_defaults": {"type": "integer", "minimum": 0},
+        "contagion_defaults": {"type": "integer", "minimum": 0},
+        "equity_loss_pct": {"type": "number", "minimum": 0, "maximum": 1},
+        "defaults_by_round": {"type": "array", "items": {"type": "integer"}},
+        "loss_by_channel": {"type": "object", "additionalProperties": {"type": "number"}}
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "kind", "defaulted", "default_round", "cause", "equity_before", "equity_lost", "capacity",
+                     "activity", "unmet_liquidity"],
+        "properties": {
+          "id": {"type": "string"},
+          "defaulted": {"type": "boolean"},
+          "default_round": {"type": ["integer", "null"]},
+          "cause": {"type": ["string", "null"]},
+          "equity_before": {"type": ["number", "null"]},
+          "equity_lost": {"type": ["number", "null"]},
+          "equity_lost_pct": {"type": ["number", "null"]},
+          "capacity": {"type": "number"},
+          "activity": {"type": "number"},
+          "unmet_liquidity": {"type": "number"},
+          "fire_sold": {"type": "number"}
+        }
+      }
+    },
+    "units": {"type": "object"}
+  },
+  "$defs": {
+    "networkRef": {
+      "type": "object",
+      "required": ["id", "file", "sha256", "model_version"],
+      "properties": {"id": {"type": "string"}, "file": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+                     "as_of": {"type": ["string", "null"]}, "generated_at_utc": {"type": ["string", "null"]}, "model_version": {"type": ["string", "null"]}}
+    }
+  }
+}

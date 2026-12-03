@@ -1,0 +1,155 @@
+{
+ "id": "HEI",
+ "name": "HEICO",
+ "cik": 46619,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000046619-25-000082",
+  "filingDate": "2025-12-22",
+  "reportDate": "2025-10-31",
+  "primaryDocument": "hei-20251031.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 8500434000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000046619-25-000082",
+   "form": "10-K",
+   "filed": "2025-12-22"
+  },
+  "equity": {
+   "value": 4305319000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000046619-25-000082",
+   "form": "10-K",
+   "filed": "2025-12-22"
+  },
+  "revenue": {
+   "value": 4485044000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000046619-25-000082",
+   "form": "10-K",
+   "filed": "2025-12-22"
+  },
+  "cost_of_revenue": {
+   "value": 2698580000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0000046619-25-000082",
+   "form": "10-K",
+   "filed": "2025-12-22"
+  },
+  "operating_income": {
+   "value": 1018998000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000046619-25-000082",
+   "form": "10-K",
+   "filed": "2025-12-22"
+  },
+  "cash": {
+   "value": 139504000.0,
+   "end": "2022-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000046619-22-000066",
+   "form": "10-K",
+   "filed": "2022-12-21"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 14073000.0,
+   "end": "2010-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001133796-10-000375",
+   "form": "10-K",
+   "filed": "2010-12-22"
+  },
+  "current_debt": {
+   "value": 3358000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000046619-25-000082",
+   "form": "10-K",
+   "filed": "2025-12-22"
+  },
+  "inventory": {
+   "value": 1295336000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000046619-25-000082",
+   "form": "10-K",
+   "filed": "2025-12-22"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 832004000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000046619-25-000082",
+   "form": "10-K",
+   "filed": "2025-12-22"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BA",
+   "sentences": [
+    "In December 2024, the Company, through a subsidiary of HFSC, entered into an exclusive license agreement and acquired certain assets to support the Boeing 777 AIMS (Airplane Information Management System) and Boeing 737NG/P-8/E-7 VIA (Versatile Integrated Avionics) product lines from Honeywell International.",
+    "As part of this transaction, in May 2024, the same HFSC subsidiary completed an additional arrangement with Honeywell International under which it acquired licenses and certain assets to further enhance the manufacturing of new products, including screens for a military variant of the Boeing 737NG/777 Cockpit Display and Legacy Displays."
+   ]
+  },
+  {
+   "counterparty": "GE",
+   "sentences": [
+    "Historically, the three principal jet engine OEMs, General Electric (including CFM International), Pratt & Whitney and Rolls Royce, have been the sole source of substantially all jet engine replacement parts for their jet engines."
+   ]
+  },
+  {
+   "counterparty": "HON",
+   "sentences": [
+    "In December 2024, the Company, through a subsidiary of HFSC, entered into an exclusive license agreement and acquired certain assets to support the Boeing 777 AIMS (Airplane Information Management System) and Boeing 737NG/P-8/E-7 VIA (Versatile Integrated Avionics) product lines from Honeywell International.",
+    "As part of this transaction, in May 2024, the same HFSC subsidiary completed an additional arrangement with Honeywell International under which it acquired licenses and certain assets to further enhance the manufacturing of new products, including screens for a military variant of the Boeing 737NG/777 Cockpit Display and Legacy Displays."
+   ]
+  },
+  {
+   "counterparty": "RTX",
+   "sentences": [
+    "Historically, the three principal jet engine OEMs, General Electric (including CFM International), Pratt & Whitney and Rolls Royce, have been the sole source of substantially all jet engine replacement parts for their jet engines."
+   ]
+  },
+  {
+   "counterparty": "SAFRAN",
+   "sentences": [
+    "Historically, the three principal jet engine OEMs, General Electric (including CFM International), Pratt & Whitney and Rolls Royce, have been the sole source of substantially all jet engine replacement parts for their jet engines."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "The FSG also manufactures specialty components and assemblies for sale as a subcontractor for aerospace and industrial original equipment manufacturers and the U.S. government.",
+    "In addition to manufacturing electronic and electro-optical equipment and selected aerospace and defense components for OEMs and the U.S. government and repairing jet engine and aircraft components, we re-design sophisticated aircraft replacement parts originally developed by OEMs so that we can offer the replacement parts for sale at substantially lower prices than those manufactured by the OEMs."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "No one customer accounted for sales of 10% or more of total consolidated sales from continuing operations during any of the last three fiscal years.",
+  "Net sales to our five largest customers accounted for approximately 20%, 19% and 18% of total net sales in fiscal 2025, 2024 and 2023, respectively."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm"
+}

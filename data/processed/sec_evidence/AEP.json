@@ -1,0 +1,407 @@
+{
+ "id": "AEP",
+ "name": "American Electric Power",
+ "cik": 4904,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000004904-26-000013",
+  "filingDate": "2026-02-12",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "aep-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 114460000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000004904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "equity": {
+   "value": 31138000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000004904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "revenue": {
+   "value": 21876000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000004904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 5319000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000004904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "cash": {
+   "value": 197000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000004904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "short_term_investments": {
+   "value": 220000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000004904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "long_term_debt": {
+   "value": 44128000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000004904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "current_debt": {
+   "value": 3194000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000004904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "inventory": null,
+  "receivables": {
+   "value": 2867000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000004904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  },
+  "current_liabilities": {
+   "value": 13314000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000004904-26-000013",
+   "form": "10-K",
+   "filed": "2026-02-12"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.38,
+   "end": "2025-12-31",
+   "customer": "aep:NRGEnergyAndVistraCorpMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "aep:AEPTexasInc.Member"
+   }
+  },
+  {
+   "value": 0.4,
+   "end": "2024-12-31",
+   "customer": "aep:NRGEnergyAndVistraCorpMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "aep:AEPTexasInc.Member"
+   }
+  },
+  {
+   "value": 0.41000000000000003,
+   "end": "2023-12-31",
+   "customer": "aep:NRGEnergyAndVistraCorpMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "aep:AEPTexasInc.Member"
+   }
+  },
+  {
+   "value": 0.33,
+   "end": "2025-12-31",
+   "customer": "aep:NRGEnergyAndVistraCorpMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "aep:AEPTexasInc.Member"
+   }
+  },
+  {
+   "value": 0.37,
+   "end": "2024-12-31",
+   "customer": "aep:NRGEnergyAndVistraCorpMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "aep:AEPTexasInc.Member"
+   }
+  },
+  {
+   "value": 0.34,
+   "end": "2023-12-31",
+   "customer": "aep:NRGEnergyAndVistraCorpMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "aep:AEPTexasInc.Member"
+   }
+  },
+  {
+   "value": 0.81,
+   "end": "2025-12-31",
+   "customer": "aep:AEPSubsidiariesMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "aep:AEPTexasInc.Member"
+   }
+  },
+  {
+   "value": 0.8,
+   "end": "2024-12-31",
+   "customer": "aep:AEPSubsidiariesMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "aep:AEPTexasInc.Member"
+   }
+  },
+  {
+   "value": 0.79,
+   "end": "2023-12-31",
+   "customer": "aep:AEPSubsidiariesMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "aep:AEPTexasInc.Member"
+   }
+  },
+  {
+   "value": 0.62,
+   "end": "2025-12-31",
+   "customer": "aep:AEPSubsidiariesMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "aep:AEPTexasInc.Member"
+   }
+  },
+  {
+   "value": 0.6900000000000001,
+   "end": "2024-12-31",
+   "customer": "aep:AEPSubsidiariesMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "aep:AEPTexasInc.Member"
+   }
+  },
+  {
+   "value": 0.6,
+   "end": "2023-12-31",
+   "customer": "aep:AEPSubsidiariesMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "aep:AEPTexasInc.Member"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BCS",
+   "sentences": [
+    "Distribution Agreement, dated November 25, 2025, among AEP and Barclays Capital Inc., BofA Securities, Inc., Citigroup Global Markets Inc., J.P."
+   ]
+  },
+  {
+   "counterparty": "BE",
+   "sentences": [
+    "In the fourth quarter of 2024, Devco executed a purchase agreement with Bloom Energy, acquiring 100 MWs of solid oxide fuel cells.",
+    "Devco is a VIE because its operations and activities, including the initial 100 MWs purchase of fuel cells from Bloom Energy, are entirely financed by Parent through borrowings from the Nonutility Money Pool."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Distribution Agreement, dated November 25, 2025, among AEP and Barclays Capital Inc., BofA Securities, Inc., Citigroup Global Markets Inc., J.P."
+   ]
+  },
+  {
+   "counterparty": "SMFG",
+   "sentences": [
+    "Credit Agreement dated as of January 19, 2021 among PSO as Borrower, Initial Lenders and Sumitomo Mitsui Banking Corporation as Administrative Agent.",
+    "April 19, 2022 Amendment and extension to $500,000,000 Credit Agreement dated January 19, 2021 among PSO, Initial Lenders and Sumitomo Mitsui Banking Corporation as Administrative Agent."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Several U.S. government agencies have warned that the energy sector and its supply chains are subject to increasing risks of physical attacks, ransomware attacks and cybersecurity threats, and that the risks may escalate during periods of heightened geopolitical tensions."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "$4,000,000,000 Credit Agreement dated March 31, 2021 among AEP, Initial Lenders and Wells Fargo Bank National Association as Administrative Agent.",
+    "April 7, 2022 Amendment and extension to $4,000,000,000 Credit Agreement dated March 31, 2021 among AEP, Initial Lenders and Wells Fargo Bank National Association as Administrative Agent.",
+    "March 28, 2024 Amendment and extension to $5,000,000,000 of the $4,000,000,000 Credit Agreement dated March 31, 2021 among AEP, Initial Lenders and Wells Fargo Bank National Association as Administrative Agent.",
+    "$1,000,000,000 Credit Agreement dated March 31, 2021 among AEP, Initial Lenders and Wells Fargo Bank National Association as Administrative Agent.",
+    "April 7, 2022 Amendment and extension to $1,000,000,000 Credit Agreement dated March 31, 2021 among AEP, Initial Lenders and Wells Fargo Bank National Association as Administrative Agent.",
+    "March 31, 2023 Amendment and extension to $1,000,000,000 Credit Agreement dated March 31, 2021 among AEP, Initial Lenders and Wells Fargo Bank National Association as Administrative Agent."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-223988",
+   "filingDate": "2026-05-14",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000119312526223988/d248447d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "In connection with the Original Forward Sale Agreements and the Additional Forward Sale Agreements (each, a \u201cForward Sale Agreement\u201d and collectively, the \u201cForward Sale Agreements\u201d), the Company entered into an Underwriting Agreement (as defined herein) with BofA Securities, Inc., Goldman Sachs & Co.",
+      "On May 12, 2026, the Company entered into an Underwriting Agreement (the \u201cUnderwriting Agreement\u201d) with BofA Securities, Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0000004904-25-000182",
+   "filingDate": "2025-11-25",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490425000182/aep-20251125.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into a Distribution Agreement (the \u201cDistribution Agreement\u201d) with Barclays Capital Inc., BofA Securities, Inc., Citigroup Global Markets Inc., J.P.",
+      "Distribution Agreement, dated November 25, 2025, by and among American Electric Power Company, Inc. and Barclays Capital Inc., BofA Securities, Inc., Citigroup Global Markets Inc., J.P."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into a Distribution Agreement (the \u201cDistribution Agreement\u201d) with Barclays Capital Inc., BofA Securities, Inc., Citigroup Global Markets Inc., J.P.",
+      "Distribution Agreement, dated November 25, 2025, by and among American Electric Power Company, Inc. and Barclays Capital Inc., BofA Securities, Inc., Citigroup Global Markets Inc., J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0000004904-25-000165",
+   "filingDate": "2025-09-25",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490425000165/aep-20250923.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into an Underwriting Agreement with BofA Securities, Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-064250",
+   "filingDate": "2025-03-27",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000119312525064250/d942413d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "In connection with the Original Forward Sale Agreements and the Additional Forward Sale Agreements (each, a \u201cForward Sale Agreement\u201d and collectively, the \u201cForward Sale Agreements\u201d), the Company entered into an Underwriting Agreement on March 24, 2025 (the \u201cUnderwriting Agreement\u201d) with Citigroup Global Markets Inc. and Barclays Capital Inc., as representatives of the several underwriters named therein, Citigroup Global Markets Inc. and Barclays Capital Inc., as forward sellers, and the Forward Purchasers, pursuant to which the Forward Purchasers borrowed from third parties and sold to the underwriters an aggregate of 22,549,020 shares.",
+      "On March 24, 2025, the Company entered into an Underwriting Agreement (the \u201cUnderwriting Agreement\u201d) with Citigroup Global Markets Inc. and Barclays Capital Inc., as representatives of the several underwriters named therein (the \u201cUnderwriters\u201d), Citigroup Global Markets Inc. and Barclays Capital Inc., as forward sellers (the \u201cForward Sellers\u201d), and the Forward Purchasers, relating to the registered public offering and sale by the Forward Purchasers of 19,607,844 shares of the Company\u2019s common stock, par value $6.50 per share."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "In connection with the Original Forward Sale Agreements and the Additional Forward Sale Agreements (each, a \u201cForward Sale Agreement\u201d and collectively, the \u201cForward Sale Agreements\u201d), the Company entered into an Underwriting Agreement on March 24, 2025 (the \u201cUnderwriting Agreement\u201d) with Citigroup Global Markets Inc. and Barclays Capital Inc., as representatives of the several underwriters named therein, Citigroup Global Markets Inc. and Barclays Capital Inc., as forward sellers, and the Forward Purchasers, pursuant to which the Forward Purchasers borrowed from third parties and sold to the underwriters an aggregate of 22,549,020 shares.",
+      "On March 24, 2025, the Company entered into an Underwriting Agreement (the \u201cUnderwriting Agreement\u201d) with Citigroup Global Markets Inc. and Barclays Capital Inc., as representatives of the several underwriters named therein (the \u201cUnderwriters\u201d), Citigroup Global Markets Inc. and Barclays Capital Inc., as forward sellers (the \u201cForward Sellers\u201d), and the Forward Purchasers, relating to the registered public offering and sale by the Forward Purchasers of 19,607,844 shares of the Company\u2019s common stock, par value $6.50 per share."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0000004904-25-000010",
+   "filingDate": "2025-01-10",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490425000010/aep-20250109.htm",
+   "candidates": [
+    {
+     "counterparty": "KKR",
+     "sentences": [
+      "(\"KKR\") and (ii) Public Sector Pension Investment Board (\"PSPIB\"), pursuant to which the Company agreed to issue to Investor at the closing (the \u201cClosing\u201d), and Investor agreed to acquire from the Company, certain newly issued membership interests of the Company, such that Investor will own 19.9% of the issued and outstanding membership interests of the Company, for a purchase price of $2,820,000,000.",
+      "On January 9, 2025, AEP and AEP Transmission issued a press release announcing that AEP Transmission and the Company entered into the Contribution Agreement with the Investor, a special purpose entity controlled by KKR and PSPIB, pursuant to which the Company agreed to issue to Investor and Investor agreed to acquire from the Company, certain newly issued membership interests of the Company, such that Investor will own 19.9% of the issued and outstanding membership interests of the Company, for a purchase price of $2,820,000,000."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0000004904-24-000065",
+   "filingDate": "2024-06-20",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490424000065/aep-20240617.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into an Underwriting Agreement with Barclays Capital Inc., Citigroup Global Markets Inc., J.P."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into an Underwriting Agreement with Barclays Capital Inc., Citigroup Global Markets Inc., J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0000004904-24-000032",
+   "filingDate": "2024-03-28",
+   "items": "2.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490424000032/aep-20240328.htm",
+   "candidates": [
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "Each Credit Agreement is among AEP, the certain respective Lenders named therein, and Wells Fargo Bank, National Association, as Administrative Agent."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000013/aep-20251231.htm"
+}

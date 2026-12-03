@@ -1,0 +1,613 @@
+{
+ "id": "MRVL",
+ "name": "Marvell Technology",
+ "cik": 1835632,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001835632-26-000011",
+  "filingDate": "2026-03-11",
+  "reportDate": "2026-01-31",
+  "primaryDocument": "mrvl-20260131.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 22285300000.0,
+   "end": "2026-01-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001835632-26-000011",
+   "form": "10-K",
+   "filed": "2026-03-11"
+  },
+  "equity": {
+   "value": 14308400000.0,
+   "end": "2026-01-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001835632-26-000011",
+   "form": "10-K",
+   "filed": "2026-03-11"
+  },
+  "revenue": {
+   "value": 8194600000.0,
+   "end": "2026-01-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001835632-26-000011",
+   "form": "10-K",
+   "filed": "2026-03-11"
+  },
+  "cost_of_revenue": {
+   "value": 4013900000.0,
+   "end": "2026-01-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001835632-26-000011",
+   "form": "10-K",
+   "filed": "2026-03-11"
+  },
+  "operating_income": {
+   "value": 1322900000.0,
+   "end": "2026-01-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001835632-26-000011",
+   "form": "10-K",
+   "filed": "2026-03-11"
+  },
+  "cash": {
+   "value": 2638800000.0,
+   "end": "2026-01-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001835632-26-000011",
+   "form": "10-K",
+   "filed": "2026-03-11"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 3970800000.0,
+   "end": "2026-01-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001835632-26-000011",
+   "form": "10-K",
+   "filed": "2026-03-11"
+  },
+  "current_debt": {
+   "value": 584400000.0,
+   "end": "2023-01-28",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001835632-23-000013",
+   "form": "10-K",
+   "filed": "2023-03-09"
+  },
+  "inventory": {
+   "value": 1388000000.0,
+   "end": "2026-01-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001835632-26-000011",
+   "form": "10-K",
+   "filed": "2026-03-11"
+  },
+  "receivables": {
+   "value": 2186600000.0,
+   "end": "2026-01-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001835632-26-000011",
+   "form": "10-K",
+   "filed": "2026-03-11"
+  },
+  "current_liabilities": {
+   "value": 3220500000.0,
+   "end": "2026-01-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001835632-26-000011",
+   "form": "10-K",
+   "filed": "2026-03-11"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.73,
+   "end": "2026-01-31",
+   "customer": "mrvl:FourCustomersMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.72,
+   "end": "2025-02-01",
+   "customer": "mrvl:FourCustomersMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.14,
+   "end": "2026-01-31",
+   "customer": "mrvl:CustomerAMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.13,
+   "end": "2025-02-01",
+   "customer": "mrvl:CustomerAMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.37,
+   "end": "2026-01-31",
+   "customer": "mrvl:DistributorAMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.34,
+   "end": "2025-02-01",
+   "customer": "mrvl:DistributorAMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.24,
+   "end": "2024-02-03",
+   "customer": "mrvl:DistributorAMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.74,
+   "end": "2026-01-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "mrvl:DataCenterMember"
+   }
+  },
+  {
+   "value": 0.72,
+   "end": "2025-02-01",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "mrvl:DataCenterMember"
+   }
+  },
+  {
+   "value": 0.4,
+   "end": "2024-02-03",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "mrvl:DataCenterMember"
+   }
+  },
+  {
+   "value": 0.26,
+   "end": "2026-01-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "mrvl:CommunicationsAndOtherMember"
+   }
+  },
+  {
+   "value": 0.28,
+   "end": "2025-02-01",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "mrvl:CommunicationsAndOtherMember"
+   }
+  },
+  {
+   "value": 0.6,
+   "end": "2024-02-03",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "mrvl:CommunicationsAndOtherMember"
+   }
+  },
+  {
+   "value": 0.36,
+   "end": "2026-01-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.43,
+   "end": "2025-02-01",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.43,
+   "end": "2024-02-03",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.2,
+   "end": "2026-01-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TW"
+   }
+  },
+  {
+   "value": 0.1,
+   "end": "2025-02-01",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TW"
+   }
+  },
+  {
+   "value": 0.03,
+   "end": "2024-02-03",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TW"
+   }
+  },
+  {
+   "value": 0.14,
+   "end": "2026-01-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.17,
+   "end": "2025-02-01",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.14,
+   "end": "2024-02-03",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.3,
+   "end": "2026-01-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "mrvl:OtherCountriesMember"
+   }
+  },
+  {
+   "value": 0.3,
+   "end": "2025-02-01",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "mrvl:OtherCountriesMember"
+   }
+  },
+  {
+   "value": 0.4,
+   "end": "2024-02-03",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "mrvl:OtherCountriesMember"
+   }
+  },
+  {
+   "value": 0.5700000000000001,
+   "end": "2026-01-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ContractWithCustomerSalesChannelAxis": "us-gaap:SalesChannelDirectlyToConsumerMember"
+   }
+  },
+  {
+   "value": 0.5700000000000001,
+   "end": "2025-02-01",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ContractWithCustomerSalesChannelAxis": "us-gaap:SalesChannelDirectlyToConsumerMember"
+   }
+  },
+  {
+   "value": 0.63,
+   "end": "2024-02-03",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ContractWithCustomerSalesChannelAxis": "us-gaap:SalesChannelDirectlyToConsumerMember"
+   }
+  },
+  {
+   "value": 0.43,
+   "end": "2026-01-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ContractWithCustomerSalesChannelAxis": "us-gaap:SalesChannelThroughIntermediaryMember"
+   }
+  },
+  {
+   "value": 0.43,
+   "end": "2025-02-01",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ContractWithCustomerSalesChannelAxis": "us-gaap:SalesChannelThroughIntermediaryMember"
+   }
+  },
+  {
+   "value": 0.37,
+   "end": "2024-02-03",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ContractWithCustomerSalesChannelAxis": "us-gaap:SalesChannelThroughIntermediaryMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Second Amended and Restated Revolving Credit Agreement, dated as of June 30, 2025, among Marvell Technology, Inc., the lenders party thereto, and Bank of America, N.A., as the Administrative Agent"
+   ]
+  },
+  {
+   "counterparty": "CSCO",
+   "sentences": [
+    "In addition, there has been a trend toward customer consolidation in the semiconductor industry through business combinations, including mergers, asset acquisitions and strategic partnerships (for example, Cisco acquired Acacia Communications in 2021)."
+   ]
+  },
+  {
+   "counterparty": "MU",
+   "sentences": [
+    "In May 2023, the Cyberspace Administration of China banned the sale of Micron Technology, Inc.\u2019s products to certain entities in China and stated that such products pose significant security risks to China's critical information infrastructure supply chain and national security."
+   ]
+  },
+  {
+   "counterparty": "NXPI",
+   "sentences": [
+    "Asset Purchase Agreement between Marvell and NXP dated May 29, 2019"
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "The subcontractor location varies as we are party to several contracts with the U.S. government, federal prime contractors, and federal subcontractors that prohibit or otherwise restrict production, assembly and testing in foreign countries or by certain foreign entities.",
+    "Primarily as a result of our acquisition of Avera, we are now a party to certain contracts with the U.S. government, federal prime contractors and federal subcontractors.",
+    "Although there is a movement in the U.S. to build more foundries locally and the U.S. government is providing funds or other incentives for certain companies to do so, we do not expect that such foundries will be available to us to produce certain types of advanced technologies any time soon, if ever.",
+    "Due to the U.S. government restricting sales to certain customers in China, sales to some customers require licenses for us to export our products; however, in the past some of these licenses have been delayed or denied and there can be no assurances that requests for future licenses will be approved by the U.S. government.",
+    "In addition, the U.S. government has in the past, and may in the future, adopted policies that discourage corporations from outsourcing manufacturing and production activities to foreign jurisdictions, including through tariffs or penalties on goods manufactured outside the U.S., which required us to change the way we conduct business.",
+    "We are a party to certain contracts with the U.S. government, federal prime contractors, and federal subcontractors."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Net revenue attributable to significant customers including both distributor and direct customers whose revenues represented 10% or more of total net revenue is presented in the following table:",
+  "For example, during fiscal 2026, there were two customers (one distributor and one direct customer) whose revenues represented 10% or more of total net revenue.",
+  "In addition, net revenue from our ten (10) largest customers, inclusive of our distributor and direct customers, represented 82% of our total net revenue for fiscal 2026.",
+  "Sales shipped to customers with operations in Asia represented approximately 77% and 75% of our net revenue in fiscal 2026 and 2025, respectively.",
+  "Sales shipped to customers with operations in Asia represented approximately 77% of our net revenue in fiscal 2026, 75% of our net revenue in fiscal 2025 and 70% of our net revenue in fiscal 2024.",
+  "The Company\u2019s accounts receivable was concentrated with four customers at January 31, 2026, who represented a total of 73% of gross accounts receivable, compared with four customers at February 1, 2025, who represented 72% of gross accounts receivable.",
+  "Net revenue attributable to significant customers including both distributor and direct customers whose revenues represented 10% or more of total net revenue is presented in the following table:"
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-442717",
+   "filingDate": "2026-11-02",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442717/d352474d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "LITE",
+     "sentences": [
+      "On November 1, 2026, Marvell Technology, Inc., a Delaware corporation (\u201cMarvell\u201d) entered into an Agreement and Plan of Merger (the \u201cMerger Agreement\u201d) with Lumentum Holdings Inc., a Delaware corporation (\u201cLumentum\u201d), Java Merger Sub, Inc., a Delaware corporation and a wholly owned subsidiary of Marvell (\u201cMerger Sub I\u201d) and Java Merger Sub II, Inc., a Delaware corporation and a wholly owned subsidiary of Marvell (\u201cMerger Sub II\u201d and together with Merger Sub I, each a \u201cMerger Sub\u201d and collectively the \u201cMerger Subs\u201d).",
+      "Upon the terms and subject to the conditions of the Merger Agreement, Merger Sub I will merge with and into Lumentum (the \u201cFirst Merger\u201d), with Lumentum continuing as the surviving corporation (the \u201cSurviving Corporation\u201d) and as a wholly owned subsidiary of Marvell, and promptly following the Effective Time (as defined below), the Surviving Corporation will merge with and into Merger Sub II (the \u201cSecond Merger\u201d and, collectively or in seriatim with the First Merger, as applicable, the \u201cMerger\u201d), with Merger Sub II continuing as the surviving corporation of the Second Merger (the \u201cSecond Surviving Corporation\u201d).",
+      "At the effective time of the First Merger (the \u201cEffective Time\u201d), each share of common stock, par value $0.001 per share, of Lumentum (the \u201cLumentum Common Stock\u201d) that is issued and outstanding immediately prior to the Effective Time, subject to certain exceptions in the Merger Agreement, will be converted into the right to receive 4.500 shares of common stock, par value $0.002 per share, of Marvell (the \u201cMarvell Common Stock,\u201d and such ratio, the \u201cExchange Ratio\u201d), with cash in lieu of fractional shares of Marvell Common Stock payable in accordance with the Merger Agreement (the \u201cCommon Stock Merger Consideration\u201d).",
+      "At the Effective Time, each share of preferred stock, par value $0.001 per share, of Lumentum designated as Series A Convertible Preferred Stock (the \u201cLumentum Series A Preferred Stock\u201d and, together with the Lumentum Common Stock, the \u201cLumentum Capital Stock\u201d) that is issued and outstanding immediately prior to the Effective Time, subject to certain exceptions in the Merger Agreement, will be converted into the right to receive a number of shares of Marvell Common Stock equal to the product of (a) the number of shares of Lumentum Common Stock into which such share of Lumentum Preferred Stock is convertible pursuant to its terms as of immediately prior to the Effective Time and (b) the Exchange Ratio, with cash in lieu of fractional shares of Marvell Common Stock payable in accordance with the Merger Agreement (the \u201cPreferred Common Stock Merger Consideration\u201d)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-442714",
+   "filingDate": "2026-11-02",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "LITE",
+     "sentences": [
+      "On November 2, 2026, Marvell Technology, Inc., a Delaware corporation (\u201cMarvell\u201d) and Lumentum Holdings Inc., a Delaware corporation (\u201cLumentum\u201d) announced the entry into the Agreement and Plan of Merger (the \u201cMerger Agreement\u201d), by and among Marvell, Lumentum, Java Merger Sub, Inc., a Delaware corporation and a wholly owned subsidiary of Marvell (\u201cMerger Sub I\u201d) and Java Merger Sub II, Inc., a Delaware corporation and a wholly owned subsidiary of Marvell (\u201cMerger Sub II\u201d and together with Merger Sub I, each a \u201cMerger Sub\u201d and collectively the \u201cMerger Subs\u201d).",
+      "Upon the terms and subject to the conditions of the Merger Agreement, Merger Sub I will merge with and into Lumentum (the \u201cFirst Merger\u201d), with Lumentum continuing as the surviving corporation (the \u201cSurviving Corporation\u201d) and as a wholly owned subsidiary of Marvell, and promptly following the Effective Time (as defined below), the Surviving Corporation will merge with and into Merger Sub II (the \u201cSecond Merger\u201d and, collectively or in seriatim with the First Merger, as applicable, the \u201cMerger\u201d), with Merger Sub II continuing as the surviving corporation of the Second Merger (the \u201cSecond Surviving Corporation\u201d).",
+      "The joint press release furnished as Exhibit 99.1 hereto also announced that Marvell and Lumentum will be hosting a joint investor conference call at 8:00 a.m., Eastern Time, on November 2, 2026, to discuss the transactions contemplated by the Merger Agreement."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-430424",
+   "filingDate": "2026-10-23",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526430424/d147430d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into that certain Third Amended and Restated Revolving Credit Agreement (the \u201cRevolving Credit Agreement\u201d), by and among the Company, as borrower, the lenders party thereto (each, a \u201cRevolving Lender\u201d) and Bank of America, N.A.",
+      "Third Amended and Restated Revolving Credit Agreement, dated as of October 22, 2026, among Marvell Technology, Inc., the lenders party thereto, and Bank of America, N.A., as the Administrative Agent"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-356217",
+   "filingDate": "2026-08-19",
+   "items": "1.01,3.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526356217/d412696d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GOOGL",
+     "sentences": [
+      "(the \u201cCompany\u201d) and Google LLC (\u201cGoogle\u201d) entered into a commercial agreement relating to the Company\u2019s development of custom semiconductor products to Google (the \u201cCustom Products\u201d).",
+      "In connection with this collaboration, on August 18, 2026, the Company issued to Google a warrant (the \u201cWarrant\u201d) to purchase up to an aggregate of 58,970,907 shares of common stock of the Company (the \u201cWarrant Shares\u201d) at an exercise price of $206.58 per share.",
+      "The remaining Warrant Shares vest based on discretionary purchases from the Company\u2019s third quarter of fiscal 2027 through the end of the Company\u2019s fiscal year 2033 by or on behalf of Google and its affiliates in 240 equal tranches, with one tranche vesting for each $500 million in Custom Products revenue.",
+      "Pursuant to the terms of the Warrant, Google has certain customary registration rights with respect to the Warrant Shares."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-157134",
+   "filingDate": "2026-04-15",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526157134/d123910d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "The Notes were offered pursuant to an underwriting agreement, dated April 6, 2026 (the \u201cUnderwriting Agreement\u201d), among the Company and Wells Fargo Securities, LLC, BofA Securities, Inc., J.P.",
+      "Underwriting Agreement, dated April 6, 2026, among Marvell Technology, Inc. and Wells Fargo Securities, LLC, BofA Securities, Inc., J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-134462",
+   "filingDate": "2026-03-31",
+   "items": "3.02,5.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526134462/d113606d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "NVDA",
+     "sentences": [
+      "(the \u201cCompany\u201d) completed the issuance and sale of 2,000,000 shares of the Company\u2019s Series A Convertible Preferred Stock, par value $0.002 per share (the \u201cSeries A Preferred Stock\u201d), to NVIDIA Corporation (\u201cNVIDIA\u201d), pursuant to a Securities Purchase Agreement, dated as of March 31, 2026 (the \u201cPurchase Agreement\u201d), between NVIDIA and the Company.",
+      "The joint press release, dated March 31, 2026, by the Company and NVIDIA, announcing, among other things, the private placement pursuant to the Purchase Agreement, is furnished as Exhibit 99.1 to this Current Report on Form 8-K."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-305271",
+   "filingDate": "2025-12-02",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312525305271/d81371d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "AMZN",
+     "sentences": [
+      "In connection with this acquisition, which is subject to customary closing conditions, the Company entered into a Transaction Agreement with Amazon.com, Inc.",
+      "(\u201cAmazon\u201d, including its affiliates) and related Warrant, under which the Company issued to Amazon a warrant (the \u201cWarrant\u201d) to acquire up to 1,045,171 shares (the \u201cWarrant Shares\u201d) of Company common stock (the \u201cCommon Stock\u201d).",
+      "The Warrant Shares vest based on Amazon\u2019s purchases of photonic fabric products, indirectly or directly, through December 31, 2030.",
+      "The Transaction Agreement includes customary representations, warranties and covenants of the parties and sets forth certain provisions relating to Amazon\u2019s equity interest in the Company."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-152676",
+   "filingDate": "2025-06-30",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312525152676/d859414d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "On June 30, 2025, the Company entered into the Second Amended and Restated Revolving Credit Agreement (the \u201cRevolving Credit Agreement\u201d), by and among the Company, the lenders party thereto (each, a \u201cRevolving Lender\u201d) and Bank of America, N.A., as the administrative agent.",
+      "time party thereto and Bank of America, N.A., as administrative agent, which provided for a $1.0 billon revolving credit facility maturing April 2028.",
+      "Second Amended and Restated Revolving Credit Agreement, dated as of June 30, 2025, among Marvell Technology, Inc., the lenders party thereto, and Bank of America, N.A., as the Administrative Agent"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001835632-24-000193",
+   "filingDate": "2024-12-02",
+   "items": "7.01,8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000193/mrvl-20241202.htm",
+   "candidates": [
+    {
+     "counterparty": "AMZN",
+     "sentences": [
+      "On December 2, 2024, the Company announced that it has expanded its strategic collaboration with Amazon Web Services (collectively with its affiliates \u201cCustomer\u201d), and in connection therewith the Company and the Customer entered into a Warrant and related Transaction Agreement under which, among other things, the Company agreed to issue to an affiliate of the Customer (\u201cWarrantholder\u201d), a warrant (the \u201cWarrant\u201d) to acquire up to 4,180,683 shares (the \u201cWarrant Shares\u201d) of Company common stock."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm"
+}

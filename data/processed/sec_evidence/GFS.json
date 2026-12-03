@@ -1,0 +1,190 @@
+{
+ "id": "GFS",
+ "name": "GlobalFoundries",
+ "cik": 1709048,
+ "annual": {
+  "form": "20-F",
+  "accession": "0001709048-26-000022",
+  "filingDate": "2026-02-27",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "gfs-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 17141000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "ifrs-full:Assets",
+   "accession": "0001709048-26-000022",
+   "form": "20-F",
+   "filed": "2026-02-27"
+  },
+  "equity": {
+   "value": 11928000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "ifrs-full:EquityAttributableToOwnersOfParent",
+   "accession": "0001709048-26-000022",
+   "form": "20-F",
+   "filed": "2026-02-27"
+  },
+  "revenue": {
+   "value": 6791000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "ifrs-full:Revenue",
+   "accession": "0001709048-26-000022",
+   "form": "20-F",
+   "filed": "2026-02-27"
+  },
+  "cost_of_revenue": {
+   "value": 5101000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "ifrs-full:CostOfSales",
+   "accession": "0001709048-26-000022",
+   "form": "20-F",
+   "filed": "2026-02-27"
+  },
+  "operating_income": {
+   "value": 797000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "ifrs-full:ProfitLossFromOperatingActivities",
+   "accession": "0001709048-26-000022",
+   "form": "20-F",
+   "filed": "2026-02-27"
+  },
+  "cash": {
+   "value": 1809000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "ifrs-full:CashAndCashEquivalents",
+   "accession": "0001709048-26-000022",
+   "form": "20-F",
+   "filed": "2026-02-27"
+  },
+  "short_term_investments": null,
+  "long_term_debt": null,
+  "current_debt": null,
+  "inventory": {
+   "value": 1577000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "ifrs-full:Inventories",
+   "accession": "0001709048-26-000022",
+   "form": "20-F",
+   "filed": "2026-02-27"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 2368000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "ifrs-full:CurrentLiabilities",
+   "accession": "0001709048-26-000022",
+   "form": "20-F",
+   "filed": "2026-02-27"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "AMD",
+   "sentences": [
+    "GF was established in 2009 when a wholly-owned subsidiary of Mubadala, acquired Advanced Micro Devices, Inc.\u2019s (\u201cAMD\u201d) manufacturing operations in Dresden, Germany, as well as their fab project site in Malta, New York."
+   ]
+  },
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "2020 Amendment Agreement to Revolving and L/C Facilities Agreement, dated November 11, 2020, between Registrant and Bank of America, N.A., Citibank, N.A., DBS Bank Ltd. and JPMorgan Chase Bank, N.A, Intesa Sanpaolo S.p.A., London Branch, Morgan Stanley Senior Funding, Inc., Deutsche Bank AG, ING Bank, Commerzbank AG and Credit Suisse AG, Cayman Islands Branch (incorporated by reference to Exhibit 4.12 of Registrant\u2019s Annual Report on Form 20-F (File No.001-40974) filed with the SEC on March 31, 2022)",
+    "2021 Amendment to Revolving and L/C Facilities Agreement, dated October 13, 2021, between Registrant and Bank of America, N.A., DBS Bank Ltd., Intesa Sanpaolo S.p.A., London Branch, JPMorgan Chase Bank, N.A., Morgan Stanley Senior Funding, Inc., Citibank, N.A., Deutsche Bank AG, Credit Suisse AG, Cayman Islands Branch, HSBC Bank USA, National Association and First Abu Dhabi Bank PJSC (incorporated by reference to Exhibit 4.13 of Registrant\u2019s Annual Report on Form 20-F (File No.001-40974) filed with the SEC on March 31, 2022)"
+   ]
+  },
+  {
+   "counterparty": "BCS",
+   "sentences": [
+    "Franklin held senior finance roles at Mubadala Investment Company, MUFG Bank and Barclays."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "2019 Revolving and L/C Facilities Agreement, dated October 18, 2019, between the Registrant and Citibank, N.A., London Branch and DBS Bank Ltd.(incorporated by reference to Exhibit 4.11 of the Registrant\u2019s Annual Report on Form 20-F (File No.001-40974) filed with the SEC on March 31, 2022)",
+    "2020 Amendment Agreement to Revolving and L/C Facilities Agreement, dated November 11, 2020, between Registrant and Bank of America, N.A., Citibank, N.A., DBS Bank Ltd. and JPMorgan Chase Bank, N.A, Intesa Sanpaolo S.p.A., London Branch, Morgan Stanley Senior Funding, Inc., Deutsche Bank AG, ING Bank, Commerzbank AG and Credit Suisse AG, Cayman Islands Branch (incorporated by reference to Exhibit 4.12 of Registrant\u2019s Annual Report on Form 20-F (File No.001-40974) filed with the SEC on March 31, 2022)",
+    "2021 Amendment to Revolving and L/C Facilities Agreement, dated October 13, 2021, between Registrant and Bank of America, N.A., DBS Bank Ltd., Intesa Sanpaolo S.p.A., London Branch, JPMorgan Chase Bank, N.A., Morgan Stanley Senior Funding, Inc., Citibank, N.A., Deutsche Bank AG, Credit Suisse AG, Cayman Islands Branch, HSBC Bank USA, National Association and First Abu Dhabi Bank PJSC (incorporated by reference to Exhibit 4.13 of Registrant\u2019s Annual Report on Form 20-F (File No.001-40974) filed with the SEC on March 31, 2022)",
+    "2023 Amendment Agreement to Revolving and L/C Facilities Agreement dated June 28, 2023, between Registrant and Citibank Europe PLC, UK Branch (incorporated by reference to Exhibit 4.17 of Registrant\u2019s Annual Report on Form 20-F (File No.001-40974) filed with the SEC on April 29, 2024)"
+   ]
+  },
+  {
+   "counterparty": "INTC",
+   "sentences": [
+    "TSMC, Samsung, Intel, Texas Instruments and others have commenced construction or initiated plans to develop new fabs and substantially increase their manufacturing capacity in the United States, and other competitors may seek to do likewise."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "2020 Amendment Agreement to Revolving and L/C Facilities Agreement, dated November 11, 2020, between Registrant and Bank of America, N.A., Citibank, N.A., DBS Bank Ltd. and JPMorgan Chase Bank, N.A, Intesa Sanpaolo S.p.A., London Branch, Morgan Stanley Senior Funding, Inc., Deutsche Bank AG, ING Bank, Commerzbank AG and Credit Suisse AG, Cayman Islands Branch (incorporated by reference to Exhibit 4.12 of Registrant\u2019s Annual Report on Form 20-F (File No.001-40974) filed with the SEC on March 31, 2022)",
+    "2021 Amendment to Revolving and L/C Facilities Agreement, dated October 13, 2021, between Registrant and Bank of America, N.A., DBS Bank Ltd., Intesa Sanpaolo S.p.A., London Branch, JPMorgan Chase Bank, N.A., Morgan Stanley Senior Funding, Inc., Citibank, N.A., Deutsche Bank AG, Credit Suisse AG, Cayman Islands Branch, HSBC Bank USA, National Association and First Abu Dhabi Bank PJSC (incorporated by reference to Exhibit 4.13 of Registrant\u2019s Annual Report on Form 20-F (File No.001-40974) filed with the SEC on March 31, 2022)"
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "2020 Amendment Agreement to Revolving and L/C Facilities Agreement, dated November 11, 2020, between Registrant and Bank of America, N.A., Citibank, N.A., DBS Bank Ltd. and JPMorgan Chase Bank, N.A, Intesa Sanpaolo S.p.A., London Branch, Morgan Stanley Senior Funding, Inc., Deutsche Bank AG, ING Bank, Commerzbank AG and Credit Suisse AG, Cayman Islands Branch (incorporated by reference to Exhibit 4.12 of Registrant\u2019s Annual Report on Form 20-F (File No.001-40974) filed with the SEC on March 31, 2022)",
+    "2021 Amendment to Revolving and L/C Facilities Agreement, dated October 13, 2021, between Registrant and Bank of America, N.A., DBS Bank Ltd., Intesa Sanpaolo S.p.A., London Branch, JPMorgan Chase Bank, N.A., Morgan Stanley Senior Funding, Inc., Citibank, N.A., Deutsche Bank AG, Credit Suisse AG, Cayman Islands Branch, HSBC Bank USA, National Association and First Abu Dhabi Bank PJSC (incorporated by reference to Exhibit 4.13 of Registrant\u2019s Annual Report on Form 20-F (File No.001-40974) filed with the SEC on March 31, 2022)"
+   ]
+  },
+  {
+   "counterparty": "MUFG",
+   "sentences": [
+    "Franklin held senior finance roles at Mubadala Investment Company, MUFG Bank and Barclays."
+   ]
+  },
+  {
+   "counterparty": "SAMSUNG",
+   "sentences": [
+    "TSMC, Samsung, Intel, Texas Instruments and others have commenced construction or initiated plans to develop new fabs and substantially increase their manufacturing capacity in the United States, and other competitors may seek to do likewise."
+   ]
+  },
+  {
+   "counterparty": "TSM",
+   "sentences": [
+    "Key competitors include Taiwan Semiconductor Manufacturing Company, Limited (\u201cTSMC\u201d), United Microelectronics Corporation (\u201cUMC\u201d) and Semiconductor Manufacturing International Corporation.",
+    "TSMC, Samsung, Intel, Texas Instruments and others have commenced construction or initiated plans to develop new fabs and substantially increase their manufacturing capacity in the United States, and other competitors may seek to do likewise.",
+    "Similarly, our competitors are developing or seeking to develop new fabs in Europe and Singapore (including TSMC and UMC in Dresden, Germany, and Singapore, respectively) and substantially increase their manufacturing capacity."
+   ]
+  },
+  {
+   "counterparty": "TXN",
+   "sentences": [
+    "We also compete with the foundry operation services of some IDMs, such as Texas Instruments, Inc.",
+    "TSMC, Samsung, Intel, Texas Instruments and others have commenced construction or initiated plans to develop new fabs and substantially increase their manufacturing capacity in the United States, and other competitors may seek to do likewise."
+   ]
+  },
+  {
+   "counterparty": "UMC",
+   "sentences": [
+    "Key competitors include Taiwan Semiconductor Manufacturing Company, Limited (\u201cTSMC\u201d), United Microelectronics Corporation (\u201cUMC\u201d) and Semiconductor Manufacturing International Corporation.",
+    "Similarly, our competitors are developing or seeking to develop new fabs in Europe and Singapore (including TSMC and UMC in Dresden, Germany, and Singapore, respectively) and substantially increase their manufacturing capacity."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Further, there can be no assurance that the tightening of export controls and other countermeasures (e.g., tariffs) established by the U.S. government and other governments will meaningfully limit China\u2019s semiconductor manufacturing supply to current or mature nodes in the long term.",
+    "In addition, our U.S. government contracts obligate us to comply with various cybersecurity requirements.",
+    "\u2022damage our reputation with our customers (including the U.S. government) and the general public.",
+    "The program leverages and embraces GF\u2019s experience as a Trusted Foundry and supplier of advanced semiconductors to the U.S. government and the aerospace and defense industry, as well as GF\u2019s experience as a certified international Common Criteria standard (ISO 15408, CC Version 3.1) manufacturer, and adopts many of those stringent security capabilities to all GF locations and customers."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "The Company earned a substantial portion of revenue from three customers in 2025, 2024 and 2023: Customer A amounted to 16.4%, 15.7% and 17.0% of total wafer revenue, respectively, and Customer B accounted for less than 10% of total wafer revenue in both 2025 and 2023, and 10.7% in 2024."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm"
+}

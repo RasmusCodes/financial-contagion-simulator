@@ -1,0 +1,409 @@
+{
+ "id": "IREN",
+ "name": "IREN",
+ "cik": 1878848,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001878848-26-000052",
+  "filingDate": "2026-08-27",
+  "reportDate": "2026-06-30",
+  "primaryDocument": "iren-20260630.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 15790039000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001878848-26-000052",
+   "form": "10-K",
+   "filed": "2026-08-27"
+  },
+  "equity": {
+   "value": 4185613000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001878848-26-000052",
+   "form": "10-K",
+   "filed": "2026-08-27"
+  },
+  "revenue": {
+   "value": 707007000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001878848-26-000052",
+   "form": "10-K",
+   "filed": "2026-08-27"
+  },
+  "cost_of_revenue": {
+   "value": 219706000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001878848-26-000052",
+   "form": "10-K",
+   "filed": "2026-08-27"
+  },
+  "operating_income": {
+   "value": -1046714000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001878848-26-000052",
+   "form": "10-K",
+   "filed": "2026-08-27"
+  },
+  "cash": {
+   "value": 5895591000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001878848-26-000052",
+   "form": "10-K",
+   "filed": "2026-08-27"
+  },
+  "short_term_investments": {
+   "value": 0.0,
+   "end": "2025-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001878848-25-000063",
+   "form": "10-K",
+   "filed": "2025-08-28"
+  },
+  "long_term_debt": {
+   "value": 7423574000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001878848-26-000052",
+   "form": "10-K",
+   "filed": "2026-08-27"
+  },
+  "current_debt": {
+   "value": 169370000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001878848-26-000052",
+   "form": "10-K",
+   "filed": "2026-08-27"
+  },
+  "inventory": null,
+  "receivables": {
+   "value": 21062000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001878848-26-000052",
+   "form": "10-K",
+   "filed": "2026-08-27"
+  },
+  "current_liabilities": {
+   "value": 2221100000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001878848-26-000052",
+   "form": "10-K",
+   "filed": "2026-08-27"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 1.0,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "iren:BitcoinMiningMember"
+   }
+  },
+  {
+   "value": 0.97,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "iren:BitcoinMiningMember"
+   }
+  },
+  {
+   "value": 0.98,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "iren:BitcoinMiningMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AMD",
+   "sentences": [
+    "We maintain relationships with semiconductor manufacturers, original equipment manufacturers (\u201cOEMs\u201d), original design manufacturers (\u201cODMs\u201d), and other infrastructure suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro, Gigabyte and leading storage and networking providers.",
+    "We maintain relationships with leading semiconductor manufacturers, OEMs, ODMs and infrastructure suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo and others.",
+    "In particular, we source certain hardware solutions (such as GPUs, networking and storage equipment utilized for AI Cloud Services) from a limited number of suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro, Gigabyte and leading storage and networking providers.",
+    "Our AI Cloud Services require the timely procurement of GPUs, CPUs, networking and storage equipment and related infrastructure, which we source from a limited number of suppliers, including including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro and Gigabyte."
+   ]
+  },
+  {
+   "counterparty": "DELL",
+   "sentences": [
+    "We maintain relationships with semiconductor manufacturers, original equipment manufacturers (\u201cOEMs\u201d), original design manufacturers (\u201cODMs\u201d), and other infrastructure suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro, Gigabyte and leading storage and networking providers.",
+    "We maintain relationships with leading semiconductor manufacturers, OEMs, ODMs and infrastructure suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo and others.",
+    "In particular, we source certain hardware solutions (such as GPUs, networking and storage equipment utilized for AI Cloud Services) from a limited number of suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro, Gigabyte and leading storage and networking providers.",
+    "Our AI Cloud Services require the timely procurement of GPUs, CPUs, networking and storage equipment and related infrastructure, which we source from a limited number of suppliers, including including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro and Gigabyte.",
+    "Novation and Amendment Agreement, dated as of April 27, 2026, among Dell Marketing L.P., IE US Hardware 4 Inc. and IE US Hardware 1 Inc., to the Purchase Agreement, dated as of March 4, 2026, IE US Hardware 4, Inc."
+   ]
+  },
+  {
+   "counterparty": "GS",
+   "sentences": [
+    "Credit Agreement, dated as of May 29, 2026, among IE US Hardware 3 LLC, the lenders party thereto, CSC Delaware Trust Company as administrative agent, and Goldman Sachs Bank USA and JPMorgan Chase Bank, N.A. as joint lead arrangers and joint bookrunners"
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Credit Agreement, dated as of May 29, 2026, among IE US Hardware 3 LLC, the lenders party thereto, CSC Delaware Trust Company as administrative agent, and Goldman Sachs Bank USA and JPMorgan Chase Bank, N.A. as joint lead arrangers and joint bookrunners"
+   ]
+  },
+  {
+   "counterparty": "MSFT",
+   "sentences": [
+    "For example, delivery delays due to industry-wide component shortages, principally relating to NVIDIA equipment, have in the past resulted in delayed delivery of certain equipment required to meet our obligations with respect to the delivery of Horizon 1 under the Microsoft Agreement, and we may experience similar or other delays in the future.",
+    "While Horizon 1 was delivered to, and accepted by, Microsoft in August 2026, Horizon 2-4 is targeted for delivery in phases in calendar Q4 2026, with grace periods under the Microsoft Agreement for delivery extending from mid-Q4 2026 to the beginning of Q2 2027.",
+    "For example, we announced a five-year agreement with Microsoft in November 2025, which includes GPU acquisitions and the development of the \u201cHorizon 1,\u201d \u201cHorizon 2,\u201d \u201cHorizon 3\u201d and \u201cHorizon 4\u201d data center facilities representing approximately $9.7 billion of total contract value.",
+    "On November 2, 2025, we entered into the Microsoft Agreement, pursuant to which we will provide Microsoft Corporation with dedicated GPU services at \u201cHorizon\u201d data center facilities located in Childress, Texas over a five-year average term.",
+    "Horizon 2-4 is targeted for delivery in phases in calendar Q4 2026, with grace periods under the Microsoft Agreement for delivery extending from mid-Q4 of calendar 2026 to the beginning of Q2 of calendar 2027.",
+    "We anticipate making significant investments for the foreseeable future, including capital requirements associated with our agreement with Microsoft announced in November 2025 (the \u201cMicrosoft Agreement\u201d), as well as GPU acquisitions and the development of additional data center capacity."
+   ]
+  },
+  {
+   "counterparty": "NVDA",
+   "sentences": [
+    "We maintain relationships with semiconductor manufacturers, original equipment manufacturers (\u201cOEMs\u201d), original design manufacturers (\u201cODMs\u201d), and other infrastructure suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro, Gigabyte and leading storage and networking providers.",
+    "Exemplar Cloud providers have collaborated with NVIDIA to optimize their infrastructure to help ensure their customers\u2019 workloads will be performant, secure, and reliable, based on real-world workload and total cost of ownership metrics.",
+    "We maintain relationships with leading semiconductor manufacturers, OEMs, ODMs and infrastructure suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo and others.",
+    "Current demand for NVIDIA GPUs and certain networking equipment far exceeds supply, impacting the price and availability of such hardware.",
+    "In particular, we source certain hardware solutions (such as GPUs, networking and storage equipment utilized for AI Cloud Services) from a limited number of suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro, Gigabyte and leading storage and networking providers.",
+    "For example, delivery delays due to industry-wide component shortages, principally relating to NVIDIA equipment, have in the past resulted in delayed delivery of certain equipment required to meet our obligations with respect to the delivery of Horizon 1 under the Microsoft Agreement, and we may experience similar or other delays in the future."
+   ]
+  },
+  {
+   "counterparty": "OWL",
+   "sentences": [
+    "(the \u201cBorrower\u201d), a British Columbia corporation and wholly owned subsidiary of IREN Limited, entered into certain financing agreements, each dated August 25, 2026 (collectively, the \u201cAugust 2026 Financing Agreements\u201d), for an aggregate financing of approximately $2.4 billion, comprised of (i) an approximately $1.2 billion master financing and security agreement (the \u201cMFSA\u201d) between the Borrower, as borrower, Blue Owl Capital Corporation (\u201cOBDC\u201d), as administrative agent (in such capacity, the \u201cAdministrative Agent\u201d), Blue Owl Capital Corporation, as collateral agent (in such capacity, the \u201cCollateral Agent\u201d), Blue Owl Capital Corporation, as intercreditor agent (in such capacity, the \u201cIntercreditor Agent\u201d), Blue Owl Capital Corporation, among others listed therein, as lenders party thereto (the \u201cLenders\u201d);",
+    "(ii) approximately $1.2 billion aggregate principal amount of the Borrower\u2019s senior notes (the \u201cNotes\u201d) pursuant to a note purchase agreement (the \u201cNote Purchase Agreement\u201d) among the Borrower, as issuer (in such capacity, the \u201cIssuer\u201d), the Intercreditor Agent, the Collateral Agent, Blue Owl Capital Corporation as the note agent (in such capacity, the \u201cNote Agent\u201d), and Pacific Investment Management Company LLC as adviser to certain purchasers among others listed as purchasers therein (\u201cPurchasers\u201d); and (iii) an intercreditor agreement (the \u201cIntercreditor Agreement\u201d) among the Borrower, the Intercreditor Agent, the Administrative Agent, the Collateral Agent and each other person that may become party from time to time, which provides terms applicable to both the MFSA and the Note Purchase Agreement."
+   ]
+  },
+  {
+   "counterparty": "SMCI",
+   "sentences": [
+    "We maintain relationships with semiconductor manufacturers, original equipment manufacturers (\u201cOEMs\u201d), original design manufacturers (\u201cODMs\u201d), and other infrastructure suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro, Gigabyte and leading storage and networking providers.",
+    "In particular, we source certain hardware solutions (such as GPUs, networking and storage equipment utilized for AI Cloud Services) from a limited number of suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro, Gigabyte and leading storage and networking providers.",
+    "Our AI Cloud Services require the timely procurement of GPUs, CPUs, networking and storage equipment and related infrastructure, which we source from a limited number of suppliers, including including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro and Gigabyte."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "The anticipation of a U.S. government-funded strategic cryptocurrency reserve had motivated large-scale purchases of various digital assets in the expectation of the U.S. government acquiring those digital assets to fund such reserve, and the market price of some digital assets decreased significantly as a result of the ultimate content of the Executive Order.",
+    "\u2022it is an inadvertent investment company because, absent an applicable exemption, (i) it owns or proposes to acquire investment securities having a value exceeding 40% of the value of its total assets (exclusive of U.S. government securities and cash items) on an unconsolidated basis, or (ii) it owns or proposes to acquire investment securities having a value exceeding 45% of the value of its total assets (exclusive of U.S. government securities and cash items) and/or more than 45% of its income is derived from investment securities on a consolidated basis with its wholly owned subsidiaries.",
+    "Furthermore, we believe that, on a consolidated basis, less than 45% of our total assets (exclusive of U.S. government securities and cash items) are composed of, and less than 45% of our income is derived from, assets that could be considered investment securities.",
+    "More specifically, Rule 3a-1 under the 1940 Act generally provides that an entity will not be deemed to be an \u201cinvestment company\u201d for purposes of the 1940 Act if: (a) it does not hold itself out as being engaged primarily, and does not propose to engage primarily, in the business of investing, reinvesting or trading securities and (b) consolidating the entity\u2019s wholly-owned subsidiaries (within the meaning of the Investment Company Act), no more than 45% of the value of its assets (exclusive of U.S. government securities and cash items) consists of, and no more than 45% of its net income after taxes (for the past four fiscal quarters combined) is derived from, securities other than U.S. government securities, securities issued by employees\u2019 securities companies, securities issued by qualifying majority owned subsidiaries of such entity and securities issued by qualifying companies that are controlled primarily by such entity.",
+    "Accordingly, we believe that on a consolidated basis less than 45% of our total assets (exclusive of U.S. government securities and cash items) are composed of, and less than 45% of our income is derived from, assets that could be considered investment securities and we do not believe that we are, or will be, deemed to be an investment company.",
+    "If we were to be wrong with regard to our analysis under Rule 3a-1 under the 1940 and also if we were to be deemed an inadvertent investment company, we may seek to rely on Rule 3a-2 under the 1940 Act, which may be used no more than once every three years and which allows an inadvertent investment company a grace period of one year from the earlier of (a) the date on which the issuer owns securities and/or cash having a value exceeding 50% of the issuer\u2019s total assets on either a consolidated or unconsolidated basis or (b) the date on which the issuer owns or proposes to acquire investment securities having a value exceeding 40% of the value of such issuer\u2019s total assets (exclusive of U.S. government securities and cash items) on an unconsolidated basis."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001140361-26-023427",
+   "filingDate": "2026-06-01",
+   "items": "1.01,2.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126023427/ef20075181_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "to a credit agreement (the \u201cCredit Agreement\u201d) among Hardware 3, as borrower (in such capacity, the \u201cBorrower\u201d), CSC Delaware Trust Company, as administrative agent (in such capacity, the \u201cAdministrative Agent\u201d), Goldman Sachs Bank USA and JPMorgan"
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "to a credit agreement (the \u201cCredit Agreement\u201d) among Hardware 3, as borrower (in such capacity, the \u201cBorrower\u201d), CSC Delaware Trust Company, as administrative agent (in such capacity, the \u201cAdministrative Agent\u201d), Goldman Sachs Bank USA and JPMorgan"
+     ]
+    },
+    {
+     "counterparty": "MSFT",
+     "sentences": [
+      "to partially fund the acquisition of the GPU infrastructure and other costs to support Hardware 3\u2019s agreement dated November 2, 2025 (the \u201cMicrosoft Contract\u201d) with Microsoft Corporation (\u201cMicrosoft\u201d) to provide dedicated GPU services in tranches",
+      "The maturity date for borrowings under the DDTL and the Notes is December 31, 2031, or such earlier date as the final service fee with respect to all tranches under the Microsoft Contract shall have been paid in full.",
+      "Microsoft Contract, a pledge of 100% of the equity interest in Hardware 3, and the cash flows to be generated from the Microsoft Contract."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001878848-26-000030",
+   "filingDate": "2026-05-26",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000030/iren-20260519.htm",
+   "candidates": [
+    {
+     "counterparty": "DELL",
+     "sentences": [
+      "(\u201cDell\u201d) entered into purchase documentation (the \u201cDell Purchase Agreement\u201d) pursuant to which Dell will supply to IE US Hardware GPUs and ancillary products and services (\u201cGPUs\u201d) for an aggregate purchase price of approximately $1.6 billion payable in installments within 30 days of each tranche shipping.",
+      "The Dell Purchase Agreement contains customary representations, warranties, covenants, indemnities and termination rights.",
+      "The Company has agreed to unconditionally guarantee the obligations of IE US Hardware and under the Dell Purchase Agreement.",
+      "The foregoing description of the Dell Purchase Agreement does not purport to be complete and is qualified in its entirety by reference thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-26-021285",
+   "filingDate": "2026-05-14",
+   "items": "1.01,2.03,3.02,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126021285/ef20073507_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Capped Call Transactions\u201d) with Banco Santander, S.A., Bank of Montreal, Citibank, N.A., Cr\u00e9dit Agricole Corporate and Investment Bank, Mizuho Markets Americas LLC, The Bank of Nova Scotia and UBS AG, London Branch (the \u201cOption Counterparties\u201d)."
+     ]
+    },
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "Capped Call Transactions\u201d) with Banco Santander, S.A., Bank of Montreal, Citibank, N.A., Cr\u00e9dit Agricole Corporate and Investment Bank, Mizuho Markets Americas LLC, The Bank of Nova Scotia and UBS AG, London Branch (the \u201cOption Counterparties\u201d)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-26-007905",
+   "filingDate": "2026-03-04",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126007905/ny20064909x3_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "DELL",
+     "sentences": [
+      "entered into purchase documentation (the \u201cDell Canada Purchase Agreement\u201d) pursuant to which Dell Canada will supply to IE CA Leasing GPUs and ancillary products and services, scheduled to be delivered in phases during the second half of 2026,",
+      "entered into purchase documentation (the \u201cDell USA Purchase Agreement\u201d and, together with the Dell Canada Purchase Agreement, the \u201cDell Purchase Agreements\u201d) pursuant to which Dell USA will supply to IE US Hardware GPUs and ancillary products and"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-25-044888",
+   "filingDate": "2025-12-08",
+   "items": "1.01,2.03,3.02,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125044888/ef20060782_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Placement Agency Agreement, dated December 2, 2025, by and among IREN Limited, Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "Placement Agency Agreement, dated December 2, 2025, by and among IREN Limited, Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-25-040072",
+   "filingDate": "2025-11-03",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125040072/ef20058139_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "DELL",
+     "sentences": [
+      "(\u201cDell\u201d) entered into a Purchase Agreement (together with any ancillary agreements, the \u201cDell Purchase",
+      "Agreement\u201d) pursuant to which Dell will supply to IE US Hardware 3 GPUs and ancillary products and services, scheduled to be delivered in several tranches from March 2026, for an aggregate purchase price of approximately $5.8 billion payable in",
+      "The Dell Purchase Agreement contains customary representations, warranties, covenants, indemnities and termination rights.",
+      "guarantee the obligations of IE US Hardware 3 under the Dell Purchase Agreement."
+     ]
+    },
+    {
+     "counterparty": "MSFT",
+     "sentences": [
+      "entered into a Partner Statement of Work (the \u201cMicrosoft Agreement\u201d) , pursuant to which IE US Hardware 3 will provide Microsoft access to dedicated GPU infrastructure capacity in tranches (each, a \u201cGPU Service\u201d) at \u201cHorizon\u201d data center",
+      "Cash flow coming from the Microsoft Agreement will be utilized to finance part of the approximately $5.8 billion of GPU related capital expenditure anticipated to be required in connection",
+      "The Microsoft Agreement contains customary termination rights (including certain cure periods), including, subject to a cure period, a right for Microsoft to terminate if",
+      "The Microsoft Agreement contains other customary provisions for an agreement of this nature, including service level commitments, delay credits, governance and reporting,"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001878848-24-000012",
+   "filingDate": "2024-09-16",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884824000012/a6-knvidiah200purchase.htm",
+   "candidates": [
+    {
+     "counterparty": "NVDA",
+     "sentences": [
+      "On September 16, 2024, Iris Energy Limited (dba IREN) (the \u201cCompany\u201d) announced its purchase of an additional 1,080 NVIDIA H200 GPUs to expand its AI Cloud Services business."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001140361-24-014505",
+   "filingDate": "2024-03-21",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124014505/ny20024712x2_6k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On March 21, 2024, the Company added Canaccord Genuity LLC, Citigroup Global Markets Inc. and Macquarie Capital (USA) Inc. as Sales Agents pursuant to the Sales Agreement."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001140361-24-007666",
+   "filingDate": "2024-02-14",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124007666/ef20021677_6k.htm",
+   "candidates": [
+    {
+     "counterparty": "NVDA",
+     "sentences": [
+      "On February 14, 2024, the Company announced its purchase of a further 568 GPUs to expand its existing AI cloud services business to 816 of the latest-generation NVIDIA H100 GPUs."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm"
+}

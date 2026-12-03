@@ -1,0 +1,227 @@
+{
+ "id": "AMZN",
+ "name": "Amazon",
+ "cik": 1018724,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001018724-26-000004",
+  "filingDate": "2026-02-06",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "amzn-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 818042000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001018724-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "equity": {
+   "value": 411065000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001018724-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "revenue": {
+   "value": 716924000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001018724-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "cost_of_revenue": {
+   "value": 356414000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001018724-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "operating_income": {
+   "value": 79975000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001018724-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "cash": {
+   "value": 86810000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001018724-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "short_term_investments": {
+   "value": 36219000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0001018724-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "long_term_debt": {
+   "value": 65648000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001018724-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "current_debt": {
+   "value": 2748000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001018724-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "inventory": {
+   "value": 38325000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001018724-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "receivables": {
+   "value": 67729000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001018724-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  },
+  "current_liabilities": {
+   "value": 218005000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001018724-26-000004",
+   "form": "10-K",
+   "filed": "2026-02-06"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "ANTHROPIC",
+   "sentences": [
+    "We made cash payments, net of acquired cash, related to acquisition and other investment activity of $7.1 billion and $3.8 billion in 2024 and 2025, which primarily reflect investments in convertible notes from Anthropic, PBC (\u201cAnthropic\u201d), including $2.7 billion we invested in 2025.",
+    "We record our equity warrant investments in private companies at fair value and adjust our equity investments in private companies, which primarily relate to our equity investment in Anthropic, for observable price changes or impairments.",
+    "From Q3 2023 to Q4 2024, we invested $5.3 billion in convertible notes from Anthropic, which are classified as available-for-sale and as Level 3 assets, and as of December 31, 2024 had an estimated fair value of approximately $13.8 billion.",
+    "In Q2 2025, we invested $1.3 billion in a new convertible note from Anthropic.",
+    "In Q4 2025, we invested $1.4 billion in a new convertible note from Anthropic.",
+    "Equity investments in private companies not accounted for under the equity-method, which primarily relate to nonvoting preferred stock in Anthropic, are accounted for at cost, with adjustments for observable changes in prices or impairments representing Level 3 fair value measurements recognized in \u201cOther income (expense), net\u201d on our consolidated statements of operations."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Five-Year Revolving Credit Agreement, dated as of November 1, 2023, among Amazon.com, Inc., Citibank N.A., as administrative agent, and the lenders party thereto (incorporated by reference to the Company\u2019s Current Report on Form 8-K, filed November 1, 2023).",
+    "364-Day Revolving Credit Agreement, dated as of October 29, 2025, among Amazon.com, Inc., Citibank N.A., as administrative agent, and the lenders party thereto (incorporated by reference to the Company\u2019s Quarterly Report on Form 10-Q for the Quarter ended September 30, 2025)."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "As of December 31, 2024 and 2025, our cash, cash equivalents, restricted cash, and marketable securities primarily consisted of cash, AAA-rated money market funds, U.S. government and agency securities, other investment grade securities, and marketable equity securities."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-082293",
+   "filingDate": "2026-07-09",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926082293/tm2619352d4_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "Agreement\u201d) among the Company and Barclays Capital Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated as of July 7, 2026, among Amazon.com, Inc. and Barclays Capital Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "Agreement\u201d) among the Company and Barclays Capital Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated as of July 7, 2026, among Amazon.com, Inc. and Barclays Capital Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-072140",
+   "filingDate": "2026-06-10",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926072140/tm2613616d4_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Citibank N.A., as administrative agent, and the lenders party thereto entered into a term loan agreement (the \u201cDDTL Credit Agreement\u201d).",
+      "Term Loan Agreement, dated as of June 8 2026, among Amazon.com, Inc., Citibank N.A., as administrative agent, and the lenders party thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-021050",
+   "filingDate": "2026-02-27",
+   "items": "1.01,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926021050/tm267374d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "OPENAI",
+     "sentences": [
+      "\u201cCompany\u201d), entered into an equity commitment letter agreement (the \u201cLetter Agreement\u201d) with OpenAI Group",
+      "agreement to invest $15.0 billion in OpenAI\u2019s Series C Preferred Stock in connection with OpenAI\u2019s current funding",
+      "Services (\u201cAWS\u201d) cloud services to OpenAI, and (ii) a joint collaboration agreement pursuant to which certain services using",
+      "Equity Commitment Letter Agreement dated as of February 27, 2026, by and between OpenAI Group PBC and Amazon.com NV Investment Holdings LLC, and solely as guarantor, Amazon.com, Inc.*"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-25-114647",
+   "filingDate": "2025-11-20",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465925114647/tm2530638d3_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "Agreement dated November 17, 2025 (the \u201cUnderwriting Agreement\u201d) among the Company and Goldman Sachs & Co.",
+      "Underwriting Agreement, dated as of November 17, 2025, among Amazon.com, Inc. and Goldman Sachs & Co."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+}

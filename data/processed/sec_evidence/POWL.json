@@ -1,0 +1,165 @@
+{
+ "id": "POWL",
+ "name": "Powell Industries",
+ "cik": 80420,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000080420-26-000143",
+  "filingDate": "2026-11-17",
+  "reportDate": "2026-09-30",
+  "primaryDocument": "powl-20260930.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 1658551000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000080420-26-000143",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  },
+  "equity": {
+   "value": 836913000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000080420-26-000143",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  },
+  "revenue": {
+   "value": 448716000.0,
+   "end": "2018-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000080420-18-000036",
+   "form": "10-K",
+   "filed": "2018-12-12"
+  },
+  "cost_of_revenue": {
+   "value": 863264000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000080420-26-000143",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  },
+  "operating_income": {
+   "value": 264988000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000080420-26-000143",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  },
+  "cash": {
+   "value": 860825000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000080420-26-000143",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  },
+  "short_term_investments": {
+   "value": 0.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000080420-26-000143",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  },
+  "long_term_debt": {
+   "value": 0.0,
+   "end": "2022-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000080420-22-000036",
+   "form": "10-K",
+   "filed": "2022-12-06"
+  },
+  "current_debt": {
+   "value": 0.0,
+   "end": "2022-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000080420-22-000036",
+   "form": "10-K",
+   "filed": "2022-12-06"
+  },
+  "inventory": {
+   "value": 116690000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000080420-26-000143",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  },
+  "receivables": {
+   "value": 351370000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000080420-26-000143",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  },
+  "current_liabilities": {
+   "value": 795951000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000080420-26-000143",
+   "form": "10-K",
+   "filed": "2026-11-17"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.96,
+   "end": "2026-09-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "TimingOfTransferOfGoodOrServiceAxis": "us-gaap:TransferredOverTimeMember"
+   }
+  },
+  {
+   "value": 0.04,
+   "end": "2025-09-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "TimingOfTransferOfGoodOrServiceAxis": "us-gaap:TransferredAtPointInTimeMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "On October 4, 2023, we entered into a third amendment (the Third Amendment) to our credit agreement with Bank of America, N.A.",
+    "Revolver lenders party thereto and Bank of America, N.A., as administrative agent (the Commitment Increase Agreement).",
+    "Amended and Restated Credit Agreement, dated September 27, 2019, by and between the Company, as Borrower, certain subsidiaries of the Company identified therein, as Guarantors, Bank of America, N.A., as Administrative Agent, Swingline Lender and L/C Issuer, the Lenders party thereto and BofA Securities, Inc., as Sole Lead Arranger and Sole Bookrunner (filed as Exhibit 10.25 to our Form 10-K filed December 5, 2019 and incorporated herein by reference).",
+    "LIBOR Transition Amendment, dated December 31, 2021, by and between the Company, as Borrower, certain subsidiaries of the Company identified therein, as Guarantors, the Lenders party thereto and Bank of America, N.A., as Administrative Agent (filed as Exhibit 10.1 to our Form 10-Q filed February 9, 2022 and incorporated herein by reference).",
+    "LIBOR Transition Amendment, dated November 10, 2022, by and between the Company, as Borrower, certain subsidiaries of the Company identified therein, as Guarantors, the Lenders party thereto and Bank of America, N.A., as Administrative Agent (filed as Exhibit 10.1 to our Form 10-Q filed February 1, 2023 and incorporated herein by reference).",
+    "Canadian Benchmark Replacement Conforming Changes Amendment, dated June 26, 2024, by and between the Company, as Borrower, and Bank of America, N.A., as Administrative Agent (filed as Exhibit 10.1 to our Form 10-Q filed July 31, 2024, and incorporated herein by reference)."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "In both Fiscal 2026 and Fiscal 2025, no single customer accounted for more than 10% of our consolidated revenues.",
+  "Revenues from our custom-engineered products and value-added services transferred to customers over time accounted for approximately 96% of revenues for both the years ended September 30, 2026 and September 30, 2025.",
+  "Revenues from these sales orders are recognized at the time we fulfill our performance obligation to the customer, which is typically upon shipment and represented approximately 4% of revenues for both the years ended September 30, 2026 and September 30, 2025."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000143/powl-20260930.htm"
+}

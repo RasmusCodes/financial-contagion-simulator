@@ -1,0 +1,225 @@
+{
+ "id": "TSM",
+ "name": "Taiwan Semiconductor Manufacturing",
+ "cik": 1046179,
+ "annual": {
+  "form": "20-F",
+  "accession": "0001628280-26-025362",
+  "filingDate": "2026-04-16",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "tsm-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 6691764700000.0,
+   "end": "2024-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:Assets",
+   "accession": "0001193125-25-083423",
+   "form": "20-F",
+   "filed": "2025-04-17"
+  },
+  "equity": {
+   "value": 4244266500000.0,
+   "end": "2024-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:EquityAttributableToOwnersOfParent",
+   "accession": "0001193125-25-083423",
+   "form": "20-F",
+   "filed": "2025-04-17"
+  },
+  "revenue": {
+   "value": 2894307700000.0,
+   "end": "2024-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:Revenue",
+   "accession": "0001193125-25-083423",
+   "form": "20-F",
+   "filed": "2025-04-17"
+  },
+  "cost_of_revenue": {
+   "value": 1269954100000.0,
+   "end": "2024-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:CostOfSales",
+   "accession": "0001193125-25-083423",
+   "form": "20-F",
+   "filed": "2025-04-17"
+  },
+  "operating_income": {
+   "value": 1322053000000.0,
+   "end": "2024-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:ProfitLossFromOperatingActivities",
+   "accession": "0001193125-25-083423",
+   "form": "20-F",
+   "filed": "2025-04-17"
+  },
+  "cash": {
+   "value": 2127627000000.0,
+   "end": "2024-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:CashAndCashEquivalents",
+   "accession": "0001193125-25-083423",
+   "form": "20-F",
+   "filed": "2025-04-17"
+  },
+  "short_term_investments": null,
+  "long_term_debt": null,
+  "current_debt": null,
+  "inventory": {
+   "value": 287868800000.0,
+   "end": "2024-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:Inventories",
+   "accession": "0001193125-25-083423",
+   "form": "20-F",
+   "filed": "2025-04-17"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 1308655900000.0,
+   "end": "2024-12-31",
+   "unit": "TWD",
+   "tag": "ifrs-full:CurrentLiabilities",
+   "accession": "0001193125-25-083423",
+   "form": "20-F",
+   "filed": "2025-04-17"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "C",
+   "sentences": [
+    "were registered in the name of a nominee of Citibank, N.A., the depositary under our ADS deposit agreement."
+   ]
+  },
+  {
+   "counterparty": "INTC",
+   "sentences": [
+    "Vice President of Technology and Manufacturing Group of Circuit Technology at Intel.",
+    "us in May 2017, he was a Senior Director of Technology and Manufacturing Group of Quality and Reliability at Intel."
+   ]
+  },
+  {
+   "counterparty": "NXPI",
+   "sentences": [
+    "obligations to NXP, and the subsequent purchase of EDB\u2019s shares by NXP and us, our current ownership in SSMC is"
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "6-K",
+   "accession": "0001046179-25-000130",
+   "filingDate": "2025-11-25",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000130/a20251125tsmcmediastatement.htm",
+   "candidates": [
+    {
+     "counterparty": "INTC",
+     "sentences": [
+      "There is a high probability that Lo uses, leaks, discloses, delivers, or transfers TSMC\u2019s trade secrets and confidential information to Intel, thus making legal actions (including claiming damages for breach of contract) necessary."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001046179-25-000024",
+   "filingDate": "2025-03-03",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000024/tsmcexpandinvestmentintheu.htm",
+   "candidates": [
+    {
+     "counterparty": "AAPL",
+     "sentences": [
+      "This move underscores TSMC\u2019s dedication to supporting its customers, including America\u2019s leading AI and technology innovation companies such as Apple, NVIDIA, AMD, Broadcom, and Qualcomm."
+     ]
+    },
+    {
+     "counterparty": "AMD",
+     "sentences": [
+      "This move underscores TSMC\u2019s dedication to supporting its customers, including America\u2019s leading AI and technology innovation companies such as Apple, NVIDIA, AMD, Broadcom, and Qualcomm."
+     ]
+    },
+    {
+     "counterparty": "AVGO",
+     "sentences": [
+      "This move underscores TSMC\u2019s dedication to supporting its customers, including America\u2019s leading AI and technology innovation companies such as Apple, NVIDIA, AMD, Broadcom, and Qualcomm."
+     ]
+    },
+    {
+     "counterparty": "NVDA",
+     "sentences": [
+      "This move underscores TSMC\u2019s dedication to supporting its customers, including America\u2019s leading AI and technology innovation companies such as Apple, NVIDIA, AMD, Broadcom, and Qualcomm."
+     ]
+    },
+    {
+     "counterparty": "QCOM",
+     "sentences": [
+      "This move underscores TSMC\u2019s dedication to supporting its customers, including America\u2019s leading AI and technology innovation companies such as Apple, NVIDIA, AMD, Broadcom, and Qualcomm."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001046179-24-000112",
+   "filingDate": "2024-10-03",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000112/amkorandtsmctoexpandpartne.htm",
+   "candidates": [
+    {
+     "counterparty": "AMKR",
+     "sentences": [
+      "Under the agreement, TSMC will contract turnkey advanced packaging and test services from Amkor in their planned facility in Peoria, Arizona.",
+      "\u201cAmkor is proud to collaborate with TSMC to provide seamless integration of silicon manufacturing and packaging processes through an efficient turnkey advanced packaging and test business model in the United States,\u201d said Giel Rutten, Amkor\u2019s president and chief executive officer. \u201cThis expanded partnership underscores our commitment to driving innovation and advancing semiconductor technology while ensuring resilient supply chains.\u201d",
+      "\u201cOur customers are increasingly depending on advanced packaging technologies for their breakthroughs in advanced mobile applications, artificial intelligence and high-performance computing, and TSMC is pleased to work side by side with a trusted longtime strategic partner in Amkor to support them with a more diverse manufacturing footprint,\u201d said Dr.",
+      "Kevin Zhang, TSMC\u2019s Senior Vice President of Business Development and Global Sales, and Deputy Co-COO. \u201cWe look forward to close collaboration with Amkor at their Peoria facility to maximize the value of our fabs in Phoenix and provide more comprehensive services to our customers in the United States.\u201d"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001046179-24-000097",
+   "filingDate": "2024-08-20",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000097/esmcbreaksgroundondresdenf.htm",
+   "candidates": [
+    {
+     "counterparty": "NXPI",
+     "sentences": [
+      "\u201cToday marks a historic milestone for the German and European microelectronics industry,\u201d said NXP President and CEO Kurt Sievers. \u201cNXP is proud to be part of the ESMC joint venture, which will deliver innovative semiconductor solutions and manufacturing capacity focused on Europe\u2019s key markets: the automation and electrification of the automotive and industrial sectors."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001046179-24-000040",
+   "filingDate": "2024-04-08",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000040/a20240408.htm",
+   "candidates": [
+    {
+     "counterparty": "AAPL",
+     "sentences": [
+      "\u201cTSMC is at the leading edge of advanced semiconductor technology \u2014 and when that expertise is paired with the ingenuity of American workers, incredible things are possible,\u201d said Apple CEO Tim Cook. \u201cWe are proud to play a key part in the expansion of TSMC\u2019s U.S. production, and we\u2019ll continue to invest in America and support a new era of American advanced manufacturing.\u201d"
+     ]
+    },
+    {
+     "counterparty": "AMD",
+     "sentences": [
+      "\u201cToday\u2019s announcement highlights the strong commitment from Secretary Raimondo and the entire administration to ensure the U.S. plays a central role creating a more geographically diverse and resilient semiconductor supply chain,\u201d said AMD Chair and CEO Lisa Su. \u201cTSMC has a long track record of providing the leading-edge manufacturing capabilities that have enabled AMD to focus on what we do best, designing high-performance chips that change the world."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+}

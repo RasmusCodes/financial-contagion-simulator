@@ -1,0 +1,150 @@
+{
+ "id": "GM",
+ "name": "General Motors",
+ "cik": 1467858,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001467858-26-000013",
+  "filingDate": "2026-01-27",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "gm-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 281284000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001467858-26-000013",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  },
+  "equity": {
+   "value": 61119000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001467858-26-000013",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  },
+  "revenue": {
+   "value": 185019000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001467858-26-000013",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  },
+  "cost_of_revenue": {
+   "value": 100544000000.0,
+   "end": "2021-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001467858-22-000034",
+   "form": "10-K",
+   "filed": "2022-02-02"
+  },
+  "operating_income": {
+   "value": 2909000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001467858-26-000013",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  },
+  "cash": {
+   "value": 20945000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001467858-26-000013",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  },
+  "short_term_investments": {
+   "value": 5966000000.0,
+   "end": "2018-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0001467858-19-000033",
+   "form": "10-K",
+   "filed": "2019-02-06"
+  },
+  "long_term_debt": null,
+  "current_debt": null,
+  "inventory": {
+   "value": 14467000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001467858-26-000013",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  },
+  "receivables": {
+   "value": 13054000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001467858-26-000013",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  },
+  "current_liabilities": {
+   "value": 93342000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001467858-26-000013",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.11,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:AssetsTotalMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:MX"
+   }
+  },
+  {
+   "value": 0.12,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:AssetsTotalMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:MX"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Fifth Amended and Restated 5-Year Revolving Credit Agreement among General Motors Company, General Motors Financial Company, Inc., the subsidiary borrowers from time to time parties thereto, the several lenders from time to time parties thereto, JPMorgan Chase Bank, N.A., as administrative agent, and Citibank, N.A., as syndication agent, incorporated by reference to Exhibit 10.1 to the Current Report on Form 8-K of General Motors Company filed March 26, 2025",
+    "Sixth Amended and Restated 3-Year Revolving Credit Agreement among General Motors Company, General Motors Financial Company, Inc., the subsidiary borrowers from time to time parties thereto, the several lenders from time to time parties thereto, JPMorgan Chase Bank, N.A., as administrative agent, and Citibank, N.A., as syndication agent, incorporated by reference to Exhibit 10.2 to the Current Report on Form 8-K of General Motors Company filed March 26, 2025",
+    "Seventh Amended and Restated 364-Day Revolving Credit Agreement among General Motors Company, General Motors Financial Company, Inc., the subsidiary borrowers from time to time parties thereto, the several lenders from time to time parties thereto, JPMorgan Chase Bank, N.A., as administrative agent, and Citibank, N.A., as syndication agent, incorporated by reference to Exhibit 10.3 to the Current Report on Form 8-K of General Motors Company filed March 26, 2025"
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Fifth Amended and Restated 5-Year Revolving Credit Agreement among General Motors Company, General Motors Financial Company, Inc., the subsidiary borrowers from time to time parties thereto, the several lenders from time to time parties thereto, JPMorgan Chase Bank, N.A., as administrative agent, and Citibank, N.A., as syndication agent, incorporated by reference to Exhibit 10.1 to the Current Report on Form 8-K of General Motors Company filed March 26, 2025",
+    "Sixth Amended and Restated 3-Year Revolving Credit Agreement among General Motors Company, General Motors Financial Company, Inc., the subsidiary borrowers from time to time parties thereto, the several lenders from time to time parties thereto, JPMorgan Chase Bank, N.A., as administrative agent, and Citibank, N.A., as syndication agent, incorporated by reference to Exhibit 10.2 to the Current Report on Form 8-K of General Motors Company filed March 26, 2025",
+    "Seventh Amended and Restated 364-Day Revolving Credit Agreement among General Motors Company, General Motors Financial Company, Inc., the subsidiary borrowers from time to time parties thereto, the several lenders from time to time parties thereto, JPMorgan Chase Bank, N.A., as administrative agent, and Citibank, N.A., as syndication agent, incorporated by reference to Exhibit 10.3 to the Current Report on Form 8-K of General Motors Company filed March 26, 2025"
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/gm-20251231.htm"
+}

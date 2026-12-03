@@ -1,0 +1,229 @@
+{
+ "id": "CEG",
+ "name": "Constellation Energy",
+ "cik": 1868275,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001868275-26-000032",
+  "filingDate": "2026-02-24",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "ceg-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 57249000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001868275-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "equity": {
+   "value": 14517000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001868275-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "revenue": {
+   "value": 25533000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001868275-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 3086000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001868275-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "cash": {
+   "value": 3641000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001868275-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 7250000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001868275-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "current_debt": {
+   "value": 92000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001868275-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "inventory": {
+   "value": 1736000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001868275-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "receivables": {
+   "value": 4266000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001868275-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "current_liabilities": {
+   "value": 7944000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001868275-26-000032",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BCS",
+   "sentences": [
+    "364-Day Term Loan Credit Agreement, dated August 6, 2021, between Generation and Barclays Bank PLC (File No. 333-85496, Form 10-Q dated November 3, 2021, Exhibit 10.2)"
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Amendment No. 4 to Credit Agreement, dated June 6, 2024, among Calpine Construction Finance Company, L.P., as borrower, the lenders party thereto, and Citibank, N.A., as administrative agent and collateral agent (File No. 001-41137, Form 8-K, dated January 7, 2026, Exhibit 10.4)",
+    "2024 Incremental Term Loan Commitment Supplement, dated September 16, 2024, among Calpine Construction Finance Company, L.P., as borrower, the lenders party thereto, and Citibank, N.A., as administrative agent and collateral agent (File No. 001-41137, Form 8-K, dated January 7, 2026, Exhibit 10.5)",
+    "Amendment No. 5 to Credit Agreement, dated November 18, 2025, among Calpine Construction Finance Company, L.P., as borrower, the lenders party thereto, and Citibank, N.A., as administrative agent and collateral agent (File No. 001-41137, Form 8-K, dated January 7, 2026, Exhibit 10.6)"
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "$3,500,000,000 Credit Agreement dated as of February 1, 2022, among Constellation Energy Generation, JPMorgan Chase Bank, N.A., as Administrative Agent, and various financial institutions, as lenders (File No. 001-41137, Form 10-K dated February 25, 2022, Exhibit 10.10)",
+    "Amended and Restated Credit Agreement dated as of June 14, 2024, among Constellation Energy Generation, JPMorgan Chase Bank, N.A., as Administrative Agent, and the various financial institutions signatory thereto (File No. 001-41137, Form 8-K dated June 14, 2024, Exhibit 1.1)"
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "Credit Agreement, dated as of November 28, 2017, as thereafter amended and conformed among Constellation Renewables, LLC, Constellation Renewables Holding, LLC, Morgan Stanley Senior Funding, Inc. as administrative agent, Wilmington Trust, National Association, as depository bank and collateral agent, and the lenders and other agents party thereto."
+   ]
+  },
+  {
+   "counterparty": "MSFT",
+   "sentences": [
+    "Under the agreement, Microsoft will purchase the output generated from the renewed plant which includes energy, capacity and emissions-free attributes as part of its goal to help power its data centers in PJM with clean reliable energy."
+   ]
+  },
+  {
+   "counterparty": "MUFG",
+   "sentences": [
+    "Receivables Purchase Agreement, dated as of April 8, 2020, among Constellation NewEnergy, Inc. as servicer, and NewEnergy Receivables LLC, as seller, MUFG Bank, LTD., as Agent, the Conduits party thereto, the Financial Institutions party thereto and the Purchaser Agents party thereto (File No. 001-16169, Form 8-K dated April 9, 2020, Exhibit 10.1)",
+    "Amendment No. 2 to Receivables Purchase Agreement, dated as of March 29, 2021, among Constellation NewEnergy, Inc., as servicer, and NewEnergy Receivables LLC, as seller, MUFG Bank, LTD., as agent, the Conduits party thereto, the Financial Institutions party thereto and the Purchaser Agents party thereto (File No. 001-16169, Form 8-K, dated March 31, 2021, Exhibit 10.1)",
+    "Amendment No. 3 to Receivables Purchase Agreement, dated as of August 16, 2022, among Constellation NewEnergy, Inc., as servicer, and NewEnergy Receivables LLC, as seller, MUFG Bank, LTD., as agent, the Conduits party thereto, the Financial Institutions party thereto and the Purchaser Agents party thereto (File No. 001-41137, Form 8-K, dated August 18, 2022, Exhibit 10.1)",
+    "Receivables Financing Agreement, dated as of December 31, 2024, by and among NewEnergy Receivables, LLC, the various financial institutions party thereto, MUFG Bank, Ltd., as Agent, and Constellation NewEnergy, Inc (File No. 001-41137, Form 10-K, dated February 18, 2025, Exhibit 10.29)",
+    "Credit Agreement, dated June 9, 2020, among Geysers Power Company, LLC, the guarantors party thereto, MUFG Bank, Ltd, as administrative agent, MUFG Union Bank, N.A., as first lien collateral agent, and the lenders and issuing banks parties thereto (File No. 001-41137, Form 8-K, dated January 7, 2026, Exhibit 10.7)",
+    "Omnibus Amendment Agreement, dated November 9, 2021, among Geysers Power Company, LLC, the guarantors party thereto, MUFG Bank, Ltd, as administrative agent, MUFG Union Bank, N.A., as first lien collateral agent, and the lenders and issuing banks parties thereto (File No. 001-41137, Form 8-K, dated January 7, 2026, Exhibit 10.8)"
+   ]
+  },
+  {
+   "counterparty": "NRG",
+   "sentences": [
+    "In May 2024, we executed a settlement agreement with all parties (CPS/City of San Antonio, Austin, and NRG Energy, Inc.), resolving all litigation involving our purchase of the ownership interest in STP."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Our fuel procurement activities comply with all U.S. and international trade laws and we continue to take advantage of all available avenues to ensure continuity in our nuclear fuel supply, including working with the U.S. government and our diverse set of suppliers to secure the nuclear fuel needed to continue to operate our nuclear fleet long-term.",
+    "Our fuel procurement activities comply with all U.S. and international trade laws and we continue to take advantage of all available avenues to maintain continuity in our nuclear fuel supply, including working with the U.S. government and our diverse set of suppliers to secure the nuclear fuel needed to continue to operate our nuclear fleet long-term."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-069482",
+   "filingDate": "2026-06-02",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000110465926069482/tm2616531d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "Underwriting Agreement, dated June 1, 2026, among Constellation Energy Corporation, the selling shareholders named in Schedule I thereto and Morgan Stanley & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-001780",
+   "filingDate": "2026-01-07",
+   "items": "1.01,2.01,2.03,3.02,5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000110465926001780/tm2532248d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "party to a Credit Agreement with Citibank, N.A.",
+      "Amendment No. 4 to Credit Agreement, dated June 6, 2024, among Calpine Construction Finance Company, L.P., as borrower, the lenders party thereto, and Citibank, N.A., as administrative agent and collateral agent.",
+      "2024 Incremental Term Loan Commitment Supplement, dated September 16, 2024, among Calpine Construction Finance Company, L.P., as borrower, the lenders party thereto, and Citibank, N.A., as administrative agent and collateral agent.",
+      "Amendment No. 5 to Credit Agreement, dated November 18, 2025, among Calpine Construction Finance Company, L.P., as borrower, the lenders party thereto, and Citibank, N.A., as administrative agent and collateral agent."
+     ]
+    },
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "guarantors remain parties to a Credit Agreement with MUFG Bank, Ltd., as administrative agent, MUFG Union Bank, N.A., as first lien",
+      "Credit Agreement, dated June 9, 2020, among Geysers Power Company, LLC, the guarantors party thereto, MUFG Bank, Ltd, as administrative agent, MUFG Union Bank, N.A., as first lien collateral agent, and the lenders and issuing banks parties thereto.",
+      "Omnibus Amendment Agreement, dated November 9, 2021, among Geysers Power Company, LLC, the guarantors party thereto, MUFG Bank, Ltd, as administrative agent, MUFG Union Bank, N.A., as first lien collateral agent, and the lenders and issuing banks parties thereto.",
+      "Second Omnibus Amendment Agreement, dated May 31, 2022, among Geysers Power Company, LLC, the guarantors party thereto, MUFG Bank, Ltd, as administrative agent, MUFG Union Bank, N.A., as first lien collateral agent, and the lenders and issuing banks parties thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001868275-24-000058",
+   "filingDate": "2024-09-20",
+   "items": "7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000058/ceg-20240920.htm",
+   "candidates": [
+    {
+     "counterparty": "MSFT",
+     "sentences": [
+      "On September 20, 2024, Constellation Energy Corporation (Constellation) announced the signing of a 20-year power purchase agreement with Microsoft that will pave the way for the restart of Three Mile Island Unit 1, to be renamed the Crane Clean Energy Center, which was retired in 2019 due to economic conditions.",
+      "Under the agreement, Microsoft will purchase the output generated from the renewed plant as part of its goal to help power its data centers in PJM with clean energy."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000032/ceg-20251231.htm"
+}

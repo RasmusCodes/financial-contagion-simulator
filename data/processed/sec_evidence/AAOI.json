@@ -1,0 +1,295 @@
+{
+ "id": "AAOI",
+ "name": "Applied Optoelectronics",
+ "cik": 1158114,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001437749-26-005875",
+  "filingDate": "2026-02-26",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "aaoi20251231_10k.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 1168423000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001437749-26-005875",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "equity": {
+   "value": 733918000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001437749-26-005875",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "revenue": {
+   "value": 455715000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001437749-26-005875",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "cost_of_revenue": {
+   "value": 318802000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001437749-26-005875",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "operating_income": {
+   "value": -54602000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001437749-26-005875",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "cash": {
+   "value": 206140000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001437749-26-005875",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "short_term_investments": {
+   "value": 36000.0,
+   "end": "2017-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001558370-19-001078",
+   "form": "10-K",
+   "filed": "2019-02-26"
+  },
+  "long_term_debt": {
+   "value": 0.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001437749-26-005875",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "current_debt": {
+   "value": 33975000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001437749-26-005875",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "inventory": {
+   "value": 183105000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001437749-26-005875",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "receivables": {
+   "value": 244404000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001437749-26-005875",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "current_liabilities": {
+   "value": 257283000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001437749-26-005875",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.9520000000000001,
+   "end": "2025-12-31",
+   "customer": "aaoi:FiveCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.929,
+   "end": "2024-12-31",
+   "customer": "aaoi:FiveCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.856,
+   "end": "2023-12-31",
+   "customer": "aaoi:FiveCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.531,
+   "end": "2025-12-31",
+   "customer": "aaoi:DigicommMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.28800000000000003,
+   "end": "2025-12-31",
+   "customer": "aaoi:MicrosoftMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.43700000000000006,
+   "end": "2024-12-31",
+   "customer": "aaoi:MicrosoftMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.35100000000000003,
+   "end": "2024-12-31",
+   "customer": "aaoi:DigicommMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12400000000000001,
+   "end": "2024-12-31",
+   "customer": "aaoi:OracleMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.9400000000000001,
+   "end": "2025-12-31",
+   "customer": "aaoi:FiveCustomersMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.9550000000000001,
+   "end": "2024-12-31",
+   "customer": "aaoi:FiveCustomersMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.716,
+   "end": "2025-12-31",
+   "customer": "aaoi:DigicommMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.139,
+   "end": "2025-12-31",
+   "customer": "aaoi:MicrosoftMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.6659999999999999,
+   "end": "2024-12-31",
+   "customer": "aaoi:DigicommMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.168,
+   "end": "2024-12-31",
+   "customer": "aaoi:MicrosoftMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "Warrant to Purchase Common Stock of Applied Optoelectronics, Inc. by and between Applied Optoelectronics, Inc. and Amazon.com NV Investment Holdings LLC, dated as of March 13, 2025",
+    "Transaction Agreement, by and between Applied Optoelectronics, Inc. and Amazon.com, Inc., dated as of March 13, 2025",
+    "On March 13, 2025, the Company issued a warrant (the \"Customer Warrant\") to a wholly-owned subsidiary of Amazon.com, Inc. to purchase up to an aggregate of 7,945,399 shares of the Company's common stock (\"Warrant Shares\") at an exercise price of $23.6956 per share.",
+    "The remaining 6,621,166 Warrant Shares may vest over the next 10 years, dependent on aggregate purchases by or on behalf of Amazon and its affiliates of $4 billion of the Company's products over this time period.",
+    "The Company accounts for the Customer Warrant as an equity classified share-based consideration to a customer and will recognize the grant-date fair value of the Customer Warrant as a reduction of revenue from Amazon as the related goods or services are transferred."
+   ]
+  },
+  {
+   "counterparty": "MSFT",
+   "sentences": [
+    "In 2025, our key customer in the internet data center market was Microsoft.",
+    "In 2025, 2024 and 2023, Microsoft accounted for 28.8%, 43.7% and 46.6% of our revenue, respectively, and in 2024, Oracle accounted for 12.4% of our revenue.",
+    "In 2025, the largest customer who contributed most to our internet data center revenue was Microsoft.",
+    "In 2025, Digicomm represented 53.1% of our revenue and Microsoft represented 28.8% of our revenue.",
+    "In 2025, 2024 and 2023, Microsoft accounted for 28.8%, 46.6% and 18.4% of our revenue, respectively, and in 2024, Oracle accounted for 12.4% of our revenue.",
+    "Statement of Work No. 1 \ufeff\u2013 Foundry between Applied Optoelectronics, Inc. and Microsoft Corporation, effective December 16, 2022"
+   ]
+  },
+  {
+   "counterparty": "ORCL",
+   "sentences": [
+    "In 2025, 2024 and 2023, Microsoft accounted for 28.8%, 43.7% and 46.6% of our revenue, respectively, and in 2024, Oracle accounted for 12.4% of our revenue.",
+    "In 2025, 2024 and 2023, Microsoft accounted for 28.8%, 46.6% and 18.4% of our revenue, respectively, and in 2024, Oracle accounted for 12.4% of our revenue."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "The U.S. government has made statements and taken certain actions that have led and may lead to further changes to U.S. and international trade policies, including imposing additional tariffs on certain products manufactured abroad, with a specific focus on China."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "We had two customers that accounted for more than 10% of our revenue in 2025 and three customers that accounted for more than 10% of our revenue in 2024."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001683168-25-001580",
+   "filingDate": "2025-03-13",
+   "items": "1.01,3.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1158114/000168316825001580/appliedopto_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "AMZN",
+     "sentences": [
+      "Warrant to Purchase Common Stock of Applied Optoelectronics, Inc. by and between Applied Optoelectronics, Inc. and Amazon.com NV Investment Holdings LLC, dated as of March 13, 2025",
+      "Transaction Agreement, by and between Applied Optoelectronics, Inc. and Amazon.com, Inc., dated as of March 13, 2025"
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1158114/000143774926005875/aaoi20251231_10k.htm"
+}

@@ -1,0 +1,106 @@
+{
+ "schema": "qros.run-manifest/1",
+ "project": "financial-contagion-simulator",
+ "experiment": {
+  "name": "FCS-C-supplier-contagion",
+  "family": "historical-preregistered",
+  "model": "fcsim",
+  "model_version": "fcsim-engine-1.0",
+  "tags": [
+   "historical-preregistered"
+  ],
+  "notes": "Do suppliers suffer when a major customer files for bankruptcy?"
+ },
+ "code": {
+  "repo": "https://github.com/RasmusCodes/financial-contagion-simulator",
+  "language": "python",
+  "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+  "dirty": true,
+  "command": "python scripts/run_study_c.py",
+  "cwd": "."
+ },
+ "params": {
+  "window_main": [
+   -1,
+   1
+  ],
+  "window_wide": [
+   -10,
+   10
+  ],
+  "placebo_shift_trading_days": -250,
+  "max_gap_fy_to_event_days": 456,
+  "srcdate_tolerance_days": 7
+ },
+ "seed": null,
+ "data": [
+  {
+   "dataset": "sec_8k_item103",
+   "sha256": "9de4bf690485c895e159b9fe3f94a8f178a8df2b5362e3c6c3adf6fa766b0ec4",
+   "source": "sec",
+   "knowledge_time": "2026-11-29T16:21:29Z"
+  },
+  {
+   "dataset": "wrds_seglink",
+   "sha256": "8971faa3b5b4c5a98970a358fe6ae876427e3c2093113af0ee88064f8a701861",
+   "source": "wrds",
+   "knowledge_time": "2026-11-29T16:20:17Z"
+  },
+  {
+   "dataset": "wrds_comp_company",
+   "sha256": "9c87380cea3082800e0144201d616f25164fca98fe94f75f27e19980c5f95737",
+   "source": "wrds",
+   "knowledge_time": "2026-11-29T16:20:18Z"
+  },
+  {
+   "dataset": "wrds_comp_funda_sales",
+   "sha256": "0cffd15b3ca7ed152d173e3af20f9fb2626c80cb6e556799e0217dd93feaebc3",
+   "source": "wrds",
+   "knowledge_time": "2026-11-29T16:20:18Z"
+  },
+  {
+   "dataset": "wrds_ccm_link",
+   "sha256": "c80c8ca6bac6e8c9afc710051d23e1e376b9e307c7ee70f823cb6cd3cc961d1d",
+   "source": "wrds",
+   "knowledge_time": "2026-11-29T16:20:18Z"
+  },
+  {
+   "dataset": "wrds_crsp_dsf_suppliers",
+   "sha256": "352f50294a9fb32e5f845847ac022313c41319b08923a16ef3af0cb31dbbd88d",
+   "source": "wrds",
+   "knowledge_time": "2026-11-29T16:20:29Z"
+  },
+  {
+   "dataset": "wrds_crsp_dsi",
+   "sha256": "4b3bf25cac0091f3c25fb5d2a33947e426aed36cb01de709e2441a6bb8c2bf5b",
+   "source": "wrds",
+   "knowledge_time": "2026-11-29T16:20:19Z"
+  }
+ ],
+ "results": {
+  "metrics": {
+   "mean_car_m1_p1": -0.009704739534883721,
+   "t_car_m1_p1": -1.732443924560441,
+   "slope_dependence": -0.014733329923895552
+  },
+  "meta": {
+   "verdict": "not supported (C1, C2)"
+  }
+ },
+ "artifacts": [
+  {
+   "name": "result",
+   "path": "result.json"
+  },
+  {
+   "name": "car_by_year.csv",
+   "path": "car_by_year.csv"
+  },
+  {
+   "name": "car_by_dependence.csv",
+   "path": "car_by_dependence.csv"
+  }
+ ],
+ "started_at": "2026-11-29T16:21:36Z",
+ "finished_at": "2026-11-29T16:21:36Z"
+}

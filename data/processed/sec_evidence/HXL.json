@@ -1,0 +1,236 @@
+{
+ "id": "HXL",
+ "name": "Hexcel",
+ "cik": 717605,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001193125-26-046377",
+  "filingDate": "2026-02-11",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "hxl-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 2704000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001193125-26-046377",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "equity": {
+   "value": 1250700000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001193125-26-046377",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "revenue": {
+   "value": 1893900000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001193125-26-046377",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "cost_of_revenue": {
+   "value": 1459100000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001193125-26-046377",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "operating_income": {
+   "value": 171600000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001193125-26-046377",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "cash": {
+   "value": 71000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001193125-26-046377",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 993000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001193125-26-046377",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "current_debt": {
+   "value": 0.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001193125-26-046377",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "inventory": {
+   "value": 328800000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001193125-26-046377",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "receivables": {
+   "value": 249300000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001193125-26-046377",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "current_liabilities": {
+   "value": 322700000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001193125-26-046377",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.52,
+   "end": "2025-12-31",
+   "customer": "hxl:TwoCustomersAndTheirRelatedSubcontractorsMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.55,
+   "end": "2024-12-31",
+   "customer": "hxl:TwoCustomersAndTheirRelatedSubcontractorsMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.54,
+   "end": "2023-12-31",
+   "customer": "hxl:TwoCustomersAndTheirRelatedSubcontractorsMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.39,
+   "end": "2025-12-31",
+   "customer": "hxl:EADSAirbusAndSubcontractorsMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.4,
+   "end": "2024-12-31",
+   "customer": "hxl:EADSAirbusAndSubcontractorsMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.39,
+   "end": "2023-12-31",
+   "customer": "hxl:EADSAirbusAndSubcontractorsMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.13,
+   "end": "2025-12-31",
+   "customer": "hxl:BoeingCompanyAndSubcontractorsMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.15,
+   "end": "2024-12-31",
+   "customer": "hxl:BoeingCompanyAndSubcontractorsMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.15,
+   "end": "2023-12-31",
+   "customer": "hxl:BoeingCompanyAndSubcontractorsMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AIRBUS",
+   "sentences": [
+    "The Airbus A320neo had its first customer delivery in 2016 and the Boeing 737 MAX entered into service in 2017.",
+    "The impact on Hexcel of Airbus and Boeing production rate changes is typically influenced by two factors: the mix of aircraft produced and the inventory supply chain effects of increases or reductions in aircraft production.",
+    "We are qualified to supply materials to a broad range of military aircraft, commercial helicopter and space programs, including the Lockheed Martin F-35 (Lightning), Sikorsky CH-53K (King Stallion), Bell-Boeing V-22 (Osprey) tilt rotor aircraft, Sikorsky UH-60 Black Hawk, Dassault Rafale, Airbus A400M and Embraer KC-390 military transport aircraft.",
+    "For instance, both Boeing and Airbus have, in recent years, experienced difficulties meeting production goals due to supply chain delays and disruptions, including quality issues, and, during recent years, Boeing experienced delays in production due to strikes by factory workers, impacting both 737 MAX and other commercial aircraft production and military aircraft and defense systems.",
+    "A significant decline in business with Airbus, Boeing, or other significant customers could materially impact our business, operating results, prospects, and financial condition.",
+    "The loss of, or significant reduction in, purchases by Airbus or Boeing or any of our other significant customers could materially impair our business, operating results, prospects and financial condition."
+   ]
+  },
+  {
+   "counterparty": "BA",
+   "sentences": [
+    "The Airbus A320neo had its first customer delivery in 2016 and the Boeing 737 MAX entered into service in 2017.",
+    "The impact on Hexcel of Airbus and Boeing production rate changes is typically influenced by two factors: the mix of aircraft produced and the inventory supply chain effects of increases or reductions in aircraft production.",
+    "For instance, both Boeing and Airbus have, in recent years, experienced difficulties meeting production goals due to supply chain delays and disruptions, including quality issues, and, during recent years, Boeing experienced delays in production due to strikes by factory workers, impacting both 737 MAX and other commercial aircraft production and military aircraft and defense systems.",
+    "A significant decline in business with Airbus, Boeing, or other significant customers could materially impact our business, operating results, prospects, and financial condition.",
+    "The loss of, or significant reduction in, purchases by Airbus or Boeing or any of our other significant customers could materially impair our business, operating results, prospects and financial condition."
+   ]
+  },
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "LLC (together with Bank of America, the \u201cCounterparties\u201d) an aggregate amount of $350 million and received an initial delivery of approximately 3.95 million shares of the Company's common stock, representing 80% of the shares expected to be repurchased under the ASR agreement, at a price of $70.95 per share."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "As a materials supplier for U.S. prime contractors, and, in some cases, directly to the U.S. government, we are subject to certain U.S. government Federal Acquisition Regulations, the Defense Federal Acquisition Regulations Supplement, and associated procurement regulations.",
+    "Specifically, we must comply with certain laws and regulations relating to the formation, administration, and performance of U.S. government contracts, including the U.S. government security requirements, such as the National Industrial Security Program Operating Manual and any other applicable U.S. government industrial security regulations, as well as additional government export control laws and regulations.",
+    "If a contract supporting the U.S. government was terminated for convenience, we could only seek to recover the costs we have incurred or committed, settlement expenses, and profit on the work completed prior to termination.",
+    "We must comply with laws and regulations relating to the formation, administration, and performance of U.S. government contracts, including government security requirements and additional government export control laws and regulations, as well as certain cybersecurity certifications and other cybersecurity requirements.",
+    "In addition, failure to follow the requirements of the National Industrial Security Program Operating Manual or any other applicable U.S. government industrial security regulations could, among other things, result in termination of any facility security clearance, which in turn would preclude us from being awarded classified contracts or, under certain circumstances, performing on our existing classified contracts.",
+    "We store sensitive data, including proprietary business information, intellectual property, regulated data (U.S. government and other), customer data and confidential employee or other personal data, in our systems."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Net sales for the Composite Materials segment to third-party customers were $1,516.2 million in 2025, $1,531.0 million in 2024, and $1,474.2 million in 2023, which represented about 80% of our net sales each year.",
+  "Net sales for the Engineered Products segment to third-party customers were $377.7 million in 2025, $372.0 million in 2024, and $314.8 million in 2023, which represented approximately 20% of our net sales each year.",
+  "Two customers and their related subcontractors accounted for approximately 52% of our annual net sales in 2025, 55% in 2024 and 54% in 2023."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/717605/000119312526046377/hxl-20251231.htm"
+}

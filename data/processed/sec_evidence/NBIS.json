@@ -1,0 +1,350 @@
+{
+ "id": "NBIS",
+ "name": "Nebius Group",
+ "cik": 1513845,
+ "annual": {
+  "form": "20-F",
+  "accession": "0001104659-26-052948",
+  "filingDate": "2026-04-30",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "nbis-20251231x20f.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 12430600000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001104659-26-052948",
+   "form": "20-F",
+   "filed": "2026-04-30"
+  },
+  "equity": {
+   "value": 4594000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001104659-26-052948",
+   "form": "20-F",
+   "filed": "2026-04-30"
+  },
+  "revenue": {
+   "value": 529800000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001104659-26-052948",
+   "form": "20-F",
+   "filed": "2026-04-30"
+  },
+  "cost_of_revenue": {
+   "value": 166200000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001104659-26-052948",
+   "form": "20-F",
+   "filed": "2026-04-30"
+  },
+  "operating_income": {
+   "value": -611700000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001104659-26-052948",
+   "form": "20-F",
+   "filed": "2026-04-30"
+  },
+  "cash": {
+   "value": 3678100000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001104659-26-052948",
+   "form": "20-F",
+   "filed": "2026-04-30"
+  },
+  "short_term_investments": {
+   "value": 4049000000.0,
+   "end": "2021-12-31",
+   "unit": "RUB",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0001558370-23-006319",
+   "form": "20-F",
+   "filed": "2023-04-20"
+  },
+  "long_term_debt": {
+   "value": 4103200000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001104659-26-052948",
+   "form": "20-F",
+   "filed": "2026-04-30"
+  },
+  "current_debt": {
+   "value": 24500000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001104659-26-052948",
+   "form": "20-F",
+   "filed": "2026-04-30"
+  },
+  "inventory": {
+   "value": 21276000000.0,
+   "end": "2023-12-31",
+   "unit": "RUB",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001558370-24-005891",
+   "form": "20-F",
+   "filed": "2024-04-26"
+  },
+  "receivables": {
+   "value": 720300000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001104659-26-052948",
+   "form": "20-F",
+   "filed": "2026-04-30"
+  },
+  "current_liabilities": {
+   "value": 1527800000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001104659-26-052948",
+   "form": "20-F",
+   "filed": "2026-04-30"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.27,
+   "end": "2024-12-31",
+   "customer": "nbis:CustomeraMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.25,
+   "end": "2025-12-31",
+   "customer": "nbis:CustomeraMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.15,
+   "end": "2025-12-31",
+   "customer": "nbis:CustomerbMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2024-12-31",
+   "customer": "nbis:CustomercMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.59,
+   "end": "2024-12-31",
+   "customer": "nbis:CustomeraMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.8300000000000001,
+   "end": "2025-12-31",
+   "customer": "nbis:CustomerdMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "CNH",
+   "sentences": [
+    "The first closing occurred on May 17, 2024, in which the Company sold a controlling stake in the Divested Businesses of 68% to the purchaser for consideration consisting of a combination of the cash equivalent of RUB 237.5 billion less transaction expenses and other applicable adjustments, payable in Chinese Yuan (\u201cCNH\u201d), and 67.6 million of the Company\u2019s Class A shares."
+   ]
+  },
+  {
+   "counterparty": "GS",
+   "sentences": [
+    "In November 2025, we established an at-the-market (ATM) equity program for the offer and sale from time to time of up to 25 million Class A shares and entered into an equity distribution agreement dated November 12, 2025, with Goldman Sachs & Co.",
+    "Equity Distribution Agreement dated November 12, 2025, between the Company and Goldman Sachs & Co."
+   ]
+  },
+  {
+   "counterparty": "META",
+   "sentences": [
+    "In addition, while we have secured longer-term customer contracts with Meta and Microsoft, most of our customer engagements to date have been relatively short-term.",
+    "Although we have entered into, and expect to continue to pursue, longer-term customer arrangements such as those we have secured with Meta and Microsoft, including multi-year agreements that may involve significant capital expenditures, technical requirements, service level commitments and capacity reservations, we have limited experience in delivering, implementing and managing such contracts at scale.",
+    "In 2025 and early 2026, we secured significant long-term committed contracts with two large hyperscalers, Microsoft and Meta.",
+    "Additionally, in 2025 and early 2026, we signed strategic, long-term contracts to provide capacity to Microsoft and Meta.",
+    "On March 13, 2026, our wholly owned subsidiary, Nebius, Inc., entered into an Infrastructure Services Agreement with Meta Platforms, Inc.",
+    "A further Order establishes an arrangement that provides Meta with access to any unsold capacity in respect of certain GPU clusters as specified in the agreement."
+   ]
+  },
+  {
+   "counterparty": "MSFT",
+   "sentences": [
+    "In addition, while we have secured longer-term customer contracts with Meta and Microsoft, most of our customer engagements to date have been relatively short-term.",
+    "Although we have entered into, and expect to continue to pursue, longer-term customer arrangements such as those we have secured with Meta and Microsoft, including multi-year agreements that may involve significant capital expenditures, technical requirements, service level commitments and capacity reservations, we have limited experience in delivering, implementing and managing such contracts at scale.",
+    "In 2025 and early 2026, we secured significant long-term committed contracts with two large hyperscalers, Microsoft and Meta.",
+    "Additionally, in 2025 and early 2026, we signed strategic, long-term contracts to provide capacity to Microsoft and Meta.",
+    "Effective as of September 7, 2025, our wholly owned subsidiary, Nebius, Inc., entered into a commercial agreement with Microsoft Corp (\u201cMicrosoft\u201d), pursuant to which we are providing Microsoft access to dedicated GPU infrastructure capacity in clusters at our new data center in Vineland, New Jersey over a five-year term.",
+    "Microsoft may also acquire additional services and/or capacity under the agreement."
+   ]
+  },
+  {
+   "counterparty": "NVDA",
+   "sentences": [
+    "We currently rely on Nvidia for the GPU chips we use and on a limited number of other suppliers for other key components in our infrastructure.",
+    "London, UK \u2013 in November 2025, we secured the contracts to our new facility featuring NVIDIA Blackwell Ultra GPUs, supporting the goals set out in the UK Government\u2019s AI Opportunities Action Plan.",
+    "We announced in January 2026 that Nebius will be among the first NVIDIA Cloud Partners to bring the next-generation accelerated computing platform, the NVIDIA Vera Rubin NVL72, to customers in the US and Europe.",
+    "Token Factory supports all major open models, including DeepSeek, GPT-OSS by Open AI, Llama, NVIDIA Nemotron and Qwen, and offers customers the option to host their own models.",
+    "Model Hub \u2013 Model Hub offers direct access to various AI models from NVIDIA in the form of containerized microservices (NVIDIA NIMs), easily deployed on top of the customers\u2019 environment, providing more control of infrastructure concepts and configurations.",
+    "On March 11, 2026, we entered into a securities purchase agreement with NVIDIA Corporation (\u201cNVIDIA\u201d), pursuant to which we sold, in a private placement for aggregate gross proceeds of approximately $2 billion, a pre-funded Class A shares purchase warrant (the \u201cWarrant\u201d), exercisable to purchase an aggregate of 21,065,936 Class A shares, nominal value \u20ac0.01 per share (the \u201cWarrant Shares\u201d), at a purchase price of $0.0001 per Class A share, subject to certain adjustments in accordance with the terms of the Warrant."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "The following customers accounted for 10% or more of the Company\u2019s revenue for the years ended December 31, 2023, 2024, and 2025 after deconsolidation of Toloka entities:"
+ ],
+ "eightk": [
+  {
+   "form": "6-K",
+   "accession": "0001104659-26-117978",
+   "filingDate": "2026-10-22",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926117978/tm2628078d1_6k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "and US Borrower, the \u201cBorrowers\u201d), entered into a Bridge Facility Agreement (the \u201cFacility Agreement\u201d) with Citibank,"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001104659-26-084452",
+   "filingDate": "2026-07-17",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926084452/tm2620683d1_6k.htm",
+   "candidates": [
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "(i) MUFG Bank, Ltd., London Branch, as mandated lead arranger, underwriter, sole bookrunner and structuring agent, and as agent on behalf"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001104659-26-027886",
+   "filingDate": "2026-03-16",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926027886/tm268879d1_6k.htm",
+   "candidates": [
+    {
+     "counterparty": "META",
+     "sentences": [
+      "a wholly owned subsidiary of Nebius Group N.V., entered into an Infrastructure Service Agreement (the \u201cAgreement\u201d) with Meta",
+      "provides Meta with access to any unsold capacity in respect of certain GPU clusters as specified in the Agreement.",
+      "relevant capacity is not sold by Nebius to other customers, Meta is obligated to purchase such unsold capacity for the remainder of the",
+      "Press release of Nebius Group N.V. dated March 16, 2026, announcing the Agreement with Meta."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001104659-26-026163",
+   "filingDate": "2026-03-11",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926026163/tm268532d1_6k.htm",
+   "candidates": [
+    {
+     "counterparty": "NVDA",
+     "sentences": [
+      "Purchase Agreement\u201d) with NVIDIA Corporation (the \u201cPurchaser\u201d)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001104659-25-110028",
+   "filingDate": "2025-11-12",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925110028/tm2530882d3_6k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "Equity Distribution Agreement dated November 12, 2025, between the Company and Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001104659-25-109803",
+   "filingDate": "2025-11-12",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109803/tm2530882d2_6k.htm",
+   "candidates": [
+    {
+     "counterparty": "META",
+     "sentences": [
+      "(\u201cMeta\u201d), pursuant to which, under the first order form under that Agreement (the \u201cOrder\u201d),"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001410578-25-002149",
+   "filingDate": "2025-09-12",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000141057825002149/tm2525503d8_6k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "Underwriting Agreement dated September 10, 2025, between the Company and Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "6-K",
+   "accession": "0001104659-25-088312",
+   "filingDate": "2025-09-08",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088312/tm2525580d1_6k.htm",
+   "candidates": [
+    {
+     "counterparty": "MSFT",
+     "sentences": [
+      "to Microsoft that it has secured any additional financing required in respect of the capital expenditures under the Agreement."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm"
+}

@@ -1,0 +1,338 @@
+{
+ "id": "AMD",
+ "name": "Advanced Micro Devices",
+ "cik": 2488,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000002488-26-000018",
+  "filingDate": "2026-02-04",
+  "reportDate": "2025-12-27",
+  "primaryDocument": "amd-20251227.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 76926000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000002488-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-04"
+  },
+  "equity": {
+   "value": 62999000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000002488-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-04"
+  },
+  "revenue": {
+   "value": 34639000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0000002488-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-04"
+  },
+  "cost_of_revenue": {
+   "value": 17487000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000002488-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-04"
+  },
+  "operating_income": {
+   "value": 3694000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000002488-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-04"
+  },
+  "cash": {
+   "value": 5539000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000002488-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-04"
+  },
+  "short_term_investments": {
+   "value": 5013000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000002488-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-04"
+  },
+  "long_term_debt": {
+   "value": 2348000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000002488-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-04"
+  },
+  "current_debt": {
+   "value": 874000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000002488-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-04"
+  },
+  "inventory": {
+   "value": 7920000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000002488-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-04"
+  },
+  "receivables": {
+   "value": 6315000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000002488-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-04"
+  },
+  "current_liabilities": {
+   "value": 9455000000.0,
+   "end": "2025-12-27",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000002488-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-04"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.18,
+   "end": "2023-12-30",
+   "customer": "amd:CustomerAMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2025-12-27",
+   "customer": "amd:TopCustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.24,
+   "end": "2024-12-28",
+   "customer": "amd:TopCustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AVGO",
+   "sentences": [
+    "Intellectual Property Cross-License Agreement between Advanced Micro Devices, Inc. and Broadcom Corporation, effective as of August 25, 2008, filed as Exhibit 10.78 to AMD\u2019s Annual Report on Form 10-K for the fiscal year ended December 30, 2023, is hereby incorporated by reference.",
+    "IP Core License Agreement between Advanced Micro Devices, Inc. and Broadcom Corporation, effective as of August 25, 2008, filed as Exhibit 10.79 to AMD\u2019s Annual Report on Form 10-K for the fiscal year ended December 30, 2023, is hereby incorporated by reference."
+   ]
+  },
+  {
+   "counterparty": "GFS",
+   "sentences": [
+    "We utilize Taiwan Semiconductor Manufacturing Company Limited (TSMC) for the production of wafers for our HPC, FPGA and adaptive SoC products and GLOBALFOUNDRIES Inc.",
+    "We rely on Taiwan Semiconductor Manufacturing Company Limited (TSMC) for the production of all wafers for microprocessor and GPU products at 7 nanometer (nm) or smaller nodes, and we rely primarily on GLOBALFOUNDRIES Inc."
+   ]
+  },
+  {
+   "counterparty": "INTC",
+   "sentences": [
+    "Our primary competitor in the supply of CPUs and APUs is Intel.",
+    "Our principal competitor in the supply of discrete graphics is Nvidia, who is the discrete GPU market share leader, and Intel, who manufactures and sells integrated graphics processors and gaming-focused discrete GPUs.",
+    "With respect to integrated graphics, higher unit shipments of our APUs and Intel\u2019s integrated graphics may drive computer manufacturers to reduce the number of systems they build paired with discrete graphics components, particularly for notebooks, because they may offer satisfactory graphics performance for most mainstream PC users at a lower cost.",
+    "For example, Intel Corporation (Intel) uses its microprocessor market position to price its products aggressively and target our customers and channel partners with special incentives.",
+    "For example, in September 2025, Nvidia announced a partnership and investment in Intel to partner on new data center and client platform products.",
+    "Settlement Agreement, between Advanced Micro Devices, Inc. and Intel Corporation, dated November 11, 2009, filed as Exhibit 10.1 to AMD\u2019s Current Report on Form 8-K dated November 11, 2009, is hereby incorporated by reference."
+   ]
+  },
+  {
+   "counterparty": "MSFT",
+   "sentences": [
+    "The success of our semi-custom SoC products in our Client and Gaming segment is dependent on securing customers for our semi-custom design pipeline and consumer market conditions, including the success of game console systems and next generation consoles for Sony and Microsoft.",
+    "If Microsoft does not continue to design and develop its operating systems so that they work with our x86 instruction sets or does not continue to develop and maintain their operating systems to support our graphics products, independent software providers may forego designing their software applications to take advantage of our innovations and customers may not purchase PCs with our x86 products."
+   ]
+  },
+  {
+   "counterparty": "NVDA",
+   "sentences": [
+    "Our principal competitor in the supply of discrete graphics is Nvidia, who is the discrete GPU market share leader, and Intel, who manufactures and sells integrated graphics processors and gaming-focused discrete GPUs.",
+    "Similarly, Nvidia Corporation (Nvidia) leverages its market position in data center GPU, financial resources, and proprietary software ecosystem to promote its systems and influences customers who do business with us.",
+    "For example, in September 2025, Nvidia announced a partnership and investment in Intel to partner on new data center and client platform products."
+   ]
+  },
+  {
+   "counterparty": "OPENAI",
+   "sentences": [
+    "In October 2025, we entered into a product purchase agreement with OpenAI OpCo, LLC, (OpenAI) to deploy 6 gigawatts of AMD GPUs, with the deployment of the first gigawatt of capacity powered by our AMD Instinct MI450 series products.",
+    "Concurrent with the agreement, we issued to OpenAI a warrant to purchase up to an aggregate of 160 million shares of AMD\u2019s common stock at an exercise price of $0.01 per share.",
+    "The warrant shares will vest in tranches based on certain AMD Instinct GPU purchase milestones by OpenAI, or its affiliates, or indirectly through third parties, and achievement of specified AMD stock price targets and stock performance.",
+    "In October 2025, the Company issued to OpenAI OpCo, LLC (the Warrantholder) a warrant to purchase up to an aggregate of 160 million shares of the Company\u2019s common stock at an exercise price of $0.01 per share.",
+    "Warrant to Purchase Shares of Common Stock, dated October 5, 2025, between Advanced Micro Devices, Inc. and OpenAI OpCo, LLC, filed as Exhibit 4.1 to AMD\u2019s Current Report on Form 8-K dated October 5, 2025, is hereby incorporated by reference.",
+    "Registration Rights Agreement, dated October 5, 2025, between Advanced Micro Devices, Inc. and OpenAI OpCo, LLC, filed as Exhibit 10.1 to AMD\u2019s Current Report on Form 8-K dated October 5, 2025, is hereby incorporated by reference."
+   ]
+  },
+  {
+   "counterparty": "TSM",
+   "sentences": [
+    "We utilize Taiwan Semiconductor Manufacturing Company Limited (TSMC) for the production of wafers for our HPC, FPGA and adaptive SoC products and GLOBALFOUNDRIES Inc.",
+    "We rely on Taiwan Semiconductor Manufacturing Company Limited (TSMC) for the production of all wafers for microprocessor and GPU products at 7 nanometer (nm) or smaller nodes, and we rely primarily on GLOBALFOUNDRIES Inc.",
+    "For example, if TSMC is not able to manufacture wafers for our microprocessor and GPU products at 7 nm or smaller nodes and our newest IC products in sufficient quantities to meet customer demand, it could have a material adverse effect on our business.",
+    "If TSMC is not able to manufacture wafers for our products at 7 nm or smaller nodes in sufficient quantities to meet customer demand, it could have a material adverse effect on our business.",
+    "Moreover, we rely on TSMC, UMC and our other foundries to produce wafers with competitive performance attributes for our IC products.",
+    "Therefore, the foundries, particularly TSMC which manufactures our newest IC products, must be able to transition to advanced manufacturing process technologies and increased wafer sizes, produce wafers at acceptable yields and deliver them in a timely manner."
+   ]
+  },
+  {
+   "counterparty": "UMC",
+   "sentences": [
+    "Moreover, we rely on TSMC, UMC and our other foundries to produce wafers with competitive performance attributes for our IC products."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "We applied for and were granted some licenses by the U.S. government that allow us to ship our MI308 products to certain China-based customers.",
+    "Moreover, as the U.S. government continues adding companies to the Entity List, our supply chain may be negatively impacted as we may be required to suspend purchasing from such suppliers or selling to such customers or otherwise unable to fulfill our contractual obligations to them.",
+    "We applied for and were granted some licenses by the U.S. government that allow us to ship MI308 products to certain China-based customers."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "Credit Agreement dated as of April 29, 2022 by and among Advanced Micro Devices, Inc. as borrower, the lenders referred to therein, as lenders, and Wells Fargo Bank, National Association, as administrative agent, swingline lender and an issuing lender, filed as Exhibit 10.1 to AMD\u2019s Current Report on Form 8-K dated April 29, 2022, is hereby incorporated by reference.",
+    "First Amendment to Credit Agreement, dated as of September 22, 2023, among Advanced Micro Devices, Inc. as borrower, the lenders referred to therein, as lenders, Wells Fargo Securities, LLC, as sustainability structuring agent, and Wells Fargo Bank, National Association, as administrative agent, filed as Exhibit 10.1 to AMD\u2019s Quarterly Report on Form 10-Q for the fiscal quarter ended September 30, 2023, is hereby incorporated by reference."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "No customer accounted for at least 10% of the Company\u2019s consolidated net revenue in fiscal years 2025 and 2024.",
+  "One Client and Gaming segment customer accounted for 18% of consolidated net revenue in fiscal year 2023.",
+  "One customer accounted for approximately 11% and another customer accounted for 24% of the total consolidated accounts receivable balance as of December 27, 2025 and December 28, 2024, respectively."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-354029",
+   "filingDate": "2026-08-17",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526354029/d142696d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "The purchase and sale of the Notes was made pursuant to an Underwriting Agreement (the \u201cUnderwriting Agreement\u201d), dated August 13, 2026, with Barclays Capital Inc., BofA Securities, Inc., Citigroup Global Markets Inc., J.P.",
+      "Underwriting Agreement, dated as of August 13, 2026, by and among Advanced Micro Devices, Inc. and Barclays Capital Inc., BofA Securities, Inc., Citigroup Global Markets Inc., J.P."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "The purchase and sale of the Notes was made pursuant to an Underwriting Agreement (the \u201cUnderwriting Agreement\u201d), dated August 13, 2026, with Barclays Capital Inc., BofA Securities, Inc., Citigroup Global Markets Inc., J.P.",
+      "Underwriting Agreement, dated as of August 13, 2026, by and among Advanced Micro Devices, Inc. and Barclays Capital Inc., BofA Securities, Inc., Citigroup Global Markets Inc., J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-226746",
+   "filingDate": "2026-05-15",
+   "items": "1.01,1.02,2.03,5.02,5.07,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526226746/d118163d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into a Credit Agreement with the lenders named therein, JPMorgan Chase Bank, N.A., as administrative agent, and the other parties from time to time party thereto (the \u201cCredit Agreement\u201d).",
+      "Credit Agreement, dated as of May 14, 2026, by and among the Company, as borrower, the lenders named therein and JPMorgan Chase Bank, N.A., as administrative agent."
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "The Credit Agreement provides for a five-year, $5.0 billion unsecured revolving credit facility (the \u201cRevolving Facility\u201d) and replaces the Company\u2019s existing Credit Agreement dated as of April 29, 2022, among the Company, the lenders party thereto and Wells Fargo Bank, National Association, as administrative agent (the \u201cExisting Credit Agreement\u201d)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0000002488-26-000045",
+   "filingDate": "2026-02-24",
+   "items": "1.01,3.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000045/amd-20260223.htm",
+   "candidates": [
+    {
+     "counterparty": "META",
+     "sentences": [
+      "(\u201cMeta\") governing the purchase of AMD Instinct\u2122 GPU products by Meta, AMD issued to\u202fMeta a performance-based warrant (the \u201cWarrant\u201d) to purchase up to an aggregate of 160 million shares of common stock of AMD (the \u201cWarrant Shares\u201d) at an exercise price of $0.01 per share.",
+      "Under the arrangement, the parties entered into an amendment to that certain Master Purchase Agreement dated May 23, 2023 (the \u201cAgreement\u201d) and concurrent with the Warrant issuance, Meta\u202fagreed to a binding commitment under the Agreement to\u202fpurchase\u202f(directly or through its affiliates, or indirectly through authorized third parties (\u201cAuthorized Purchasers\u201d)) the\u202finitial\u202fone (1) gigawatt equivalent of certain AMD Instinct GPU products.",
+      "The Warrant Shares vest in tranches based on milestones tied to purchases of certain AMD Instinct GPU products by\u202fMeta\u202for its affiliates, or through Authorized Purchasers for the sole benefit of\u202fMeta\u202for its affiliates, with the first tranche of Warrant Shares vesting upon shipment of the initial one (1) gigawatt equivalent of certain AMD Instinct GPU products, and full vesting for the 160 million Warrant Shares contingent upon\u202fMeta, its affiliates or Authorized Purchasers purchasing six (6) gigawatt equivalent of certain AMD Instinct GPU products.",
+      "Additionally, each tranche of vested Warrant Shares is subject to the fulfillment of certain other technical and commercial conditions by Meta prior to exercise."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-230895",
+   "filingDate": "2025-10-06",
+   "items": "1.01,3.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525230895/d28189d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "OPENAI",
+     "sentences": [
+      "(the \u201cCompany\u201d) issued to OpenAI OpCo, LLC (\u201cWarrantholder\u201d) a warrant (the \u201cWarrant\u201d) to purchase up to an aggregate of 160 million shares of common stock of the Company (the \u201cWarrant Shares\u201d) at an exercise price of $0.01 per share.",
+      "Warrant to Purchase Shares of Common Stock, dated October 5, 2025, between Advanced Micro Devices, Inc. and OpenAI OpCo, LLC.",
+      "Registration Rights Agreement, dated October 5, 2025, between Advanced Micro Devices, Inc. and OpenAI OpCo, LLC."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-067902",
+   "filingDate": "2025-03-31",
+   "items": "2.01,2.03,3.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525067902/d943962d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "ZT is party to a credit agreement, dated as of March 31, 2021 (as amended, restated, amended and restated, supplemented or otherwise modified from time to time, the \u201cZT Credit Agreement\u201d), with Wells Fargo Capital Finance, LLC as administrative agent and collateral agent, and other lender parties thereto.",
+      "Credit Agreement, dated as of March 31, 2021, among ZT Group Int\u2019l, Inc., as borrower, Wells Fargo Capital Finance, LLC as administrative agent and collateral agent, and the other lender parties thereto, as amended by (a) First Amendment to Third Amended and Restated Credit Agreement, dated September 16, 2021, (b) Second Amendment to Third Amended and Restated Credit Agreement, dated January 20, 2023, (c) Third Amendment to Third Amended and Restated Credit Agreement, dated October 26, 2023, (d) Fourth Amendment to Third Amended and Restated Credit Agreement, dated April 25, 2024 and (e) Fifth Amendment to Third Amended and Restated Credit Agreement, dated March 31, 2025."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+}

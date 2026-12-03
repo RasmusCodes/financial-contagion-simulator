@@ -47,6 +47,7 @@ class EngineParams:
     default_drawn_share: float = 0.5  # share of a credit facility assumed drawn when not disclosed
     default_input_share: float = 0.05 # S[i, j] when a supply edge has no disclosed share
     default_criticality: float = 0.5  # share of a supplier's input that cannot be replaced in the window
+    depth_scale: float = 1.0          # multiplies every asset class's market depth (higher = more liquid)
     channels: tuple[str, ...] = CHANNELS
     max_rounds: int = 60
     tol: float = 1e-9
@@ -81,10 +82,18 @@ class EngineInputs:
     depth: np.ndarray             # (K,)
     asset_names: list[str] = field(default_factory=list)
     unknown_equity: list[str] = field(default_factory=list)
+    # immune: can never be in default (governments). Nodes with unknown equity are no_default (never default
+    # endogenously) but a scenario may still force them into default (e.g. a private company stops paying).
+    immune: np.ndarray | None = None
 
     @property
     def n(self) -> int:
         return len(self.ids)
+
+    def immune_mask(self) -> np.ndarray:
+        if self.immune is None or len(self.immune) != self.n:
+            return np.zeros(self.n, bool)
+        return np.asarray(self.immune, bool)
 
     def to_dict(self) -> dict[str, Any]:
         """Compact JSON form consumed by the browser engine (sparse edge lists for the matrices)."""
@@ -102,7 +111,7 @@ class EngineInputs:
                 "inventory_weeks": num(self.inventory_weeks), "A": sparse(self.A), "F": sparse(self.F),
                 "S": sparse(self.S), "C": sparse(self.C), "Dm": sparse(self.Dm), "H": sparse(self.H),
                 "holdings": sparse(self.holdings), "depth": num(self.depth), "asset_names": self.asset_names,
-                "unknown_equity": self.unknown_equity}
+                "unknown_equity": self.unknown_equity, "immune": [bool(x) for x in self.immune_mask()]}
 
 
 @dataclass
@@ -142,8 +151,9 @@ class EngineResult:
         finite = np.isfinite(inputs.equity) & ~inputs.no_default
         E0 = inputs.equity[finite].sum()
         loss_capped = np.minimum(np.maximum(self.loss, 0.0), np.where(np.isfinite(inputs.equity), inputs.equity, 0.0))
-        defaults = self.defaulted & finite
-        init = shock.initial_default & finite
+        counted = finite | (shock.initial_default.astype(bool) & ~inputs.immune_mask())
+        defaults = self.defaulted & counted
+        init = shock.initial_default & counted
         by_round = np.bincount(self.default_round[defaults], minlength=self.rounds + 1).tolist() if defaults.any() else [0]
         return {
             "n_nodes": int(finite.sum()),
@@ -196,7 +206,7 @@ def _run_engine(inp: EngineInputs, shock: ShockState, prm: EngineParams, record_
         loss_ch["initial"] -= dl
         H_hold = H_hold * (1 + shock.asset_return)
         price = price * (1 + shock.asset_return)
-    defaulted = shock.initial_default.astype(bool) & ~inp.no_default
+    defaulted = shock.initial_default.astype(bool) & ~inp.immune_mask()
     rnd = np.where(defaulted, 0, -1)
     cause = ["initial" if d else "" for d in defaulted]
     credit_applied = np.zeros(n, bool)
@@ -208,6 +218,7 @@ def _run_engine(inp: EngineInputs, shock: ShockState, prm: EngineParams, record_
     bite = np.clip(1.0 - tau / max(prm.disruption_weeks, 1e-9), 0.0, 1.0)
     scale_op = inp.revenue * inp.margin * prm.horizon_years
     SC = inp.S * inp.C
+    peck = sorted(range(K), key=lambda k: (-(inp.depth[k] if np.isfinite(inp.depth[k]) else 1e300), k))
     parents: dict[int, list[tuple[int, str, float]]] = {}
     history: list[dict[str, Any]] = []
     E0_safe = np.where((E0 > 0) & fin, E0, np.nan)
@@ -273,15 +284,23 @@ def _run_engine(inp: EngineInputs, shock: ShockState, prm: EngineParams, record_
         liq -= use
         need -= use
         if "fire_sale" in ch and K and (need > prm.tol).any():
-            mv = H_hold.sum(1)
-            sell = np.minimum(need, mv)
-            frac = np.where(mv > 0, sell / np.where(mv > 0, mv, 1.0), 0.0)
-            sold = H_hold * frac[:, None]
+            # pecking order: sell the classes with the deepest markets first (stable by class index)
+            sold = np.zeros_like(H_hold)
+            for i in np.flatnonzero(need > prm.tol):
+                rem = need[i]
+                for k in peck:
+                    if rem <= 0:
+                        break
+                    take = min(H_hold[i, k], rem)
+                    sold[i, k] = take
+                    rem -= take
+            sell = sold.sum(1)
             sales_k = sold.sum(0)
             H_hold = H_hold - sold
             sold_val += sell
             need -= sell
-            ret = -np.minimum(np.where(inp.depth > 0, sales_k / np.where(inp.depth > 0, inp.depth, 1.0), 0.0), 0.95)
+            dep = inp.depth * prm.depth_scale
+            ret = -np.minimum(np.where(dep > 0, sales_k / np.where(dep > 0, dep, 1.0), 0.0), 0.95)
             dl = -(H_hold @ ret)           # remaining holders mark to the lower price
             E -= dl
             loss_ch["fire_sale"] += dl
@@ -369,6 +388,7 @@ def inputs_from_network(net: Network, prm: EngineParams | None = None) -> Engine
 
     kd = {nd.id: KIND_DEFAULTS.get(nd.kind, KIND_DEFAULTS["company"]) for nd in agents}
     no_def = np.array([bool(nd.attrs.get("no_default", kd[nd.id][3])) for nd in agents], dtype=bool)
+    immune = no_def.copy()
     equity = arr("equity", lambda nd: np.nan)
     # Nodes without a known capital buffer cannot be judged solvent or insolvent: they transmit shocks
     # (their activity still matters) but are never declared in default. Listed in EngineInputs.unknown_equity.
@@ -428,7 +448,8 @@ def inputs_from_network(net: Network, prm: EngineParams | None = None) -> Engine
         no_default=no_def, default_capacity=arr("default_capacity", lambda nd: kd[nd.id][1]),
         inventory_weeks=arr("inventory_weeks", lambda nd: kd[nd.id][2]), A=A, F=F, S=S, C=C, Dm=Dm, H=Hm,
         holdings=hold, depth=np.array([float(a.attrs.get("market_depth", np.inf)) for a in assets]),
-        asset_names=[a.name for a in assets], unknown_equity=[agents[k].id for k in np.flatnonzero(unknown)])
+        asset_names=[a.name for a in assets], unknown_equity=[agents[k].id for k in np.flatnonzero(unknown)],
+        immune=immune)
 
 
 def systemic_importance(inp: EngineInputs, prm: EngineParams | None = None,
@@ -439,13 +460,15 @@ def systemic_importance(inp: EngineInputs, prm: EngineParams | None = None,
     n = inp.n
     impact_loss = np.zeros(n)
     impact_defaults = np.zeros(n)
+    impact_mean = np.zeros(n)
+    impact_max = np.zeros(n)
     vuln = np.zeros(n)
     finite = np.isfinite(inp.equity) & ~inp.no_default
     E0 = np.where(finite, inp.equity, 0.0)
+    imm = inp.immune_mask()
     for i in range(n):
-        if inp.no_default[i]:
-            impact_loss[i] = np.nan
-            impact_defaults[i] = np.nan
+        if imm[i]:
+            impact_loss[i] = impact_defaults[i] = impact_mean[i] = impact_max[i] = np.nan
             continue
         sh = ShockState.empty(n, inp.holdings.shape[1], f"default:{inp.ids[i]}")
         sh.initial_default[i] = True
@@ -453,8 +476,12 @@ def systemic_importance(inp: EngineInputs, prm: EngineParams | None = None,
         others = finite.copy()
         others[i] = False
         lc = np.minimum(np.maximum(res.loss, 0), E0)
+        rel = np.where(others, lc / np.where(E0 > 0, E0, 1.0), 0.0)
         impact_loss[i] = lc[others].sum() / max(E0[others].sum(), 1e-12)
         impact_defaults[i] = (res.defaulted & others).sum()
-        vuln += np.where(others, lc / np.where(E0 > 0, E0, 1.0), 0.0)
-    vuln /= max(n - 1, 1)
-    return {"impact_equity_loss_pct": impact_loss, "impact_defaults": impact_defaults, "vulnerability": vuln}
+        impact_mean[i] = rel[others].mean() if others.any() else 0.0
+        impact_max[i] = rel[others].max() if others.any() else 0.0
+        vuln += rel
+    vuln /= max(int((~imm).sum()) - 1, 1)
+    return {"impact_equity_loss_pct": impact_loss, "impact_defaults": impact_defaults,
+            "impact_mean_rel_loss": impact_mean, "impact_max_rel_loss": impact_max, "vulnerability": vuln}

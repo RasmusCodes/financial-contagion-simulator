@@ -1,0 +1,258 @@
+{
+ "id": "CMI",
+ "name": "Cummins",
+ "cik": 26172,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000026172-26-000009",
+  "filingDate": "2026-02-10",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "cmi-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 33992000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000026172-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-10"
+  },
+  "equity": {
+   "value": 12349000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000026172-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-10"
+  },
+  "revenue": {
+   "value": 33670000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000026172-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-10"
+  },
+  "cost_of_revenue": {
+   "value": 25154000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0000026172-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-10"
+  },
+  "operating_income": {
+   "value": 4025000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000026172-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-10"
+  },
+  "cash": {
+   "value": 2101000000.0,
+   "end": "2022-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000026172-23-000005",
+   "form": "10-K",
+   "filed": "2023-02-14"
+  },
+  "short_term_investments": {
+   "value": 764000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0000026172-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-10"
+  },
+  "long_term_debt": {
+   "value": 1630000000.0,
+   "end": "2013-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0000026172-14-000008",
+   "form": "10-K",
+   "filed": "2014-02-18"
+  },
+  "current_debt": {
+   "value": 94000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000026172-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-10"
+  },
+  "inventory": {
+   "value": 5822000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000026172-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-10"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 9610000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000026172-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-10"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.8200000000000001,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "cmi:ForeignCurrenciesMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "DerivativeInstrumentRiskAxis": "us-gaap:ForeignExchangeForwardMember"
+   }
+  },
+  {
+   "value": 0.86,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "cmi:ForeignCurrenciesMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "DerivativeInstrumentRiskAxis": "us-gaap:ForeignExchangeForwardMember"
+   }
+  },
+  {
+   "value": 0.13,
+   "end": "2025-12-31",
+   "customer": "cmi:PACCARIncMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.16,
+   "end": "2024-12-31",
+   "customer": "cmi:PACCARIncMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.16,
+   "end": "2023-12-31",
+   "customer": "cmi:PACCARIncMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Third Amended and Restated Credit Agreement, dated as of June 2, 2025, by and among Cummins Inc., the subsidiary borrowers referred to therein, the Lenders party thereto and JPMorgan Chase Bank, N.A., as Administrative Agent.",
+    "3-Year Credit Agreement, dated as of June 2, 2025, by and among Cummins Inc., the subsidiary borrowers referred to therein, the Lenders party thereto and JPMorgan Chase Bank, N.A., as Administrative Agent."
+   ]
+  },
+  {
+   "counterparty": "PCAR",
+   "sentences": [
+    "The principal customers of our heavy-duty truck engines include truck manufacturers such as PACCAR Inc.",
+    "The principal customers of our medium-duty truck and bus engines include truck manufacturers such as Daimler, Traton and PACCAR.",
+    "Customers of the Components segment generally include the Engine, Distribution, Power Systems and Accelera segments, joint ventures including Tata Cummins Ltd., Dongfeng Cummins Engine Co., Ltd. and Beijing Foton Cummins Engine Co., Ltd., truck manufacturers and other OEMs, many of which are also customers of the Engine segment, such as PACCAR, Daimler, AB Volvo, Traton, Stellantis and other manufacturers that use our components in their product platforms.",
+    "PACCAR is our largest customer, accounting for 13 percent of our consolidated net sales in 2025, 16 percent in 2024 and 16 percent in 2023.",
+    "We have long-term supply agreements with PACCAR for our heavy-duty and medium-duty engines and aftertreatment, driveline and brake systems.",
+    "While a significant number of our sales to PACCAR are under long-term supply agreements, these agreements provide for particular engine requirements for specific vehicle models and not a specific volume of engines or aftertreatment systems."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "In May 2024, we entered into an accounts receivable sales agreement with Wells Fargo Bank, N.A., to sell certain accounts receivable up to the Board approved limit of $500 million.",
+    "In May 2024, we entered into an accounts receivable sales agreement with Wells Fargo Bank, N.A., to sell certain accounts receivable up to the Board of Directors (Board) approved limit of $500 million."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001104659-25-055520",
+   "filingDate": "2025-06-02",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/26172/000110465925055520/tm2516646d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "to therein, the lenders party thereto and JPMorgan, as administrative agent.",
+      "referred to therein, the lenders party thereto and JPMorgan, as administrative agent, which expired in accordance with its terms on June",
+      "Third Amended and Restated Credit Agreement, dated as of June 2, 2025, by and among Cummins Inc., the subsidiary borrowers referred to therein, the Lenders party thereto and JPMorgan Chase Bank, N.A., as Administrative Agent.",
+      "3-Year Credit Agreement, dated as of June 2, 2025, by and among Cummins Inc., the subsidiary borrowers referred to therein, the Lenders party thereto and JPMorgan Chase Bank, N.A., as Administrative Agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-25-045241",
+   "filingDate": "2025-05-07",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/26172/000110465925045241/tm2513958d5_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Underwriting Agreement, dated May 6, 2025, by and among the Company and BofA Securities, Inc., Citigroup Global Markets Inc., HSBC Securities (USA) Inc., ING Financial Markets LLC and J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-24-067815",
+   "filingDate": "2024-06-03",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/26172/000110465924067815/tm2416225d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "among the Company, certain subsidiaries referred to therein, the lenders party thereto and JPMorgan, as administrative agent.",
+      "(the \u201c364-Day Lenders\u201d and, together with the 5-Year Lenders, the \u201cLenders\u201d) and JPMorgan, as administrative agent.",
+      "therein, the Lenders party thereto and JPMorgan Chase Bank, N.A., as Administrative Agent.",
+      "to therein, the Lenders party thereto and JPMorgan Chase Bank, N.A., as Administrative Agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-24-024274",
+   "filingDate": "2024-02-15",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/26172/000110465924024274/tm245853d5_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "Underwriting Agreement, dated February 14, 2024, by and among the Company and BofA Securities, Inc., Wells Fargo Securities, LLC, ING Financial Markets LLC, J.P."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm"
+}

@@ -1,0 +1,327 @@
+{
+ "id": "CIFR",
+ "name": "Cipher Mining",
+ "cik": 1819989,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001819989-26-000009",
+  "filingDate": "2026-02-24",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "cifr-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 4291908000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001819989-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "equity": {
+   "value": 805535000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001819989-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "revenue": {
+   "value": 223942000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001819989-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "cost_of_revenue": {
+   "value": 81216000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001819989-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "operating_income": {
+   "value": -421563000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001819989-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "cash": {
+   "value": 628263000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001819989-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "short_term_investments": {
+   "value": 170027342.0,
+   "end": "2020-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0001213900-21-009990",
+   "form": "10-K",
+   "filed": "2021-02-17"
+  },
+  "long_term_debt": {
+   "value": 2711648000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001819989-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "current_debt": {
+   "value": 37793000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001819989-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  },
+  "inventory": null,
+  "receivables": {
+   "value": 98000.0,
+   "end": "2022-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000950170-23-007793",
+   "form": "10-K",
+   "filed": "2023-03-14"
+  },
+  "current_liabilities": {
+   "value": 699071000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001819989-26-000009",
+   "form": "10-K",
+   "filed": "2026-02-24"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.7000000000000001,
+   "end": "2025-12-31",
+   "customer": "cifr:FoundryUSAPoolMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AEP",
+   "sentences": [
+    "The Colchis Site includes a fully executed direct interconnection agreement with American Electric Power (\u201cAEP\u201d) for a dual interconnection facility targeting energization in 2028 and options to buy approximately 620 acres of land adjacent to an existing substation."
+   ]
+  },
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "In October 2025, through our wholly-owned subsidiary Cipher Black Pearl LLC (\u201cCipher Black Pearl\u201d), we entered into a 15-year lease agreement with Amazon Web Services, Inc.",
+    "In November 2025, we entered into a 15-year lease agreement with Amazon to deliver approximately 300 MW of turnkey",
+    "In 2025, we executed HPC leases with Fluidstack and Amazon, which represent a significant portion of our expected future revenues.",
+    "If we were to lose one or more of our customers, including by defaulting on one of our leases with Amazon or Fluidstack/Google), such loss could have a material adverse effect on our business, financial conditions and results of operations."
+   ]
+  },
+  {
+   "counterparty": "APLD",
+   "sentences": [
+    "Recently, several of our competitors in the bitcoin mining business have expanded their operations to include HPC services and have signed leases with hyperscalers and HPC tenants, including: Hut 8 Corp., IREN Limited, TeraWulf Inc., Core Scientific, Inc., and Applied Digital Corporation."
+   ]
+  },
+  {
+   "counterparty": "CORZ",
+   "sentences": [
+    "Recently, several of our competitors in the bitcoin mining business have expanded their operations to include HPC services and have signed leases with hyperscalers and HPC tenants, including: Hut 8 Corp., IREN Limited, TeraWulf Inc., Core Scientific, Inc., and Applied Digital Corporation."
+   ]
+  },
+  {
+   "counterparty": "FLUIDSTACK",
+   "sentences": [
+    "In the third quarter of 2025, through our wholly-owned subsidiary Cipher Barber Lake LLC (\u201cCipher Barber Lake\u201d), we entered into long-term HPC leases with Fluidstack USA II Inc.",
+    "(\u201cFluidstack\u201d) to construct a data center at our Barber Lake site (\u201cBarber Lake\u201d or the \u201cBarber Lake Facility\u201d), located near Colorado City, Texas, supported by a lease recognition agreement, pursuant to which Google LLC (\u201cGoogle\u201d) has agreed to backstop certain obligations of Fluidstack under our HPC leases with Fluidstack.",
+    "In 2025, we executed HPC leases with Fluidstack and Amazon, which represent a significant portion of our expected future revenues.",
+    "If a tenant defaults or fails to make timely rent or other payments (notwithstanding the Google Backstop with respect to the Fluidstack Lease), we may experience delays in enforcing our rights as landlord and may incur substantial costs in protecting our investment, which could adversely affect our financial condition and results of operations.",
+    "If we were to lose one or more of our customers, including by defaulting on one of our leases with Amazon or Fluidstack/Google), such loss could have a material adverse effect on our business, financial conditions and results of operations.",
+    "Recognition Agreement, by and among Cipher Barber Lake LLC, Fluidstack USA II Inc. and Google LLC, dated September 24, 2025."
+   ]
+  },
+  {
+   "counterparty": "GOOGL",
+   "sentences": [
+    "(\u201cFluidstack\u201d) to construct a data center at our Barber Lake site (\u201cBarber Lake\u201d or the \u201cBarber Lake Facility\u201d), located near Colorado City, Texas, supported by a lease recognition agreement, pursuant to which Google LLC (\u201cGoogle\u201d) has agreed to backstop certain obligations of Fluidstack under our HPC leases with Fluidstack.",
+    "If a tenant defaults or fails to make timely rent or other payments (notwithstanding the Google Backstop with respect to the Fluidstack Lease), we may experience delays in enforcing our rights as landlord and may incur substantial costs in protecting our investment, which could adversely affect our financial condition and results of operations.",
+    "If we were to lose one or more of our customers, including by defaulting on one of our leases with Amazon or Fluidstack/Google), such loss could have a material adverse effect on our business, financial conditions and results of operations.",
+    "Warrant Agreement, by and between Cipher Mining Inc. and Google LLC, dated September 24, 2025.",
+    "Amended and Restated Warrant Agreement, by and among Cipher Mining Inc. and Google LLC, dated November 20, 2025.",
+    "Recognition Agreement, by and among Cipher Barber Lake LLC, Fluidstack USA II Inc. and Google LLC, dated September 24, 2025."
+   ]
+  },
+  {
+   "counterparty": "HUT",
+   "sentences": [
+    "Recently, several of our competitors in the bitcoin mining business have expanded their operations to include HPC services and have signed leases with hyperscalers and HPC tenants, including: Hut 8 Corp., IREN Limited, TeraWulf Inc., Core Scientific, Inc., and Applied Digital Corporation."
+   ]
+  },
+  {
+   "counterparty": "IREN",
+   "sentences": [
+    "Recently, several of our competitors in the bitcoin mining business have expanded their operations to include HPC services and have signed leases with hyperscalers and HPC tenants, including: Hut 8 Corp., IREN Limited, TeraWulf Inc., Core Scientific, Inc., and Applied Digital Corporation."
+   ]
+  },
+  {
+   "counterparty": "VST",
+   "sentences": [
+    "At the end of the lease term for the Interconnection Electrical Facilities, the substation will be sold back to Luminant\u2019s affiliate, Vistra Operations Company, LLC at a price to be determined based upon bids obtained in the secondary market.",
+    "Purchase and Sale Agreement, dated June 28, 2021, by and between Vistra Operations Company LLC and Cipher Mining Technologies Inc.",
+    "First Amendment to the Purchase and Sale Agreement, dated July 9, 2021, by and between Vistra Operations Company LLC and Cipher Mining Technologies Inc.",
+    "Restricted cash classified as noncurrent on the Company\u2019s consolidated balance sheets represents cash required to be held in a debt service account related to the 2030 Senior Secured Notes, as well as amounts pledged as collateral to Luminant ET Services Company LLC (\u201cLuminant\u201d), and Vistra Operations Company, LLC (\u201cVistra\u201d), a Luminant affiliate, primarily related to the Luminant Power Agreement (defined below in Note 4."
+   ]
+  },
+  {
+   "counterparty": "WULF",
+   "sentences": [
+    "Recently, several of our competitors in the bitcoin mining business have expanded their operations to include HPC services and have signed leases with hyperscalers and HPC tenants, including: Hut 8 Corp., IREN Limited, TeraWulf Inc., Core Scientific, Inc., and Applied Digital Corporation."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001819989-26-000043",
+   "filingDate": "2026-09-25",
+   "items": "7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000043/cifr-20260924.htm",
+   "candidates": [
+    {
+     "counterparty": "FLUIDSTACK",
+     "sentences": [
+      "On September 24, 2026, the Company, through its wholly owned subsidiary Cipher Barber Lake LLC, entered into an amendment (the \u201cAmendment\u201d) to its lease (the \u201cBarber Lake Lease\u201d) with Fluidstack USA II Inc.",
+      "(\u201cFluidstack\u201d) relating to the development, construction, and lease of an HPC data center facility (the \u201cBarber Lake Facility\u201d).",
+      "Concurrently with the execution of the Amendment, the Company entered into a binding commitment with a leading AI lab to enter into a ten-year lease for the Barber Lake Facility (the \u201cNew Barber Lake Lease\u201d) to commence following the term of the Barber Lake Lease with Fluidstack (the \u201cCommitment\u201d), thereby extending the aggregate contracted term for the Barber Lake Facility to twenty years.",
+      "In connection with the Amendment and the change orders, the Company, Fluidstack and the leading AI lab established a cost reimbursement framework, pursuant to which the Company will bear the first $359.3 million of costs in excess of the initial budgeted amount under the Barber Lake Lease."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0000950103-26-004609",
+   "filingDate": "2026-03-25",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000095010326004609/dp244113_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "lenders and issuing banks party thereto (the \u201cLenders\u201d), and Morgan Stanley Senior Funding, Inc., as administrative agent",
+      "Credit Agreement, dated as of March 23, 2026, among Cipher Digital Inc., as borrower, the lenders party thereto, and Morgan Stanley Senior Funding, Inc., as administrative agent and collateral agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0000950103-25-015073",
+   "filingDate": "2025-11-20",
+   "items": "1.01,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000095010325015073/dp237633_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "FLUIDSTACK",
+     "sentences": [
+      "in connection with an amendment and restatement to the previously announced Datacenter Lease (the \u201cOriginal Fluidstack Lease\u201d",
+      "and, as amended and restated, the \u201cA&R Fluidstack Lease\u201d) by and between Cipher Barber Lake and Fluidstack USA II Inc.",
+      "(\u201cFluidstack\u201d), dated as of September 24, 2025, which provides for the development of a data center facility on, and lease",
+      "Under the Original Fluidstack Lease, Fluidstack was entitled to 168 megawatts (MW)"
+     ]
+    },
+    {
+     "counterparty": "GOOGL",
+     "sentences": [
+      "the Original Recognition Agreement in light of the A&R Fluidstack Lease including increasing the termination fee payable by Google",
+      "amended and restated the previously announced Warrant Agreement (the \u201cOriginal Warrant Agreement\u201d) with Google (as amended",
+      "Pursuant to the Original Warrant Agreement, the Company issued to Google warrants",
+      "Lake Facility, a pledge by Google of the warrants to purchase the Warrant Shares."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0000950103-25-014194",
+   "filingDate": "2025-11-04",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000095010325014194/dp236870_8k-financials.htm",
+   "candidates": [
+    {
+     "counterparty": "FLUIDSTACK",
+     "sentences": [
+      "indirect subsidiary, entered into a lease with Fluidstack USA II Inc."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0000950103-25-012168",
+   "filingDate": "2025-09-25",
+   "items": "1.01,3.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000095010325012168/dp234624_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "FLUIDSTACK",
+     "sentences": [
+      "entered into a Datacenter Lease (the \u201cFluidstack Lease\u201d) with Fluidstack USA II Inc.",
+      "for the development of a data center facility on, and lease to Fluidstack of, Cipher Barber Lake\u2019s facility (the \u201cFacility\u201d)",
+      "obligations to pay rent under the Fluidstack Lease begin on the commencement date of the lease and will continue for a 10-year",
+      "In connection with the Fluidstack Lease, the Company"
+     ]
+    },
+    {
+     "counterparty": "GOOGL",
+     "sentences": [
+      "into a Recognition Agreement (the \u201cRecognition Agreement\u201d), among Cipher Barber Lake, Fluidstack and Google LLC (\u201cGoogle\u201d),",
+      "The Google BackStop under the Recognition Agreement will become effective",
+      "Barber Lake and Google have not mutually agreed upon a tenant to assume the Fluidstack Lease and Recognition Agreement in place of",
+      "under the Fluidstack Lease; provided that upon payment of such termination fee, Google will be provided with an equity interest in"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-125152",
+   "filingDate": "2025-05-22",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000119312525125152/d86394d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into an underwriting agreement (the \u201cConvertible Notes Underwriting Agreement\u201d) with Morgan Stanley & Co.",
+      "On May 20, 2025, the Company, in connection with the Notes Offering, entered into an underwriting agreement (the \u201cCommon Stock Underwriting Agreement\u201d) with Morgan Stanley & Co.",
+      "Underwriting Agreement, dated as of May 20, 2025, by and between Cipher Mining Inc. and Morgan Stanley & Co."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000009/cifr-20251231.htm"
+}

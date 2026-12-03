@@ -1,0 +1,358 @@
+{
+ "id": "AMKR",
+ "name": "Amkor Technology",
+ "cik": 1047127,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001047127-26-000014",
+  "filingDate": "2026-02-20",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "amkr-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 8136309000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001047127-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "equity": {
+   "value": 4471106000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001047127-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "revenue": {
+   "value": 4052650000.0,
+   "end": "2019-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001047127-20-000006",
+   "form": "10-K",
+   "filed": "2020-02-19"
+  },
+  "cost_of_revenue": {
+   "value": 5769382000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001047127-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "operating_income": {
+   "value": 467385000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001047127-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "cash": {
+   "value": 1378347000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001047127-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "short_term_investments": {
+   "value": 613038000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001047127-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "long_term_debt": {
+   "value": 1282816000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001047127-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "current_debt": {
+   "value": 162430000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:DebtCurrent",
+   "accession": "0001047127-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "inventory": {
+   "value": 437797000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001047127-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "receivables": {
+   "value": 1354825000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001047127-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "current_liabilities": {
+   "value": 1711972000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001047127-26-000014",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.298,
+   "end": "2025-12-31",
+   "customer": "amkr:FirstLargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.111,
+   "end": "2025-12-31",
+   "customer": "amkr:SecondLargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.46,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amkr:SalesChannelCommunicationsMember"
+   }
+  },
+  {
+   "value": 0.48,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amkr:SalesChannelCommunicationsMember"
+   }
+  },
+  {
+   "value": 0.5,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amkr:SalesChannelCommunicationsMember"
+   }
+  },
+  {
+   "value": 0.2,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amkr:SalesChannelComputingMember"
+   }
+  },
+  {
+   "value": 0.19,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amkr:SalesChannelComputingMember"
+   }
+  },
+  {
+   "value": 0.16,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amkr:SalesChannelComputingMember"
+   }
+  },
+  {
+   "value": 0.19,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amkr:SalesChannelAutomotiveIndustrialAndOtherMember"
+   }
+  },
+  {
+   "value": 0.18,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amkr:SalesChannelAutomotiveIndustrialAndOtherMember"
+   }
+  },
+  {
+   "value": 0.21,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amkr:SalesChannelAutomotiveIndustrialAndOtherMember"
+   }
+  },
+  {
+   "value": 0.15,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amkr:SalesChannelConsumerGoodsMember"
+   }
+  },
+  {
+   "value": 0.15,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amkr:SalesChannelConsumerGoodsMember"
+   }
+  },
+  {
+   "value": 0.13,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "amkr:SalesChannelConsumerGoodsMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.298,
+   "end": "2025-12-31",
+   "customer": "amkr:FirstLargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.308,
+   "end": "2024-12-31",
+   "customer": "amkr:FirstLargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.277,
+   "end": "2023-12-31",
+   "customer": "amkr:FirstLargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.111,
+   "end": "2025-12-31",
+   "customer": "amkr:SecondLargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.102,
+   "end": "2024-12-31",
+   "customer": "amkr:SecondLargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AAPL",
+   "sentences": [
+    "Direct sales to Apple and Qualcomm accounted for 29.8% and 11.1% of our net sales, respectively, for the year ended December 31, 2025."
+   ]
+  },
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Credit Agreement, dated May 9, 2025, among Amkor Technology, Inc, as the Borrower, the Lenders party thereto from time to time, the L/C Issuers party thereto from time to time and Bank of America, N.A., as the Administrative Agent.",
+    "First Amendment to Credit Agreement, dated June 27, 2025, among Amkor Technology, Inc., as the Borrower, the Guarantors, the Non-Loan Party Equity Pledgor, the Term A-1 Lenders, the Revolving Lenders party thereto and Bank of America, N.A., as Administrative Agent."
+   ]
+  },
+  {
+   "counterparty": "QCOM",
+   "sentences": [
+    "Direct sales to Apple and Qualcomm accounted for 29.8% and 11.1% of our net sales, respectively, for the year ended December 31, 2025."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "In August 2022, the U.S. government enacted the CHIPS Act, which provides funding for manufacturing grants and research investments and establishes a 25% investment tax credit for certain investments in U.S. semiconductor manufacturing."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Our ten largest customers accounted for 72% of our net sales in 2025.",
+  "Our ten largest customers accounted for, in the aggregate, 72% of our net sales for the year ended December 31, 2025."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm"
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/RasmusCodes/financial-contagion-simulator/schemas/experiment-index.schema.json",
+  "title": "fcsim.experiment-index/1",
+  "description": "Registry of every experiment (results/experiments.json).",
+  "type": "object",
+  "required": ["schema", "experiments", "updated_at_utc"],
+  "properties": {
+    "schema": {"const": "fcsim.experiment-index/1"},
+    "updated_at_utc": {"type": "string"},
+    "experiments": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["title", "kind", "question", "verdict", "preregistered", "created_at_utc", "model_version", "commit", "path"],
+        "properties": {"path": {"type": "string", "pattern": "^results/.+/result\\.json$"}, "commit": {"type": ["string", "null"]}}
+      }
+    }
+  }
+}

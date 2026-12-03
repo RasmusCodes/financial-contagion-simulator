@@ -1,0 +1,146 @@
+{
+ "id": "T",
+ "name": "AT&T",
+ "cik": 732717,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000732717-26-000120",
+  "filingDate": "2026-02-09",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "t-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 420198000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000732717-26-000120",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "equity": {
+   "value": 126491000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+   "accession": "0000732717-26-000120",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "revenue": {
+   "value": 125648000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000732717-26-000120",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "cost_of_revenue": {
+   "value": 60611000000.0,
+   "end": "2014-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0000732717-15-000016",
+   "form": "10-K",
+   "filed": "2015-02-20"
+  },
+  "operating_income": {
+   "value": 24162000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000732717-26-000120",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "cash": {
+   "value": 18234000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000732717-26-000120",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "short_term_investments": {
+   "value": 1890000000.0,
+   "end": "2014-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000732717-15-000016",
+   "form": "10-K",
+   "filed": "2015-02-20"
+  },
+  "long_term_debt": {
+   "value": 61300000000.0,
+   "end": "2011-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000732717-12-000025",
+   "form": "10-K",
+   "filed": "2012-02-24"
+  },
+  "current_debt": {
+   "value": 3453000000.0,
+   "end": "2011-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000732717-12-000025",
+   "form": "10-K",
+   "filed": "2012-02-24"
+  },
+  "inventory": {
+   "value": 3592000000.0,
+   "end": "2020-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000732717-21-000012",
+   "form": "10-K",
+   "filed": "2021-02-25"
+  },
+  "receivables": {
+   "value": 8843000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000732717-26-000120",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  },
+  "current_liabilities": {
+   "value": 53780000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000732717-26-000120",
+   "form": "10-K",
+   "filed": "2026-02-09"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "On November 3, 2025, we entered into (i) a $12,000 Second Amended and Restated Credit Agreement (Revolving Credit Agreement), with Citibank, N.A., as agent, amending and restating our existing $12,000 Amended and Restated Credit Agreement, dated as of November 18, 2022, and (ii) a $17,500 Delayed Draw Term Loan Credit Agreement (Term Loan), with Bank of America, N.A., as agent.",
+    "$17,500,000,000 Delayed Draw Term Loan Credit Agreement, dated as of November 3, 2025, among AT&T Inc., the lenders named therein and Bank of America, N.A., as agent (Exhibit 10.2 to Form 8-K filed on November 3, 2025)"
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "On November 3, 2025, we entered into (i) a $12,000 Second Amended and Restated Credit Agreement (Revolving Credit Agreement), with Citibank, N.A., as agent, amending and restating our existing $12,000 Amended and Restated Credit Agreement, dated as of November 18, 2022, and (ii) a $17,500 Delayed Draw Term Loan Credit Agreement (Term Loan), with Bank of America, N.A., as agent.",
+    "$12,000,000,000 Second Amended and Restated Credit Agreement, dated as of November 3, 2025, among AT&T Inc., the lenders named therein and Citibank, N.A., as agent (Exhibit 10.1 to Form 8-K filed on November 3, 2025)"
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "No customer accounted for 10% or more of our consolidated revenues in 2025, 2024 or 2023.",
+  "No customer accounted for more than 10% of consolidated revenues in 2025, 2024 or 2023."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000120/t-20251231.htm"
+}

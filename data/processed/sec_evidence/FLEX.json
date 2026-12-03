@@ -1,0 +1,685 @@
+{
+ "id": "FLEX",
+ "name": "Flex",
+ "cik": 866374,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000866374-26-000012",
+  "filingDate": "2026-05-20",
+  "reportDate": "2026-03-31",
+  "primaryDocument": "flex-20260331.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 22060000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000866374-26-000012",
+   "form": "10-K",
+   "filed": "2026-05-20"
+  },
+  "equity": {
+   "value": 5144000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000866374-26-000012",
+   "form": "10-K",
+   "filed": "2026-05-20"
+  },
+  "revenue": {
+   "value": 28679925000.0,
+   "end": "2011-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001047469-11-005449",
+   "form": "10-K",
+   "filed": "2011-05-23"
+  },
+  "cost_of_revenue": {
+   "value": 27094999000.0,
+   "end": "2011-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001047469-11-005449",
+   "form": "10-K",
+   "filed": "2011-05-23"
+  },
+  "operating_income": {
+   "value": 1368000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000866374-26-000012",
+   "form": "10-K",
+   "filed": "2026-05-20"
+  },
+  "cash": {
+   "value": 2389000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000866374-26-000012",
+   "form": "10-K",
+   "filed": "2026-05-20"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 3751000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000866374-26-000012",
+   "form": "10-K",
+   "filed": "2026-05-20"
+  },
+  "current_debt": {
+   "value": 0.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000866374-26-000012",
+   "form": "10-K",
+   "filed": "2026-05-20"
+  },
+  "inventory": {
+   "value": 5845000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000866374-26-000012",
+   "form": "10-K",
+   "filed": "2026-05-20"
+  },
+  "receivables": {
+   "value": 4679000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000866374-26-000012",
+   "form": "10-K",
+   "filed": "2026-05-20"
+  },
+  "current_liabilities": {
+   "value": 12016000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000866374-26-000012",
+   "form": "10-K",
+   "filed": "2026-05-20"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.16,
+   "end": "2026-03-31",
+   "customer": "flex:OneCustomerMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.45,
+   "end": "2026-03-31",
+   "customer": "flex:TenLargestCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.44,
+   "end": "2025-03-31",
+   "customer": "flex:TenLargestCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.37,
+   "end": "2024-03-31",
+   "customer": "flex:TenLargestCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.5,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "srt:AmericasMember"
+   }
+  },
+  {
+   "value": 0.49,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "srt:AmericasMember"
+   }
+  },
+  {
+   "value": 0.46,
+   "end": "2024-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "srt:AmericasMember"
+   }
+  },
+  {
+   "value": 0.3,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "srt:AsiaMember"
+   }
+  },
+  {
+   "value": 0.3,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "srt:AsiaMember"
+   }
+  },
+  {
+   "value": 0.32,
+   "end": "2024-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "srt:AsiaMember"
+   }
+  },
+  {
+   "value": 0.2,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "srt:EuropeMember"
+   }
+  },
+  {
+   "value": 0.21,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "srt:EuropeMember"
+   }
+  },
+  {
+   "value": 0.22,
+   "end": "2024-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "srt:EuropeMember"
+   }
+  },
+  {
+   "value": 0.25,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "country:MX"
+   }
+  },
+  {
+   "value": 0.27,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "country:MX"
+   }
+  },
+  {
+   "value": 0.26,
+   "end": "2024-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "country:MX"
+   }
+  },
+  {
+   "value": 0.19,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.16,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.14,
+   "end": "2024-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.16,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.17,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.19,
+   "end": "2024-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.11,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "country:MY"
+   }
+  },
+  {
+   "value": 0.09,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "country:MY"
+   }
+  },
+  {
+   "value": 0.08,
+   "end": "2024-03-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "ConsolidationItemsAxis": "us-gaap:OperatingSegmentsMember",
+    "StatementGeographicalAxis": "country:MY"
+   }
+  },
+  {
+   "value": 0.5700000000000001,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "flex:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AmericasMember"
+   }
+  },
+  {
+   "value": 0.55,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "flex:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AmericasMember"
+   }
+  },
+  {
+   "value": 0.23,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "flex:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaMember"
+   }
+  },
+  {
+   "value": 0.24,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "flex:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaMember"
+   }
+  },
+  {
+   "value": 0.2,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "flex:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:EuropeMember"
+   }
+  },
+  {
+   "value": 0.21,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "flex:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:EuropeMember"
+   }
+  },
+  {
+   "value": 0.36,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "flex:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:MX"
+   }
+  },
+  {
+   "value": 0.35000000000000003,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "flex:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:MX"
+   }
+  },
+  {
+   "value": 0.18,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "flex:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.16,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "flex:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.12,
+   "end": "2026-03-31",
+   "customer": "",
+   "benchmark": "flex:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.13,
+   "end": "2025-03-31",
+   "customer": "",
+   "benchmark": "flex:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "On August 15, 2025, we issued a warrant (the \u201cWarrant\u201d) to Amazon.com NV Investment Holdings LLC, a wholly-owned subsidiary of Amazon.com, Inc.",
+    "On August 15, 2025, the Company issued the Warrant to Amazon.com NV Investment Holdings LLC (\u201cWarrantholder\u201d), a wholly-owned subsidiary of Amazon.com, Inc.",
+    "Transaction Agreement, dated as of August 15, 2025, by and between Flex Ltd. and Amazon.com, Inc.\u00aa"
+   ]
+  },
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Credit Agreement, dated as of July 15, 2025, among Flex Ltd. and certain of its subsidiaries, from time to time party thereto, as borrowers, Bank of America, N.A., as Administrative Agent, an L/C Issuer and a Swing Line Lender, and the other L/C Issuers, Swing Line Lenders and Lenders party thereto"
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "In fiscal year 2026, our ten largest customers accounted for 45% of net sales.",
+  "No customer accounted for greater than 10% of the Company's net sales in fiscal year 2026.",
+  "No customer accounts for more than 10% of our annual revenue and the ten largest accounted for 45% of our net sales in fiscal year 2026.",
+  "Our ten largest customers accounted for 45%, 44% and 37% of net sales in fiscal years 2026, 2025 and 2024, respectively.",
+  "No customer accounted for more than 10% of net sales in fiscal year 2026, 2025 or 2024.",
+  "Our ten largest customers during fiscal years 2026 and 2025 accounted for 45% and 44% of net sales, respectively.",
+  "We maintain a diverse portfolio which allows us to operate at scale in many different industries, and, as a result, no customer accounted for greater than 10% of net sales in fiscal year 2026 or 2025.",
+  "No customer accounted for greater than 10% of the Company's net sales in fiscal years 2026, 2025 or 2024.",
+  "A single customer accounted for 16% of the Company's total balance of accounts receivable, net as of fiscal year ended March 31, 2026, which is almost entirely within the CPI segment.",
+  "No customer accounted for greater than 10% of the Company's total balance of accounts receivable, net as of the fiscal years ended March 31, 2025 or March 31, 2024.",
+  "The Company's ten largest customers accounted for 45%, 44% and 37%, of its net sales in fiscal years 2026, 2025 and 2024, respectively."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-465504",
+   "filingDate": "2026-11-17",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/866374/000119312526465504/d356429d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(the \u201cCompany\u201d or \u201cFlex\u201d), entered into a Credit Agreement (the \u201cCredit Agreement\u201d), by and among Axiom and certain subsidiaries of Axiom from time to time party thereto, as borrowers and guarantors, the lenders and L/C issuers party thereto, and Citibank, N.A., as administrative agent.",
+      "Proceeds of the Term Loans are intended to be used by Axiom to fund a dividend to Flex in connection with the Spinoff, the proceeds of which will be used by Flex to prepay the term loan credit facility governed by that certain Credit Agreement dated as of September 29, 2026 by and among the Company, as borrower, the lenders party thereto, and Citibank, N.A., as administrative agent, as previously disclosed in the Company\u2019s Current Report on Form 8-K filed on October 2, 2026.",
+      "Credit Agreement, dated as of November 17, 2026, among Axiom Solutions International, Inc. and certain subsidiaries of Axiom Solutions International, Inc. identified therein, as the Borrowers and the Guarantors, Citibank, N.A., as Administrative Agent, a Swing Line Lender and an L/C Issuer, the other Swing Line Lenders and L/C Issuers party thereto, and the other Lenders party thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-421058",
+   "filingDate": "2026-10-14",
+   "items": "1.01,2.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/866374/000119312526421058/d147467d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On October 9, 2026 (the \u201cBridge Closing Date\u201d), Flex Ltd., a company organized under the laws of Singapore (the \u201cCompany\u201d or \u201cFlex\u201d) entered into a Bridge Credit Agreement (the \u201cBridge Credit Agreement\u201d), by and among the Company, as borrower, the lenders party thereto and Citibank, N.A., as administrative agent, which provides a senior bridge term loan credit facility (the \u201cBridge Credit Facility\u201d) in an aggregate committed amount of $1.1 billion.",
+      "As previously disclosed, on September 29, 2026, the Company entered into a Credit Agreement (the \u201cCredit Agreement\u201d), by and among the Company, as borrower, the lenders party thereto and Citibank, N.A., as administrative agent, which provides for a senior term loan credit facility in an aggregate committed amount of $3.3 billion (the \u201cCredit Facility\u201d).",
+      "Bridge Credit Agreement, dated as of October 9, 2026, by and among Flex Ltd., as borrower, the lenders party thereto and Citibank, N.A., as administrative agent.",
+      "Credit Agreement, dated as of September 29, 2026, by and among Flex Ltd., as borrower, the lenders party thereto, and Citibank, N.A., as administrative agent (incorporated by reference to Exhibit 10.01 to the Company\u2019s Current Report on Form 8-K filed with the SEC on October 2, 2026)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-113282",
+   "filingDate": "2026-10-02",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/866374/000110465926113282/tm2626870d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Agreement (the \u201cCredit Agreement\u201d), by and among the Company, as borrower, the lenders party thereto, and Citibank, N.A.,",
+      "Credit Agreement, dated as of September 29, 2026, among Flex Ltd., as borrower, the Lenders party thereto, and Citibank, N.A., as administrative agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-382492",
+   "filingDate": "2026-09-04",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/866374/000119312526382492/d108491d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "In connection with the Purchase Agreement, on September 3, 2026, the Company entered into a Senior Unsecured 364-Day Bridge Facility Commitment Letter (the \u201cDebt Commitment Letter\u201d) with Citigroup Global Markets Inc., Bank of America, N.A. and BofA Securities, Inc."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "In connection with the Purchase Agreement, on September 3, 2026, the Company entered into a Senior Unsecured 364-Day Bridge Facility Commitment Letter (the \u201cDebt Commitment Letter\u201d) with Citigroup Global Markets Inc., Bank of America, N.A. and BofA Securities, Inc."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-069463",
+   "filingDate": "2026-06-02",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/866374/000110465926069463/tm2615696d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Agreement\u201d), by and among the Company, as borrower, the lenders party thereto, and Citibank, N.A., as administrative agent, which",
+      "Credit Agreement, dated as of May 29, 2026 among Flex Ltd., as borrower, the Lenders party thereto, and Citibank, N.A., as administrative agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-054529",
+   "filingDate": "2026-05-04",
+   "items": "1.01,2.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/866374/000110465926054529/tm2612613d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Agreement\u201d), by and among the Company, as borrower, the lenders party thereto, and Citibank, N.A., as administrative agent, which",
+      "Credit Agreement, dated as of April 30, 2026 among Flex Ltd., as borrower, the Lenders party thereto, and Citibank, N.A., as administrative agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-25-111297",
+   "filingDate": "2025-11-13",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/866374/000110465925111297/tm2530223d4_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Company entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with BofA Securities, Inc., Citigroup Global",
+      "Agreement, dated as of November 10, 2025, by and among the Company and BofA Securities, Inc., Citigroup Global Markets Inc. and PNC"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0000866374-25-000037",
+   "filingDate": "2025-07-18",
+   "items": "1.01,1.02,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637425000037/flex-20250715.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "(the \u201cCompany\u201d), as borrower, entered into a new $2.75 billion Credit Agreement (the \u201cNew Credit Facility\u201d) with Bank of America, N.A., as Administrative Agent, L/C issuer and Swing Line Lender, and the several banks and other financial institutions or entities from time to time parties thereto as lenders (the \u201cLenders\u201d), Swing Line Lenders, and L/C issuers.",
+      "The New Credit Facility replaced the Company\u2019s existing $2.5 billion Credit Agreement, dated as of July 19, 2022, among the Company and certain of its subsidiaries, as borrowers, Bank of America, N.A., as Administrative Agent, L/C Issuer and Swing Line Lender, and the other Lenders party thereto (as amended, the \u201c2022 Credit Facility\u201d), which was otherwise due to mature on July 19, 2027.",
+      "Credit Agreement, dated as of July 15, 2025, among Flex Ltd. and certain of its subsidiaries from time to time party thereto, as borrowers, Bank of America, N.A., as Administrative Agent, an L/C Issuer and a Swing Line Lender, and the other L/C Issuers, Swing Line Lenders and Lenders party thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-24-091610",
+   "filingDate": "2024-08-21",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/866374/000110465924091610/tm2420857d6_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "On August 19, 2024, the Company entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Barclays Capital",
+      "Agreement, dated as of August 19, 2024, by and among the Company and Barclays Capital Inc., Scotia Capital (USA) Inc., Truist"
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000012/flex-20260331.htm"
+}

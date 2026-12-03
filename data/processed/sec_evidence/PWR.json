@@ -1,0 +1,298 @@
+{
+ "id": "PWR",
+ "name": "Quanta Services",
+ "cik": 1050915,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001050915-26-000006",
+  "filingDate": "2026-02-19",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "pwr-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 24926901000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001050915-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "equity": {
+   "value": 8938249000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001050915-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "revenue": {
+   "value": 28479697000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001050915-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "cost_of_revenue": {
+   "value": 24204616000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001050915-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "operating_income": {
+   "value": 1611509000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001050915-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "cash": {
+   "value": 439508000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001050915-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 1040532000.0,
+   "end": "2018-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001050915-19-000014",
+   "form": "10-K",
+   "filed": "2019-02-28"
+  },
+  "current_debt": {
+   "value": 32224000.0,
+   "end": "2018-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001050915-19-000014",
+   "form": "10-K",
+   "filed": "2019-02-28"
+  },
+  "inventory": {
+   "value": 370372000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001050915-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "receivables": {
+   "value": 6847091000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001050915-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "current_liabilities": {
+   "value": 8716198000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001050915-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.08,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "pwr:FinancialInstrumentsMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {
+    "CreditRiskGroupAxis": "pwr:SecondaryPoolMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Fourth Amended and Restated Credit Agreement, dated as of December 18, 2015, among Quanta Services, Inc. and certain subsidiaries of Quanta Services, Inc., as Borrowers, certain subsidiaries of Quanta Services, Inc. identified therein as Guarantors, Bank of America, N.A., as Administrative Agent, Domestic Swing Line Lender and an L/C Issuer, and the other Lenders party thereto (previously filed as Exhibit 99.1 to the Company\u2019s Form 8-K filed December 23, 2015 and incorporated herein by reference)",
+    "First Amendment to Fourth Amended and Restated Credit Agreement dated as of June 27, 2016, among Quanta Services, Inc. and certain subsidiaries of Quanta Services, Inc., as Borrowers, certain subsidiaries of Quanta Services, Inc. identified therein as Guarantors, Bank of America, N.A., as Administrative Agent, Domestic Swing Line Lender and an L/C Issuer, and the other Lenders party thereto (previously filed as Exhibit 10.2 to the Company\u2019s Form 10-Q filed August 8, 2016 and incorporated herein by reference)",
+    "Second Amendment to Fourth Amended and Restated Credit Agreement, dated as of October 31, 2017, among Quanta Services, Inc. and certain subsidiaries of Quanta Services, Inc., as Borrowers, certain subsidiaries of Quanta Services, Inc. identified therein as Guarantors, the lenders party thereto, Bank of America, N.A., as Administrative Agent, and the Swing Line Lenders and L/C Issuers party thereto (previously filed as Exhibit 10.1 to the Company\u2019s Form 8-K filed November 6, 2017 and incorporated herein by reference)",
+    "Third Amendment to Fourth Amended and Restated Credit Agreement, dated as of August 24, 2018, among Quanta Services, Inc. and certain subsidiaries of Quanta Services, Inc., as Borrowers, certain subsidiaries of Quanta Services, Inc. identified therein as Guarantors, the lenders party thereto, Bank of America, N.A., as Administrative Agent, and the Swing Line Lenders and L/C Issuers party thereto (previously filed as Exhibit 10.1 to the Company\u2019s Form 8-K filed October 15, 2018 and incorporated herein by reference)",
+    "Fourth Amendment to Fourth Amended and Restated Credit Agreement, dated as of October 10, 2018, among Quanta Services, Inc. and certain subsidiaries of Quanta Services, Inc., as Borrowers, certain subsidiaries of Quanta Services, Inc. identified therein as Guarantors, the lenders party thereto, Bank of America, N.A., as Administrative Agent, and the Swing Line Lenders and L/C Issuers party thereto (previously filed as Exhibit 10.2 to the Company\u2019s Form 8-K filed October 15, 2018 and incorporated herein by reference)",
+    "Incremental Term Loan Amendment and Fifth Amendment to Fourth Amended and Restated Credit Agreement and Omnibus Amendment to Loan Documents, dated as of September 6, 2019, among Quanta Services, Inc. and certain subsidiaries of Quanta Services, Inc., as Borrowers, certain subsidiaries of Quanta Services, Inc. identified therein as Guarantors, the lenders party thereto, Bank of America, N.A., as Administrative Agent, and the L/C Issuers party thereto (previously filed as Exhibit 10.6 to the Company\u2019s Form 8-K filed September 9, 2019 and incorporated herein by reference)"
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Additionally, U.S. government shutdowns or any related under-staffing of the government departments or agencies that interact with our business could result in program cancellations, disruptions and/or stop work orders, could limit the government\u2019s ability to effectively progress programs and make timely payments, and could limit our ability to perform on our existing U.S. government contracts and successfully compete for new work."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "For the year ended December 31, 2025, our largest customer accounted for 8% of our consolidated revenues and our ten largest customers accounted for 30% of our consolidated revenues.",
+  "For example, our ten largest customers accounted for 30% of our consolidated revenues for the year ended December 31, 2025.",
+  "No customer represented 10% or more of Quanta\u2019s consolidated revenues for the years ended December 31, 2025, 2024 or 2023, and no customer represented 10% or more of Quanta\u2019s consolidated receivable position as of December 31, 2025 or 2024."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-337945",
+   "filingDate": "2026-08-06",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050915/000119312526337945/d164254d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "The Notes were sold pursuant to an underwriting agreement, dated as of August 3, 2026 (the \u201cUnderwriting Agreement\u201d), by and among the Company and BofA Securities, Inc., Wells Fargo Securities, LLC, J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-331400",
+   "filingDate": "2026-08-04",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050915/000119312526331400/d114917d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with BofA Securities, Inc., Wells Fargo Securities, LLC, J.P.",
+      "Underwriting Agreement, dated August 3, 2026, by and among Quanta Services, Inc. and BofA Securities, Inc., Wells Fargo Securities, LLC, J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-175423",
+   "filingDate": "2025-08-07",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050915/000119312525175423/d943908d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "The Notes were sold pursuant to an underwriting agreement, dated as of August 4, 2025 (the \u201cUnderwriting Agreement\u201d), by and among the Company and BofA Securities, Inc., Wells Fargo Securities, LLC, J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-172984",
+   "filingDate": "2025-08-05",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050915/000119312525172984/d21390d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with BofA Securities, Inc., Wells Fargo Securities, LLC, J.P.",
+      "Underwriting Agreement, dated August 4, 2025, by and among Quanta Services, Inc. and BofA Securities, Inc., Wells Fargo Securities, LLC, J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-197895",
+   "filingDate": "2024-08-09",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050915/000119312524197895/d746340d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "The Notes were sold pursuant to an underwriting agreement, dated as of August 7, 2024 (the \u201cUnderwriting Agreement\u201d), by and among the Company and BofA Securities, Inc., Wells Fargo Securities, LLC, J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-196237",
+   "filingDate": "2024-08-08",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050915/000119312524196237/d860554d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with BofA Securities, Inc., Wells Fargo Securities, LLC, J.P.",
+      "Underwriting Agreement, dated August 7, 2024, by and among Quanta Services, Inc. and BofA Securities, Inc., Wells Fargo Securities, LLC, J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-190572",
+   "filingDate": "2024-08-01",
+   "items": "1.01,2.02,2.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050915/000119312524190572/d850925d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "(the \u201cCompany\u201d or \u201cQuanta\u201d) entered into the Thirteenth Amendment to Fourth Amended and Restated Credit Agreement (the \u201cAmendment\u201d), among the Company and certain of the Company\u2019s subsidiaries, as Borrowers, the Company, as Guarantor, the lenders party thereto, Bank of America, N.A., as Administrative Agent, and the Swing Line Lenders and L/C Issuers party thereto.",
+      "Thirteenth Amendment to Fourth Amended and Restated Credit Agreement, dated as of July 31, 2024, among Quanta Services, Inc., as a borrower and the guarantor, certain subsidiaries of Quanta Services, Inc., as borrowers, the lenders party thereto and Bank of America, N.A., as Administrative Agent"
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "Wells Fargo Securities, LLC, BofA Securities, Inc., JPMorgan Chase Bank, National Association, PNC Capital Markets LLC and Truist Securities, Inc., which acted as Arrangers (as defined in the Amended Credit Agreement) for the Amendment, and some of the other lenders under the Amended Credit Agreement and their respective affiliates, have provided financial advisory and investment banking services to the Company and its subsidiaries for which they have received customary fees."
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "Wells Fargo Securities, LLC, BofA Securities, Inc., JPMorgan Chase Bank, National Association, PNC Capital Markets LLC and Truist Securities, Inc., which acted as Arrangers (as defined in the Amended Credit Agreement) for the Amendment, and some of the other lenders under the Amended Credit Agreement and their respective affiliates, have provided financial advisory and investment banking services to the Company and its subsidiaries for which they have received customary fees."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-182240",
+   "filingDate": "2024-07-22",
+   "items": "1.01,2.01,2.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050915/000119312524182240/d841267d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into a senior unsecured credit agreement (the \u201cShort-Term Credit Agreement\u201d) among the Company, as Borrower, the lenders party thereto and Bank of America, N.A., as Administrative Agent.",
+      "The Base Rate equals the highest of (i) the Federal Funds Rate (as defined in the Short-Term Credit Agreement) plus 0.50%, (ii) Bank of America, N.A.\u2019s prime rate, (iii) Term SOFR plus 1.00% and (iv) 1.00%.",
+      "Credit Agreement, dated as of July 16, 2024, by and among Quanta Services, Inc., as Borrower, the lenders party thereto and Bank of America, N.A., as Administrative Agent"
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "Wells Fargo Securities, LLC and BofA Securities, Inc., which acted as Arrangers (as defined in the Short-Term Credit Agreement) for the Short-Term Credit Agreement, have provided financial advisory and investment banking services to the Company and its subsidiaries for which they have received customary fees."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1050915/000105091526000006/pwr-20251231.htm"
+}

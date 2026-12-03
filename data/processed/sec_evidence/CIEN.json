@@ -1,0 +1,225 @@
+{
+ "id": "CIEN",
+ "name": "Ciena",
+ "cik": 936395,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-25-056698",
+  "filingDate": "2025-12-12",
+  "reportDate": "2025-11-01",
+  "primaryDocument": "cien-20251101.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 5864667000.0,
+   "end": "2025-11-01",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-25-056698",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "equity": {
+   "value": 2729323000.0,
+   "end": "2025-11-01",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-25-056698",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "revenue": {
+   "value": 4769507000.0,
+   "end": "2025-11-01",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001628280-25-056698",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "cost_of_revenue": {
+   "value": 2764590000.0,
+   "end": "2025-11-01",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001628280-25-056698",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "operating_income": {
+   "value": 197531000.0,
+   "end": "2025-11-01",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-25-056698",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "cash": {
+   "value": 1091952000.0,
+   "end": "2025-11-01",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001628280-25-056698",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "short_term_investments": {
+   "value": 216148000.0,
+   "end": "2025-11-01",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001628280-25-056698",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "long_term_debt": {
+   "value": 1524158000.0,
+   "end": "2025-11-01",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001628280-25-056698",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "current_debt": {
+   "value": 11580000.0,
+   "end": "2025-11-01",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001628280-25-056698",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "inventory": {
+   "value": 826235000.0,
+   "end": "2025-11-01",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001628280-25-056698",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "receivables": {
+   "value": 975856000.0,
+   "end": "2025-11-01",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001628280-25-056698",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  },
+  "current_liabilities": {
+   "value": 1308394000.0,
+   "end": "2025-11-01",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001628280-25-056698",
+   "form": "10-K",
+   "filed": "2025-12-12"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.15,
+   "end": "2025-11-01",
+   "customer": "cien:UnidentifiedCustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2025-11-01",
+   "customer": "cien:UnidentifiedCustomerTwoMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.13,
+   "end": "2024-11-02",
+   "customer": "cien:UnidentifiedCustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2024-11-02",
+   "customer": "cien:UnidentifiedCustomerTwoMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Pursuant to a credit agreement, dated July 15, 2014, as amended (the \u201cCredit Agreement\u201d), by and among Ciena Corporation, the lenders party thereto and Bank of America, N.A., as administrative agent (the \u201cAdministrative Agent\u201d), Ciena maintained a senior secured term loan with an outstanding aggregate principal amount, as of January 17, 2025, of approximately $1.16 billion and maturing on October 24, 2030 (the \u201c2030 Term Loan\u201d).",
+    "Refinancing Amendment to Credit Agreement, dated January 17, 2025, by and among Ciena Corporation, Ciena Communications, Inc., Ciena Government Solutions, Inc., Ciena Communications International, LLC, Blue Planet Software, Inc., Bank of America, N.A., as administrative agent, and the lenders party thereto.++",
+    "Incremental Amendment Agreement, dated October 24, 2023, by and among Ciena Corporation, Ciena Communications, Inc., Ciena Government Solutions, Inc., Ciena Communications International, LLC, Blue Planet Software, Inc., Bank of America, N.A., as administrative agent, and the lenders party thereto.++",
+    "Incremental Joinder and Amendment Agreement, dated January 19, 2023, by and among Ciena Corporation, Ciena Communications, Inc., Ciena Government Solutions, Inc., Ciena Communications International, LLC, Blue Planet Software, Inc., Bank of America, N.A., as administrative agent, and the lenders party thereto.++",
+    "Third Amendment to Credit Agreement, dated July 15, 2014, by and among Ciena Corporation, the lenders party thereto, and Bank of America, N.A., as Administrative Agent., dated June 29, 2017++",
+    "Incremental Joinder and Amendment Agreement under the Credit Agreement and Related Agreements dated as of April 25, 2016 by and between Ciena Corporation, Bank of America, N.A. as Administrative Agent, Ciena Communications, Inc. and Ciena Government Solutions, Inc. ++"
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "For example, in fiscal 2025, our five largest customers contributed approximately 50% of our revenue, a cloud provider customer accounted for approximately 18% of our revenue, and a service provider accounted for approximately 11% of our revenue.",
+  "No other customer accounted for greater than 10% of our revenue in fiscal 2025 or fiscal 2024.",
+  "No other customer accounted for 10% or more of total revenue for the fiscal years presented."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-267607",
+   "filingDate": "2026-06-11",
+   "items": "1.01,2.03,3.02,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936395/000119312526267607/d118604d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "Pursuant to a Credit Agreement dated July 15, 2014, as amended (the \u201cCredit Agreement\u201d) by and among the Company, the lenders party thereto and Bank of America, N.A., as administrative agent (the \u201cAdministrative Agent\u201d), the Company maintained the Existing Term Loan and a senior secured revolving credit facility in an aggregate principal amount of $300 million and maturing on October 24, 2028 (the \u201cRevolving Facility\u201d).",
+      "Refinancing Amendment to Credit Agreement, dated June 11, 2026, by and among Ciena Corporation, Ciena Communications, Inc., Ciena Government Solutions, Inc., Ciena Communications International, LLC, Blue Planet Software, Inc., Bank of America, N.A., as administrative agent, and the lenders party thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-260665",
+   "filingDate": "2026-06-08",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936395/000119312526260665/d125730d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "Pursuant to a Credit Agreement dated July 15, 2024, as amended (the \u201cCredit Agreement\u201d) by and among the Company, the lenders party thereto and Bank of America, N.A., as administrative agent (the \u201cAdministrative Agent\u201d), the Company maintained the Existing Term Loan and a senior secured revolving credit facility in an aggregate principal amount of $300 million and maturing on October 24, 2028 (the \u201cRevolving Facility\u201d)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-009588",
+   "filingDate": "2025-01-21",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936395/000119312525009588/d890469d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "Pursuant to a Credit Agreement, dated July 15, 2014, as amended (the \u201cCredit Agreement\u201d), by and among Ciena Corporation (\u201cCiena\u201d), the lenders party thereto and Bank of America, N.A., as administrative agent (the \u201cAdministrative Agent\u201d), Ciena maintained a senior secured term loan with an outstanding aggregate principal amount as of January 17, 2025 of approximately $1.16 billion and maturing on October 24, 2030 (the \u201cExisting Term Loan\u201d).",
+      "Refinancing Amendment to Credit Agreement, dated January 17, 2025, by and among Ciena Corporation, Ciena Communications, Inc., Ciena Government Solutions, Inc., Ciena Communications International, LLC, Blue Planet Software, Inc., Bank of America, N.A., as administrative agent, and the lenders party thereto."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828025056698/cien-20251101.htm"
+}

@@ -1,0 +1,152 @@
+{
+ "id": "ENTG",
+ "name": "Entegris",
+ "cik": 1101302,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001101302-26-000012",
+  "filingDate": "2026-02-11",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "entg-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 8350500000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001101302-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "equity": {
+   "value": 608238000.0,
+   "end": "2011-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001193125-12-078423",
+   "form": "10-K",
+   "filed": "2012-02-24"
+  },
+  "revenue": {
+   "value": 3196600000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001101302-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "cost_of_revenue": {
+   "value": 1776700000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001101302-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "operating_income": {
+   "value": 455900000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001101302-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "cash": {
+   "value": 360400000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001101302-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "short_term_investments": {
+   "value": 0.0,
+   "end": "2016-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001101302-17-000005",
+   "form": "10-K",
+   "filed": "2017-02-17"
+  },
+  "long_term_debt": {
+   "value": 3697600000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001101302-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "current_debt": {
+   "value": 0.0,
+   "end": "2024-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001101302-25-000015",
+   "form": "10-K",
+   "filed": "2025-02-12"
+  },
+  "inventory": {
+   "value": 643200000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001101302-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 488600000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001101302-26-000012",
+   "form": "10-K",
+   "filed": "2026-02-11"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "GFS",
+   "sentences": [
+    "Reeder was Chief Financial Officer of GlobalFoundries Inc., a semiconductor manufacturing company, where he oversaw the company\u2019s initial public offering in 2021."
+   ]
+  },
+  {
+   "counterparty": "GS",
+   "sentences": [
+    "Earlier in her career, she held various positions of increasing responsibilities at Goldman Sachs, most recently serving as a managing director in the investment banking division."
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "Equal Priority Intercreditor Agreement, dated as of July 6, 2022, among Entegris, certain subsidiaries of Entegris, Morgan Stanley Senior Funding, Inc., as senior credit facilities collateral agent, and Truist Bank, as notes collateral agent.",
+    "Amendment and Restatement Agreement, dated as of July 6, 2022, among Entegris, as borrower, certain subsidiaries of Entegris, as guarantors, the lenders party thereto, the issuing banks party thereto and Morgan Stanley Senior Funding, Inc., as administrative agent and collateral agent.",
+    "Amendment No. 1, dated as of March 10, 2023, among Entegris, Inc., as borrower, the other credit parties party thereto, the lenders party thereto and Morgan Stanley Senior Funding, Inc., as administrative agent.",
+    "Amendment No. 2, dated as of September 11, 2023, among Entegris, Inc., as borrower, the other credit parties party thereto, the lenders party thereto and Morgan Stanley Senior Funding, Inc., as administrative agent.",
+    "Amendment No. 3, dated as of March 28, 2024, among Entegris, as borrower, the other credit parties party thereto, the lenders party thereto and Morgan Stanley Senior Funding, Inc., as administrative agent"
+   ]
+  },
+  {
+   "counterparty": "TSM",
+   "sentences": [
+    "Taiwan Semiconductor Manufacturing Company (TSMC)"
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Sales to customers outside the U.S. accounted for approximately 82%, 79% and 75% of our net sales in 2025, 2024 and 2023, respectively.",
+  "Our top ten customers accounted for 50%, 48% and 43% of our net sales in 2025, 2024 and 2023, respectively."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm"
+}

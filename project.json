@@ -1,0 +1,430 @@
+{
+  "schema": "rasmus-quant.project/1",
+  "name": "financial-contagion-simulator",
+  "title": "Financial Contagion Simulator",
+  "version": "1.0.0",
+  "model_version": "fcsim-engine-1.0",
+  "description": "Systemic-risk laboratory: graph algorithms, absorbing Markov chains, percolation, Eisenberg-Noe clearing, DebtRank, fire sales, production networks and credit models written from scratch and checked against networkx/SciPy; a six-channel contagion engine (credit, funding, supply, demand, equity, fire sales) with eight shock types and Monte Carlo; bank networks from FDIC and BIS data and industrial supply-chain networks from SEC filings; four pre-registered tests on real data.",
+  "repository": "https://github.com/RasmusCodes/financial-contagion-simulator",
+  "homepage": "https://rasmuscodes.github.io/projects/contagion-simulator/",
+  "demo": "https://rasmuscodes.github.io/apps/contagion-simulator/",
+  "license": "MIT",
+  "language": "python",
+  "python": ">=3.11",
+  "categories": [
+    "research_tools",
+    "equity_research",
+    "alt_data"
+  ],
+  "companies": [
+    "AAL",
+    "AAOI",
+    "AAPL",
+    "ADI",
+    "AEP",
+    "AER",
+    "ALAB",
+    "ALK",
+    "ALSN",
+    "AMAT",
+    "AMD",
+    "AMKR",
+    "AMZN",
+    "ANET",
+    "APLD",
+    "ARM",
+    "ARW",
+    "ASML",
+    "ASX",
+    "ATI",
+    "AVGO",
+    "BA",
+    "BE",
+    "CAT",
+    "CEG",
+    "CIEN",
+    "CIFR",
+    "CLF",
+    "CLS",
+    "CMI",
+    "CNH",
+    "COHR",
+    "CORZ",
+    "CRDO",
+    "CRS",
+    "CRUS",
+    "CRWV",
+    "CSCO",
+    "D",
+    "DAL",
+    "DCO",
+    "DE",
+    "DELL",
+    "DLR",
+    "DUK",
+    "ENPH",
+    "ENTG",
+    "EQIX",
+    "EQT",
+    "ETN",
+    "ETR",
+    "FLEX",
+    "FLNC",
+    "FSLR",
+    "FTAI",
+    "GE",
+    "GEV",
+    "GFS",
+    "GLXY",
+    "GM",
+    "GOOGL",
+    "HON",
+    "HPE",
+    "HPQ",
+    "HUBB",
+    "HUT",
+    "HWM",
+    "HXL",
+    "INTC",
+    "IREN",
+    "ITW",
+    "JBL",
+    "KLAC",
+    "KMI",
+    "LITE",
+    "LMT",
+    "LNG",
+    "LRCX",
+    "LUV",
+    "MCHP",
+    "META",
+    "MOD",
+    "MRVL",
+    "MSFT",
+    "MTZ",
+    "MU",
+    "NBIS",
+    "NEE",
+    "NOC",
+    "NRG",
+    "NUE",
+    "NVDA",
+    "NXPI",
+    "ON",
+    "ORCL",
+    "OSK",
+    "PCAR",
+    "PH",
+    "POWL",
+    "PWR",
+    "QCOM",
+    "ROK",
+    "RTX",
+    "SANM",
+    "SMCI",
+    "SPR",
+    "STM",
+    "SWKS",
+    "T",
+    "TDG",
+    "TEL",
+    "TER",
+    "TKR",
+    "TLN",
+    "TSLA",
+    "TSM",
+    "TXN",
+    "UAL",
+    "UMC",
+    "URI",
+    "VRT",
+    "VSAT",
+    "VST",
+    "WMB",
+    "WOLF",
+    "WULF",
+    "WWD"
+  ],
+  "entry_points": {
+    "cli": "fcsim (networks, presets, simulate, montecarlo, importance, experiments, serve)",
+    "python": [
+      "fcsim.networks.payload",
+      "fcsim.simulate",
+      "fcsim.models",
+      "fcsim.graph",
+      "fcsim.markov",
+      "fcsim.percolation",
+      "fcsim.credit",
+      "fcsim.reconstruct",
+      "fcsim.research"
+    ],
+    "rest": "fcsim serve -> FastAPI app fcsim.api.app:app (docs/API.md, docs/openapi.json)",
+    "web": "web/index.html (static; JavaScript port of the engine in web/js/engine.js)"
+  },
+  "models": [
+    {
+      "name": "Strongly connected components (iterative Tarjan), bow-tie decomposition",
+      "module": "fcsim.graph.algorithms",
+      "checked_against": "networkx"
+    },
+    {
+      "name": "Dijkstra strongest exposure paths, walk/Neumann decomposition of exposures",
+      "module": "fcsim.graph.algorithms",
+      "checked_against": "networkx; Neumann series on a DAG"
+    },
+    {
+      "name": "Eigenvector, Katz, PageRank, HITS, Brandes betweenness, closeness, clustering, assortativity",
+      "module": "fcsim.graph.centrality",
+      "checked_against": "networkx"
+    },
+    {
+      "name": "Absorbing Markov chains (fundamental matrix, absorption probabilities, times and variance), Pade expm, inverse scaling-and-squaring log, Denman-Beavers sqrt, generator regularisation",
+      "module": "fcsim.markov",
+      "checked_against": "scipy.linalg; gambler's ruin closed form; simulation"
+    },
+    {
+      "name": "Newman-Ziff percolation, generating functions, Molloy-Reed, Gai-Kapadia contagion window",
+      "module": "fcsim.percolation",
+      "checked_against": "theory and Monte Carlo; networkx"
+    },
+    {
+      "name": "Eisenberg-Noe clearing (Picard, fictitious default, LP) and Rogers-Veraart default costs",
+      "module": "fcsim.models.eisenberg_noe",
+      "checked_against": "known answers; the three solvers agree; scipy.optimize.linprog (HiGHS)"
+    },
+    {
+      "name": "Furfine / Gai-Kapadia threshold cascades",
+      "module": "fcsim.models.threshold",
+      "checked_against": "known answers; engine reduction"
+    },
+    {
+      "name": "DebtRank (original, differential, linear)",
+      "module": "fcsim.models.debtrank",
+      "checked_against": "known values; closed form of the linear version"
+    },
+    {
+      "name": "Greenwood-Landier-Thesmar fire sales (aggregate vulnerability, systemicness, indirect vulnerability)",
+      "module": "fcsim.models.firesales",
+      "checked_against": "single-bank closed form; systemicness sums to AV"
+    },
+    {
+      "name": "Elliott-Golub-Jackson cross-holdings",
+      "module": "fcsim.models.crossholdings",
+      "checked_against": "dependency-matrix identities"
+    },
+    {
+      "name": "Leontief / Ghosh input-output and supply cascades with inventories",
+      "module": "fcsim.models.production",
+      "checked_against": "textbook example; engine reduction"
+    },
+    {
+      "name": "Infectious-default continuous-time Markov chain (exact 2^n, Gillespie, mean field)",
+      "module": "fcsim.models.infectious",
+      "checked_against": "exact vs Gillespie"
+    },
+    {
+      "name": "Merton structural model, Vasicek large-pool, Gaussian and t factor copulas, credit triangle",
+      "module": "fcsim.credit",
+      "checked_against": "scipy root finding; simulation"
+    },
+    {
+      "name": "Network reconstruction (maximum entropy RAS, minimum density, fitness ensemble)",
+      "module": "fcsim.reconstruct",
+      "checked_against": "marginal constraints; BIS bilateral data (Study D)"
+    },
+    {
+      "name": "Six-channel contagion engine and eight shock types",
+      "module": "fcsim.simulate.engine",
+      "checked_against": "reductions to the threshold cascade and the supply cascade; JavaScript port (web/test/parity.mjs)"
+    },
+    {
+      "name": "Monte Carlo with common random numbers, Wilson intervals, bootstrap",
+      "module": "fcsim.simulate.montecarlo",
+      "checked_against": "identical fundamental draws across arms; Wilson boundary cases; xoshiro128** reference stream shared with the browser"
+    },
+    {
+      "name": "OLS (HC3, clustered), logit, AUC, Holm",
+      "module": "fcsim.research.stats",
+      "checked_against": "statsmodels; scikit-learn"
+    }
+  ],
+  "data_sources": [
+    {
+      "name": "FDIC BankFind Suite API (call reports, failures)",
+      "licence": "public-domain",
+      "timing": "quarter end; filed about 30 days later"
+    },
+    {
+      "name": "BIS consolidated banking statistics (SDMX API)",
+      "licence": "BIS terms: free reuse with attribution",
+      "timing": "quarter end"
+    },
+    {
+      "name": "SEC EDGAR filings, XBRL company facts, full-text search",
+      "licence": "public-domain",
+      "timing": "filing date"
+    },
+    {
+      "name": "U.S. Treasury daily par yield curve",
+      "licence": "public-domain"
+    },
+    {
+      "name": "ECB euro reference rates",
+      "licence": "ECB reuse policy (attribution)"
+    },
+    {
+      "name": "S&P Global Ratings Form NRSRO Exhibit 1 transition tables (public SEC filing)",
+      "licence": "public filing; parsed tables"
+    },
+    {
+      "name": "WRDS: Compustat customer segments, CRSP daily returns, FactSet Revere",
+      "licence": "licensed; never redistributed, aggregates only"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "web/data/networks/*.json",
+      "schema": "schemas/network.schema.json"
+    },
+    {
+      "path": "fcsim simulate / POST /api/v1/simulate",
+      "schema": "schemas/scenario-result.schema.json"
+    },
+    {
+      "path": "fcsim montecarlo / POST /api/v1/montecarlo",
+      "schema": "schemas/montecarlo-result.schema.json"
+    },
+    {
+      "path": "fcsim importance / GET /api/v1/networks/{id}/importance",
+      "schema": "schemas/importance-result.schema.json"
+    },
+    {
+      "path": "results/<experiment_id>/result.json",
+      "schema": "schemas/experiment-result.schema.json"
+    },
+    {
+      "path": "results/<experiment_id>/qros-run.json",
+      "schema": "qros.run-manifest/1"
+    },
+    {
+      "path": "results/experiments.json",
+      "schema": "schemas/experiment-index.schema.json"
+    },
+    {
+      "path": "results/rts_experiments.json",
+      "schema": "RTS quant terminal SDK"
+    },
+    {
+      "path": "data/manifest.json",
+      "schema": "dataset id -> source, URL, retrieval time, sha256, licence"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "FCS-A-us-banks-2023",
+      "kind": "historical-preregistered",
+      "data_class": "historical",
+      "preregistered": true,
+      "verdict": "not supported (A1-A3)",
+      "path": "results/FCS-A-us-banks-2023/result.json"
+    },
+    {
+      "id": "FCS-B-us-banks-2008",
+      "kind": "historical-preregistered",
+      "data_class": "historical",
+      "preregistered": true,
+      "verdict": "supported",
+      "path": "results/FCS-B-us-banks-2008/result.json"
+    },
+    {
+      "id": "FCS-C-supplier-contagion",
+      "kind": "historical-preregistered",
+      "data_class": "historical",
+      "preregistered": true,
+      "verdict": "not supported (C1, C2)",
+      "path": "results/FCS-C-supplier-contagion/result.json"
+    },
+    {
+      "id": "FCS-D-bis-reconstruction",
+      "kind": "historical-preregistered",
+      "data_class": "historical",
+      "preregistered": true,
+      "verdict": "supported: D1, D2, D4",
+      "path": "results/FCS-D-bis-reconstruction/result.json"
+    },
+    {
+      "id": "FCS-D-bis-reconstruction-real-capital",
+      "kind": "historical-exploratory",
+      "data_class": "historical",
+      "preregistered": false,
+      "verdict": "exploratory",
+      "path": "results/FCS-D-bis-reconstruction-real-capital/result.json"
+    },
+    {
+      "id": "FCS-I-industrial-missing-links",
+      "kind": "descriptive",
+      "data_class": "historical",
+      "preregistered": false,
+      "verdict": "descriptive",
+      "path": "results/FCS-I-industrial-missing-links/result.json"
+    },
+    {
+      "id": "FCS-I-industrial-systemic",
+      "kind": "descriptive",
+      "data_class": "historical",
+      "preregistered": false,
+      "verdict": "descriptive",
+      "path": "results/FCS-I-industrial-systemic/result.json"
+    },
+    {
+      "id": "FCS-S1-gai-kapadia-window",
+      "kind": "synthetic",
+      "data_class": "synthetic",
+      "preregistered": false,
+      "verdict": "analytic and Monte Carlo agree inside the window; rare total collapses beyond it",
+      "path": "results/FCS-S1-gai-kapadia-window/result.json"
+    },
+    {
+      "id": "FCS-S2-network-structure",
+      "kind": "synthetic",
+      "data_class": "synthetic",
+      "preregistered": false,
+      "verdict": "see rows",
+      "path": "results/FCS-S2-network-structure/result.json"
+    },
+    {
+      "id": "FCS-S3-centrality-predicts-contagion",
+      "kind": "synthetic",
+      "data_class": "synthetic",
+      "preregistered": false,
+      "verdict": "robust: in_strength (0.63); fragile: in_strength (0.59)",
+      "path": "results/FCS-S3-centrality-predicts-contagion/result.json"
+    },
+    {
+      "id": "FCS-S4-interventions",
+      "kind": "synthetic",
+      "data_class": "synthetic",
+      "preregistered": false,
+      "verdict": "see rows",
+      "path": "results/FCS-S4-interventions/result.json"
+    }
+  ],
+  "data_classes": {
+    "synthetic": "simulated networks with known data-generating processes (seeded)",
+    "historical": "real data; pre-registered tests are marked preregistered = true",
+    "backtest": "none: no trading strategy is claimed",
+    "live": "none"
+  },
+  "integrations": {
+    "quant-research-os": "qros ingest results/<experiment_id>/qros-run.json",
+    "rts-quant-terminal": "rts.yaml and results/rts_experiments.json"
+  },
+  "reproduce": [
+    "pip install -e .[dev,data,research,api]",
+    "python scripts/export_web.py              # networks (needs data/ downloads for real networks)",
+    "python scripts/run_synthetic.py           # S1-S4",
+    "python scripts/run_industrial_research.py # industrial networks",
+    "python scripts/export_research_web.py && python scripts/make_parity_vectors.py",
+    "pytest && node web/test/parity.mjs"
+  ]
+}

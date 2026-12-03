@@ -1,0 +1,548 @@
+{
+ "id": "CORZ",
+ "name": "Core Scientific",
+ "cik": 1839341,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-26-013305",
+  "filingDate": "2026-03-02",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "core-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 2347644000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-013305",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  },
+  "equity": {
+   "value": -962740000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-26-013305",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  },
+  "revenue": {
+   "value": 319019000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001628280-26-013305",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  },
+  "cost_of_revenue": {
+   "value": 281121000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001628280-26-013305",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  },
+  "operating_income": {
+   "value": -245589000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-26-013305",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  },
+  "cash": {
+   "value": 311378000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001628280-26-013305",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  },
+  "short_term_investments": null,
+  "long_term_debt": null,
+  "current_debt": null,
+  "inventory": null,
+  "receivables": {
+   "value": 1025000.0,
+   "end": "2024-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001628280-25-008302",
+   "form": "10-K",
+   "filed": "2025-02-27"
+  },
+  "current_liabilities": {
+   "value": 781401000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001628280-26-013305",
+   "form": "10-K",
+   "filed": "2026-03-02"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.72,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "core:IndefiniteLivedIntangibleAssetConcentrationRiskMember",
+   "other_dims": {
+    "IndefiniteLivedIntangibleAssetsByMajorClassAxis": "core:BitcoinMember",
+    "StatementBusinessSegmentsAxis": "core:MiningSegmentMember"
+   }
+  },
+  {
+   "value": 0.8,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "core:IndefiniteLivedIntangibleAssetConcentrationRiskMember",
+   "other_dims": {
+    "IndefiniteLivedIntangibleAssetsByMajorClassAxis": "core:BitcoinMember",
+    "StatementBusinessSegmentsAxis": "core:MiningSegmentMember"
+   }
+  },
+  {
+   "value": 0.78,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "core:IndefiniteLivedIntangibleAssetConcentrationRiskMember",
+   "other_dims": {
+    "IndefiniteLivedIntangibleAssetsByMajorClassAxis": "core:BitcoinMember",
+    "StatementBusinessSegmentsAxis": "core:MiningSegmentMember"
+   }
+  },
+  {
+   "value": 0.31,
+   "end": "2025-12-31",
+   "customer": "core:CustomerFMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "core:DigitalAssetHostedMiningSegmentMember"
+   }
+  },
+  {
+   "value": 0.61,
+   "end": "2024-12-31",
+   "customer": "core:CustomerFMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "core:DigitalAssetHostedMiningSegmentMember"
+   }
+  },
+  {
+   "value": 0.49,
+   "end": "2023-12-31",
+   "customer": "core:CustomerFMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "core:DigitalAssetHostedMiningSegmentMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2025-12-31",
+   "customer": "core:CustomerGMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "core:DigitalAssetSelfMiningSegmentMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2024-12-31",
+   "customer": "core:CustomerGMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "core:DigitalAssetSelfMiningSegmentMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2023-12-31",
+   "customer": "core:CustomerGMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "core:DigitalAssetSelfMiningSegmentMember"
+   }
+  },
+  {
+   "value": 0.21,
+   "end": "2024-12-31",
+   "customer": "core:CustomerHMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "core:DigitalAssetHostedMiningSegmentMember"
+   }
+  },
+  {
+   "value": 0.15,
+   "end": "2023-12-31",
+   "customer": "core:CustomerHMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "core:DigitalAssetHostedMiningSegmentMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2025-12-31",
+   "customer": "core:CustomerJMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "core:ColocationSegmentMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2024-12-31",
+   "customer": "core:CustomerJMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "core:ColocationSegmentMember"
+   }
+  },
+  {
+   "value": 0.65,
+   "end": "2025-12-31",
+   "customer": "core:CustomerLMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "core:DigitalAssetHostedMiningSegmentMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "CRWV",
+   "sentences": [
+    "compute business and in February 2024, entered into long-term contract with CoreWeave, Inc.",
+    "CoreWeave for 200 MW of leased customer power capacity.",
+    "early 2025, total leased customer power capacity under the relationship with CoreWeave increased to approximately 590 MW of",
+    "One customer, CoreWeave, currently accounts for 100% of our Colocation segment revenue.",
+    "segment is highly dependent on the success of CoreWeave and the fulfillment by it of its obligations under our existing contractual",
+    "In 2024, the Company announced its first high-density colocation contract with CoreWeave, Inc."
+   ]
+  },
+  {
+   "counterparty": "DUK",
+   "sentences": [
+    "Master Services Agreement by and between Core Scientific Holding Co. and Duke Energy Carolinas, LLC, dated",
+    "Electric Service Agreement by and between Core Scientific Holding Co. and Duke Energy Carolinas, LLC, dated"
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001839341-26-000021",
+   "filingDate": "2026-08-27",
+   "items": "1.01,2.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000021/core-20260825.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into a Credit Agreement (the \u201cCredit Agreement\u201d), among the Company, as borrower, each issuing bank and lender party thereto from time to time (the \u201cLenders\u201d), JPMorgan Chase Bank, N.A. as administrative agent and collateral agent.",
+      "Credit Agreement, dated as of August 25, 2026, among Core Scientific, Inc., as borrower, each issuing bank and lender party thereto from time to time, and JPMorgan Chase Bank, N.A., as administrative agent and as collateral agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001839341-26-000012",
+   "filingDate": "2026-07-28",
+   "items": "3.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000012/core-20260727.htm",
+   "candidates": [
+    {
+     "counterparty": "AMD",
+     "sentences": [
+      "(\u201cAMD\u201d) a warrant (the \u201cWarrant\u201d) to purchase up to 30 million shares (the \u201cWarrant Shares\u201d) of the Company\u2019s common stock, par value $0.00001 per share (\u201cCommon Stock\u201d) at an exercise price of $23.47 per share, which represents the volume-weighted average price of the Company\u2019s Common Stock on the Nasdaq Global Select Market for the five trading days prior to execution of the Leases.",
+      "On July 27, 2026, the Company entered into Lease Agreements (collectively, the \u201cAMD Leases\u201d) with Advanced Micro Devices, Inc.",
+      "Muskogee, OK; and Hunt County, TX sites; and Lease Agreements (the \u201cNeocloud Leases,\u201d and collectively with the AMD Leases, the \u201cLeases\u201d) with a Neocloud (\u201cNeocloud\u201d), for 152 MW of critical IT capacity at the Company\u2019s Auburn, AL and Dalton Phase 3, GA sites.",
+      "The AMD Leases provide AMD a reservation of capacity right to lease from the Company at certain times and under certain circumstances an additional 1,925 MWs of critical IT capacity through December 28, 2028."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-208905",
+   "filingDate": "2026-05-06",
+   "items": "1.01,1.02,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000119312526208905/d47435d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "The Notes were sold under a purchase agreement, dated as of April 22, 2026, entered into by and among the Issuer, the subsidiary guarantors party thereto (the \u201cSubsidiary Guarantors\u201d), Core Scientific Finance Holding LLC and Morgan Stanley & Co. and J.P.",
+      "On May 6, 2026, Core Scientific repaid, with proceeds from the issuance and sale of the Notes, all of the borrowings outstanding under the Delayed-Draw Bridge Credit Agreement, dated March 4, 2026, by and among Core Scientific, as borrower, the subsidiary guarantors party thereto from time to time, the lenders party thereto from time to time and Morgan Stanley Senior Funding, Inc., as administrative agent and collateral agent (as amended by Amendment No. 1 to Delayed-Draw Bridge Credit Agreement, the \u201cBridge Credit Agreement\u201d), which provided for a senior secured delayed-draw term loan facility in an aggregate principal amount of up to $1,000.0 million (the \u201cBridge Facility\u201d)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001628280-26-030918",
+   "filingDate": "2026-05-06",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000162828026030918/core-20260505.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "In connection with the Acquisition, the Company has deposited $120 million in cash (the \u201cDeposit\u201d) into an interest bearing escrow account with Citibank, N.A., as escrow agent, pursuant to an escrow agreement by and among the Company, Seller, and Citibank, N.A."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-165121",
+   "filingDate": "2026-04-21",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000119312526165121/d149019d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "The Issuer intends to use a substantial portion of the net proceeds from the Offering to pay a distribution to the Company, which the Company intends to use in part to repay in full its outstanding delayed draw term loans, including accrued interest thereon and fees and expenses in connection therewith, under that certain Delayed-Draw Bridge Credit Agreement, dated as of March 4, 2026 (as amended by Amendment No. 1 to Delayed-Draw Bridge Credit Agreement, dated as of March 18, 2026), by and among the Company, as borrower, the lenders party thereto from time to time and Morgan Stanley Senior Funding, Inc., as administrative agent and collateral agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001628280-26-020327",
+   "filingDate": "2026-03-23",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000162828026020327/core-20260318.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into Amendment No. 1 to Delayed-Draw Bridge Credit Agreement (the \u201cIncremental Amendment\u201d), by and among the Company, as borrower, Morgan Stanley Senior Funding, Inc., as administrative agent and collateral agent (in such capacity, the \u201cAgent\u201d), and JPMorgan Chase Bank, N.A.",
+      "Amendment No. 1 to Credit Agreement, dated as of March 18, 2026, among Core Scientific, Inc., as borrower, JPMorgan Chase Bank, N.A., as amendment no. 1 term lender, and Morgan Stanley Senior Funding, Inc., as administrative agent and as collateral agent."
+     ]
+    },
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into Amendment No. 1 to Delayed-Draw Bridge Credit Agreement (the \u201cIncremental Amendment\u201d), by and among the Company, as borrower, Morgan Stanley Senior Funding, Inc., as administrative agent and collateral agent (in such capacity, the \u201cAgent\u201d), and JPMorgan Chase Bank, N.A.",
+      "Amendment No. 1 to Credit Agreement, dated as of March 18, 2026, among Core Scientific, Inc., as borrower, JPMorgan Chase Bank, N.A., as amendment no. 1 term lender, and Morgan Stanley Senior Funding, Inc., as administrative agent and as collateral agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001628280-26-015622",
+   "filingDate": "2026-03-06",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000162828026015622/core-20260304.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into a loan facility Credit Agreement (the \u201cCredit Agreement\u201d), by and among the Company, as borrower, the lenders party thereto from time to time (the \u201cLenders\u201d) and Morgan Stanley Senior Funding, Inc.",
+      "Delayed-Draw Bridge Credit Agreement, dated as of March 4, 2026, among Core Scientific, Inc., as borrower, the lenders party thereto from time to time, and Morgan Stanley Senior Fundings, Inc., as administrative agent and as collateral agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-25-039808",
+   "filingDate": "2025-10-30",
+   "items": "1.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000114036125039808/ef20057995_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "CRWV",
+     "sentences": [
+      "(the \u201cMerger Agreement Proposal\u201d) to adopt the Agreement and Plan of Merger (the \u201cMerger Agreement\u201d), dated as of July 7, 2025, by and among the Company, CoreWeave, Inc., a"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-25-039804",
+   "filingDate": "2025-10-30",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000114036125039804/ef20057993_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "CRWV",
+     "sentences": [
+      "the preliminary results of the special meeting of the Company\u2019s stockholders held on October 30, 2025 to consider and vote on proposals related to the Company\u2019s previously announced merger agreement with CoreWeave, Inc."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-25-038945",
+   "filingDate": "2025-10-22",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000114036125038945/ef20057524_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "CRWV",
+     "sentences": [
+      "Merger (as amended from time to time, the \u201cMerger Agreement\u201d) with CoreWeave, Inc., a Delaware corporation (\u201cCoreWeave\u201d) and Miami Merger Sub I, Inc., a Delaware corporation and a wholly owned subsidiary of CoreWeave (\u201cMerger Sub\u201d).",
+      "terms and conditions of the Merger Agreement, upon the closing, Merger Sub will merge with and into Core Scientific, with Core Scientific surviving as a wholly owned subsidiary of CoreWeave (the \u201cMerger\u201d)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-156266",
+   "filingDate": "2025-07-07",
+   "items": "1.01,5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000119312525156266/d945892d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "CRWV",
+     "sentences": [
+      "On July 7, 2025, Core Scientific, Inc., a Delaware corporation (the \u201cCompany\u201d or \u201cCore Scientific\u201d) entered into an Agreement and Plan of Merger (the \u201cMerger Agreement\u201d) among CoreWeave, Inc., a Delaware corporation (\u201cCoreWeave\u201d or \u201cParent\u201d), Miami Merger Sub I, Inc., a Delaware corporation and a wholly owned Subsidiary of CoreWeave (\u201cMerger Sub\u201d) and the Company, which provides, among other things, that subject to the satisfaction or waiver of the conditions set forth therein, at the Effective Time, Merger Sub will merge with and into the Company (the \u201cMerger\u201d), with the Company surviving as a wholly owned Subsidiary of CoreWeave (the \u201cSurviving Corporation\u201d).",
+      "Subject to the terms and conditions set forth in the Merger Agreement, at the Effective Time, by virtue of the Merger, each share of common stock of the Company, $0.00001 par value per share (\u201cCompany Common Stock\u201d) (other than each share of Company Common Stock held in treasury or held or owned by the Company, CoreWeave or Merger Sub immediately prior to the Effective Time), outstanding immediately prior to the Effective Time will be cancelled and converted into the right to receive 0.1235 fully paid and non-assessable shares of Class A common stock of CoreWeave, $0.000005 par value per share (\u201cParent Class A Common Stock\u201d) (such number of shares, the \u201cExchange Ratio,\u201d and such consideration, the \u201cMerger Consideration\u201d).",
+      "Agreement and Plan of Merger, dated as of July 7, 2025, by and among CoreWeave, Inc., Miami Merger Sub I, Inc. and Core Scientific, Inc.*"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-155925",
+   "filingDate": "2025-07-07",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000119312525155925/d52423d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "CRWV",
+     "sentences": [
+      "On July 7, 2025, Core Scientific, Inc., a Delaware corporation (\u201cCore Scientific\u201d), and CoreWeave, Inc., a Delaware corporation (\u201cCoreWeave\u201d), issued a joint press release announcing the execution of an Agreement and Plan of Merger (the \u201cMerger Agreement\u201d), dated as of July 7, 2025, pursuant to which, subject to the terms and conditions set forth therein, CoreWeave will acquire Core Scientific in an all-stock transaction.",
+      "You should not place undue reliance on any of these forward-looking statements as they are not guarantees of future performance or outcomes; actual performance and outcomes, including, without limitation, Core Scientific\u2019s or CoreWeave\u2019s actual results of operations, financial condition and liquidity, and the development of new markets or market segments in which Core Scientific or CoreWeave operate, may differ materially from those made in or suggested by the forward-looking statements contained in this communication."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001628280-25-009570",
+   "filingDate": "2025-03-04",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000162828025009570/core-20250302.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "Nygaard held various roles involving corporate finance and M&A in the Investment Banking Division of Morgan Stanley & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001628280-25-008312",
+   "filingDate": "2025-02-27",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000162828025008312/core-20250226.htm",
+   "candidates": [
+    {
+     "counterparty": "CRWV",
+     "sentences": [
+      "(the \u201cCompany\u201d) issued a press release announcing that the Company has entered into an agreement with CoreWeave, Inc. to deliver an additional 70MW of infrastructure at the Company's Denton, Texas facility."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001628280-24-043341",
+   "filingDate": "2024-10-23",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000162828024043341/core-20241022.htm",
+   "candidates": [
+    {
+     "counterparty": "CRWV",
+     "sentences": [
+      "(the \u201cCompany\u201d) issued a press release announcing that CoreWeave, the AI Hyperscaler, had exercised its final option to contract for additional infrastructure under the terms of its 200MW 12-year high-performance compute hosting contracts previously announced on June 3, 2024."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001628280-24-034989",
+   "filingDate": "2024-08-06",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000162828024034989/core-20240806.htm",
+   "candidates": [
+    {
+     "counterparty": "CRWV",
+     "sentences": [
+      "(the \u201cCompany\u201d) issued a press release announcing that CoreWeave, the AI Hyperscaler, had exercised its option to contract for additional infrastructure under the terms of its 200MW 12-year high-performance compute hosting contracts previously announced on June 3, 2024."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001628280-24-029900",
+   "filingDate": "2024-06-25",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000162828024029900/core-20240625.htm",
+   "candidates": [
+    {
+     "counterparty": "CRWV",
+     "sentences": [
+      "(the \u201cCompany\u201d) issued a press release announcing CoreWeave, Inc., the AI Hyperscaler, had exercised its first option to contract for additional infrastructure under the terms of its 200MW 12-year high-performance compute hosting contracts previously announced on June 3, 2024."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001628280-24-009396",
+   "filingDate": "2024-03-06",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000162828024009396/core-20240306.htm",
+   "candidates": [
+    {
+     "counterparty": "CRWV",
+     "sentences": [
+      "On March 6, 2024, the Company issued a press release announcing an agreement to provide hosting services to CoreWeave."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1839341/000162828026013305/core-20251231.htm"
+}

@@ -1,0 +1,105 @@
+{
+ "generated_at_utc": "2026-12-02T01:35:10Z",
+ "networks": [
+  {
+   "id": "bis-banks-2026-Q2",
+   "file": "bis-banks.json",
+   "title": "Cross-border bank claims, 2026-Q2",
+   "group": "Banking",
+   "basis": "official statistics",
+   "nodes": 24,
+   "edges": 409,
+   "as_of": "2026-Q2"
+  },
+  {
+   "id": "us-banks-20221231",
+   "file": "us-banks-2022.json",
+   "title": "US banks, 2022-12-31",
+   "group": "Banking",
+   "basis": "official statistics + derived",
+   "nodes": 49,
+   "edges": 942,
+   "as_of": "20221231"
+  },
+  {
+   "id": "synthetic-core_periphery",
+   "file": "synthetic-core_periphery.json",
+   "title": "Synthetic core-periphery network (30 banks)",
+   "group": "Synthetic",
+   "basis": "hypothetical",
+   "nodes": 30,
+   "edges": 117,
+   "as_of": ""
+  },
+  {
+   "id": "synthetic-scale_free",
+   "file": "synthetic-scale_free.json",
+   "title": "Synthetic scale-free network (40 banks)",
+   "group": "Synthetic",
+   "basis": "hypothetical",
+   "nodes": 40,
+   "edges": 114,
+   "as_of": ""
+  },
+  {
+   "id": "industrial-aerospace",
+   "file": "industrial-aerospace.json",
+   "title": "Aerospace",
+   "group": "Industrial",
+   "basis": "filings + labelled assumptions",
+   "nodes": 38,
+   "edges": 63,
+   "as_of": "2026-11"
+  },
+  {
+   "id": "industrial-ai_infra",
+   "file": "industrial-ai_infra.json",
+   "title": "AI infrastructure",
+   "group": "Industrial",
+   "basis": "filings + labelled assumptions",
+   "nodes": 83,
+   "edges": 135,
+   "as_of": "2026-11"
+  },
+  {
+   "id": "industrial-datacenters",
+   "file": "industrial-datacenters.json",
+   "title": "Data centers and their power supply",
+   "group": "Industrial",
+   "basis": "filings + labelled assumptions",
+   "nodes": 55,
+   "edges": 93,
+   "as_of": "2026-11"
+  },
+  {
+   "id": "industrial-energy",
+   "file": "industrial-energy.json",
+   "title": "Energy infrastructure",
+   "group": "Industrial",
+   "basis": "filings + labelled assumptions",
+   "nodes": 39,
+   "edges": 49,
+   "as_of": "2026-11"
+  },
+  {
+   "id": "industrial-industrial",
+   "file": "industrial-industrial.json",
+   "title": "Industrial equipment",
+   "group": "Industrial",
+   "basis": "filings + labelled assumptions",
+   "nodes": 25,
+   "edges": 28,
+   "as_of": "2026-11"
+  },
+  {
+   "id": "industrial-semis",
+   "file": "industrial-semis.json",
+   "title": "Semiconductor supply chain",
+   "group": "Industrial",
+   "basis": "filings + labelled assumptions",
+   "nodes": 71,
+   "edges": 84,
+   "as_of": "2026-11"
+  }
+ ]
+}

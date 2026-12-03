@@ -1,0 +1,273 @@
+{
+ "id": "META",
+ "name": "Meta Platforms",
+ "cik": 1326801,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-26-003942",
+  "filingDate": "2026-01-29",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "meta-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 366021000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-003942",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "equity": {
+   "value": 217243000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-26-003942",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "revenue": {
+   "value": 40653000000.0,
+   "end": "2017-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001326801-18-000009",
+   "form": "10-K",
+   "filed": "2018-02-01"
+  },
+  "cost_of_revenue": {
+   "value": 36175000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001628280-26-003942",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "operating_income": {
+   "value": 83276000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-26-003942",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "cash": {
+   "value": 35873000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001628280-26-003942",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "short_term_investments": {
+   "value": 45719000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0001628280-26-003942",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "long_term_debt": {
+   "value": 58744000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001628280-26-003942",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "current_debt": null,
+  "inventory": null,
+  "receivables": {
+   "value": 19769000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001628280-26-003942",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "current_liabilities": {
+   "value": 41836000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001628280-26-003942",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.37,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.36,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.37,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Cash, cash equivalents, and marketable securities are comprised of cash on deposit with banks, time deposits, money market funds, U.S. government and agency securities, investment grade corporate debt securities, and marketable equity securities.",
+    "Our cash, cash equivalents, and marketable debt securities consist of cash, time deposits, money market funds, U.S. government and agency securities, and investment grade corporate debt securities.",
+    "We hold investments in marketable debt securities, consisting of U.S. government securities, U.S. government agency securities, and investment grade corporate debt securities.",
+    "Marketable debt securities consist of investments in U.S. government securities, U.S. government agency securities, and investment grade corporate debt securities."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "No customer represented 10% or more of total revenue or accounts receivable for the years ended December 31, 2025, 2024, and 2023."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-458525",
+   "filingDate": "2026-11-12",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526458525/d177728d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "In connection with the issuance of the EUR Notes, the Company entered into an Underwriting Agreement dated as of November 4, 2026 (the \u201cUnderwriting Agreement\u201d) with Citigroup Global Markets Limited and Morgan Stanley & Co.",
+      "Underwriting Agreement, dated as of November 4, 2026, by and among Meta Platforms, Inc. and Citigroup Global Markets Limited and Morgan Stanley & Co."
+     ]
+    },
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "In connection with the issuance of the EUR Notes, the Company entered into an Underwriting Agreement dated as of November 4, 2026 (the \u201cUnderwriting Agreement\u201d) with Citigroup Global Markets Limited and Morgan Stanley & Co.",
+      "Underwriting Agreement, dated as of November 4, 2026, by and among Meta Platforms, Inc. and Citigroup Global Markets Limited and Morgan Stanley & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-450074",
+   "filingDate": "2026-11-05",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526450074/d166273d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "In connection with the issuance of the USD Notes, the Company entered into an Underwriting Agreement dated as of November 3, 2026 (the \u201cUnderwriting Agreement\u201d) with Citigroup Global Markets Inc. and Morgan Stanley & Co.",
+      "Underwriting Agreement, dated as of November 3, 2026, by and among Meta Platforms, Inc. and Citigroup Global Markets Inc. and Morgan Stanley & Co."
+     ]
+    },
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "In connection with the issuance of the USD Notes, the Company entered into an Underwriting Agreement dated as of November 3, 2026 (the \u201cUnderwriting Agreement\u201d) with Citigroup Global Markets Inc. and Morgan Stanley & Co.",
+      "As previously reported in the Company\u2019s Current Report on Form 8-K filed on October 29, 2026 (the \u201cPrior Form 8-K\u201d), on October 26, 2026, the Company entered into (i) an underwriting agreement (the \u201cUnderwriting Agreement (Common Stock)\u201d) with Morgan Stanley & Co.",
+      "Underwriting Agreement, dated as of November 3, 2026, by and among Meta Platforms, Inc. and Citigroup Global Markets Inc. and Morgan Stanley & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-438017",
+   "filingDate": "2026-10-29",
+   "items": "1.01,3.03,5.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/d183592d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "On October 26, 2026, the Company entered into forward sale agreements (each, a \u201cForward Sale Agreement\u201d) with each of Morgan Stanley Capital Services LLC and Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "(the \u201cCompany\u201d) entered into an underwriting agreement (the \u201cUnderwriting Agreement (Depositary Shares)\u201d) with Morgan Stanley & Co.",
+      "On October 26, 2026, the Company entered into forward sale agreements (each, a \u201cForward Sale Agreement\u201d) with each of Morgan Stanley Capital Services LLC and Goldman Sachs & Co.",
+      "In connection with the Forward Sale Agreements, the Company entered into an Underwriting Agreement (the \u201cUnderwriting Agreement (Common Stock)\u201d) with Morgan Stanley & Co.",
+      "Underwriting Agreement, dated as of October 26, 2026, by and among Meta Platforms, Inc. and Morgan Stanley & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-204128",
+   "filingDate": "2026-05-04",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526204128/d134616d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "In connection with the issuance of the Notes, the Company entered into an Underwriting Agreement dated as of April 30, 2026 (the \u201cUnderwriting Agreement\u201d) with Citigroup Global Markets Inc. and Morgan Stanley & Co.",
+      "Underwriting Agreement, dated as of April 30, 2026, by and among Meta Platforms, Inc. and Citigroup Global Markets Inc. and Morgan Stanley & Co."
+     ]
+    },
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "In connection with the issuance of the Notes, the Company entered into an Underwriting Agreement dated as of April 30, 2026 (the \u201cUnderwriting Agreement\u201d) with Citigroup Global Markets Inc. and Morgan Stanley & Co.",
+      "Underwriting Agreement, dated as of April 30, 2026, by and among Meta Platforms, Inc. and Citigroup Global Markets Inc. and Morgan Stanley & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-262593",
+   "filingDate": "2025-11-03",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312525262593/d75422d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "In connection with the issuance of the Notes, the Company entered into an Underwriting Agreement dated as of October 30, 2025 (the \u201cUnderwriting Agreement\u201d) with Citigroup Global Markets Inc. and Morgan Stanley & Co.",
+      "Underwriting Agreement, dated as of October 30, 2025, by and among Meta Platforms, Inc. and Citigroup Global Markets Inc. and Morgan Stanley & Co."
+     ]
+    },
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "In connection with the issuance of the Notes, the Company entered into an Underwriting Agreement dated as of October 30, 2025 (the \u201cUnderwriting Agreement\u201d) with Citigroup Global Markets Inc. and Morgan Stanley & Co.",
+      "Underwriting Agreement, dated as of October 30, 2025, by and among Meta Platforms, Inc. and Citigroup Global Markets Inc. and Morgan Stanley & Co."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+}

@@ -1,0 +1,621 @@
+{
+ "id": "KLAC",
+ "name": "KLA",
+ "cik": 319201,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000319201-26-000027",
+  "filingDate": "2026-08-06",
+  "reportDate": "2026-06-30",
+  "primaryDocument": "klac-20260630.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 17951535000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000319201-26-000027",
+   "form": "10-K",
+   "filed": "2026-08-06"
+  },
+  "equity": {
+   "value": 6349820000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000319201-26-000027",
+   "form": "10-K",
+   "filed": "2026-08-06"
+  },
+  "revenue": {
+   "value": 13579476000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0000319201-26-000027",
+   "form": "10-K",
+   "filed": "2026-08-06"
+  },
+  "cost_of_revenue": {
+   "value": 5255060000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0000319201-26-000027",
+   "form": "10-K",
+   "filed": "2026-08-06"
+  },
+  "operating_income": {
+   "value": 772070000.0,
+   "end": "2014-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000319201-14-000038",
+   "form": "10-K",
+   "filed": "2014-08-08"
+  },
+  "cash": {
+   "value": 1649842000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000319201-26-000027",
+   "form": "10-K",
+   "filed": "2026-08-06"
+  },
+  "short_term_investments": {
+   "value": 1475936000.0,
+   "end": "2018-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0000319201-18-000045",
+   "form": "10-K",
+   "filed": "2018-08-06"
+  },
+  "long_term_debt": {
+   "value": 3469670000.0,
+   "end": "2020-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000319201-20-000047",
+   "form": "10-K",
+   "filed": "2020-08-10"
+  },
+  "current_debt": {
+   "value": 0.0,
+   "end": "2025-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000319201-25-000024",
+   "form": "10-K",
+   "filed": "2025-08-08"
+  },
+  "inventory": {
+   "value": 3648538000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000319201-26-000027",
+   "form": "10-K",
+   "filed": "2026-08-06"
+  },
+  "receivables": {
+   "value": 2889208000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000319201-26-000027",
+   "form": "10-K",
+   "filed": "2026-08-06"
+  },
+  "current_liabilities": {
+   "value": 4304927000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000319201-26-000027",
+   "form": "10-K",
+   "filed": "2026-08-06"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.298,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.33299999999999996,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.428,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.268,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TW"
+   }
+  },
+  {
+   "value": 0.264,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TW"
+   }
+  },
+  {
+   "value": 0.177,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TW"
+   }
+  },
+  {
+   "value": 0.135,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:KR"
+   }
+  },
+  {
+   "value": 0.11900000000000001,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:KR"
+   }
+  },
+  {
+   "value": 0.092,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:KR"
+   }
+  },
+  {
+   "value": 0.13,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:NorthAmericaMember"
+   }
+  },
+  {
+   "value": 0.11199999999999999,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:NorthAmericaMember"
+   }
+  },
+  {
+   "value": 0.109,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:NorthAmericaMember"
+   }
+  },
+  {
+   "value": 0.067,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:JP"
+   }
+  },
+  {
+   "value": 0.09300000000000001,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:JP"
+   }
+  },
+  {
+   "value": 0.098,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:JP"
+   }
+  },
+  {
+   "value": 0.054000000000000006,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "klac:EuropeAndIsraelMember"
+   }
+  },
+  {
+   "value": 0.047,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "klac:EuropeAndIsraelMember"
+   }
+  },
+  {
+   "value": 0.055999999999999994,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "klac:EuropeAndIsraelMember"
+   }
+  },
+  {
+   "value": 0.048,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "klac:RestOfAsiaMember"
+   }
+  },
+  {
+   "value": 0.032,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "klac:RestOfAsiaMember"
+   }
+  },
+  {
+   "value": 0.04,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "klac:RestOfAsiaMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.49,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "klac:WaferInspectionMember"
+   }
+  },
+  {
+   "value": 0.51,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "klac:WaferInspectionMember"
+   }
+  },
+  {
+   "value": 0.44,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "klac:WaferInspectionMember"
+   }
+  },
+  {
+   "value": 0.2,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "klac:PatterningMember"
+   }
+  },
+  {
+   "value": 0.18,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "klac:PatterningMember"
+   }
+  },
+  {
+   "value": 0.21,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "klac:PatterningMember"
+   }
+  },
+  {
+   "value": 0.04,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "klac:SpecialtySemiconductorProcessMember"
+   }
+  },
+  {
+   "value": 0.04,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "klac:SpecialtySemiconductorProcessMember"
+   }
+  },
+  {
+   "value": 0.05,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "klac:SpecialtySemiconductorProcessMember"
+   }
+  },
+  {
+   "value": 0.03,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "klac:PCBAndComponentInspectionMember"
+   }
+  },
+  {
+   "value": 0.03,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "klac:PCBAndComponentInspectionMember"
+   }
+  },
+  {
+   "value": 0.03,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "klac:PCBAndComponentInspectionMember"
+   }
+  },
+  {
+   "value": 0.23,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "us-gaap:ServiceMember"
+   }
+  },
+  {
+   "value": 0.22,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "us-gaap:ServiceMember"
+   }
+  },
+  {
+   "value": 0.24,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "us-gaap:ServiceMember"
+   }
+  },
+  {
+   "value": 0.01,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "klac:OtherRevenueMember"
+   }
+  },
+  {
+   "value": 0.02,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "klac:OtherRevenueMember"
+   }
+  },
+  {
+   "value": 0.03,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "ProductOrServiceAxis": "klac:OtherRevenueMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2026-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2025-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2024-06-30",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.19,
+   "end": "2026-06-30",
+   "customer": "klac:LargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.13,
+   "end": "2024-06-30",
+   "customer": "klac:LargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AMAT",
+   "sentences": [
+    "In each of our product markets, we have many competitors, including companies such as Applied Materials, Inc., ASML Holding N.V., Hitachi High-Tech Corporation, Lasertec, Inc. and Onto Innovation, Inc., some of which may have greater financial, research, engineering, manufacturing and marketing resources than we have."
+   ]
+  },
+  {
+   "counterparty": "ASML",
+   "sentences": [
+    "In each of our product markets, we have many competitors, including companies such as Applied Materials, Inc., ASML Holding N.V., Hitachi High-Tech Corporation, Lasertec, Inc. and Onto Innovation, Inc., some of which may have greater financial, research, engineering, manufacturing and marketing resources than we have."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Credit Agreement, dated as of July 3, 2025, among KLA Corporation, the lenders party thereto, and JPMorgan Chase Bank, N.A., as administrative agent"
+   ]
+  },
+  {
+   "counterparty": "TSM",
+   "sentences": [
+    "Taiwan Semiconductor Manufacturing Company Limited"
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Such actions by the U.S. government or another country could significantly impact our ability to provide products and services to existing and potential customers, especially in China, and adversely affect our business, financial condition and results of operations.",
+    "See Part I Item 1A \u201cRisk Factors\u201d for more information regarding how such actions by the U.S. government or another country could significantly impact our ability to provide our products and services to existing and potential customers, especially in China, and adversely affect our business, financial condition and results of operations."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Our services business, which accounted for approximately 23% of our total revenues in fiscal 2026, provides maintenance and other services to maximize uptime, productivity and tool life for our customers.",
+  "For the fiscal years ended June 30, 2026, 2025 and 2024, the following customers each accounted for more than 10% of total revenues, primarily in the Semiconductor Process Control segment:",
+  "The following customer accounted for more than 10% of our total revenues, primarily in our Semiconductor Process Control segment, for the indicated periods:",
+  "In each of the fiscal years ended June 30, 2026 and 2025, one customer accounted for approximately 19% of total revenues.",
+  "In the fiscal year ended June 30, 2024, one customer accounted for approximately 13% of total revenues."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm"
+}

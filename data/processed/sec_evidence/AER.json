@@ -1,0 +1,358 @@
+{
+ "id": "AER",
+ "name": "AerCap",
+ "cik": 1378789,
+ "annual": {
+  "form": "20-F",
+  "accession": "0001628280-26-007513",
+  "filingDate": "2026-02-12",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "aer-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 71671790000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-007513",
+   "form": "20-F",
+   "filed": "2026-02-12"
+  },
+  "equity": {
+   "value": 18323280000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-26-007513",
+   "form": "20-F",
+   "filed": "2026-02-12"
+  },
+  "revenue": {
+   "value": 8516668000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001628280-26-007513",
+   "form": "20-F",
+   "filed": "2026-02-12"
+  },
+  "cost_of_revenue": null,
+  "operating_income": null,
+  "cash": {
+   "value": 1379180000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001628280-26-007513",
+   "form": "20-F",
+   "filed": "2026-02-12"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 43565321000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001628280-26-007513",
+   "form": "20-F",
+   "filed": "2026-02-12"
+  },
+  "current_debt": null,
+  "inventory": {
+   "value": 112438000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001628280-26-007513",
+   "form": "20-F",
+   "filed": "2026-02-12"
+  },
+  "receivables": {
+   "value": 5203000.0,
+   "end": "2013-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001047469-14-002538",
+   "form": "20-F",
+   "filed": "2014-03-18"
+  },
+  "current_liabilities": null
+ },
+ "concentrations": [
+  {
+   "value": 0.153,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueSegmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.157,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueSegmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.159,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueSegmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.138,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueSegmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.151,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueSegmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.168,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueSegmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.7090000000000001,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueSegmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "aer:OtherCountriesMember"
+   }
+  },
+  {
+   "value": 0.6920000000000001,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueSegmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "aer:OtherCountriesMember"
+   }
+  },
+  {
+   "value": 0.6729999999999999,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueSegmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "aer:OtherCountriesMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueSegmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueSegmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2023-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueSegmentMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.139,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "aer:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.152,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "aer:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.11699999999999999,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "aer:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.133,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "aer:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.7440000000000001,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "aer:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "aer:OtherCountriesMember"
+   }
+  },
+  {
+   "value": 0.715,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "aer:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "aer:OtherCountriesMember"
+   }
+  },
+  {
+   "value": 1.0,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "aer:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 1.0,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "aer:LongLivedAssetsMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AIRBUS",
+   "sentences": [
+    "Additionally, new manufacturers may develop a narrowbody aircraft that competes with established aircraft types from Airbus, Boeing and Embraer, putting downward price pressure on, and decreasing the marketability of, aircraft from these manufacturers.",
+    "New aircraft manufacturers, such as Commercial Aircraft Corporation of China, Ltd. in China, could produce aircraft that compete with current and future offerings from Airbus, Boeing and Embraer.",
+    "The supply of commercial aircraft is dominated by Airbus and Boeing and there are a limited number of engine manufacturers.",
+    "Our spare engine portfolio is predominantly comprised of new technology engines manufactured by General Electric (\u201cGE\u201d) and CFM International (\u201cCFMI\u201d), the most liquid engine types that power the world\u2019s most popular and in-demand aircraft, including Airbus A320 and A320neo Family aircraft and Boeing 737, Boeing 787, and Boeing 737 MAX aircraft.",
+    "Relationship with Airbus, Boeing and other manufacturers",
+    "We are one of the largest customers of Airbus and Boeing, measured by deliveries of aircraft through 2025 and our order backlog."
+   ]
+  },
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "AerCap Cargo\u2019s largest customers are Kalitta Air and Amazon."
+   ]
+  },
+  {
+   "counterparty": "BA",
+   "sentences": [
+    "Additionally, new manufacturers may develop a narrowbody aircraft that competes with established aircraft types from Airbus, Boeing and Embraer, putting downward price pressure on, and decreasing the marketability of, aircraft from these manufacturers.",
+    "New aircraft manufacturers, such as Commercial Aircraft Corporation of China, Ltd. in China, could produce aircraft that compete with current and future offerings from Airbus, Boeing and Embraer.",
+    "The supply of commercial aircraft is dominated by Airbus and Boeing and there are a limited number of engine manufacturers.",
+    "Our spare engine portfolio is predominantly comprised of new technology engines manufactured by General Electric (\u201cGE\u201d) and CFM International (\u201cCFMI\u201d), the most liquid engine types that power the world\u2019s most popular and in-demand aircraft, including Airbus A320 and A320neo Family aircraft and Boeing 737, Boeing 787, and Boeing 737 MAX aircraft.",
+    "Relationship with Airbus, Boeing and other manufacturers",
+    "We are one of the largest customers of Airbus and Boeing, measured by deliveries of aircraft through 2025 and our order backlog."
+   ]
+  },
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "First Amendment Agreement, dated as of December 12, 2025, to the Eighth Amended and Restated Credit Agreement, dated as of July 1, 2024, among the Service Providers and Financial Institutions named therein, Bank of America, N.A., Deutsche Bank Trust Company Americas, AerFunding 1 Limited and AerCap Ireland Limited"
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Amended and Restated Facility Agreement, dated as of December 14, 2012, among the Banks and Financial Institutions named therein as ECA Lenders, Cr\u00e9dit Agricole Corporate and Investment Bank, as ECA Agent, National Agent, and Security Trustee, Citibank International PLC, as ECA Agent and National Agent, Jetstream Aircraft Leasing Limited, as Principal Borrower, ALS 3 Limited and Airstream Aircraft Leasing Limited, as Borrowers, AerCap Ireland Limited and AerCap A330 Holdings Limited, as Principal AerCap Obligors, the companies named there in as Lessees and Lessee Parents, Citibank, N.A., as Administrative Agent, and AerCap Holdings, N.V.",
+    "Deed of Amendment, dated as of April 9, 2014, relating to the Amended and Restated Facility Agreement, dated as of December 14, 2012, among the Banks and Financial Institutions named therein as ECA Lenders, Cr\u00e9dit Agricole Corporate and Investment Bank, as ECA Agent, National Agent, and Security Trustee, Citibank International PLC, as ECA Agent and National Agent, Jetstream Aircraft Leasing Limited, as Principal Borrower, ALS 3 Limited and Airstream Aircraft Leasing Limited, as Borrowers, AerCap Ireland Limited and AerCap A330 Holdings Limited, as Principal AerCap Obligors, the companies named there in as Lessees and Lessee Parents, Citibank, N.A., as Administrative Agent, and AerCap Holdings, N.V.",
+    "Global Aviation LLC, International Lease Finance Corporation, the lending institutions party thereto and Citibank, N.A., as administrative agent",
+    "Second Amended and Restated Revolving Credit Agreement, dated as of December 17, 2025, among AerCap Holdings N.V., AerCap Ireland Capital Designated Activity Company, the subsidiary guarantors party thereto, the lending institutions party thereto and Citibank, N.A, as administrative agent",
+    "Term Loan Credit Agreement, dated as of November 5, 2021, among Setanta Aircraft Leasing DAC, as borrower, AerCap Holdings N.V., AerCap Ireland Limited, Setanta Aviation Holdings Limited, Culann Aircraft Leasing Limited, Dagda Aircraft Leasing Limited, the Owner Subsidiaries identified therein and the Intermediate Lessees identified therein, as Obligors, the lenders identified therein, and Citibank N.A., as administrative agent and collateral agent (portions of this exhibit have been omitted pursuant to a request for confidential treatment) (filed as an exhibit to our Form 20-F for the year ended December 31, 2021 and incorporated herein by reference)",
+    "Amendment No. 1 to Term Loan Credit Agreement, dated as of May 14, 2024, among Setanta Aircraft Leasing DAC, as borrower, AerCap Holdings N.V., AerCap Ireland Limited, Setanta Aviation Holdings Limited, Culann Aircraft Leasing Limited, Dagda Aircraft Leasing Limited, the Owner Subsidiaries identified therein and the Intermediate Lessees identified therein, as Obligors, the lenders identified therein, and Citibank N.A., as administrative agent and collateral agent (portions of this exhibit have been omitted pursuant to a request for confidential treatment) (filed as an exhibit to our Form 20-F for the year ended December 31, 2024 and incorporated herein by reference)"
+   ]
+  },
+  {
+   "counterparty": "GE",
+   "sentences": [
+    "Our spare engine portfolio is predominantly comprised of new technology engines manufactured by General Electric (\u201cGE\u201d) and CFM International (\u201cCFMI\u201d), the most liquid engine types that power the world\u2019s most popular and in-demand aircraft, including Airbus A320 and A320neo Family aircraft and Boeing 737, Boeing 787, and Boeing 737 MAX aircraft.",
+    "We have longstanding relationships and contractual commitments with approximately 150 customers, including the two largest manufacturers of commercial aviation engines, GE Aerospace and CFMI, to which we provide spare engines services for their airline customers."
+   ]
+  },
+  {
+   "counterparty": "MFG",
+   "sentences": [
+    "Second Amended and Restated Term Loan Credit Agreement, dated as of April 16, 2025, among AerCap Holdings N.V., AerCap Ireland Capital Designated Activity Company, the subsidiary guarantors party thereto, the lenders party thereto, and Mizuho Bank, Ltd., as administrative agent."
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "We derive substantial lease revenue (45% in 2025, 46% in 2024 and 48% in 2023) from airlines in countries that are classified as emerging markets under the Morgan Stanley Capital International (\u201cMSCI\u201d) Emerging Markets Index methodology.",
+    "Juhas was a Managing Director in the Investment Banking Division of Morgan Stanley from 2000 to 2011."
+   ]
+  },
+  {
+   "counterparty": "SAFRAN",
+   "sentences": [
+    "Our spare engine portfolio is predominantly comprised of new technology engines manufactured by General Electric (\u201cGE\u201d) and CFM International (\u201cCFMI\u201d), the most liquid engine types that power the world\u2019s most popular and in-demand aircraft, including Airbus A320 and A320neo Family aircraft and Boeing 737, Boeing 787, and Boeing 737 MAX aircraft."
+   ]
+  },
+  {
+   "counterparty": "SPR",
+   "sentences": [
+    "In addition, in 2025, AerCap entered into a purchase agreement with Airbus for 52 A320neo Family aircraft that had previously been part of the Spirit Airlines order book, with options to purchase up to 45 additional A320neo Family aircraft.",
+    "\u2022Entered into a purchase agreement with Airbus for 52 A320neo Family aircraft that had previously been part of the Spirit Airlines order book, with options to purchase up to 45 additional A320neo Family aircraft;"
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1378789/000162828026007513/aer-20251231.htm"
+}

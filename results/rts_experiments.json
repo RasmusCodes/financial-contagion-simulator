@@ -1,0 +1,247 @@
+[
+ {
+  "name": "FCS-A-us-banks-2023: Did network position predict which US banks were hit in 2023?",
+  "metrics": {
+   "A1_t": -0.19482438730619261,
+   "A2_t": -0.39426566057018975,
+   "A3_t": 0.3005393515518472,
+   "A1_p_holm": 1.0,
+   "A2_p_holm": 1.0,
+   "A3_p_holm": 1.0
+  },
+  "logged": "2026-11-29T16:05:50Z",
+  "oos": false,
+  "costs": null,
+  "result_kind": "historical",
+  "period": "2022Q4 features -> 2023Q1 deposit growth",
+  "hypothesis": "A1-A3",
+  "verdict": "not supported (A1-A3)",
+  "dataset": "FDIC call reports (963 banks >= $1bn)",
+  "p_values": {
+   "A1_p_holm": 1.0,
+   "A2_p_holm": 1.0,
+   "A3_p_holm": 1.0
+  },
+  "preregistered": true,
+  "experiment_id": "FCS-A-us-banks-2023",
+  "model_version": "fcsim-engine-1.0"
+ },
+ {
+  "name": "FCS-B-us-banks-2008: Did fire-sale vulnerability add to failure prediction in 2008-2011?",
+  "metrics": {
+   "auc_test_base": 0.8919611638361639,
+   "auc_test_plus_n1": 0.9377872127872128,
+   "auc_diff": 0.045826048951048914
+  },
+  "logged": "2026-11-29T16:05:54Z",
+  "oos": true,
+  "costs": null,
+  "result_kind": "historical",
+  "period": "train 2007Q4 -> 2008-09 failures; test 2009Q4 -> 2010-11 failures",
+  "hypothesis": "B1",
+  "verdict": "supported",
+  "dataset": "FDIC call reports and failures",
+  "p_values": null,
+  "preregistered": true,
+  "experiment_id": "FCS-B-us-banks-2008",
+  "model_version": "fcsim-engine-1.0"
+ },
+ {
+  "name": "FCS-C-supplier-contagion: Do suppliers suffer when a major customer files for bankruptcy?",
+  "metrics": {
+   "mean_car_m1_p1": -0.009704739534883721,
+   "t_car_m1_p1": -1.732443924560441,
+   "slope_dependence": -0.014733329923895552
+  },
+  "logged": "2026-11-29T16:21:36Z",
+  "oos": false,
+  "costs": null,
+  "result_kind": "historical",
+  "period": "8-K Item 1.03 filings 2004-2024",
+  "hypothesis": "C1, C2",
+  "verdict": "not supported (C1, C2)",
+  "dataset": "SEC EDGAR full-text search; Compustat segments and CRSP (WRDS, aggregates only)",
+  "p_values": null,
+  "preregistered": true,
+  "experiment_id": "FCS-C-supplier-contagion",
+  "model_version": "fcsim-engine-1.0"
+ },
+ {
+  "name": "FCS-D-bis-reconstruction: How wrong are reconstructed interbank networks? (BIS CBS 2005-2026)",
+  "metrics": {
+   "me_mean_defaults_bias": -0.1960862609802418,
+   "md_mean_defaults_bias": 4.39678751196364,
+   "fe_minus_me_debtrank_mae": 0.0178487489816028,
+   "me_share_spearman_ge_08": 1.0
+  },
+  "logged": "2026-11-29T16:09:51Z",
+  "oos": false,
+  "costs": null,
+  "result_kind": "historical",
+  "period": "2005-Q1 to 2026-Q2",
+  "hypothesis": "D1-D4",
+  "verdict": "supported: D1, D2, D4",
+  "dataset": "BIS consolidated banking statistics",
+  "p_values": null,
+  "preregistered": true,
+  "experiment_id": "FCS-D-bis-reconstruction",
+  "model_version": "fcsim-engine-1.0"
+ },
+ {
+  "name": "FCS-D-bis-reconstruction-real-capital: Reconstruction errors with reported banking-system capital",
+  "metrics": {
+   "me_mean_defaults_bias": -0.0230119825708061
+  },
+  "logged": "2026-11-29T16:10:18Z",
+  "oos": false,
+  "costs": null,
+  "result_kind": "historical",
+  "period": "2013 onwards",
+  "hypothesis": null,
+  "verdict": "exploratory",
+  "dataset": "BIS consolidated banking statistics",
+  "p_values": null,
+  "preregistered": false,
+  "experiment_id": "FCS-D-bis-reconstruction-real-capital",
+  "model_version": "fcsim-engine-1.0"
+ },
+ {
+  "name": "FCS-I-industrial-missing-links: How much do missing relationships change the conclusions?",
+  "metrics": {
+   "median_tau_verified_vs_all": 0.7130461656215048
+  },
+  "logged": "2026-12-03T00:58:13Z",
+  "oos": false,
+  "costs": null,
+  "result_kind": "historical",
+  "period": null,
+  "hypothesis": null,
+  "verdict": "descriptive",
+  "dataset": "SEC filings; FactSet Revere via WRDS (counts only)",
+  "p_values": null,
+  "preregistered": false,
+  "experiment_id": "FCS-I-industrial-missing-links",
+  "model_version": "fcsim-engine-1.0"
+ },
+ {
+  "name": "FCS-I-industrial-systemic: Who is systemically important in the industrial networks?",
+  "metrics": {
+   "aerospace_rank_stability": 0.9808114035087719,
+   "ai_infra_rank_stability": 0.9487280563439503,
+   "datacenters_rank_stability": 0.9380390664637238,
+   "energy_rank_stability": 0.9634353741496599,
+   "industrial_rank_stability": 0.9931972789115645,
+   "semis_rank_stability": 0.9767033302780325
+  },
+  "logged": "2026-12-03T00:56:39Z",
+  "oos": false,
+  "costs": null,
+  "result_kind": "historical",
+  "period": null,
+  "hypothesis": null,
+  "verdict": "descriptive",
+  "dataset": "SEC filings (curated relationships)",
+  "p_values": null,
+  "preregistered": false,
+  "experiment_id": "FCS-I-industrial-systemic",
+  "model_version": "fcsim-engine-1.0"
+ },
+ {
+  "name": "FCS-S1-gai-kapadia-window: The contagion window: analytic vs simulated",
+  "metrics": {
+   "max_abs_gap_inside_window": 0.11311702072272761,
+   "window_low": 1.5,
+   "window_high": 7.0
+  },
+  "logged": "2026-11-29T16:23:10Z",
+  "oos": false,
+  "costs": null,
+  "result_kind": "synthetic",
+  "period": null,
+  "hypothesis": null,
+  "verdict": "analytic and Monte Carlo agree inside the window; rare total collapses beyond it",
+  "dataset": "synthetic",
+  "p_values": null,
+  "preregistered": false,
+  "experiment_id": "FCS-S1-gai-kapadia-window",
+  "model_version": "fcsim-engine-1.0"
+ },
+ {
+  "name": "FCS-S2-network-structure: How network structure changes systemic risk",
+  "metrics": {
+   "max_p_systemic": 0.6255
+  },
+  "logged": "2026-11-29T16:19:57Z",
+  "oos": false,
+  "costs": null,
+  "result_kind": "synthetic",
+  "period": null,
+  "hypothesis": null,
+  "verdict": "see rows",
+  "dataset": "synthetic",
+  "p_values": null,
+  "preregistered": false,
+  "experiment_id": "FCS-S2-network-structure",
+  "model_version": "fcsim-engine-1.0"
+ },
+ {
+  "name": "FCS-S3-centrality-predicts-contagion: Does centrality predict contagion?",
+  "metrics": {
+   "best_robust_spearman": 0.6261219010049374,
+   "best_fragile_spearman": 0.5871946740756084
+  },
+  "logged": "2026-11-29T16:23:42Z",
+  "oos": true,
+  "costs": null,
+  "result_kind": "synthetic",
+  "period": null,
+  "hypothesis": null,
+  "verdict": "robust: in_strength (0.63); fragile: in_strength (0.59)",
+  "dataset": "synthetic (200 training / 200 test networks)",
+  "p_values": null,
+  "preregistered": false,
+  "experiment_id": "FCS-S3-centrality-predicts-contagion",
+  "model_version": "fcsim-engine-1.0"
+ },
+ {
+  "name": "FCS-S4-interventions: Which interventions reduce cascades? (equal budgets)",
+  "metrics": {
+   "erdos_renyi:baseline": 0.0,
+   "erdos_renyi:capital_uniform": -5.2355,
+   "erdos_renyi:capital_targeted_debtrank": -2.995,
+   "erdos_renyi:capital_targeted_size": -0.90575,
+   "erdos_renyi:capital_targeted_eigenvector": -4.65175,
+   "erdos_renyi:capital_by_exposure": -5.2355,
+   "erdos_renyi:exposure_cap_25pct_capital": -43.21875,
+   "erdos_renyi:compression_bilateral_netting": -0.68775,
+   "scale_free:baseline": 0.0,
+   "scale_free:capital_uniform": -7.069,
+   "scale_free:capital_targeted_debtrank": -1.93025,
+   "scale_free:capital_targeted_size": -0.5045,
+   "scale_free:capital_targeted_eigenvector": -12.0455,
+   "scale_free:capital_by_exposure": -7.334,
+   "scale_free:exposure_cap_25pct_capital": -31.5815,
+   "scale_free:compression_bilateral_netting": -0.914,
+   "core_periphery:baseline": 0.0,
+   "core_periphery:capital_uniform": -4.48625,
+   "core_periphery:capital_targeted_debtrank": -6.41425,
+   "core_periphery:capital_targeted_size": -6.41425,
+   "core_periphery:capital_targeted_eigenvector": -6.41425,
+   "core_periphery:capital_by_exposure": -4.52225,
+   "core_periphery:exposure_cap_25pct_capital": -10.34975,
+   "core_periphery:compression_bilateral_netting": -5.5745
+  },
+  "logged": "2026-11-29T16:20:39Z",
+  "oos": false,
+  "costs": null,
+  "result_kind": "synthetic",
+  "period": null,
+  "hypothesis": null,
+  "verdict": "see rows",
+  "dataset": "synthetic",
+  "p_values": null,
+  "preregistered": false,
+  "experiment_id": "FCS-S4-interventions",
+  "model_version": "fcsim-engine-1.0"
+ }
+]

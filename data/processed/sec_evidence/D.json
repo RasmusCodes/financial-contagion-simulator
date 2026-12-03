@@ -1,0 +1,504 @@
+{
+ "id": "D",
+ "name": "Dominion Energy",
+ "cik": 715957,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001193125-26-063120",
+  "filingDate": "2026-02-23",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "d-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 115857000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001193125-26-063120",
+   "form": "10-K",
+   "filed": "2026-02-23"
+  },
+  "equity": {
+   "value": 29083000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001193125-26-063120",
+   "form": "10-K",
+   "filed": "2026-02-23"
+  },
+  "revenue": {
+   "value": 16506000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001193125-26-063120",
+   "form": "10-K",
+   "filed": "2026-02-23"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 4414000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001193125-26-063120",
+   "form": "10-K",
+   "filed": "2026-02-23"
+  },
+  "cash": {
+   "value": 250000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001193125-26-063120",
+   "form": "10-K",
+   "filed": "2026-02-23"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 30948000000.0,
+   "end": "2017-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001193125-18-059578",
+   "form": "10-K",
+   "filed": "2018-02-27"
+  },
+  "current_debt": {
+   "value": 3078000000.0,
+   "end": "2017-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001193125-18-059578",
+   "form": "10-K",
+   "filed": "2018-02-27"
+  },
+  "inventory": null,
+  "receivables": {
+   "value": 2531000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001193125-26-063120",
+   "form": "10-K",
+   "filed": "2026-02-23"
+  },
+  "current_liabilities": {
+   "value": 10444000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001193125-26-063120",
+   "form": "10-K",
+   "filed": "2026-02-23"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.92,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "d:InvestmentGradeCounterpartyMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {
+    "InternalCreditAssessmentAxis": "d:InternalAndExternalCreditRatingInvestmentGradeMember"
+   }
+  },
+  {
+   "value": 0.5700000000000001,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "d:InvestmentGradeCounterpartyMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "d:VirginiaElectricAndPowerCompanyMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "$7,000,000,000 Sixth Amended and Restated Revolving Credit Agreement, dated as of April 8, 2025, among Dominion Energy, Inc., Virginia Electric and Power Company, Dominion Energy South Carolina, Inc., JPMorgan Chase Bank, N.A., as Administrative Agent, Mizuho Bank, Ltd., Bank of America, N.A., The Bank of Nova Scotia and Wells Fargo Bank, N.A., as Syndication Agents, JPMorgan Chase Bank, N.A., Mizuho Bank, LTD., BOFA Securities, Inc., The Bank of Nova Scotia and Wells Fargo Securities, LLC, as Joint Lead Arrangers and Joint Bookrunners, and the other agents and lenders thereto (Exhibit 10.1, Form 8-K filed April 9, 2025, File No. 1-8489)."
+   ]
+  },
+  {
+   "counterparty": "DUK",
+   "sentences": [
+    "Atlantic Coast Pipeline continues to be accounted for as an equity method investment as the power to direct the activities most significant to Atlantic Coast Pipeline is shared with Duke Energy."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "$7,000,000,000 Sixth Amended and Restated Revolving Credit Agreement, dated as of April 8, 2025, among Dominion Energy, Inc., Virginia Electric and Power Company, Dominion Energy South Carolina, Inc., JPMorgan Chase Bank, N.A., as Administrative Agent, Mizuho Bank, Ltd., Bank of America, N.A., The Bank of Nova Scotia and Wells Fargo Bank, N.A., as Syndication Agents, JPMorgan Chase Bank, N.A., Mizuho Bank, LTD., BOFA Securities, Inc., The Bank of Nova Scotia and Wells Fargo Securities, LLC, as Joint Lead Arrangers and Joint Bookrunners, and the other agents and lenders thereto (Exhibit 10.1, Form 8-K filed April 9, 2025, File No. 1-8489)."
+   ]
+  },
+  {
+   "counterparty": "MFG",
+   "sentences": [
+    "$7,000,000,000 Sixth Amended and Restated Revolving Credit Agreement, dated as of April 8, 2025, among Dominion Energy, Inc., Virginia Electric and Power Company, Dominion Energy South Carolina, Inc., JPMorgan Chase Bank, N.A., as Administrative Agent, Mizuho Bank, Ltd., Bank of America, N.A., The Bank of Nova Scotia and Wells Fargo Bank, N.A., as Syndication Agents, JPMorgan Chase Bank, N.A., Mizuho Bank, LTD., BOFA Securities, Inc., The Bank of Nova Scotia and Wells Fargo Securities, LLC, as Joint Lead Arrangers and Joint Bookrunners, and the other agents and lenders thereto (Exhibit 10.1, Form 8-K filed April 9, 2025, File No. 1-8489)."
+   ]
+  },
+  {
+   "counterparty": "SMFG",
+   "sentences": [
+    "Sustainability Revolving Credit Agreement, dated as of June 9, 2021, among Dominion Energy, Inc., Sumitomo Mitsui Banking Corporation, as Administrative Agent and Sustainability Coordinator, Sumitomo Mitsui Banking Corporation, The Bank of Nova Scotia and The Toronto- Dominion Bank, New York Branch, as Joint Lead Arrangers and Joint Bookrunners, and the other lenders named therein (Exhibit 10.2, Form 8-K filed June 10, 2021, File No. 1-8489); as amended by the First Amendment, dated October 12, 2022, to the Sustainability Revolving Credit Agreement (Exhibit 10.1, Form 8-K filed October 14, 2022, File No. 1-8489), the Second Amendment, dated June 7, 2024, to the Sustainability Revolving Credit Agreement (Exhibit 10.1, Form 8-K filed June 7, 2024 (File No. 1-8489) and the Third Amendment, dated as of April 8, 2025, to the Sustainability Revolving Credit Agreement (Exhibit 10.2, Form 8-K filed April 9, 2025, File No. 1-8489)."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Insurance Contracts\u2014Investments in Group Annuity Contracts are stated at fair value based on the fair value of the underlying securities as provided by the managers and include investments in U.S. government securities, corporate debt instruments and state and municipal debt securities."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "$7,000,000,000 Sixth Amended and Restated Revolving Credit Agreement, dated as of April 8, 2025, among Dominion Energy, Inc., Virginia Electric and Power Company, Dominion Energy South Carolina, Inc., JPMorgan Chase Bank, N.A., as Administrative Agent, Mizuho Bank, Ltd., Bank of America, N.A., The Bank of Nova Scotia and Wells Fargo Bank, N.A., as Syndication Agents, JPMorgan Chase Bank, N.A., Mizuho Bank, LTD., BOFA Securities, Inc., The Bank of Nova Scotia and Wells Fargo Securities, LLC, as Joint Lead Arrangers and Joint Bookrunners, and the other agents and lenders thereto (Exhibit 10.1, Form 8-K filed April 9, 2025, File No. 1-8489)."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-462496",
+   "filingDate": "2026-11-16",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526462496/d157968d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "(the Company) entered into an underwriting agreement (the Underwriting Agreement) with Goldman Sachs & Co.",
+      "Underwriting Agreement, dated November 2, 2026, among the Company and Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "LLC and Mizuho Securities USA LLC, as Representatives for the underwriters named in the Underwriting Agreement, for the sale of (i) $600,000,000 aggregate principal amount of the Company\u2019s 2026 Series B 5.25% Senior Notes due 2029 (Series B Senior Notes) and (ii) $600,000,000 aggregate principal amount of the Company\u2019s 2026 Series C 5.95% Senior Notes due 2037 (Series C Senior Notes).",
+      "LLC and Mizuho Securities USA LLC, as Representatives for the underwriters named in the Underwriting Agreement.*"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-364045",
+   "filingDate": "2026-08-25",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526364045/d943400d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "NEE",
+     "sentences": [
+      "(Dominion Energy) entered into an Agreement and Plan of Merger (the Merger Agreement) with NextEra Energy, Inc.",
+      "Pursuant to the terms and subject to the conditions in the Merger Agreement and the related plans of merger, (i) Merger Sub Corp will merge with and into Dominion Energy (the First Merger) with Dominion Energy surviving as a wholly owned subsidiary of NextEra Energy (the Surviving Corporation) and (ii) the Surviving Corporation will immediately thereafter merge with and into LLC Sub (the Second Merger and, together with the First Merger, the Mergers) with LLC Sub surviving as a wholly owned subsidiary of NextEra Energy (the Surviving Entity)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-272001",
+   "filingDate": "2026-06-16",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526272001/d122810d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "(the Company) entered into an underwriting agreement (the Underwriting Agreement) with Morgan Stanley & Co.",
+      "Underwriting Agreement, dated June 8, 2026, among the Company and Morgan Stanley & Co."
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "Bancorp Investments, Inc. and Wells Fargo Securities, LLC, as Representatives for the underwriters named in the Underwriting Agreement, for the sale of $1,000,000,000 aggregate principal amount of the Company\u2019s 2026 Series A Junior Subordinated Notes due 2056 (the Series A JSNs) and $500,000,000 aggregate principal amount of the Company\u2019s 2026 Series B Junior Subordinated Notes due 2056 (the Series B JSNs).",
+      "Bancorp Investments, Inc. and Wells Fargo Securities, LLC, as Representatives for the underwriters named in the Underwriting Agreement.*"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-258533",
+   "filingDate": "2026-06-05",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526258533/d129582d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(the Company) entered into an underwriting agreement (the Underwriting Agreement) with Citigroup Global Markets Inc., Deutsche Bank Securities Inc., PNC Capital Markets LLC and U.S.",
+      "Underwriting Agreement, dated June 3, 2026, among the Company and Citigroup Global Markets Inc., Deutsche Bank Securities Inc., PNC Capital Markets LLC and U.S."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-235041",
+   "filingDate": "2026-05-22",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526235041/d131585d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "NEE",
+     "sentences": [
+      "(Dominion Energy) entered into an Agreement and Plan of Merger (the Merger Agreement) with NextEra Energy, Inc.",
+      "Pursuant to the terms and subject to the conditions in the Merger Agreement and the related plans of merger, (i) Merger Sub Corp will merge with and into Dominion Energy (the Merger) with Dominion Energy surviving as a wholly owned subsidiary of NextEra Energy (the Surviving Corporation) and (ii) the Surviving Corporation will immediately thereafter merge with and into LLC Sub with LLC Sub surviving as a wholly owned subsidiary of NextEra Energy.",
+      "Completion of the Merger is contingent upon the satisfaction or waiver of various closing conditions, including (i) approval of the Merger Agreement and the plan of merger relating to the Merger by the holders of a majority of the outstanding shares of Dominion Energy common stock entitled to vote thereon, (ii) approval of the issuance of the shares of NextEra Energy common stock to be issued in the Merger by the holders of a majority of the votes cast by the holders of the outstanding shares of NextEra Energy common stock entitled to vote thereon in accordance with the rules and regulations of the NYSE, (iii) the expiration or termination of any applicable waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended, (iv) receipt of specified consents of the Federal Energy Regulatory Commission, the U.S.",
+      "Nuclear Regulatory Commission, the Virginia State Corporation Commission, the North Carolina Utilities Commission and the Public Service Commission of South Carolina, in each case, without the imposition, individually or in the aggregate, of a \u201cburdensome condition\u201d (as defined in the Merger Agreement), (v) the absence of legal restraints prohibiting the Merger, (vi) approval for listing on the NYSE of the shares of NextEra Energy Common Stock to be issued in the Merger, (vii) the initial and continued effectiveness of the registration statement on Form S-4 to be filed by NextEra Energy in connection with the Mergers, (viii) the accuracy of each party\u2019s representations and warranties (subject to certain materiality and knowledge qualifiers) and compliance by each party with its covenants under the Merger Agreement in all material respects and (ix) the absence of a material adverse effect with respect to either Dominion Energy or NextEra Energy."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-227930",
+   "filingDate": "2026-05-18",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526227930/d158175d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "NEE",
+     "sentences": [
+      "(Dominion Energy) entered into an Agreement and Plan of Merger (the Merger Agreement) with NextEra Energy, Inc.",
+      "Pursuant to the terms and subject to the conditions in the Merger Agreement and the related plans of merger, (i) Merger Sub Corp will merge with and into Dominion Energy (the First Merger) with Dominion Energy surviving as a wholly owned subsidiary of NextEra Energy (the Surviving Corporation) and (ii) the Surviving Corporation will immediately thereafter merge with and into LLC Sub (the Second Merger and, together with the First Merger, the Mergers) with LLC Sub surviving as a wholly owned subsidiary of NextEra Energy (the Surviving Entity).",
+      "Under the Merger Agreement, NextEra Energy has agreed to, as soon as practical after the effective time of the First Merger (the Effective Time), increase the size of its board of directors to consist of 14 members and to appoint four mutually agreeable members of the Board or Dominion Energy\u2019s executive management to serve as directors of NextEra Energy, one of which will be Dominion Energy\u2019s current Chair and Chief Executive Officer.",
+      "These include (i) approval of the Merger Agreement and the plan of merger relating to the First Merger by the holders of a majority of the outstanding shares of Dominion Energy Common Stock entitled to vote thereon (the Dominion Energy Shareholder Approval), (ii) approval of the issuance of the shares of NextEra Energy Common Stock to be issued in the First Merger by the holders of a majority of the votes cast by the holders of the outstanding shares of NextEra Energy Common Stock entitled to vote thereon in accordance with the rules and regulations of the NYSE (the NextEra Energy Shareholder Approval and, together with the Dominion Energy Shareholder Approval, the Shareholder Approvals), (iii) the expiration or termination of any applicable waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended (the HSR Act), (iv) receipt of specified consents of or under (a) the HSR Act, (b) the Federal Energy Regulatory Commission, (c) the U.S."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-147495",
+   "filingDate": "2026-04-08",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526147495/d64207d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "SMFG",
+     "sentences": [
+      "(Dominion Energy) entered into an amendment to its existing Sustainability Revolving Credit Agreement, dated as of June 9, 2021 (the Sustainability Credit Agreement), with Sumitomo Mitsui Banking Corporation, as administrative agent, and the other agents and lenders party thereto.",
+      "Fourth Amendment, dated as of April 7, 2026, to the Sustainability Revolving Credit Agreement, dated as of June 9, 2021, among Dominion Energy, Inc., Sumitomo Mitsui Banking Corporation, as Administrative Agent and Sustainability Coordinator, Sumitomo Mitsui Banking Corporation, The Bank of Nova Scotia and The Toronto-Dominion Bank, New York Branch, as Joint Lead Arrangers and Joint Bookrunners, and the other lenders named therein.*"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-260915",
+   "filingDate": "2025-10-31",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312525260915/d74334d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "Also on October 31, 2025, the Company entered into an amendment to its sales agency agreement with Goldman Sachs to provide for the parties to effect collared forward transactions as discussed below."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-174076",
+   "filingDate": "2025-08-06",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312525174076/d87769d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(the Company) entered into an underwriting agreement (the Underwriting Agreement) with Citigroup Global Markets Inc., Morgan Stanley & Co.",
+      "Underwriting Agreement, dated August 4, 2025, among the Company and Citigroup Global Markets Inc., Morgan Stanley & Co."
+     ]
+    },
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "(the Company) entered into an underwriting agreement (the Underwriting Agreement) with Citigroup Global Markets Inc., Morgan Stanley & Co.",
+      "Underwriting Agreement, dated August 4, 2025, among the Company and Citigroup Global Markets Inc., Morgan Stanley & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-118430",
+   "filingDate": "2025-05-13",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312525118430/d916638d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "Morgan Securities LLC and Wells Fargo Securities, LLC, as Representatives for the underwriters named in the Underwriting Agreement, for the sale of $1,000,000,000 aggregate principal amount of the Company\u2019s 2025 Series C 4.60% Senior Notes due 2028 (Series C Senior Notes).",
+      "Morgan Securities LLC and Wells Fargo Securities, LLC, as Representatives for the underwriters named in the Underwriting Agreement.*"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-076871",
+   "filingDate": "2025-04-09",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312525076871/d933759d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "$7,000,000,000 Sixth Amended and Restated Revolving Credit Agreement, dated as of April 8, 2025, among Dominion Energy, Inc., Virginia Electric and Power Company, Dominion Energy South Carolina, Inc., JPMorgan Chase Bank, N.A., as Administrative Agent, Mizuho Bank, LTD., Bank of America, N.A., The Bank of Nova Scotia and Wells Fargo Bank, N.A., as Syndication Agents, JPMorgan Chase Bank, N.A., Mizuho Bank, LTD., BOFA Securities, Inc., The Bank of Nova Scotia and Wells Fargo Securities, LLC, as Joint Lead Arrangers and Joint Bookrunners and the other agents and lenders party thereto (filed herewith)."
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "(DESC), entered into a $7,000,000,000 Sixth Amended and Restated Revolving Credit Agreement (the Core Credit Facility) with JPMorgan Chase Bank, N.A.",
+      "(JPMorgan), as Administrative Agent, Mizuho Bank, LTD.",
+      "$7,000,000,000 Sixth Amended and Restated Revolving Credit Agreement, dated as of April 8, 2025, among Dominion Energy, Inc., Virginia Electric and Power Company, Dominion Energy South Carolina, Inc., JPMorgan Chase Bank, N.A., as Administrative Agent, Mizuho Bank, LTD., Bank of America, N.A., The Bank of Nova Scotia and Wells Fargo Bank, N.A., as Syndication Agents, JPMorgan Chase Bank, N.A., Mizuho Bank, LTD., BOFA Securities, Inc., The Bank of Nova Scotia and Wells Fargo Securities, LLC, as Joint Lead Arrangers and Joint Bookrunners and the other agents and lenders party thereto (filed herewith)."
+     ]
+    },
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "(JPMorgan), as Administrative Agent, Mizuho Bank, LTD.",
+      "$7,000,000,000 Sixth Amended and Restated Revolving Credit Agreement, dated as of April 8, 2025, among Dominion Energy, Inc., Virginia Electric and Power Company, Dominion Energy South Carolina, Inc., JPMorgan Chase Bank, N.A., as Administrative Agent, Mizuho Bank, LTD., Bank of America, N.A., The Bank of Nova Scotia and Wells Fargo Bank, N.A., as Syndication Agents, JPMorgan Chase Bank, N.A., Mizuho Bank, LTD., BOFA Securities, Inc., The Bank of Nova Scotia and Wells Fargo Securities, LLC, as Joint Lead Arrangers and Joint Bookrunners and the other agents and lenders party thereto (filed herewith)."
+     ]
+    },
+    {
+     "counterparty": "SMFG",
+     "sentences": [
+      "Also on April 8, 2025, Dominion Energy entered into an amendment to its existing Sustainability Revolving Credit Agreement (the Amendment, and, together with the Core Credit Facility, the Credit Facilities), dated as of June 9, 2021 with Sumitomo Mitsui Banking Corporation (SMBC), as Administrative Agent and Sustainability Coordinator, SMBC, The Bank of Nova Scotia and The Toronto-Dominion Bank, New York Branch, as Joint Lead Arrangers and Joint Bookrunners, and the other lenders named therein.",
+      "Third Amendment, dated as of April 8, 2025, to the Sustainability Revolving Credit Agreement, dated as of June 9, 2021, among Dominion Energy, Inc., Sumitomo Mitsui Banking Corporation, as Administrative Agent and Sustainability Coordinator, Sumitomo Mitsui Banking Corporation, The Bank of Nova Scotia and The Toronto-Dominion Bank, New York Branch, as Joint Lead Arrangers and Joint Bookrunners, and the other lenders named therein (filed herewith)."
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "$7,000,000,000 Sixth Amended and Restated Revolving Credit Agreement, dated as of April 8, 2025, among Dominion Energy, Inc., Virginia Electric and Power Company, Dominion Energy South Carolina, Inc., JPMorgan Chase Bank, N.A., as Administrative Agent, Mizuho Bank, LTD., Bank of America, N.A., The Bank of Nova Scotia and Wells Fargo Bank, N.A., as Syndication Agents, JPMorgan Chase Bank, N.A., Mizuho Bank, LTD., BOFA Securities, Inc., The Bank of Nova Scotia and Wells Fargo Securities, LLC, as Joint Lead Arrangers and Joint Bookrunners and the other agents and lenders party thereto (filed herewith)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-051568",
+   "filingDate": "2025-03-11",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312525051568/d933177d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "(the Company) entered into an underwriting agreement (the Underwriting Agreement) with MUFG Securities Americas Inc., Scotia Capital (USA) Inc., SMBC Nikko Securities America, Inc., Truist Securities, Inc. and Wells Fargo Securities, LLC , as Representatives for the underwriters named in the Underwriting Agreement, for the sale of (i) $800,000,000 aggregate principal amount of the Company\u2019s 2025 Series A 5.00% Senior Notes due 2030 (Series A Senior Notes) and (ii) $700,000,000 aggregate principal amount of the Company\u2019s 2025 Series B 5.45% Senior Notes due 2035 (Series B Senior Notes).",
+      "Underwriting Agreement, dated March 6, 2025, among the Company and MUFG Securities Americas Inc., Scotia Capital (USA) Inc., SMBC Nikko Securities America, Inc., Truist Securities, Inc. and Wells Fargo Securities, LLC, as Representatives for the underwriters named in the Underwriting Agreement.*"
+     ]
+    },
+    {
+     "counterparty": "SMFG",
+     "sentences": [
+      "(the Company) entered into an underwriting agreement (the Underwriting Agreement) with MUFG Securities Americas Inc., Scotia Capital (USA) Inc., SMBC Nikko Securities America, Inc., Truist Securities, Inc. and Wells Fargo Securities, LLC , as Representatives for the underwriters named in the Underwriting Agreement, for the sale of (i) $800,000,000 aggregate principal amount of the Company\u2019s 2025 Series A 5.00% Senior Notes due 2030 (Series A Senior Notes) and (ii) $700,000,000 aggregate principal amount of the Company\u2019s 2025 Series B 5.45% Senior Notes due 2035 (Series B Senior Notes).",
+      "Underwriting Agreement, dated March 6, 2025, among the Company and MUFG Securities Americas Inc., Scotia Capital (USA) Inc., SMBC Nikko Securities America, Inc., Truist Securities, Inc. and Wells Fargo Securities, LLC, as Representatives for the underwriters named in the Underwriting Agreement.*"
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "(the Company) entered into an underwriting agreement (the Underwriting Agreement) with MUFG Securities Americas Inc., Scotia Capital (USA) Inc., SMBC Nikko Securities America, Inc., Truist Securities, Inc. and Wells Fargo Securities, LLC , as Representatives for the underwriters named in the Underwriting Agreement, for the sale of (i) $800,000,000 aggregate principal amount of the Company\u2019s 2025 Series A 5.00% Senior Notes due 2030 (Series A Senior Notes) and (ii) $700,000,000 aggregate principal amount of the Company\u2019s 2025 Series B 5.45% Senior Notes due 2035 (Series B Senior Notes).",
+      "Underwriting Agreement, dated March 6, 2025, among the Company and MUFG Securities Americas Inc., Scotia Capital (USA) Inc., SMBC Nikko Securities America, Inc., Truist Securities, Inc. and Wells Fargo Securities, LLC, as Representatives for the underwriters named in the Underwriting Agreement.*"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-260494",
+   "filingDate": "2024-11-18",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312524260494/d649938d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "(the Company) entered into an underwriting agreement (the Underwriting Agreement) with BofA Securities, Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated November 14, 2024, among the Company and BofA Securities, Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "LLC and Wells Fargo Securities, LLC, as Representatives for the underwriters named in the Underwriting Agreement, for the sale of $1,250,000,000 aggregate principal amount of the Company\u2019s 2024 Series C Enhanced Junior Subordinated Notes due 2055 (the Series C EJSNs).",
+      "LLC and Wells Fargo Securities, LLC, as Representatives for the underwriters named in the Underwriting Agreement.*"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-157379",
+   "filingDate": "2024-06-07",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312524157379/d806801d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "SMFG",
+     "sentences": [
+      "On June 7, 2024, Dominion Energy, Inc. entered into an amendment to its existing Sustainability Revolving Credit Agreement (the Credit Agreement), dated as of June 9, 2021, with Sumitomo Mitsui Banking Corporation, as Administrative Agent, and the other agents and lenders party thereto.",
+      "Second Amendment, dated as of June 7, 2024, to the Sustainability Revolving Credit Agreement, dated as of June 9, 2021, among Dominion Energy, Inc., Sumitomo Mitsui Banking Corporation, as Administrative Agent and Sustainability Coordinator, Sumitomo Mitsui Banking Corporation, The Bank of Nova Scotia and The Toronto-Dominion Bank, New York Branch, as Joint Lead Arrangers and Joint Bookrunners, and the other lenders named therein (filed herewith)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-153033",
+   "filingDate": "2024-06-03",
+   "items": "1.01,2.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312524153033/d838122d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "(Dominion Energy), Virginia Electric and Power Company, Dominion Energy South Carolina, Inc. and Questar Gas Company (Questar Gas) entered into an amendment to their existing Fifth Amended and Restated Revolving Credit Agreement, dated as of June 9, 2021, with JPMorgan Chase Bank, N.A., as Administrative Agent, and the other agents and lenders party thereto.",
+      "Second Amendment, dated as of May 30, 2024, to the Fifth Amended and Restated Revolving Credit Agreement, dated as of June 9, 2021, among Dominion Energy, Inc., Virginia Electric and Power Company, Questar Gas Company, Dominion Energy South Carolina, Inc., JPMorgan Chase Bank, N.A., as Administrative Agent, and the other agents and lenders party thereto (filed herewith)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-142333",
+   "filingDate": "2024-05-20",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312524142333/d783716d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "(the Company) entered into an underwriting agreement (the Underwriting Agreement) with Barclays Capital Inc., J.P.",
+      "Underwriting Agreement, dated May 6, 2024, among the Company and Barclays Capital Inc., J.P."
+     ]
+    },
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "Morgan Securities LLC and Mizuho Securities USA LLC, as Representatives for the underwriters named in the Underwriting Agreement, for the sale of $1,000,000,000 aggregate principal amount of the Company\u2019s 2024 Series A Enhanced Junior Subordinated Notes due 2055 (the Series A EJSNs) and $1,000,000,000 aggregate principal amount of the Company\u2019s 2024 Series B Enhanced Junior Subordinated Notes due 2054 (the Series B EJSNs).",
+      "Morgan Securities LLC and Mizuho Securities USA LLC, as Representatives for the underwriters named in the Underwriting Agreement.*"
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526063120/d-20251231.htm"
+}

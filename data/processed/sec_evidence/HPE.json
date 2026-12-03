@@ -1,0 +1,348 @@
+{
+ "id": "HPE",
+ "name": "Hewlett Packard Enterprise",
+ "cik": 1645590,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001645590-25-000130",
+  "filingDate": "2025-12-18",
+  "reportDate": "2025-10-31",
+  "primaryDocument": "hpe-20251031.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 75906000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001645590-25-000130",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "equity": {
+   "value": 24688000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001645590-25-000130",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "revenue": {
+   "value": 34296000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001645590-25-000130",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": -437000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001645590-25-000130",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "cash": {
+   "value": 5773000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001645590-25-000130",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 21748000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001645590-25-000130",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "current_debt": {
+   "value": 3796000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001645590-25-000130",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "inventory": {
+   "value": 6352000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001645590-25-000130",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "receivables": {
+   "value": 5290000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001645590-25-000130",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  },
+  "current_liabilities": {
+   "value": 24643000000.0,
+   "end": "2025-10-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001645590-25-000130",
+   "form": "10-K",
+   "filed": "2025-12-18"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.1,
+   "end": "2025-10-31",
+   "customer": "hpe:CustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.14,
+   "end": "2024-10-31",
+   "customer": "hpe:CustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2024-10-31",
+   "customer": "hpe:CustomerTwoMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2023-10-31",
+   "customer": "hpe:CustomerOneMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AMD",
+   "sentences": [
+    "In some instances, our single-source suppliers (e.g., Intel and AMD as suppliers of certain x86 processors Broadcom and others for industry standard Application-Specific Standard Product, or NVIDIA for Graphics Processing Units) are also the single-source suppliers for the entire market; disruptions with these suppliers would result in industry-wide dislocations and therefore would not disproportionately disadvantage us relative to our competitors."
+   ]
+  },
+  {
+   "counterparty": "AVGO",
+   "sentences": [
+    "In some instances, our single-source suppliers (e.g., Intel and AMD as suppliers of certain x86 processors Broadcom and others for industry standard Application-Specific Standard Product, or NVIDIA for Graphics Processing Units) are also the single-source suppliers for the entire market; disruptions with these suppliers would result in industry-wide dislocations and therefore would not disproportionately disadvantage us relative to our competitors."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Five-Year Credit Agreement, dated as of September 12, 2024, among Hewlett Packard Enterprise Company, the Borrowing Subsidiaries from time to time party thereto, the Lenders party thereto, JPMorgan Chase Bank, N.A., as Administrative Processing Agent and Co-Administrative Agent, and Citibank, N.A., as Co-Administrative Agent.",
+    "Three-Year Term Loan Credit Agreement, dated as of September 12, 2024, among Hewlett Packard Enterprise Company, the Lenders party thereto, JPMorgan Chase Bank, N.A., as Administrative Processing Agent and Co-Administrative Agent, and Citibank, N.A., as Co-Administrative Agent.",
+    "First Amendment to the Three-Year Term Loan Credit Agreement, dated as of November 21, 2025, among Hewlett Packard Enterprise Company, the Lenders party thereto, JPMorgan Chase Bank, N.A., as Administrative Processing Agent and Co-Administrative Agent, and Citibank, N.A., as Co-Administrative Agent.\u2021"
+   ]
+  },
+  {
+   "counterparty": "INTC",
+   "sentences": [
+    "In some instances, our single-source suppliers (e.g., Intel and AMD as suppliers of certain x86 processors Broadcom and others for industry standard Application-Specific Standard Product, or NVIDIA for Graphics Processing Units) are also the single-source suppliers for the entire market; disruptions with these suppliers would result in industry-wide dislocations and therefore would not disproportionately disadvantage us relative to our competitors."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Five-Year Credit Agreement, dated as of September 12, 2024, among Hewlett Packard Enterprise Company, the Borrowing Subsidiaries from time to time party thereto, the Lenders party thereto, JPMorgan Chase Bank, N.A., as Administrative Processing Agent and Co-Administrative Agent, and Citibank, N.A., as Co-Administrative Agent.",
+    "Three-Year Term Loan Credit Agreement, dated as of September 12, 2024, among Hewlett Packard Enterprise Company, the Lenders party thereto, JPMorgan Chase Bank, N.A., as Administrative Processing Agent and Co-Administrative Agent, and Citibank, N.A., as Co-Administrative Agent.",
+    "First Amendment to the Three-Year Term Loan Credit Agreement, dated as of November 21, 2025, among Hewlett Packard Enterprise Company, the Lenders party thereto, JPMorgan Chase Bank, N.A., as Administrative Processing Agent and Co-Administrative Agent, and Citibank, N.A., as Co-Administrative Agent.\u2021"
+   ]
+  },
+  {
+   "counterparty": "NVDA",
+   "sentences": [
+    "In some instances, our single-source suppliers (e.g., Intel and AMD as suppliers of certain x86 processors Broadcom and others for industry standard Application-Specific Standard Product, or NVIDIA for Graphics Processing Units) are also the single-source suppliers for the entire market; disruptions with these suppliers would result in industry-wide dislocations and therefore would not disproportionately disadvantage us relative to our competitors.",
+    "In the AI space, we have invested in building turn-key integrated systems co-engineered with Nvidia that integrate HPE AI hardware and software technologies with Nvidia technologies to radically increase time to value of generative AI (\u201cGenAI\u201d) capabilities optimized for inferencing, retrieval augmented generation, and model fine-tuning."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "The Company had one distributor which represented approximately 10% of the Company's total net revenue in fiscal 2025, primarily within the Server and Networking segments.",
+  "As of October 31, 2025, one distributor accounted for 10% of the Company's accounts receivable balance and no single customer accounted for more than 10% of the Company\u2019s financing receivables.",
+  "As of October 31, 2024, no single customer accounted for more than 10% of the Company's receivable from trade customers and financing receivables.",
+  "The Company had one distributor which represented approximately 10% of the Company's total net revenue in fiscal 2025, primarily within the Server and Networking segments.",
+  "The Company had two distributors which represented approximately 14% and 11% of the Company's total net revenue in fiscal 2024, primarily within the Networking and Server segments.",
+  "The Company had one customer, which is a distributor, that represented 11% of the Company's total net revenue in fiscal 2023, primarily within the Networking and Server segments."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001645590-26-000092",
+   "filingDate": "2026-11-18",
+   "items": "1.01,5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000092/hpe-20261118.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "Nason, former Global Chair of Investment Banking at JPMorgan Chase Bank, NA, a global financial services firm, to serve as a director of the Company."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-26-010222",
+   "filingDate": "2026-03-18",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000114036126010222/ef20068126_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "aggregate principal amount of the Company\u2019s 5.250% Notes due 2033 (collectively, the \u201cNotes\u201d) pursuant to an underwriting agreement dated March 16, 2026 (the \u201cUnderwriting Agreement\u201d) among the Company and Barclays Capital Inc., BofA Securities,",
+      "Underwriting Agreement, dated March 16, 2026, by and among Hewlett Packard Enterprise Company and Barclays Capital Inc., BofA Securities, Inc., SG Americas"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-25-034564",
+   "filingDate": "2025-09-10",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000114036125034564/ny20055172x4_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "4.400% Notes due 2030 (collectively, the \u201cNotes\u201d) pursuant to an underwriting agreement dated September 8, 2025 (the \u201cUnderwriting Agreement\u201d) among the Company and Citigroup Global Markets Inc., Deutsche Bank Securities Inc., HSBC Securities (USA)",
+      "Underwriting Agreement, dated September 8, 2025, by and among Hewlett Packard Enterprise Company and Citigroup Global Markets Inc., Deutsche Bank Securities Inc., HSBC Securities (USA) Inc. and NatWest Markets"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-24-042054",
+   "filingDate": "2024-09-26",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000114036124042054/ny20035638x11_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(\u201cJPMorgan\u201d), as co-administrative agent and administrative processing agent, and Citibank, N.A.",
+      "(\u201cCitibank\u201d), as co-administrative agent, and the lenders party thereto, (b) 364-day delayed draw term loan credit",
+      "agreement, dated as of September 12, 2024, among the Company, JPMorgan, as co-administrative agent and administrative processing agent, Citibank, as co-administrative agent, and the lenders party thereto and (c) three-year delayed draw term loan",
+      "credit agreement, dated as of September 12, 2024, among the Company, JPMorgan, as co-administrative agent and administrative processing agent, Citibank, as co-administrative agent, and the lenders party thereto, and senior in right of payment to"
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "(\u201cJPMorgan\u201d), as co-administrative agent and administrative processing agent, and Citibank, N.A.",
+      "agreement, dated as of September 12, 2024, among the Company, JPMorgan, as co-administrative agent and administrative processing agent, Citibank, as co-administrative agent, and the lenders party thereto and (c) three-year delayed draw term loan",
+      "credit agreement, dated as of September 12, 2024, among the Company, JPMorgan, as co-administrative agent and administrative processing agent, Citibank, as co-administrative agent, and the lenders party thereto, and senior in right of payment to"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-24-041069",
+   "filingDate": "2024-09-13",
+   "items": "1.01,3.03,5.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000114036124041069/ef20035817_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Agreement\u201d) with Citigroup Global Markets Inc., J.P.",
+      "On September 12, 2024, the Company entered into an underwriting agreement (the \u201cNotes Underwriting Agreement\u201d) with Citigroup Global Markets Inc.,",
+      "(\u201cJPMorgan\u201d), as co-administrative agent and administrative processing agent, and Citibank, N.A.",
+      "(\u201cCitibank\u201d), as co-administrative agent, and the lenders party thereto, (b) 364-day delayed draw"
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "(\u201cJPMorgan\u201d), as co-administrative agent and administrative processing agent, and Citibank, N.A.",
+      "term loan credit agreement, dated as of September 12, 2024, among the Company, JPMorgan, as co-administrative agent and administrative processing agent, Citibank, as co-administrative agent, and the lenders party thereto and (c) three-year delayed",
+      "draw term loan credit agreement, dated as of September 12, 2024, among the Company, JPMorgan, as co-administrative agent and administrative processing agent, Citibank, as co-administrative agent, and the lenders party thereto, and senior in right"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-24-040886",
+   "filingDate": "2024-09-12",
+   "items": "1.01,1.02,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000114036124040886/ef20035770_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(\u201cCitibank\u201d), as co-administrative agent, providing for a senior, unsecured revolving credit facility with aggregate lending commitments of $5,250,000,000, comprised of (i) $4,750,000,000 of commitments",
+      "On September 12, 2024, HPE entered into a delayed-draw term loan credit agreement (the \u201c364-Day Credit Agreement\u201d) with the lenders named therein, JPMorgan, as co-administrative agent and administrative processing agent, and Citibank, as co-administrative agent, with aggregate lending commitments of $8,988,140,158 for senior, unsecured",
+      "On September 12, 2024, HPE entered into a delayed-draw term loan credit facility (the \u201cThree-Year Credit Agreement\u201d), with the lenders named therein, JPMorgan, as co-administrative agent and administrative processing agent, and Citibank, as co-administrative agent, with aggregate lending commitments of $3 billion for senior, unsecured",
+      "co-administrative agent, and Citibank, as co-administrative agent, as amended or supplemented from time to time."
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "(\u201cJPMorgan\u201d), as co-administrative agent and administrative",
+      "On September 12, 2024, HPE entered into a delayed-draw term loan credit agreement (the \u201c364-Day Credit Agreement\u201d) with the lenders named therein, JPMorgan, as co-administrative agent and administrative processing agent, and Citibank, as co-administrative agent, with aggregate lending commitments of $8,988,140,158 for senior, unsecured",
+      "On September 12, 2024, HPE entered into a delayed-draw term loan credit facility (the \u201cThree-Year Credit Agreement\u201d), with the lenders named therein, JPMorgan, as co-administrative agent and administrative processing agent, and Citibank, as co-administrative agent, with aggregate lending commitments of $3 billion for senior, unsecured",
+      "as of December 10, 2021, as amended by the Amendment Agreement, dated as of June 18, 2024, among HPE, the borrowing subsidiaries from time to time party thereto, the lenders party thereto, JPMorgan, as administrative processing agent and"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-24-001613",
+   "filingDate": "2024-01-10",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000114036124001613/ny20018436x1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Agreement, HPE obtained a commitment from Citigroup Global Markets Inc., JPMorgan Chase Bank, N.A. and Mizuho Bank, Ltd. for a $14 billion senior unsecured delayed draw term loan facility, comprised of an $11 billion 364-day tranche and a $3"
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "Agreement, HPE obtained a commitment from Citigroup Global Markets Inc., JPMorgan Chase Bank, N.A. and Mizuho Bank, Ltd. for a $14 billion senior unsecured delayed draw term loan facility, comprised of an $11 billion 364-day tranche and a $3"
+     ]
+    },
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "Agreement, HPE obtained a commitment from Citigroup Global Markets Inc., JPMorgan Chase Bank, N.A. and Mizuho Bank, Ltd. for a $14 billion senior unsecured delayed draw term loan facility, comprised of an $11 billion 364-day tranche and a $3"
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm"
+}

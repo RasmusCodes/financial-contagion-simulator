@@ -1,0 +1,166 @@
+{
+ "schema": "fcsim.experiment-result/1",
+ "experiment_id": "FCS-S1-gai-kapadia-window",
+ "title": "The contagion window: analytic vs simulated",
+ "kind": "synthetic",
+ "question": "For which average degrees can one bank's default trigger a system-wide cascade, and does the generating-function result match simulation?",
+ "preregistered": false,
+ "verdict": "analytic and Monte Carlo agree inside the window; rare total collapses beyond it",
+ "created_at_utc": "2026-11-29T16:23:10Z",
+ "model_version": "fcsim-engine-1.0",
+ "package_version": "1.0.0",
+ "code": {
+  "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+  "dirty": true
+ },
+ "data": [],
+ "params": {
+  "n": 1000,
+  "trials": 300,
+  "interbank_share": 0.2,
+  "capital_ratio": 0.04
+ },
+ "seed": 0,
+ "tables": [
+  "window.csv"
+ ],
+ "result": {
+  "rows": [
+   {
+    "z": 0.5,
+    "branching": 0.4999139421850221,
+    "p_global_analytic": 0.0,
+    "vulnerable_share": 0.39345517535004426,
+    "p_global_mc": 0.0,
+    "p_global_mc_se": 0.0,
+    "extent_given_global": 0.0,
+    "mean_size": 0.001956666666666667
+   },
+   {
+    "z": 1.0,
+    "branching": 0.9963401531726563,
+    "p_global_analytic": 0.0,
+    "vulnerable_share": 0.6315263740109759,
+    "p_global_mc": 0.12666666666666668,
+    "p_global_mc_se": 0.019202623277582175,
+    "extent_given_global": 0.12331578947368421,
+    "mean_size": 0.020370000000000003
+   },
+   {
+    "z": 1.5,
+    "branching": 1.472136095666789,
+    "p_global_analytic": 0.5642089100837371,
+    "vulnerable_share": 0.7724138590763224,
+    "p_global_mc": 0.5133333333333333,
+    "p_global_mc_se": 0.02885724762933466,
+    "extent_given_global": 0.5794415584415584,
+    "mean_size": 0.2985966666666667
+   },
+   {
+    "z": 2.0,
+    "branching": 1.8946939653125776,
+    "p_global_analytic": 0.7655373577758385,
+    "vulnerable_share": 0.8481011082827729,
+    "p_global_mc": 0.7966666666666666,
+    "p_global_mc_se": 0.02323710315342605,
+    "extent_given_global": 0.7983305439330544,
+    "mean_size": 0.63636
+   },
+   {
+    "z": 3.0,
+    "branching": 2.445789733571317,
+    "p_global_analytic": 0.8852716809587999,
+    "vulnerable_share": 0.8662949896008328,
+    "p_global_mc": 0.89,
+    "p_global_mc_se": 0.018064698539785637,
+    "extent_given_global": 0.9403220973782772,
+    "mean_size": 0.8370200000000001
+   },
+   {
+    "z": 4.0,
+    "branching": 2.515347740719494,
+    "p_global_analytic": 0.8946340480418863,
+    "vulnerable_share": 0.766814748141671,
+    "p_global_mc": 0.8833333333333333,
+    "p_global_mc_se": 0.018534252575124754,
+    "extent_given_global": 0.9806150943396227,
+    "mean_size": 0.8663766666666667
+   },
+   {
+    "z": 5.0,
+    "branching": 2.2024664253260626,
+    "p_global_analytic": 0.8442332038371076,
+    "vulnerable_share": 0.6092227078339778,
+    "p_global_mc": 0.85,
+    "p_global_mc_se": 0.020615528128088305,
+    "extent_given_global": 0.9928745098039213,
+    "mean_size": 0.8441633333333333
+   },
+   {
+    "z": 6.0,
+    "branching": 1.7103390018997877,
+    "p_global_analytic": 0.6957898399001408,
+    "vulnerable_share": 0.443200889187945,
+    "p_global_mc": 0.72,
+    "p_global_mc_se": 0.02592296279363144,
+    "extent_given_global": 0.9975462962962962,
+    "mean_size": 0.7187266666666666
+   },
+   {
+    "z": 7.0,
+    "branching": 1.2109412551744996,
+    "p_global_analytic": 0.3268829792772724,
+    "vulnerable_share": 0.2997963942088065,
+    "p_global_mc": 0.44,
+    "p_global_mc_se": 0.028658913680272905,
+    "extent_given_global": 0.9991060606060604,
+    "mean_size": 0.4410033333333333
+   },
+   {
+    "z": 8.0,
+    "branching": 0.7970592038963694,
+    "p_global_analytic": 0.0,
+    "vulnerable_share": 0.19090059945172305,
+    "p_global_mc": 0.11333333333333333,
+    "p_global_mc_se": 0.018301993415007094,
+    "extent_given_global": 0.9998823529411766,
+    "mean_size": 0.11565666666666666
+   },
+   {
+    "z": 9.0,
+    "branching": 0.4946727734559443,
+    "p_global_analytic": 0.0,
+    "vulnerable_share": 0.11556711103697108,
+    "p_global_mc": 0.0033333333333333335,
+    "p_global_mc_se": 0.003327773140415986,
+    "extent_given_global": 1.0,
+    "mean_size": 0.0054499999999999965
+   },
+   {
+    "z": 10.0,
+    "branching": 0.2925268807696106,
+    "p_global_analytic": 0.0,
+    "vulnerable_share": 0.06704056294926926,
+    "p_global_mc": 0.0,
+    "p_global_mc_se": 0.0,
+    "extent_given_global": 0.0,
+    "mean_size": 0.0013900000000000002
+   },
+   {
+    "z": 12.0,
+    "branching": 0.09120468817280392,
+    "p_global_analytic": 0.0,
+    "vulnerable_share": 0.020334885204575038,
+    "p_global_mc": 0.0,
+    "p_global_mc_se": 0.0,
+    "extent_given_global": 0.0,
+    "mean_size": 0.0010966666666666668
+   }
+  ],
+  "headline_metrics": {
+   "max_abs_gap_inside_window": 0.11311702072272761,
+   "window_low": 1.5,
+   "window_high": 7.0
+  }
+ }
+}

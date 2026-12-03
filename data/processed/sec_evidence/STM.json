@@ -1,0 +1,205 @@
+{
+ "id": "STM",
+ "name": "STMicroelectronics",
+ "cik": 932787,
+ "annual": {
+  "form": "20-F",
+  "accession": "0000932787-26-000009",
+  "filingDate": "2026-02-26",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "stm-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 24800000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000932787-26-000009",
+   "form": "20-F",
+   "filed": "2026-02-26"
+  },
+  "equity": {
+   "value": 17828000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000932787-26-000009",
+   "form": "20-F",
+   "filed": "2026-02-26"
+  },
+  "revenue": {
+   "value": 11800000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0000932787-26-000009",
+   "form": "20-F",
+   "filed": "2026-02-26"
+  },
+  "cost_of_revenue": {
+   "value": 7801000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000932787-26-000009",
+   "form": "20-F",
+   "filed": "2026-02-26"
+  },
+  "operating_income": {
+   "value": 175000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000932787-26-000009",
+   "form": "20-F",
+   "filed": "2026-02-26"
+  },
+  "cash": {
+   "value": 2837000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000932787-26-000009",
+   "form": "20-F",
+   "filed": "2026-02-26"
+  },
+  "short_term_investments": {
+   "value": 67000000.0,
+   "end": "2010-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000950123-11-022652",
+   "form": "20-F",
+   "filed": "2011-03-07"
+  },
+  "long_term_debt": {
+   "value": 1835000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000932787-26-000009",
+   "form": "20-F",
+   "filed": "2026-02-26"
+  },
+  "current_debt": {
+   "value": 298000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000932787-26-000009",
+   "form": "20-F",
+   "filed": "2026-02-26"
+  },
+  "inventory": {
+   "value": 3136000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000932787-26-000009",
+   "form": "20-F",
+   "filed": "2026-02-26"
+  },
+  "receivables": {
+   "value": 1745000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000932787-26-000009",
+   "form": "20-F",
+   "filed": "2026-02-26"
+  },
+  "current_liabilities": {
+   "value": 3351000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000932787-26-000009",
+   "form": "20-F",
+   "filed": "2026-02-26"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.177,
+   "end": "2025-12-31",
+   "customer": "stm:AppleMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.145,
+   "end": "2024-12-31",
+   "customer": "stm:AppleMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12300000000000001,
+   "end": "2023-12-31",
+   "customer": "stm:AppleMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AAPL",
+   "sentences": [
+    "In 2025 our largest customer, Apple, accounted for 17.7% of our total revenues.",
+    "Our major customers include (in alphabetical order) Apple, Bosch, Continental, Denso, HP, Mobileye, Samsung, SpaceX, Tesla and Vitesco.",
+    "In 2025, 2024 and 2023, our largest customer, Apple, accounted for 17.7%, 14.5% and 12.3% of our net revenues, respectively, reported within our four reportable segments.",
+    "In 2025, 2024 and 2023, the Company\u2019s largest customer, Apple, represented 17.7%, 14.5% and 12.3% of consolidated net revenues, respectively, reported in the AM&S, P&D, EMP and RFOC segments."
+   ]
+  },
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "The warrants will vest in tranches over the term of the agreement, with vesting substantially tied to payments for ST products and services purchased by AWS and its affiliates.",
+    "Warrant to Purchase Ordinary Shares, dated February 6, 2026, issued to Amazon.com, Inc.\" and Note 29 to our Consolidated Financial Statements.",
+    "Warrant to Purchase Ordinary Shares, dated February 6, 2026, issued to Amazon.com, Inc.",
+    "The warrants will vest in tranches over the term of the agreement, with vesting substantially tied to payments for the Company's products and services purchased by AWS and its affiliates."
+   ]
+  },
+  {
+   "counterparty": "FSLR",
+   "sentences": [
+    "Gomez served as managing director for First Solar, a leading manufacturer of photovoltaic solar modules and systems in Vietnam."
+   ]
+  },
+  {
+   "counterparty": "GFS",
+   "sentences": [
+    "(4) The joint 300mm semiconductor manufacturing facility with GlobalFoundries Inc in Crolles, France, which has received European Commission approval, has a projected cost of \u20ac7.5 billion of capital expenditure, maintenance and ancillary costs and will benefit from financial support of up to roughly \u20ac2.9 billion from the State of France in line with the European Chips Act."
+   ]
+  },
+  {
+   "counterparty": "INTC",
+   "sentences": [
+    "In 2008-2010, he served as vice president and supply chain general manager at ST\u2019s memory joint venture with Intel."
+   ]
+  },
+  {
+   "counterparty": "SAMSUNG",
+   "sentences": [
+    "Our major customers include (in alphabetical order) Apple, Bosch, Continental, Denso, HP, Mobileye, Samsung, SpaceX, Tesla and Vitesco."
+   ]
+  },
+  {
+   "counterparty": "TSLA",
+   "sentences": [
+    "Our major customers include (in alphabetical order) Apple, Bosch, Continental, Denso, HP, Mobileye, Samsung, SpaceX, Tesla and Vitesco."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "In 2025 our largest customer, Apple, accounted for 17.7% of our total revenues.",
+  "As of December 31, 2025 and 2024, no individual customer represented more than 10% of trade accounts receivable, net."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/stm-20251231.htm"
+}

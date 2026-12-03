@@ -1,0 +1,183 @@
+{
+ "id": "KKR",
+ "name": "KKR",
+ "cik": 1404912,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001404912-26-000007",
+  "filingDate": "2026-02-27",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "kkr-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 410144072000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001404912-26-000007",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "equity": {
+   "value": 30902561000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001404912-26-000007",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "revenue": {
+   "value": 19464307000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001404912-26-000007",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "cost_of_revenue": null,
+  "operating_income": null,
+  "cash": {
+   "value": 5363009000.0,
+   "end": "2020-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001404912-21-000008",
+   "form": "10-K",
+   "filed": "2021-02-19"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 36914472000.0,
+   "end": "2021-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001404912-22-000004",
+   "form": "10-K",
+   "filed": "2022-02-28"
+  },
+  "current_debt": null,
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": null
+ },
+ "concentrations": [
+  {
+   "value": 1.0,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AmericasMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "GS",
+   "sentences": [
+    "Atlantic entered into a tax benefit payment agreement with Goldman Sachs."
+   ]
+  },
+  {
+   "counterparty": "MFG",
+   "sentences": [
+    "Revolving Credit Facility\u201d) with Mizuho Bank, Ltd., as administrative agent, and one or more lenders party thereto."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "agreement (the \u201cGA OpCo Credit Agreement\u201d) with Wells Fargo Bank, N.A., as administrative agent (the \u201cGA Administrative"
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001140361-26-001496",
+   "filingDate": "2026-01-16",
+   "items": "1.01,2.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036126001496/ef20063177_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "insurance company subsidiaries of the Guarantors (such insurance company subsidiaries, the \u201cBorrowers\u201d, and together with the Guarantors, the \u201cCredit Parties\u201d) entered into a Credit Agreement (the \u201cCredit Agreement\u201d) with Wells Fargo Bank, N.A., as"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-25-029619",
+   "filingDate": "2025-08-07",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036125029619/ef20053450_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "\u201cUnderwriting Agreement\u201d) with Morgan Stanley & Co.",
+      "Underwriting Agreement dated as of August 4, 2025 among the Issuer, the Guarantor and Morgan Stanley & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-25-020362",
+   "filingDate": "2025-05-23",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036125020362/ny20042796x5_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "(the \u201cGuarantor\u201d), entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Wells Fargo Securities, LLC, BofA Securities, Inc., J.P.",
+      "Underwriting Agreement, dated May 20, 2025, among the Issuer, the Guarantor, Wells Fargo Securities, LLC, BofA Securities, Inc., J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-25-007608",
+   "filingDate": "2025-03-07",
+   "items": "3.03,5.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036125007608/ny20042797x5_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "On March 4, 2025, the Company entered into an underwriting agreement with Morgan Stanley & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001140361-24-019141",
+   "filingDate": "2024-04-10",
+   "items": "1.01,1.02,2.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036124019141/ef20026589_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "(together with its subsidiaries, \u201cKKR\u201d) replaced their existing 364-day revolving credit agreement with a new 364-day revolving credit agreement with a later maturity (the \u201c364-Day Agreement\u201d) with Mizuho Bank, Ltd., as administrative agent, and",
+      "The prior 364-day revolving credit agreement, dated as of April 7, 2023, between the Borrowers and Mizuho Bank, Ltd., as administrative agent, and the",
+      "On April 4, 2024, the Borrowers also entered into a fourth amended and restated 5-year revolving credit agreement (the \u201c5-Year Agreement\u201d) with Mizuho",
+      "The prior third amended and restated 5-year revolving credit agreement, dated as of March 20, 2020 (as amended), between the Borrowers, Mizuho Bank, Ltd., as"
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491226000007/kkr-20251231.htm"
+}

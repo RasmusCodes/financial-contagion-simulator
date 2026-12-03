@@ -1,0 +1,305 @@
+{
+ "id": "ARM",
+ "name": "Arm Holdings",
+ "cik": 1973239,
+ "annual": {
+  "form": "20-F",
+  "accession": "0001973239-26-000097",
+  "filingDate": "2026-05-26",
+  "reportDate": "2026-03-31",
+  "primaryDocument": "arm-20260331.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 10703000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001973239-26-000097",
+   "form": "20-F",
+   "filed": "2026-05-26"
+  },
+  "equity": {
+   "value": 8286000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001973239-26-000097",
+   "form": "20-F",
+   "filed": "2026-05-26"
+  },
+  "revenue": {
+   "value": 4920000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001973239-26-000097",
+   "form": "20-F",
+   "filed": "2026-05-26"
+  },
+  "cost_of_revenue": {
+   "value": 121000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001973239-26-000097",
+   "form": "20-F",
+   "filed": "2026-05-26"
+  },
+  "operating_income": {
+   "value": 900000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001973239-26-000097",
+   "form": "20-F",
+   "filed": "2026-05-26"
+  },
+  "cash": {
+   "value": 2751000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001973239-26-000097",
+   "form": "20-F",
+   "filed": "2026-05-26"
+  },
+  "short_term_investments": {
+   "value": 850000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001973239-26-000097",
+   "form": "20-F",
+   "filed": "2026-05-26"
+  },
+  "long_term_debt": null,
+  "current_debt": null,
+  "inventory": null,
+  "receivables": {
+   "value": 1300000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001973239-26-000097",
+   "form": "20-F",
+   "filed": "2026-05-26"
+  },
+  "current_liabilities": {
+   "value": 1040000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001973239-26-000097",
+   "form": "20-F",
+   "filed": "2026-05-26"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.42,
+   "end": "2026-03-31",
+   "customer": "arm:ThreeLargestCustomersMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.16,
+   "end": "2026-03-31",
+   "customer": "arm:LargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.14,
+   "end": "2026-03-31",
+   "customer": "arm:SecondLargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2026-03-31",
+   "customer": "arm:ThirdLargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.49,
+   "end": "2025-03-31",
+   "customer": "arm:FourCustomersMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.17,
+   "end": "2025-03-31",
+   "customer": "arm:LargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2025-03-31",
+   "customer": "arm:SecondLargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2025-03-31",
+   "customer": "arm:ThirdLargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.1,
+   "end": "2025-03-31",
+   "customer": "arm:FourthLargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.42,
+   "end": "2024-03-31",
+   "customer": "arm:ThreeLargestCustomersMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.21,
+   "end": "2024-03-31",
+   "customer": "arm:LargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2024-03-31",
+   "customer": "arm:SecondLargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.1,
+   "end": "2024-03-31",
+   "customer": "arm:ThirdLargestCustomerMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.22,
+   "end": "2026-03-31",
+   "customer": "arm:LargestCustomerMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2026-03-31",
+   "customer": "arm:SecondLargestCustomerMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2026-03-31",
+   "customer": "arm:ThirdLargestCustomerMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.1,
+   "end": "2026-03-31",
+   "customer": "arm:FourthLargestCustomerMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.26,
+   "end": "2025-03-31",
+   "customer": "arm:LargestCustomerMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.19,
+   "end": "2025-03-31",
+   "customer": "arm:SecondLargestCustomerMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.12,
+   "end": "2025-03-31",
+   "customer": "arm:ThirdLargestCustomerMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Deposit Agreement, dated as of September 13, 2023, by and between Arm Holdings plc and Citibank, N.A."
+   ]
+  },
+  {
+   "counterparty": "INTC",
+   "sentences": [
+    "Schooler also held vice president and general manager positions at a number of Intel start-up initiatives in the embedded/IoT, networking and storage businesses, including architecture, product development and customer success efforts."
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "Sine was Global Head of Media Investment Banking at Morgan Stanley and an attorney at Sullivan & Cromwell in New York and London."
+   ]
+  },
+  {
+   "counterparty": "QCOM",
+   "sentences": [
+    "District Court for the District of Delaware alleging that, inter alia, Qualcomm and Nuvia breached the termination provisions of Nuvia\u2019s Architecture License Agreement (the \u201cNuvia ALA\u201d) with us by failing to destroy technology Nuvia developed under the Nuvia ALA, which we terminated in March 2022 based on Nuvia\u2019s failure to obtain our consent to the assignment of the Nuvia ALA to Qualcomm.",
+    "In this new action, Qualcomm asserted that we failed to satisfy certain delivery obligations under Qualcomm\u2019s Architecture License Agreement with us (the \u201cQualcomm ALA\u201d).",
+    "In 2025, Qualcomm amended its complaint again to add claims relating to an alleged breach of Qualcomm\u2019s Technology License Agreement.",
+    "On March 30, 2026, Qualcomm filed an amended complaint against only Arm Limited seeking to add another breach of contract claim.",
+    "We can provide no assurances regarding the outcome of either litigation or how the litigation will affect our relationship with or revenue from Qualcomm, which is currently a major customer of ours and accounted for 9% of our total revenue for the fiscal year ended March 31, 2026."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "In particular, our top five customers (including Arm China and SoftBank Group) collectively accounted for approximately 57%, 56% and 54% of our total revenue for the fiscal years ended March 31, 2026, 2025 and 2024, respectively, and our largest customer individually, Arm China, accounted for approximately 16%, 17% and 21% of our total revenue, respectively, during those fiscal years.",
+  "We can provide no assurances regarding the outcome of either litigation or how the litigation will affect our relationship with or revenue from Qualcomm, which is currently a major customer of ours and accounted for 9% of our total revenue for the fiscal year ended March 31, 2026.",
+  "During the fiscal years ended March 31, 2026 and 2025, revenue from sales to customers outside of the U.S. accounted for approximately 64% and approximately 57% of total revenue, respectively.",
+  "For the fiscal year ended March 31, 2026, the Company had three customers that collectively represented 42% of total revenue, with the single largest customer accounting for 16% of total revenue, the second largest customer accounting for 14% of total revenue, and the third largest customer accounting for 12% of total revenue.",
+  "For the fiscal year ended March 31, 2025, the Company had four customers that collectively represented 49% of total revenue, with the single largest customer accounting for 17% of total revenue, the second largest customer accounting for 11% of total revenue, the third largest customer accounting for 11% of total revenue, and the fourth largest customer accounting for 10% of total revenue.",
+  "For the fiscal year ended March 31, 2024, the Company had three customers that collectively represented 42% of total revenue, with the single largest customer accounting for 21% of total revenue, the second largest customer accounting for 11% of total revenue and the third largest customer accounting for 10% of total revenue.",
+  "No other customer represented 10% or more of total revenue for the fiscal years ended March 31, 2026, 2025 and 2024.",
+  "As of March 31, 2026, the customer with the largest total receivables balance represented 22% of total receivables, the customer with the second largest total receivables balance represented 12% of total receivables, the customer with the third largest total receivables balance represented 11% of total receivables and the customer with the fourth largest total receivables balance represented 10% of total receivables.",
+  "As of March 31, 2025, the customer with the largest total receivables balance represented 26% of total receivables, the customer with the second largest total receivables balance represented 19% of total receivables, and the customer with the third largest total receivables balance represented 12% of total receivables.",
+  "No other customer represented 10% or more of receivables as of March 31, 2026 or 2025."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm"
+}

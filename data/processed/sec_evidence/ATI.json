@@ -1,0 +1,171 @@
+{
+ "id": "ATI",
+ "name": "ATI",
+ "cik": 1018963,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-26-010140",
+  "filingDate": "2026-02-20",
+  "reportDate": "2025-12-28",
+  "primaryDocument": "ati-20251228.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 5099600000.0,
+   "end": "2025-12-28",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-010140",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "equity": {
+   "value": 1804500000.0,
+   "end": "2025-12-28",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-26-010140",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "revenue": {
+   "value": 4043500000.0,
+   "end": "2013-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001445305-14-000663",
+   "form": "10-K",
+   "filed": "2014-02-27"
+  },
+  "cost_of_revenue": {
+   "value": 3580400000.0,
+   "end": "2025-12-28",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001628280-26-010140",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "operating_income": {
+   "value": 640900000.0,
+   "end": "2025-12-28",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-26-010140",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "cash": {
+   "value": 416700000.0,
+   "end": "2025-12-28",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001628280-26-010140",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "short_term_investments": null,
+  "long_term_debt": null,
+  "current_debt": {
+   "value": 31100000.0,
+   "end": "2025-12-28",
+   "unit": "USD",
+   "tag": "us-gaap:DebtCurrent",
+   "accession": "0001628280-26-010140",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "inventory": {
+   "value": 1403200000.0,
+   "end": "2025-12-28",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001628280-26-010140",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "receivables": {
+   "value": 686100000.0,
+   "end": "2025-12-28",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001628280-26-010140",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  },
+  "current_liabilities": {
+   "value": 1006300000.0,
+   "end": "2025-12-28",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001628280-26-010140",
+   "form": "10-K",
+   "filed": "2026-02-20"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.92,
+   "end": "2025-12-28",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "ati:AerospaceandDefenseMarketConcentrationMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "ati:HighPerformanceMaterialsComponentsMember"
+   }
+  },
+  {
+   "value": 0.68,
+   "end": "2025-12-28",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "ati:CommercialJetEnginesConcentrationMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "ati:HighPerformanceMaterialsComponentsMember"
+   }
+  },
+  {
+   "value": 0.11,
+   "end": "2025-12-28",
+   "customer": "",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerSegmentBenchmarkMember",
+   "risk_type": "ati:DefenseMarketConcentrationMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "ati:HighPerformanceMaterialsComponentsMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AIRBUS",
+   "sentences": [
+    "Large aircraft and jet engines are manufactured by a small number of companies, such as The Boeing Company (Boeing), Airbus S.A.S."
+   ]
+  },
+  {
+   "counterparty": "BA",
+   "sentences": [
+    "Large aircraft and jet engines are manufactured by a small number of companies, such as The Boeing Company (Boeing), Airbus S.A.S.",
+    "Our LTAs include a titanium products supply agreement for aircraft airframes and structural components with Boeing."
+   ]
+  },
+  {
+   "counterparty": "RTX",
+   "sentences": [
+    "In addition, we have LTAs with Rolls-Royce plc for the supply of disc-quality mill products and precision forgings for commercial jet engine applications and with Pratt & Whitney to provide isothermal and conventional forgings for use in jet engines."
+   ]
+  },
+  {
+   "counterparty": "SAFRAN",
+   "sentences": [
+    "We have LTAs with several aircraft engine manufacturers, including GE Aviation and Safran, to supply premium titanium alloys, nickel-based alloys, and vacuum-melted specialty alloys products for commercial and military jet engine applications."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "No single customer accounted for more than 10% of sales for any year presented."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm"
+}

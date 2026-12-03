@@ -1,0 +1,126 @@
+{
+ "id": "SO",
+ "name": "Southern Company",
+ "cik": 92122,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000092122-26-000006",
+  "filingDate": "2026-02-19",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "so-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 155720000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000092122-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "equity": {
+   "value": 36016000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000092122-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "revenue": {
+   "value": 29553000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000092122-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 7285000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000092122-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "cash": {
+   "value": 1639000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000092122-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "short_term_investments": null,
+  "long_term_debt": null,
+  "current_debt": {
+   "value": 722000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermBorrowings",
+   "accession": "0000092122-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  },
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": {
+   "value": 16888000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000092122-26-000006",
+   "form": "10-K",
+   "filed": "2026-02-19"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.105,
+   "end": "2025-12-31",
+   "customer": "so:WholesaleCustomersMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "so:SouthernPowerMember"
+   }
+  },
+  {
+   "value": 0.129,
+   "end": "2025-12-31",
+   "customer": "so:WholesaleCustomersMember",
+   "benchmark": "so:LongTermContractMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "LegalEntityAxis": "so:MississippiPowerMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "SCS, acting on behalf of the traditional electric operating companies, also has a contract with SEPA providing for the use of the traditional electric operating companies' facilities at government expense to deliver to certain cooperatives and municipalities, entitled by federal statute to preference in the purchase of power from SEPA, quantities of power equivalent to the amounts of power allocated to them by SEPA from certain U.S. government hydroelectric projects.",
+    "Acting through the DOE and pursuant to the Nuclear Waste Policy Act of 1982, the U.S. government entered into contracts with Alabama Power and Georgia Power that required the DOE to take title to and dispose of spent nuclear fuel generated at Plants Farley, Hatch, and Vogtle Units 1 and 2 beginning no later than January 31, 1998.",
+    "Consequently, Alabama Power and Georgia Power pursued and continue to pursue legal remedies against the U.S. government for its partial breach of contract.",
+    "Collateral or credit security is most often in the form of cash or letters of credit from an investment-grade financial institution, but may also include cash or U.S. government securities held by a trustee."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "The contracts with these wholesale customers represented 12.9% of Mississippi Power's total operating revenues in 2025.",
+  "The contracts with these wholesale customers represented 12.9% of Mississippi Power's total operating revenues in 2025.",
+  "The contracts with these wholesale customers represented 12.9% of Mississippi Power's total operating revenues in 2025.",
+  "For 2025, the four largest Marketers based on customer count, which includes SouthStar, accounted for 19% of Southern Company Gas' operating revenues and 22% of operating revenues for Southern Company Gas' gas distribution operations segment.",
+  "largest customer was Georgia Power, which accounted for approximately 10.5% of Southern Power's total revenues.",
+  "The contracts with these wholesale customers represented 12.9% of Mississippi Power's total operating revenues in 2025."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000006/so-20251231.htm"
+}

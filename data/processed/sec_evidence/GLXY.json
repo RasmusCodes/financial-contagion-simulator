@@ -1,0 +1,244 @@
+{
+ "id": "GLXY",
+ "name": "Galaxy Digital",
+ "cik": 1859392,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001859392-26-000016",
+  "filingDate": "2026-02-26",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "glxy-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 11348081000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001859392-26-000016",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "equity": {
+   "value": 1955735000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001859392-26-000016",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "revenue": {
+   "value": 60406728000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001859392-26-000016",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "cost_of_revenue": null,
+  "operating_income": null,
+  "cash": {
+   "value": 1246240000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001859392-26-000016",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "short_term_investments": {
+   "value": 709069000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001859392-26-000016",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "long_term_debt": null,
+  "current_debt": null,
+  "inventory": null,
+  "receivables": {
+   "value": 34012000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001859392-26-000016",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  },
+  "current_liabilities": {
+   "value": 5311518000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001859392-26-000016",
+   "form": "10-K",
+   "filed": "2026-02-26"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.7000000000000001,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "glxy:CryptoAssetDecentralizedFinanceProtocolsMember",
+   "risk_type": "glxy:ProtocolConcentrationRiskMember",
+   "other_dims": {
+    "CryptoAssetAxis": "glxy:ThreeProtocolsMember"
+   }
+  },
+  {
+   "value": 0.77,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "glxy:CryptoAssetDecentralizedFinanceProtocolsMember",
+   "risk_type": "glxy:ProtocolConcentrationRiskMember",
+   "other_dims": {
+    "CryptoAssetAxis": "glxy:FourProtocolsMember"
+   }
+  },
+  {
+   "value": 0.38,
+   "end": "2025-12-31",
+   "customer": "glxy:TwoDigitalAssetTradingPlatformsMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.4,
+   "end": "2024-12-31",
+   "customer": "glxy:TwoDigitalAssetTradingPlatformsMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.45,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:LoansReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {
+    "CounterpartyNameAxis": "glxy:ThreeCounterpartiesMember"
+   }
+  },
+  {
+   "value": 0.27,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "us-gaap:LoansReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {
+    "CounterpartyNameAxis": "glxy:TwoCounterpartiesMember"
+   }
+  },
+  {
+   "value": 0.094,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "glxy:CurrentLiabilitiesMember",
+   "risk_type": "glxy:LiquidityConcentrationRiskMember",
+   "other_dims": {
+    "CounterpartyNameAxis": "glxy:OneCounterpartyMember"
+   }
+  },
+  {
+   "value": 0.085,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "glxy:CurrentLiabilitiesMember",
+   "risk_type": "glxy:LiquidityConcentrationRiskMember",
+   "other_dims": {
+    "CounterpartyNameAxis": "glxy:OneCounterpartyMember"
+   }
+  },
+  {
+   "value": 0.37,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "glxy:CryptoAssetsMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {
+    "CounterpartyNameAxis": "glxy:ThirdPartiesMember"
+   }
+  },
+  {
+   "value": 0.22,
+   "end": "2024-12-31",
+   "customer": "",
+   "benchmark": "glxy:CryptoAssetsMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {
+    "CounterpartyNameAxis": "glxy:ThirdPartiesMember"
+   }
+  },
+  {
+   "value": 0.14,
+   "end": "2025-12-31",
+   "customer": "",
+   "benchmark": "glxy:CryptoAssetsMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {
+    "CounterpartyNameAxis": "glxy:OneCentralizedDigitalAssetTradingPlatformMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "For instance, we rely on computing infrastructure operated by Amazon Web Services (\u201cAWS\u201d) and Microsoft Azure (\u201cAzure\u201d) to host or operate some or all of certain key products or functions of our business.",
+    "A prolonged AWS or Azure service disruption affecting our cloud-native platform would adversely impact our ability to service our customers and could damage our reputation with current and potential customers, expose us to liability, result in substantial costs for remediation, could cause us to lose customers, or otherwise harm our business, financial condition and results of operations."
+   ]
+  },
+  {
+   "counterparty": "CRWV",
+   "sentences": [
+    "(\u201cCoreWeave\u201d) pursuant to the Lease Agreement (as defined below).",
+    "In addition to the initial 200 MW described above, 600 MW of this gross power capacity will support the incremental 393 MW of critical IT load leased to CoreWeave under the Phase II Lease and Phase III Lease (each, as defined below), and is expected to be delivered starting in 2027.",
+    "We have entered into lease agreements with CoreWeave for data center capacity at our Helios campus.",
+    "Galaxy\u2019s Helios data center campus, located in the panhandle region of West Texas, is developing the first 133 MW of critical IT load, utilizing approximately 200 MW of gross power capacity, for CoreWeave under a 15-year lease agreement (the \u201cLease Agreement\u201d) entered into in April 2025.",
+    "CoreWeave exercised its options under the Lease Agreement in April 2025 and August 2025, and we entered into the Phase II (the \u201cPhase II Lease\u201d) and Phase III (the \u201cPhase III Lease\u201d) lease agreements pursuant to such options in August 2025 and January 2026, respectively.",
+    "Together, the Phase II Lease and the Phase III Lease are expected to increase CoreWeave\u2019s contracted capacity at the Helios data center campus to 526 MW of critical IT load by 2028."
+   ]
+  },
+  {
+   "counterparty": "MSFT",
+   "sentences": [
+    "For instance, we rely on computing infrastructure operated by Amazon Web Services (\u201cAWS\u201d) and Microsoft Azure (\u201cAzure\u201d) to host or operate some or all of certain key products or functions of our business."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "The anticipation of a U.S. government-funded strategic cryptocurrency reserve had motivated large-scale purchases of various digital assets in the expectation of the U.S. government acquiring those digital assets to fund such reserve, and the market price of some digital assets decreased significantly as a result of the ultimate content of the Executive Order."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "As of December 31, 2025 and December 31, 2024, no individual customer accounted for 10% or more of net accounts receivable."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001859392-26-000079",
+   "filingDate": "2026-07-28",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000079/glxy-20260728.htm",
+   "candidates": [
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "The Notes were sold under a purchase agreement, dated as of July 23, 2026, entered into by and among the Issuer, Galaxy Helios II LLC, a wholly owned direct subsidiary of the Issuer (the \u201cGuarantor\u201d), and Morgan Stanley & Co."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000016/glxy-20251231.htm"
+}

@@ -1,0 +1,158 @@
+{
+ "id": "TSLA",
+ "name": "Tesla",
+ "cik": 1318605,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-26-003952",
+  "filingDate": "2026-01-29",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "tsla-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 137806000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-003952",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "equity": {
+   "value": 82137000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-26-003952",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "revenue": {
+   "value": 94827000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001628280-26-003952",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "cost_of_revenue": {
+   "value": 77733000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001628280-26-003952",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "operating_income": {
+   "value": 4355000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-26-003952",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "cash": {
+   "value": 16513000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001628280-26-003952",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "short_term_investments": {
+   "value": 27546000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001628280-26-003952",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "long_term_debt": {
+   "value": 0.0,
+   "end": "2013-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001193125-14-069681",
+   "form": "10-K",
+   "filed": "2014-02-26"
+  },
+  "current_debt": {
+   "value": 50841000.0,
+   "end": "2012-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001193125-14-069681",
+   "form": "10-K",
+   "filed": "2014-02-26"
+  },
+  "inventory": {
+   "value": 12392000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001628280-26-003952",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "receivables": {
+   "value": 4576000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001628280-26-003952",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "current_liabilities": {
+   "value": 31714000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001628280-26-003952",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Credit Agreement, dated as of January 20, 2023, among Tesla, Inc., the Lenders and Issuing Banks from time to time party thereto, Citibank, N.A., as Administrative Agent and Deutsche Bank Securities, Inc., as Syndication Agent"
+   ]
+  },
+  {
+   "counterparty": "SAMSUNG",
+   "sentences": [
+    "In 2025, we further expanded Cortex, our training cluster at Gigafactory Texas, and announced a new collaboration with Samsung to manufacture advanced semiconductors for AI inference and training in the U.S."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "We continue adapting our strategy to meet our liquidity and risk objectives, such as investing in U.S. government securities and other investments, investing in autonomy, further vertically integrating our supply chain, expanding our product roadmap and providing financing options to our customers."
+   ]
+  },
+  {
+   "counterparty": "XAI",
+   "sentences": [
+    "As discussed in Part II, Item 9B, Other Information\u2014xAI Investment of this Annual Report on Form 10-K, the Company entered into an agreement in January 2026 to make a minority equity investment.",
+    "During the year ended December 31, 2025, we recognized $430 million of revenues and $285 million of cost of revenues from xAI for its purchase of our Megapack products in the ordinary course of business.",
+    "In January 2026, the Company entered into an agreement with xAI to invest approximately $2 billion to acquire shares of Series E Preferred Stock of xAI.",
+    "On January 16, 2026, following review in a manner consistent with the Board\u2019s fiduciary duties and the Company\u2019s related party transactions policy (the \u201cRPT Policy\u201d), Tesla entered into an agreement to invest approximately $2 billion to acquire shares of Series E Preferred Stock of xAI as part of xAI\u2019s recent publicly-disclosed financing round.",
+    "In connection with the investment, Tesla and xAI also entered into certain framework agreement that, among other things, builds upon the existing relationship between Tesla and xAI by providing a framework for evaluating potential collaborations, with any specific projects to be implemented through separate negotiations, all of which will be subject to applicable approval processes (including the RPT Policy) and in a manner consistent with the Board\u2019s fiduciary duties.",
+    "As previously disclosed, Tesla shareholders had made a shareholder proposal regarding a potential investment in xAI for Tesla\u2019s 2025 Annual Meeting of Shareholders (the \u201cxAI Proposal\u201d)."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm"
+}

@@ -19,7 +19,8 @@ import pandas as pd
 from .._version import MODEL_VERSION, __version__
 from ..data.provenance import ROOT, ref, utc_now, write_csv_lf, write_text_lf
 
-RESULTS = ROOT / "results"
+# $FCSIM_RESULTS_DIR redirects every write (scripts/reproduce.py re-runs experiments into a temporary folder).
+RESULTS = Path(os.environ.get("FCSIM_RESULTS_DIR") or ROOT / "results")
 
 
 def git_commit() -> dict[str, Any]:

@@ -1,0 +1,283 @@
+{
+ "schema": "fcsim.experiment-result/1",
+ "experiment_id": "FCS-I-industrial-missing-links",
+ "title": "How much do missing relationships change the conclusions?",
+ "kind": "descriptive",
+ "question": "Do systemic-importance rankings survive dropping unverified links, random deletion of links, and how complete are filing-based networks?",
+ "preregistered": false,
+ "verdict": "descriptive",
+ "created_at_utc": "2026-12-03T00:58:13Z",
+ "model_version": "fcsim-engine-1.0",
+ "package_version": "1.0.0",
+ "code": {
+  "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+  "dirty": true
+ },
+ "data": [
+  {
+   "dataset": "curated_relationships",
+   "sha256": "269a68d98a2bf79050606837adac48e112b25a84ec7a98d82892a2d4b2cce180",
+   "retrieved_at_utc": "2026-12-01T06:19:44Z",
+   "source": "sec",
+   "url": ""
+  },
+  {
+   "dataset": "wrds_revere_universe_links_current",
+   "sha256": "53408d2b996ef2b440194fd6e0b9ca2c7944a7bb43c9608da133220aa5e8378c",
+   "retrieved_at_utc": "2026-12-01T14:52:03Z",
+   "source": "wrds",
+   "url": "wrds-pgdata.wharton.upenn.edu"
+  }
+ ],
+ "params": {
+  "fractions": [
+   0.1,
+   0.2,
+   0.3,
+   0.5
+  ],
+  "draws": 100
+ },
+ "seed": null,
+ "tables": [
+  "deletion.csv"
+ ],
+ "result": {
+  "networks": {
+   "aerospace": {
+    "edges": 63,
+    "verified_edges": 61,
+    "tau_verified_vs_all": 0.8226417922080325,
+    "total_impact_all": 0.012718582723333857,
+    "total_impact_verified": 0.005807295881898636,
+    "deletion": [
+     {
+      "fraction": 0.1,
+      "mean_tau": 0.9412975086760391,
+      "p10_tau": 0.8547785881664776,
+      "mean_total_impact_ratio": 0.8990475683510091,
+      "mean_top5_overlap": 0.9120000000000001
+     },
+     {
+      "fraction": 0.2,
+      "mean_tau": 0.8840547053357791,
+      "p10_tau": 0.795064490404292,
+      "mean_total_impact_ratio": 0.8037774011217342,
+      "mean_top5_overlap": 0.838
+     },
+     {
+      "fraction": 0.3,
+      "mean_tau": 0.8347726789120276,
+      "p10_tau": 0.7276493563868291,
+      "mean_total_impact_ratio": 0.7166739960816924,
+      "mean_top5_overlap": 0.7859999999999998
+     },
+     {
+      "fraction": 0.5,
+      "mean_tau": 0.6783989057936987,
+      "p10_tau": 0.5505260023048725,
+      "mean_total_impact_ratio": 0.5052816209880089,
+      "mean_top5_overlap": 0.6099999999999999
+     }
+    ]
+   },
+   "ai_infra": {
+    "edges": 135,
+    "verified_edges": 103,
+    "tau_verified_vs_all": 0.340565115762566,
+    "total_impact_all": 0.0695675214351203,
+    "total_impact_verified": 0.045554794258957164,
+    "deletion": [
+     {
+      "fraction": 0.1,
+      "mean_tau": 0.8737955804906662,
+      "p10_tau": 0.8054014850078498,
+      "mean_total_impact_ratio": 0.8959857104545115,
+      "mean_top5_overlap": 0.8960000000000001
+     },
+     {
+      "fraction": 0.2,
+      "mean_tau": 0.7704676659452769,
+      "p10_tau": 0.688481221515807,
+      "mean_total_impact_ratio": 0.8000005322091431,
+      "mean_top5_overlap": 0.8059999999999998
+     },
+     {
+      "fraction": 0.3,
+      "mean_tau": 0.6612791651543815,
+      "p10_tau": 0.5763444733630508,
+      "mean_total_impact_ratio": 0.6998294849747747,
+      "mean_top5_overlap": 0.7059999999999998
+     },
+     {
+      "fraction": 0.5,
+      "mean_tau": 0.4570821304883331,
+      "p10_tau": 0.3441705365653347,
+      "mean_total_impact_ratio": 0.49444734306411403,
+      "mean_top5_overlap": 0.536
+     }
+    ]
+   },
+   "datacenters": {
+    "edges": 93,
+    "verified_edges": 84,
+    "tau_verified_vs_all": 0.6956494847217045,
+    "total_impact_all": 0.049987358960611294,
+    "total_impact_verified": 0.04472233187217894,
+    "deletion": [
+     {
+      "fraction": 0.1,
+      "mean_tau": 0.9157500771199593,
+      "p10_tau": 0.8584898081534694,
+      "mean_total_impact_ratio": 0.8896836637527558,
+      "mean_top5_overlap": 0.878
+     },
+     {
+      "fraction": 0.2,
+      "mean_tau": 0.8184311259065927,
+      "p10_tau": 0.7344928678854927,
+      "mean_total_impact_ratio": 0.7971901027381506,
+      "mean_top5_overlap": 0.8059999999999999
+     },
+     {
+      "fraction": 0.3,
+      "mean_tau": 0.7369917606300406,
+      "p10_tau": 0.6407981639681857,
+      "mean_total_impact_ratio": 0.6929466776762413,
+      "mean_top5_overlap": 0.7459999999999998
+     },
+     {
+      "fraction": 0.5,
+      "mean_tau": 0.5715742026736838,
+      "p10_tau": 0.46643495703438653,
+      "mean_total_impact_ratio": 0.5023835407576375,
+      "mean_top5_overlap": 0.6
+     }
+    ]
+   },
+   "energy": {
+    "edges": 49,
+    "verified_edges": 45,
+    "tau_verified_vs_all": 0.7304428465213052,
+    "total_impact_all": 0.021599865863907112,
+    "total_impact_verified": 0.014509552384998339,
+    "deletion": [
+     {
+      "fraction": 0.1,
+      "mean_tau": 0.9181993593962084,
+      "p10_tau": 0.8508769110779084,
+      "mean_total_impact_ratio": 0.8842720654545095,
+      "mean_top5_overlap": 0.848
+     },
+     {
+      "fraction": 0.2,
+      "mean_tau": 0.8512197461981725,
+      "p10_tau": 0.7539867963969864,
+      "mean_total_impact_ratio": 0.7966850335599207,
+      "mean_top5_overlap": 0.7939999999999999
+     },
+     {
+      "fraction": 0.3,
+      "mean_tau": 0.7819208470919776,
+      "p10_tau": 0.6546987565286073,
+      "mean_total_impact_ratio": 0.6773186733800174,
+      "mean_top5_overlap": 0.6659999999999998
+     },
+     {
+      "fraction": 0.5,
+      "mean_tau": 0.6296276927225898,
+      "p10_tau": 0.49507377148833726,
+      "mean_total_impact_ratio": 0.46710275440213833,
+      "mean_top5_overlap": 0.55
+     }
+    ]
+   },
+   "industrial": {
+    "edges": 28,
+    "verified_edges": 28,
+    "tau_verified_vs_all": 1.0,
+    "total_impact_all": 0.008009824956464472,
+    "total_impact_verified": 0.008009824956464472,
+    "deletion": [
+     {
+      "fraction": 0.1,
+      "mean_tau": 0.9509714122487312,
+      "p10_tau": 0.878682238583103,
+      "mean_total_impact_ratio": 0.9265467002951456,
+      "mean_top5_overlap": 0.9139999999999999
+     },
+     {
+      "fraction": 0.2,
+      "mean_tau": 0.9132265304307766,
+      "p10_tau": 0.7864026893759719,
+      "mean_total_impact_ratio": 0.8638566211086703,
+      "mean_top5_overlap": 0.8639999999999999
+     },
+     {
+      "fraction": 0.3,
+      "mean_tau": 0.8171013609963887,
+      "p10_tau": 0.605684726546741,
+      "mean_total_impact_ratio": 0.7340536242903559,
+      "mean_top5_overlap": 0.7379999999999999
+     },
+     {
+      "fraction": 0.5,
+      "mean_tau": 0.7456944547457275,
+      "p10_tau": 0.5461091796732911,
+      "mean_total_impact_ratio": 0.6166464859677224,
+      "mean_top5_overlap": 0.6580000000000001
+     }
+    ]
+   },
+   "semis": {
+    "edges": 84,
+    "verified_edges": 59,
+    "tau_verified_vs_all": 0.24505204995023944,
+    "total_impact_all": 0.030260469219430673,
+    "total_impact_verified": 0.007691213897891025,
+    "deletion": [
+     {
+      "fraction": 0.1,
+      "mean_tau": 0.9012452063406762,
+      "p10_tau": 0.8349900600866161,
+      "mean_total_impact_ratio": 0.9234528155288525,
+      "mean_top5_overlap": 0.9279999999999999
+     },
+     {
+      "fraction": 0.2,
+      "mean_tau": 0.7709064231970794,
+      "p10_tau": 0.683990547094351,
+      "mean_total_impact_ratio": 0.7776484259404711,
+      "mean_top5_overlap": 0.814
+     },
+     {
+      "fraction": 0.3,
+      "mean_tau": 0.6985848908478022,
+      "p10_tau": 0.6106644414574425,
+      "mean_total_impact_ratio": 0.7264808081909928,
+      "mean_top5_overlap": 0.7539999999999999
+     },
+     {
+      "fraction": 0.5,
+      "mean_tau": 0.4902618384860382,
+      "p10_tau": 0.3869399071186365,
+      "mean_total_impact_ratio": 0.48326309492967456,
+      "mean_top5_overlap": 0.5419999999999999
+     }
+    ]
+   }
+  },
+  "revere_coverage": {
+   "revere_links_among_universe": 443,
+   "sec_supply_links": 176,
+   "captured": 59,
+   "share_of_revere_captured": 0.13318284424379231,
+   "share_of_sec_links_in_revere": 0.3352272727272727,
+   "note": "FactSet Revere via WRDS, relationships still current (end_ = 4000-01-01); counts only (licensed data)."
+  },
+  "summary_text": "Dropping every link that is not a named filing or official statistic (unnamed customers, derived allocations) leaves rankings with Kendall tau 0.71 (median over networks). Deleting 30% of links at random: mean tau 0.76, top-5 overlap 74%, total impact 71% of the full network's. Against FactSet Revere (WRDS, aggregate counts only): the filings capture 59 of 443 Revere supplier-customer links among the same companies (13%).",
+  "headline_metrics": {
+   "median_tau_verified_vs_all": 0.7130461656215048
+  }
+ }
+}

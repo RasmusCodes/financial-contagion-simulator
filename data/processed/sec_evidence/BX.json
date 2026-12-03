@@ -1,0 +1,184 @@
+{
+ "id": "BX",
+ "name": "Blackstone",
+ "cik": 1393818,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001193125-26-082531",
+  "filingDate": "2026-02-27",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "d48618d10k.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 47708975000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001193125-26-082531",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "equity": {
+   "value": 8665526000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001193125-26-082531",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "revenue": {
+   "value": 14450265000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001193125-26-082531",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "cost_of_revenue": null,
+  "operating_income": null,
+  "cash": {
+   "value": 2631241000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001193125-26-082531",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 12576587000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001193125-26-082531",
+   "form": "10-K",
+   "filed": "2026-02-27"
+  },
+  "current_debt": null,
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": null
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "C",
+   "sentences": [
+    "L.L.C., has a $4.325 billion unsecured Revolving Credit Facility with Citibank, N.A., as administrative agent with a maturity date of October 16, 2030.",
+    "billion revolving credit facility (the \u201cRevolving Credit Facility\u201d) with Citibank, N.A., as administrative agent, and the lenders party thereto.",
+    "L.L.C., Blackstone Holdings I L.P., Blackstone Holdings II L.P., Blackstone Holdings III L.P., Blackstone Holdings IV L.P., Blackstone Holdings AI L.P. and Citibank, N.A., as administrative agent (incorporated herein by reference to Exhibit 4.16 to the Registrant\u2019s Annual Report on Form 10-K for the year ended December 31, 2015 filed with the SEC on February 26, 2016).",
+    "L.L.C., as borrower, Blackstone Holdings AI L.P., Blackstone Holdings I L.P., Blackstone Holdings II L.P., Blackstone Holdings III L.P. and Blackstone Holdings IV L.P., as guarantors, Citibank, N.A., as administrative agent and the lenders party thereto (incorporated herein by reference to Exhibit 10.1 to the Registrant\u2019s Current Report on Form 8-K filed with the SEC on December 20, 2023).",
+    "L.L.C., as borrower, Blackstone Holdings AI L.P., Blackstone Holdings I L.P., Blackstone Holdings II L.P., Blackstone Holdings III L.P. and Blackstone Holdings IV L.P., as guarantors, Citibank, N.A., as administrative agent, and the lenders party thereto (incorporated herein by reference to Exhibit 10.1 to the Registrant\u2019s Current Report on Form 8-K filed with the SEC on October 17, 2025)."
+   ]
+  },
+  {
+   "counterparty": "GOOGL",
+   "sentences": [
+    "Porat is President and Chief Investment Officer of Alphabet and Google.",
+    "She has served as President and Chief Investment Officer of Alphabet and Google since September 2023 with responsibility for corporate investments and investment vehicles, including GV and CapG, the Other Bets investment portfolio, Real Estate and Workplace Services, and other infrastructure."
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "Porat was Executive Vice President and Chief Financial Officer of Morgan Stanley and held roles there that included Vice Chairman of Investment Banking,"
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "An entity will generally be deemed to be an \u201cinvestment company\u201d for purposes of the 1940 Act if: (a) it is or holds itself out as being engaged primarily, or proposes to engage primarily, in the business of investing, reinvesting or trading in securities, or (b) absent an applicable exemption, it owns or proposes to acquire investment securities having a value exceeding 40% of the value of its total assets (exclusive of U.S. government securities and cash items) on an unconsolidated basis.",
+    "Moreover, because we believe that the capital interests of the general partners of our funds in their respective funds are neither securities nor investment securities, we believe that less than 40% of Blackstone Inc.\u2019s total assets (exclusive of U.S. government securities and cash items) on an unconsolidated basis are comprised of assets that could be considered investment securities."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-443854",
+   "filingDate": "2026-11-02",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526443854/d377521d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On October 27, 2026, the Issuer and the Guarantors entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) by and among the Issuer, the Guarantors and Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "On October 27, 2026, the Issuer and the Guarantors entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) by and among the Issuer, the Guarantors and Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-262626",
+   "filingDate": "2025-11-03",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525262626/d202459d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On October 28, 2025, the Issuer and the Guarantors entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) by and among the Issuer, the Guarantors and BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Morgan Stanley & Co."
+     ]
+    },
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "On October 28, 2025, the Issuer and the Guarantors entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) by and among the Issuer, the Guarantors and BofA Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Morgan Stanley & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-242655",
+   "filingDate": "2025-10-17",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525242655/d57584d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "L.L.C., as borrower (the \u201cBorrower\u201d), and Blackstone Holdings AI L.P., Blackstone Holdings I L.P., Blackstone Holdings II L.P., Blackstone Holdings III L.P. and Blackstone Holdings IV L.P., as guarantors (collectively, the \u201cGuarantors\u201d), entered into an amended and restated $4.325 billion revolving credit facility (the \u201cNew Credit Facility\u201d) with Citibank, N.A., as administrative agent, and the lenders party thereto.",
+      "The preceding is a summary of the terms of the New Credit Facility and is qualified in its entirety by reference to the Amended and Restated Credit Agreement dated as of October 16, 2025, among the Borrower, the Guarantors, Citibank, N.A., as administrative agent and the lenders party thereto, a copy of which is attached as Exhibit 10.1 to this report, and which is incorporated herein by reference as though it were fully set forth herein.",
+      "L.L.C., as borrower, Blackstone Holdings AI L.P., Blackstone Holdings I L.P., Blackstone Holdings II L.P., Blackstone Holdings III L.P. and Blackstone Holdings IV L.P., as guarantors, Citibank, N.A., as administrative agent, and the lenders party thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-272512",
+   "filingDate": "2024-12-06",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312524272512/d635130d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On December 2, 2024, the Issuer and the Guarantors entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) by and among the Issuer, the Guarantors and BofA Securities, Inc., Citigroup Global Markets Inc., Morgan Stanley & Co."
+     ]
+    },
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "On December 2, 2024, the Issuer and the Guarantors entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) by and among the Issuer, the Guarantors and BofA Securities, Inc., Citigroup Global Markets Inc., Morgan Stanley & Co."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm"
+}

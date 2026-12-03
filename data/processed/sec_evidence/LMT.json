@@ -1,0 +1,141 @@
+{
+ "id": "LMT",
+ "name": "Lockheed Martin",
+ "cik": 936468,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-26-004195",
+  "filingDate": "2026-01-29",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "lmt-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 59840000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-004195",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "equity": {
+   "value": 6721000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-26-004195",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "revenue": {
+   "value": 75048000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001628280-26-004195",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "cost_of_revenue": {
+   "value": 67429000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001628280-26-004195",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "operating_income": {
+   "value": 7731000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-26-004195",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "cash": {
+   "value": 4121000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001628280-26-004195",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "short_term_investments": {
+   "value": 3000000.0,
+   "end": "2011-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001193125-12-074929",
+   "form": "10-K",
+   "filed": "2012-02-23"
+  },
+  "long_term_debt": {
+   "value": 20532000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001628280-26-004195",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "current_debt": {
+   "value": 1168000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001628280-26-004195",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "inventory": {
+   "value": 3524000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001628280-26-004195",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 23335000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001628280-26-004195",
+   "form": "10-K",
+   "filed": "2026-01-29"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Revolving Credit Agreement dated as of August 24, 2022, among Lockheed Martin Corporation, the lenders listed therein, and Bank of America, N.A., as administrative agent (incorporated by reference to Exhibit 10.1 to Lockheed Martin Corporation\u2019s Current Report on Form 8-K filed with the SEC on August 24, 2022).",
+    "Extension Agreement dated as of August 24, 2023, among Lockheed Martin Corporation, the lenders listed therein, and Bank of America, N.A., as administrative agent (incorporated by reference to Exhibit 10.1 to Lockheed Martin Corporation\u2019s Current Report on Form 8-K filed with the SEC on August 24, 2023).",
+    "Amendment No.1 to Credit Agreement, by and among Lockheed Martin Corporation, the lenders listed therein, and Bank of America, N.A., as administrative agent (incorporated by reference to Exhibit 10.1 to Lockheed Martin Corporation\u2019s Current Report on Form 8-K filed with the SEC on August 23, 2024).",
+    "Amendment No.2 to Credit Agreement, by and among Lockheed Martin Corporation, the lenders listed therein, and Bank of America, N.A., as administrative agent (incorporated by reference to Exhibit 10.1 to Lockheed Martin Corporation\u2019s Current Report on Form 8-K filed with the SEC on August 29, 2025).",
+    "364-Day Revolving Credit Agreement dated as of December 5, 2025, among Lockheed Martin Corporation, the lenders listed therein, and Bank of America, N.A., as administrative agent (incorporated by reference to Exhibit 10.1 to Lockheed Martin Corporation\u2019s Current Report on Form 8-K filed with the SEC on December 09, 2025)."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Government, either as a prime contractor or as a subcontractor (including 63% from the Department of War (DoW), also known as the Department of Defense under 10 U.S.C. \u00a7 111(a)) and 28% were from international customers (including foreign military sales (FMS) contracted through the U.S."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "In 2025, international customers accounted for 36% of Aeronautics\u2019 sales.",
+  "In 2025, international customers accounted for 29% of MFC\u2019s sales.",
+  "In 2025, international customers accounted for 34% of RMS\u2019 sales."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm"
+}

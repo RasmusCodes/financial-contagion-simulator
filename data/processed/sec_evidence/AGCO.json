@@ -1,0 +1,112 @@
+{
+ "id": "AGCO",
+ "name": "AGCO",
+ "cik": 880266,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000880266-26-000010",
+  "filingDate": "2026-02-13",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "agco-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 11927800000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000880266-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "equity": {
+   "value": 4273500000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000880266-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "revenue": {
+   "value": 10082000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0000880266-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "cost_of_revenue": {
+   "value": 7515200000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000880266-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "operating_income": {
+   "value": 595700000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000880266-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "cash": {
+   "value": 861800000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000880266-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 2323100000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000880266-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "current_debt": {
+   "value": 187100000.0,
+   "end": "2022-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000880266-23-000010",
+   "form": "10-K",
+   "filed": "2023-03-01"
+  },
+  "inventory": {
+   "value": 2709300000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000880266-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "receivables": null,
+  "current_liabilities": {
+   "value": 3729100000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000880266-26-000010",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  }
+ },
+ "concentrations": [],
+ "candidates": [],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000010/agco-20251231.htm"
+}

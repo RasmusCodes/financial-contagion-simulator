@@ -1,0 +1,130 @@
+{
+ "id": "NUE",
+ "name": "Nucor",
+ "cik": 73309,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001193125-26-071575",
+  "filingDate": "2026-02-25",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "nue-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 35104000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001193125-26-071575",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "equity": {
+   "value": 20936000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001193125-26-071575",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "revenue": {
+   "value": 25067279000.0,
+   "end": "2018-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001193125-19-057744",
+   "form": "10-K",
+   "filed": "2019-02-28"
+  },
+  "cost_of_revenue": {
+   "value": 28616000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001193125-26-071575",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "operating_income": null,
+  "cash": {
+   "value": 2260000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001193125-26-071575",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "short_term_investments": {
+   "value": 439000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001193125-26-071575",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "long_term_debt": {
+   "value": 4233276000.0,
+   "end": "2018-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001193125-19-057744",
+   "form": "10-K",
+   "filed": "2019-02-28"
+  },
+  "current_debt": {
+   "value": 66000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001193125-26-071575",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "inventory": {
+   "value": 5462000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001193125-26-071575",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "receivables": {
+   "value": 3105000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001193125-26-071575",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  },
+  "current_liabilities": {
+   "value": 4004000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001193125-26-071575",
+   "form": "10-K",
+   "filed": "2026-02-25"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Fifth Amended and Restated Multi-Year Revolving Credit Agreement, dated as of March 11, 2025, by and among Nucor Corporation, as borrower, Bank of America, N.A., as administrative agent, and the lenders party thereto (incorporated by reference to Exhibit 10.1 to the Current Report on Form 8-K filed March 17, 2025 (File No. 001-04119))"
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "Our largest single customer in 2025 represented approximately 5% of sales and consistently pays within terms.",
+  "Our largest single customer in 2025 represented approximately 5% of sales and consistently pays within terms."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm"
+}

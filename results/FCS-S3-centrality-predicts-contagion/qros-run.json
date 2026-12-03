@@ -1,0 +1,50 @@
+{
+ "schema": "qros.run-manifest/1",
+ "project": "financial-contagion-simulator",
+ "experiment": {
+  "name": "FCS-S3-centrality-predicts-contagion",
+  "family": "synthetic",
+  "model": "fcsim",
+  "model_version": "fcsim-engine-1.0",
+  "tags": [
+   "synthetic"
+  ],
+  "notes": "Does centrality predict contagion?"
+ },
+ "code": {
+  "repo": "https://github.com/RasmusCodes/financial-contagion-simulator",
+  "language": "python",
+  "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+  "dirty": true,
+  "command": "python scripts/run_synthetic.py --only s3",
+  "cwd": "."
+ },
+ "params": {
+  "train_networks": 200,
+  "test_networks": 200,
+  "n": 60
+ },
+ "seed": 11,
+ "data": [],
+ "results": {
+  "metrics": {
+   "best_robust_spearman": 0.6261219010049374,
+   "best_fragile_spearman": 0.5871946740756084
+  },
+  "meta": {
+   "verdict": "robust: in_strength (0.63); fragile: in_strength (0.59)"
+  }
+ },
+ "artifacts": [
+  {
+   "name": "result",
+   "path": "result.json"
+  },
+  {
+   "name": "performance.csv",
+   "path": "performance.csv"
+  }
+ ],
+ "started_at": "2026-11-29T16:23:42Z",
+ "finished_at": "2026-11-29T16:23:43Z"
+}

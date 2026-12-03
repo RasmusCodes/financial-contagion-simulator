@@ -1,0 +1,154 @@
+{
+ "id": "EQT",
+ "name": "EQT",
+ "cik": 33213,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000033213-26-000018",
+  "filingDate": "2026-02-18",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "eqt-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 41792874000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000033213-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "equity": {
+   "value": 23752677000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000033213-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "revenue": {
+   "value": 8644211000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000033213-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "cost_of_revenue": {
+   "value": 1532090000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000033213-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "operating_income": {
+   "value": 3249619000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000033213-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "cash": {
+   "value": 110795000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000033213-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 7293209000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000033213-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "current_debt": {
+   "value": 507119000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000033213-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "inventory": null,
+  "receivables": {
+   "value": 1457959000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000033213-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  },
+  "current_liabilities": {
+   "value": 2484841000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000033213-26-000018",
+   "form": "10-K",
+   "filed": "2026-02-18"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.9400000000000001,
+   "end": "2025-12-31",
+   "customer": "eqt:NonEndUsersMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.96,
+   "end": "2024-12-31",
+   "customer": "eqt:NonEndUsersMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BCS",
+   "sentences": [
+    "Knop served as an Analyst in Global Natural Resources Investment Banking at Barclays Capital (a multinational investment bank) from June 2010 to August 2012."
+   ]
+  },
+  {
+   "counterparty": "BX",
+   "sentences": [
+    "Knop was employed by The Blackstone Group (a global investment firm whose asset management business includes investment vehicles focused on real estate, private equity, infrastructure, life sciences, growth equity, credit, real assets and secondary funds), where he served in several capacities on the energy credit team, including as Principal from January 2019 to January 2021, Vice President from January 2017 to December 2018, Associate from January 2014 to December 2016, and Analyst from August 2012 to December 2013."
+   ]
+  },
+  {
+   "counterparty": "NEE",
+   "sentences": [
+    "The acquisition of ConEd's remaining 2.66% interest in each series was completed by NextEra in January 2026 pursuant to similar preferential rights under the MVP LLC Agreement."
+   ]
+  },
+  {
+   "counterparty": "SMFG",
+   "sentences": [
+    "Through its controlling interest in Eureka Holdings, the Company consolidates Eureka's $400 million senior secured revolving credit facility pursuant to that certain Credit Agreement, dated May 13, 2021, among Eureka, Sumitomo Mitsui Banking Corporation, as administrative agent, the lenders party thereto from time to time and any other persons party thereto from time to time (as amended, the Eureka Credit Agreement)."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/33213/000003321326000018/eqt-20251231.htm"
+}

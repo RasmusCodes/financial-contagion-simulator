@@ -1,0 +1,172 @@
+{
+ "schema": "fcsim.experiment-result/1",
+ "experiment_id": "FCS-C-supplier-contagion",
+ "title": "Do suppliers suffer when a major customer files for bankruptcy?",
+ "kind": "historical-preregistered",
+ "question": "Supplier abnormal returns around customers' 8-K Item 1.03 bankruptcy filings (2004-2024) and their relation to the customer's share of supplier sales.",
+ "preregistered": true,
+ "verdict": "not supported (C1, C2)",
+ "created_at_utc": "2026-11-29T16:21:36Z",
+ "model_version": "fcsim-engine-1.0",
+ "package_version": "1.0.0",
+ "code": {
+  "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+  "dirty": true
+ },
+ "data": [
+  {
+   "dataset": "sec_8k_item103",
+   "sha256": "9de4bf690485c895e159b9fe3f94a8f178a8df2b5362e3c6c3adf6fa766b0ec4",
+   "retrieved_at_utc": "2026-11-29T16:21:29Z",
+   "source": "sec",
+   "url": "https://efts.sec.gov/LATEST/search-index"
+  },
+  {
+   "dataset": "wrds_seglink",
+   "sha256": "8971faa3b5b4c5a98970a358fe6ae876427e3c2093113af0ee88064f8a701861",
+   "retrieved_at_utc": "2026-11-29T16:20:17Z",
+   "source": "wrds",
+   "url": "wrds-pgdata.wharton.upenn.edu"
+  },
+  {
+   "dataset": "wrds_comp_company",
+   "sha256": "9c87380cea3082800e0144201d616f25164fca98fe94f75f27e19980c5f95737",
+   "retrieved_at_utc": "2026-11-29T16:20:18Z",
+   "source": "wrds",
+   "url": "wrds-pgdata.wharton.upenn.edu"
+  },
+  {
+   "dataset": "wrds_comp_funda_sales",
+   "sha256": "0cffd15b3ca7ed152d173e3af20f9fb2626c80cb6e556799e0217dd93feaebc3",
+   "retrieved_at_utc": "2026-11-29T16:20:18Z",
+   "source": "wrds",
+   "url": "wrds-pgdata.wharton.upenn.edu"
+  },
+  {
+   "dataset": "wrds_ccm_link",
+   "sha256": "c80c8ca6bac6e8c9afc710051d23e1e376b9e307c7ee70f823cb6cd3cc961d1d",
+   "retrieved_at_utc": "2026-11-29T16:20:18Z",
+   "source": "wrds",
+   "url": "wrds-pgdata.wharton.upenn.edu"
+  },
+  {
+   "dataset": "wrds_crsp_dsf_suppliers",
+   "sha256": "352f50294a9fb32e5f845847ac022313c41319b08923a16ef3af0cb31dbbd88d",
+   "retrieved_at_utc": "2026-11-29T16:20:29Z",
+   "source": "wrds",
+   "url": "wrds-pgdata.wharton.upenn.edu"
+  },
+  {
+   "dataset": "wrds_crsp_dsi",
+   "sha256": "4b3bf25cac0091f3c25fb5d2a33947e426aed36cb01de709e2441a6bb8c2bf5b",
+   "retrieved_at_utc": "2026-11-29T16:20:19Z",
+   "source": "wrds",
+   "url": "wrds-pgdata.wharton.upenn.edu"
+  }
+ ],
+ "params": {
+  "window_main": [
+   -1,
+   1
+  ],
+  "window_wide": [
+   -10,
+   10
+  ],
+  "placebo_shift_trading_days": -250,
+  "max_gap_fy_to_event_days": 456,
+  "srcdate_tolerance_days": 7
+ },
+ "seed": null,
+ "tables": [
+  "car_by_year.csv",
+  "car_by_dependence.csv"
+ ],
+ "result": {
+  "main": {
+   "n_pairs": 215,
+   "n_events": 80,
+   "n_suppliers": 141,
+   "car_m1_p1": {
+    "mean": -0.009704739534883721,
+    "se_cluster": 0.005601762572110971,
+    "t": -1.732443924560441,
+    "p_one_sided_lt0": 0.04354852505121389,
+    "median": -0.004275999999999999,
+    "share_negative": 0.5441860465116279
+   },
+   "car_m10_p10": {
+    "mean": 0.011250530232558145,
+    "se_cluster": 0.01949965679779114,
+    "t": 0.5769604229051134,
+    "p_one_sided_lt0": 0.7171966443757949,
+    "median": 0.0033260000000000043,
+    "share_negative": 0.4790697674418605
+   },
+   "C2_slope": {
+    "n": 163,
+    "slope": -0.014733329923895552,
+    "se_cluster": 0.026061481168991187,
+    "t": -0.565329722756731,
+    "p_one_sided_lt0": 0.2868689029634198,
+    "mean_dependence": 0.13263926974536655,
+    "median_dependence": 0.053000269928355166
+   },
+   "C1": {
+    "p_holm": 0.08709705010242778,
+    "supported": false
+   },
+   "C2": {
+    "p_holm": 0.2868689029634198,
+    "supported": false
+   }
+  },
+  "placebo": {
+   "n_pairs": 206,
+   "n_events": 78,
+   "n_suppliers": 137,
+   "car_m1_p1": {
+    "mean": -0.010088058252427184,
+    "se_cluster": 0.003927583337267361,
+    "t": -2.568515391310833,
+    "p_one_sided_lt0": 0.00607402182097301,
+    "median": -0.005217999999999999,
+    "share_negative": 0.5825242718446602
+   },
+   "car_m10_p10": {
+    "mean": -0.013633495145631063,
+    "se_cluster": 0.011200318914044204,
+    "t": -1.2172416919785982,
+    "p_one_sided_lt0": 0.11361487243842712,
+    "median": 0.002318499999999996,
+    "share_negative": 0.46601941747572817
+   },
+   "C2_slope": {
+    "n": 155,
+    "slope": -0.01871174878808202,
+    "se_cluster": 0.027316406654638817,
+    "t": -0.6850003744875584,
+    "p_one_sided_lt0": 0.2478712180287183,
+    "mean_dependence": 0.11892725616917177,
+    "median_dependence": 0.05299979114398946
+   }
+  },
+  "n_bankruptcy_episodes": 2105,
+  "n_events_with_suppliers": 80,
+  "link_handcheck": {
+   "what": "Hand check of 50 random WRDS supply-chain links (reported customer name vs linked Compustat company), sample drawn with random_state=20261129 by fcsim.research.study_c",
+   "checked_on": "2026-11-29",
+   "n": 50,
+   "correct": 49,
+   "ambiguous": 1,
+   "wrong": 0,
+   "rules": "A subsidiary or a renamed successor linked to its parent / same legal entity counts as correct (e.g. a carrier's operating subsidiary linked to the group). An alliance of two companies linked to one of them counts as ambiguous.",
+   "note": "Names are licensed WRDS content and are not published; only these counts are."
+  },
+  "headline_metrics": {
+   "mean_car_m1_p1": -0.009704739534883721,
+   "t_car_m1_p1": -1.732443924560441,
+   "slope_dependence": -0.014733329923895552
+  }
+ }
+}

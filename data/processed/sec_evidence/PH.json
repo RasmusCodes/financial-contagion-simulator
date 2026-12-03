@@ -1,0 +1,141 @@
+{
+ "id": "PH",
+ "name": "Parker-Hannifin",
+ "cik": 76334,
+ "annual": {
+  "form": "10-K",
+  "accession": "0000076334-26-000105",
+  "filingDate": "2026-08-21",
+  "reportDate": "2026-06-30",
+  "primaryDocument": "ph-20260630.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 30877000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0000076334-26-000105",
+   "form": "10-K",
+   "filed": "2026-08-21"
+  },
+  "equity": {
+   "value": 15404000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0000076334-26-000105",
+   "form": "10-K",
+   "filed": "2026-08-21"
+  },
+  "revenue": {
+   "value": 14302392000.0,
+   "end": "2018-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0000076334-18-000087",
+   "form": "10-K",
+   "filed": "2018-08-24"
+  },
+  "cost_of_revenue": {
+   "value": 13397000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0000076334-26-000105",
+   "form": "10-K",
+   "filed": "2026-08-21"
+  },
+  "operating_income": {
+   "value": 5068000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0000076334-26-000105",
+   "form": "10-K",
+   "filed": "2026-08-21"
+  },
+  "cash": {
+   "value": 501000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0000076334-26-000105",
+   "form": "10-K",
+   "filed": "2026-08-21"
+  },
+  "short_term_investments": {
+   "value": 8390000.0,
+   "end": "2023-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0000076334-23-000042",
+   "form": "10-K",
+   "filed": "2023-08-24"
+  },
+  "long_term_debt": {
+   "value": 8796284000.0,
+   "end": "2023-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0000076334-23-000042",
+   "form": "10-K",
+   "filed": "2023-08-24"
+  },
+  "current_debt": {
+   "value": 3763175000.0,
+   "end": "2023-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0000076334-23-000042",
+   "form": "10-K",
+   "filed": "2023-08-24"
+  },
+  "inventory": {
+   "value": 3166000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0000076334-26-000105",
+   "form": "10-K",
+   "filed": "2026-08-21"
+  },
+  "receivables": {
+   "value": 3170000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0000076334-26-000105",
+   "form": "10-K",
+   "filed": "2026-08-21"
+  },
+  "current_liabilities": {
+   "value": 6096000000.0,
+   "end": "2026-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0000076334-26-000105",
+   "form": "10-K",
+   "filed": "2026-08-21"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BCS",
+   "sentences": [
+    "364-Day Term Loan Agreement, dated December 10, 2025, by and among Parker-Hannifin Corporation, Barclays Bank PLC, as administrative agent, and the lenders party thereto, incorporated by reference to Exhibit 10.1 to Registrant\u2019s Report on Form 8-K filed with the SEC on December 10, 2025 (Commission File No. 1-4982)."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "In addition to the risks identified herein, doing business with the U.S. government subjects us to unusual risks, including dependence on the level of government spending and compliance with and changes in governmental acquisition regulations."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/76334/000007633426000105/ph-20260630.htm"
+}

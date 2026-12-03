@@ -1,0 +1,192 @@
+{
+ "id": "BA",
+ "name": "Boeing",
+ "cik": 12927,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-26-004357",
+  "filingDate": "2026-01-30",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "ba-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 168235000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-004357",
+   "form": "10-K",
+   "filed": "2026-01-30"
+  },
+  "equity": {
+   "value": 5454000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-26-004357",
+   "form": "10-K",
+   "filed": "2026-01-30"
+  },
+  "revenue": {
+   "value": 89463000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001628280-26-004357",
+   "form": "10-K",
+   "filed": "2026-01-30"
+  },
+  "cost_of_revenue": {
+   "value": 85174000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001628280-26-004357",
+   "form": "10-K",
+   "filed": "2026-01-30"
+  },
+  "operating_income": {
+   "value": 4281000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-26-004357",
+   "form": "10-K",
+   "filed": "2026-01-30"
+  },
+  "cash": {
+   "value": 10921000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001628280-26-004357",
+   "form": "10-K",
+   "filed": "2026-01-30"
+  },
+  "short_term_investments": {
+   "value": 18479000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001628280-26-004357",
+   "form": "10-K",
+   "filed": "2026-01-30"
+  },
+  "long_term_debt": {
+   "value": 53848000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001628280-26-004357",
+   "form": "10-K",
+   "filed": "2026-01-30"
+  },
+  "current_debt": {
+   "value": 8461000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:DebtCurrent",
+   "accession": "0001628280-26-004357",
+   "form": "10-K",
+   "filed": "2026-01-30"
+  },
+  "inventory": null,
+  "receivables": {
+   "value": 2921000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001628280-26-004357",
+   "form": "10-K",
+   "filed": "2026-01-30"
+  },
+  "current_liabilities": {
+   "value": 108115000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001628280-26-004357",
+   "form": "10-K",
+   "filed": "2026-01-30"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.35000000000000003,
+   "end": "2025-12-31",
+   "customer": "ba:USGovernmentContractsMember",
+   "benchmark": "us-gaap:SalesMember",
+   "risk_type": "ba:USGovernmentContractsMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.42,
+   "end": "2024-12-31",
+   "customer": "ba:USGovernmentContractsMember",
+   "benchmark": "us-gaap:SalesMember",
+   "risk_type": "ba:USGovernmentContractsMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.37,
+   "end": "2023-12-31",
+   "customer": "ba:USGovernmentContractsMember",
+   "benchmark": "us-gaap:SalesMember",
+   "risk_type": "ba:USGovernmentContractsMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AIRBUS",
+   "sentences": [
+    "Pursuant to the terms of the Merger Agreement, Boeing also provided funding to Spirit for the portion of the payment to Airbus SE (Airbus) that Spirit was unable to satisfy with cash on hand as of the closing of the transactions contemplated by the Stock and Asset Purchase Agreement, dated April 27, 2025, between Spirit and Airbus, which closing occurred concurrently with the Spirit Acquisition."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Five-Year Credit Agreement, dated as of August 24, 2023, among The Boeing Company for itself and on behalf of its Subsidiaries, as a Borrower, the Lenders party hereto, Citibank, N.A., as administrative agent, JPMorgan Chase Bank, N.A., as syndication agent and Citibank N.A. and JPMorgan Chase Bank, N.A., as joint lead arrangers and joint book managers (Exhibit 10.2 to the Company\u2019s Current Report on Form 8-K dated August 24, 2023)",
+    "Five-Year Credit Agreement, dated as of May 15, 2024, among The Boeing Company for itself and on behalf of its Subsidiaries, as a Borrower, the Lenders party hereto, Citibank, N.A., as administrative agent, JPMorgan Chase Bank, N.A., as syndication agent and Citibank N.A. and JPMorgan Chase Bank, N.A., as joint lead arrangers and joint book managers (Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K dated May 15, 2024)",
+    "364-Day Credit Agreement, dated as of August 25, 2025, among The Boeing Company for itself and on behalf of its Subsidiaries, as a Borrower, the Lenders party hereto, Citibank, N.A., as Administrative Agent, JPMorgan Chase Bank, N.A. as Syndication Agent and Citibank, N.A. and JPMorgan Chase Bank N.A., as Joint Lead Arrangers and Joint Book Managers (Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K dated August 25, 2025)"
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Five-Year Credit Agreement, dated as of August 24, 2023, among The Boeing Company for itself and on behalf of its Subsidiaries, as a Borrower, the Lenders party hereto, Citibank, N.A., as administrative agent, JPMorgan Chase Bank, N.A., as syndication agent and Citibank N.A. and JPMorgan Chase Bank, N.A., as joint lead arrangers and joint book managers (Exhibit 10.2 to the Company\u2019s Current Report on Form 8-K dated August 24, 2023)",
+    "Five-Year Credit Agreement, dated as of May 15, 2024, among The Boeing Company for itself and on behalf of its Subsidiaries, as a Borrower, the Lenders party hereto, Citibank, N.A., as administrative agent, JPMorgan Chase Bank, N.A., as syndication agent and Citibank N.A. and JPMorgan Chase Bank, N.A., as joint lead arrangers and joint book managers (Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K dated May 15, 2024)",
+    "364-Day Credit Agreement, dated as of August 25, 2025, among The Boeing Company for itself and on behalf of its Subsidiaries, as a Borrower, the Lenders party hereto, Citibank, N.A., as Administrative Agent, JPMorgan Chase Bank, N.A. as Syndication Agent and Citibank, N.A. and JPMorgan Chase Bank N.A., as Joint Lead Arrangers and Joint Book Managers (Exhibit 10.1 to the Company\u2019s Current Report on Form 8-K dated August 25, 2025)"
+   ]
+  },
+  {
+   "counterparty": "SPR",
+   "sentences": [
+    "(Spirit) pursuant to the Agreement and Plan of Merger dated June 30, 2024 (Merger Agreement).",
+    "In connection with the closing of the transactions contemplated by the Merger Agreement (Spirit Acquisition), Boeing became the ultimate parent company of Spirit and its respective subsidiaries, including Spirit AeroSystems, Inc.",
+    "In accordance with the Merger Agreement, 117.5 million shares of Spirit common stock were exchanged for 22.98 million shares of Boeing common stock at an exchange ratio of 0.1955.",
+    "Pursuant to the terms of the Merger Agreement, Boeing also provided funding to Spirit for the portion of the payment to Airbus SE (Airbus) that Spirit was unable to satisfy with cash on hand as of the closing of the transactions contemplated by the Stock and Asset Purchase Agreement, dated April 27, 2025, between Spirit and Airbus, which closing occurred concurrently with the Spirit Acquisition.",
+    "To prepare proforma revenue and earnings would require revising historical estimates used in our long-term contract and program accounting as if the Spirit Acquisition had occurred at January 1, 2024 which is impracticable.",
+    "Agreement and Plan of Merger, dated June 30, 2024, by and among Spirit AeroSystems Holdings, Inc., The Boeing Company and Sphere Acquisition Corp."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "For example, the U.S. government has licenses in our patents that are developed in performance of government contracts, and it may use or authorize others to use the inventions covered by such patents for government purposes.",
+    "The U.S. government, and other governments, may terminate any of our government contracts at their convenience, as well as for default based on our failure to meet specified performance requirements.",
+    "If any of our U.S. government contracts were to be terminated for convenience, we generally would be entitled to receive payment for work completed and allowable termination or cancellation costs.",
+    "generally the U.S. government would pay only for the work that has been accepted and could require us to pay the difference between the original contract price and the cost to re-procure the contract items, net of the work accepted from the original contract.",
+    "These costs often are allowable costs under our contracts with the U.S. government.",
+    "We derive a substantial portion of our revenue from the U.S. government, primarily from defense related programs with the United States Department of War (DoW) and contracts with other government agencies, including NASA."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "In 2025, non-U.S. customers, which include Foreign Military Sales through the U.S. government (FMS), accounted for 46% of our total revenues and 60% of Commercial Airplanes revenue from customer contracts."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm"
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "qros.run-manifest/1",
+ "project": "financial-contagion-simulator",
+ "experiment": {
+  "name": "FCS-S2-network-structure",
+  "family": "synthetic",
+  "model": "fcsim",
+  "model_version": "fcsim-engine-1.0",
+  "tags": [
+   "synthetic"
+  ],
+  "notes": "How network structure changes systemic risk"
+ },
+ "code": {
+  "repo": "https://github.com/RasmusCodes/financial-contagion-simulator",
+  "language": "python",
+  "commit": "a9695eb5d95c67ab692c22d0a93efdccf8dec542",
+  "dirty": false,
+  "command": "python scripts/run_synthetic.py --only s2",
+  "cwd": "."
+ },
+ "params": {
+  "n": 100,
+  "z": 5,
+  "paths": 4000,
+  "pd": 0.02,
+  "rho": 0.2
+ },
+ "seed": 7,
+ "data": [],
+ "results": {
+  "metrics": {
+   "max_p_systemic": 0.6255
+  },
+  "meta": {
+   "verdict": "see rows"
+  }
+ },
+ "artifacts": [
+  {
+   "name": "result",
+   "path": "result.json"
+  },
+  {
+   "name": "structures.csv",
+   "path": "structures.csv"
+  }
+ ],
+ "started_at": "2026-11-29T16:19:57Z",
+ "finished_at": "2026-11-29T16:19:57Z"
+}

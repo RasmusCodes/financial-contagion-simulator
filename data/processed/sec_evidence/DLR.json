@@ -1,0 +1,349 @@
+{
+ "id": "DLR",
+ "name": "Digital Realty",
+ "cik": 1297996,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001104659-26-015365",
+  "filingDate": "2026-02-13",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "dlr-20251231x10k.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 49410468000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001104659-26-015365",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "equity": {
+   "value": 22925663000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001104659-26-015365",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "revenue": {
+   "value": 6112692000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001104659-26-015365",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 658492000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001104659-26-015365",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "cash": {
+   "value": 3451647000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001104659-26-015365",
+   "form": "10-K",
+   "filed": "2026-02-13"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 2940210000.0,
+   "end": "2011-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebt",
+   "accession": "0001193125-12-082659",
+   "form": "10-K",
+   "filed": "2012-02-28"
+  },
+  "current_debt": null,
+  "inventory": null,
+  "receivables": null,
+  "current_liabilities": null
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "Term Loan Agreement, dated as of August 11, 2022, among Digital Dutch Finco B.V., and the other initial borrowers named therein and additional borrowers party thereto, as borrowers, Digital Realty Trust, L.P., Digital Euro Fico LLC, and Digital Realty Trust, L.P., as guarantors, the subsidiary borrowers and additional guarantors named therein, the initial lenders and issuing banks named therein, Citibank, N.A., as administrative agent, Bank of America, N.A. and JPMorgan Chase Bank, N.A., as syndication agents, BofA Securities, Inc., Citibank, N.A., JPMorgan Chase Bank, N.A., Deutsche Bank Securities Inc., PNC Bank National Association, The Bank of Nova Scotia, Bank of China, Los Angeles Branch, Oversea-Chinese Banking Corporation Limited- Los Angeles Agency, Raymond James Bank, Sumitomo Mitsui Banking Corporation, DBS Bank LTD., TD Securities (USA) LLC and U.S."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Third Amended and Restated Global Senior Credit Agreement, dated as of September 24, 2024, among Digital Realty Trust, L.P. and the other initial borrowers named therein and additional borrowers party thereto, as borrowers, Digital Realty Trust, Inc., as parent guarantor, the additional guarantors party thereto, as additional guarantors, the banks, financial institutions and other institutional lenders listed therein, as the initial lenders, issuing banks and swing line banks listed therein, Citibank, N.A., as administrative agent, BofA Securities, Inc. and Citibank, N.A., as co-sustainability structuring agents, and certain other parties thereto (incorporated by reference to Exhibit 10.1 to the Combined Quarterly Report on Form 10-Q of Digital Realty Trust, Inc. and Digital Realty Trust, L.P.",
+    "Term Loan Agreement, dated as of August 11, 2022, among Digital Dutch Finco B.V., and the other initial borrowers named therein and additional borrowers party thereto, as borrowers, Digital Realty Trust, L.P., Digital Euro Fico LLC, and Digital Realty Trust, L.P., as guarantors, the subsidiary borrowers and additional guarantors named therein, the initial lenders and issuing banks named therein, Citibank, N.A., as administrative agent, Bank of America, N.A. and JPMorgan Chase Bank, N.A., as syndication agents, BofA Securities, Inc., Citibank, N.A., JPMorgan Chase Bank, N.A., Deutsche Bank Securities Inc., PNC Bank National Association, The Bank of Nova Scotia, Bank of China, Los Angeles Branch, Oversea-Chinese Banking Corporation Limited- Los Angeles Agency, Raymond James Bank, Sumitomo Mitsui Banking Corporation, DBS Bank LTD., TD Securities (USA) LLC and U.S.",
+    "First Amendment to Term Loan Agreement, dated as of September 26, 2024, among Digital Dutch Finco B.V., as borrower, and Digital Realty Trust, Inc., Digital Realty Trust, L.P., and Digital Euro Finco, LLC, as guarantors, the banks, financial institutions and other institutional lenders party thereto, as lenders, Citibank, N.A., as administrative agent, and certain other parties thereto (incorporated by reference to Exhibit 10.3 to the Combined Quarterly Report on Form 10-Q of Digital Realty Trust, Inc. and Digital Realty Trust, L.P."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Term Loan Agreement, dated as of August 11, 2022, among Digital Dutch Finco B.V., and the other initial borrowers named therein and additional borrowers party thereto, as borrowers, Digital Realty Trust, L.P., Digital Euro Fico LLC, and Digital Realty Trust, L.P., as guarantors, the subsidiary borrowers and additional guarantors named therein, the initial lenders and issuing banks named therein, Citibank, N.A., as administrative agent, Bank of America, N.A. and JPMorgan Chase Bank, N.A., as syndication agents, BofA Securities, Inc., Citibank, N.A., JPMorgan Chase Bank, N.A., Deutsche Bank Securities Inc., PNC Bank National Association, The Bank of Nova Scotia, Bank of China, Los Angeles Branch, Oversea-Chinese Banking Corporation Limited- Los Angeles Agency, Raymond James Bank, Sumitomo Mitsui Banking Corporation, DBS Bank LTD., TD Securities (USA) LLC and U.S."
+   ]
+  },
+  {
+   "counterparty": "SMFG",
+   "sentences": [
+    "Second Amended and Restated Credit Agreement, dated as of September 24, 2024, among Digital Realty Trust, L.P., Digital Japan, LLC, as the initial borrower, the additional borrowers party thereto, as borrowers, Digital Realty Trust, Inc., as parent guarantor, the additional guarantors party thereto, the initial lenders and issuing banks named therein, Sumitomo Mitsui Banking Corporation, as administrative agent, Sumitomo Mitsui Banking Corporation as sustainability structuring agent, and certain other parties thereto (incorporated by reference to Exhibit 10.2 to the Combined Quarterly Report on Form 10-Q of Digital Realty Trust, Inc. and Digital Realty Trust, L.P.",
+    "Term Loan Agreement, dated as of August 11, 2022, among Digital Dutch Finco B.V., and the other initial borrowers named therein and additional borrowers party thereto, as borrowers, Digital Realty Trust, L.P., Digital Euro Fico LLC, and Digital Realty Trust, L.P., as guarantors, the subsidiary borrowers and additional guarantors named therein, the initial lenders and issuing banks named therein, Citibank, N.A., as administrative agent, Bank of America, N.A. and JPMorgan Chase Bank, N.A., as syndication agents, BofA Securities, Inc., Citibank, N.A., JPMorgan Chase Bank, N.A., Deutsche Bank Securities Inc., PNC Bank National Association, The Bank of Nova Scotia, Bank of China, Los Angeles Branch, Oversea-Chinese Banking Corporation Limited- Los Angeles Agency, Raymond James Bank, Sumitomo Mitsui Banking Corporation, DBS Bank LTD., TD Securities (USA) LLC and U.S."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "We have more than 5,000 customers, and no single customer represented more than approximately 11.7% of the aggregate annualized recurring revenue of our portfolio as of December 31, 2025.",
+  "Our largest customer accounted for approximately 11.7% of our aggregate annualized recurring revenue as of December 31, 2025.",
+  "No other single customer accounted for more than approximately 9.0% of the aggregate annualized recurring revenue of our portfolio.",
+  "As of December 31, 2025, the 20 largest customers in our portfolio represented approximately 51% of the total annualized recurring revenue generated by our properties.",
+  "Our top three customers represented approximately 26% of the total annualized recurring revenue generated by our properties as of December 31, 2025."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-415814",
+   "filingDate": "2026-10-06",
+   "items": "1.01,2.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312526415814/d191285d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "CEG",
+     "sentences": [
+      "failure to pay any indebtedness (other than non-recourse indebtedness) that is (a) of Digital Constellation B.V., Digital Realty Trust, Inc., the operating partnership, Digital Intrepid Holding B.V., any subsidiary in which the operating partnership has invested at least $125,000,000 in capital, which we refer to as a Significant Subsidiary, or any entity in which the operating partnership is the general partner, and (b) in an outstanding principal amount in excess of $125,000,000 at final maturity or upon acceleration after the expiration of any applicable grace period, which indebtedness (other than non-recourse indebtedness) is not discharged, or such default in payment or acceleration is not cured or rescinded, within 60 days after written notice to Digital Constellation B.V. from the noteholders\u2019 representative (or to Digital Constellation B.V. and the noteholders\u2019 representative from holders of at least 25% in principal amount of the outstanding Swiss Franc Notes); or"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-292577",
+   "filingDate": "2026-07-01",
+   "items": "3.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312526292577/d332992d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BX",
+     "sentences": [
+      "In connection with the offering, Digital Realty and the operating partnership entered into an underwriting agreement (the \u201cunderwriting agreement\u201d), dated June 29, 2026, among Digital Realty, the operating partnership, Blackstone and Morgan Stanley & Co.",
+      "The underwriting agreement contains customary representations and warranties of the parties, and indemnification and contribution provisions under which the company and Blackstone have agreed to indemnify the underwriter against certain liabilities, including liabilities under the Securities Act of 1933, as amended."
+     ]
+    },
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "In connection with the offering, Digital Realty and the operating partnership entered into an underwriting agreement (the \u201cunderwriting agreement\u201d), dated June 29, 2026, among Digital Realty, the operating partnership, Blackstone and Morgan Stanley & Co.",
+      "Underwriting Agreement, dated as of June 29, 2026, among Digital Realty Trust, Inc., Digital Realty Trust, L.P., the selling stockholders party thereto, and Morgan Stanley & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-288761",
+   "filingDate": "2026-06-29",
+   "items": "3.02,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312526288761/d100507d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BX",
+     "sentences": [
+      "The information included under the heading \u201cRecent Developments\u2014Purchase of Blackstone\u2019s Interest in Digital Carver Dulles 9 and Digital Carver Brickyard Joint Ventures\u201d in Item 8.01 below is incorporated by reference herein.",
+      "Purchase of Blackstone\u2019s Interest in Digital Carver Dulles 9 and Digital Carver Brickyard Joint Ventures",
+      "On June 29, 2026, the company entered into an agreement to purchase from affiliates of Blackstone Inc.",
+      "The joint ventures we will wholly own following the purchase from Blackstone own three hyperscale data centers that have not yet been completed, and development-stage projects are subject to various risks, including construction delays, cost overruns, supply chain disruptions, failure to obtain necessary permits or approvals, labor shortages and other factors beyond our control."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-202581",
+   "filingDate": "2026-05-04",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312526202581/d140571d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "The Sales Agreement contemplates that, in addition to the issuance and sale by us of shares of our common stock to or through the Agents as our sales agents, we may enter into separate forward sale agreements (each, together with any related pricing supplement, a \u201cforward sale agreement\u201d and, collectively, the \u201cforward sale agreements\u201d) with any of Bank of America, N.A., Banco Santander, S.A., BNP PARIBAS, Citibank, N.A., Deutsche Bank AG, London Branch, Huntington Securities, Inc., Jefferies LLC, JPMorgan Chase Bank, National Association, New York Branch, Mizuho Markets Americas LLC, Morgan Stanley & Co."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On May 4, 2026, Digital Realty Trust, Inc. and Digital Realty Trust, L.P. entered into an ATM Equity Offering Sales Agreement (the \u201cSales Agreement\u201d) with BofA Securities, Inc., BNP Paribas Securities Corp., BTIG, LLC, Capital One Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Huntington Securities, Inc., ING Financial Markets LLC, Jefferies",
+      "The Sales Agreement contemplates that, in addition to the issuance and sale by us of shares of our common stock to or through the Agents as our sales agents, we may enter into separate forward sale agreements (each, together with any related pricing supplement, a \u201cforward sale agreement\u201d and, collectively, the \u201cforward sale agreements\u201d) with any of Bank of America, N.A., Banco Santander, S.A., BNP PARIBAS, Citibank, N.A., Deutsche Bank AG, London Branch, Huntington Securities, Inc., Jefferies LLC, JPMorgan Chase Bank, National Association, New York Branch, Mizuho Markets Americas LLC, Morgan Stanley & Co.",
+      "Sales Agreement, dated as of May 4, 2026, among Digital Realty Trust, Inc. and Digital Realty Trust, L.P. and BofA Securities, Inc., BNP Paribas Securities Corp., BTIG, LLC, Capital One Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Huntington Securities, Inc., ING Financial Markets LLC, Jefferies LLC, J.P."
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "The Sales Agreement contemplates that, in addition to the issuance and sale by us of shares of our common stock to or through the Agents as our sales agents, we may enter into separate forward sale agreements (each, together with any related pricing supplement, a \u201cforward sale agreement\u201d and, collectively, the \u201cforward sale agreements\u201d) with any of Bank of America, N.A., Banco Santander, S.A., BNP PARIBAS, Citibank, N.A., Deutsche Bank AG, London Branch, Huntington Securities, Inc., Jefferies LLC, JPMorgan Chase Bank, National Association, New York Branch, Mizuho Markets Americas LLC, Morgan Stanley & Co."
+     ]
+    },
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "The Sales Agreement contemplates that, in addition to the issuance and sale by us of shares of our common stock to or through the Agents as our sales agents, we may enter into separate forward sale agreements (each, together with any related pricing supplement, a \u201cforward sale agreement\u201d and, collectively, the \u201cforward sale agreements\u201d) with any of Bank of America, N.A., Banco Santander, S.A., BNP PARIBAS, Citibank, N.A., Deutsche Bank AG, London Branch, Huntington Securities, Inc., Jefferies LLC, JPMorgan Chase Bank, National Association, New York Branch, Mizuho Markets Americas LLC, Morgan Stanley & Co."
+     ]
+    },
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "The Sales Agreement contemplates that, in addition to the issuance and sale by us of shares of our common stock to or through the Agents as our sales agents, we may enter into separate forward sale agreements (each, together with any related pricing supplement, a \u201cforward sale agreement\u201d and, collectively, the \u201cforward sale agreements\u201d) with any of Bank of America, N.A., Banco Santander, S.A., BNP PARIBAS, Citibank, N.A., Deutsche Bank AG, London Branch, Huntington Securities, Inc., Jefferies LLC, JPMorgan Chase Bank, National Association, New York Branch, Mizuho Markets Americas LLC, Morgan Stanley & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-053164",
+   "filingDate": "2026-02-17",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312526053164/d112316d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "In connection with the filing of the New Registration Statement, on February 17, 2026, the Company filed with the SEC a prospectus supplement, dated February 17, 2026, to the New Registration Statement (the \u201cATM Prospectus Supplement\u201d) pursuant to the ATM Equity Sales Agreement (the \u201cSales Agreement\u201d), dated as of December 23, 2024, with BofA Securities, Inc., BNP Paribas Securities Corp., BTIG, LLC, Capital One Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Huntington Securities, Inc., ING Financial Markets LLC, Jefferies LLC, J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-284301",
+   "filingDate": "2024-12-23",
+   "items": "5.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312524284301/d905387d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "The Sales Agreement contemplates that, in addition to the issuance and sale by us of shares of our common stock to or through the Agents as our sales agents, we may enter into separate forward sale agreements (each, together with any related pricing supplement, a \u201cforward sale agreement\u201d and, collectively, the \u201cforward sale agreements\u201d) with any of Bank of America, N.A., Banco Santander, S.A., BNP PARIBAS, Citibank, N.A., Deutsche Bank AG, London Branch, Huntington Securities, Inc., Jefferies LLC, JPMorgan Chase Bank, National Association, New York Branch, Mizuho Markets Americas LLC, Morgan Stanley & Co."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "ntered into an ATM Equity Offering Sales Agreement (the \u201cSales Agreement\u201d) with BofA Securities, Inc., BNP Paribas Securities Corp., BTIG, LLC, Capital One Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Huntington Securities, Inc., ING Financial Markets LLC, Jefferies LLC, J.P.",
+      "The Sales Agreement contemplates that, in addition to the issuance and sale by us of shares of our common stock to or through the Agents as our sales agents, we may enter into separate forward sale agreements (each, together with any related pricing supplement, a \u201cforward sale agreement\u201d and, collectively, the \u201cforward sale agreements\u201d) with any of Bank of America, N.A., Banco Santander, S.A., BNP PARIBAS, Citibank, N.A., Deutsche Bank AG, London Branch, Huntington Securities, Inc., Jefferies LLC, JPMorgan Chase Bank, National Association, New York Branch, Mizuho Markets Americas LLC, Morgan Stanley & Co.",
+      "Sales Agreement, dated as of December 23, 2024, among Digital Realty Trust, Inc. and Digital Realty Trust, L.P. and BofA Securities, Inc., BNP Paribas Securities Corp., BTIG, LLC, Capital One Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Huntington Securities, Inc., ING Financial Markets LLC, Jefferies LLC, J.P."
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "The Sales Agreement contemplates that, in addition to the issuance and sale by us of shares of our common stock to or through the Agents as our sales agents, we may enter into separate forward sale agreements (each, together with any related pricing supplement, a \u201cforward sale agreement\u201d and, collectively, the \u201cforward sale agreements\u201d) with any of Bank of America, N.A., Banco Santander, S.A., BNP PARIBAS, Citibank, N.A., Deutsche Bank AG, London Branch, Huntington Securities, Inc., Jefferies LLC, JPMorgan Chase Bank, National Association, New York Branch, Mizuho Markets Americas LLC, Morgan Stanley & Co."
+     ]
+    },
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "The Sales Agreement contemplates that, in addition to the issuance and sale by us of shares of our common stock to or through the Agents as our sales agents, we may enter into separate forward sale agreements (each, together with any related pricing supplement, a \u201cforward sale agreement\u201d and, collectively, the \u201cforward sale agreements\u201d) with any of Bank of America, N.A., Banco Santander, S.A., BNP PARIBAS, Citibank, N.A., Deutsche Bank AG, London Branch, Huntington Securities, Inc., Jefferies LLC, JPMorgan Chase Bank, National Association, New York Branch, Mizuho Markets Americas LLC, Morgan Stanley & Co."
+     ]
+    },
+    {
+     "counterparty": "MS",
+     "sentences": [
+      "The Sales Agreement contemplates that, in addition to the issuance and sale by us of shares of our common stock to or through the Agents as our sales agents, we may enter into separate forward sale agreements (each, together with any related pricing supplement, a \u201cforward sale agreement\u201d and, collectively, the \u201cforward sale agreements\u201d) with any of Bank of America, N.A., Banco Santander, S.A., BNP PARIBAS, Citibank, N.A., Deutsche Bank AG, London Branch, Huntington Securities, Inc., Jefferies LLC, JPMorgan Chase Bank, National Association, New York Branch, Mizuho Markets Americas LLC, Morgan Stanley & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-228400",
+   "filingDate": "2024-09-30",
+   "items": "1.01,2.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312524228400/d852831d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BAC",
+     "sentences": [
+      "As previously disclosed, on January 9, 2023, the operating partnership, as borrower, the company, Digital Dutch Finco B.V., Digital Euro Finco, LLC, as guarantors, the banks, financial institutions and other institutional lenders party thereto, as lenders, Bank of America, N.A., as administrative agent, and certain other parties thereto entered into a Term Loan Agreement (as amended, restated, amended and restated, supplemented or otherwise modified from time to time, the \u201cU.S."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Ltd., Digital HK Kin Chuen Limited, Digital Stout Holding, LLC, Digital Japan, LLC, Digital Euro Finco, L.P., Moose Ventures LP, Digital Dutch Finco B.V., Digital Realty Datafirm, LLC, Digital Realty Datafirm 2, LLC, Digital Realty Korea Ltd., Digital Seoul 2 Ltd., PT Digital Jakarta One, and any additional borrowers, as borrowers, and the company, the operating partnership, Digital Euro Finco, LLC, and any additional guarantors, as guarantors, the banks, financial institutions and other institutional lenders listed therein as the initial lenders, each issuing bank as listed therein and swing line bank, Citibank, N.A., as administrative agent for the lender parties defined therein, BofA Securities, Inc. and Citibank, N.A., as",
+      "The Global Credit Agreement amends and restates in its entirety that certain Second Amended and Restated Global Senior Credit Agreement, dated as of November 18, 2021, among the operating partnership and the other initial borrowers named therein and additional borrowers party thereto, as borrowers, the company, the operating partnership, Digital Euro Finco, LLC, and the additional guarantors party thereto, as guarantors, the banks, financial institutions and other institutional lenders listed therein, as the initial lenders, each issuing bank and swing line bank as listed therein, Citibank, N.A., as administrative agent, BofA Securities, Inc. and Citibank, as",
+      "As previously disclosed, on August 11, 2022, Digital Dutch Finco B.V., a wholly owned subsidiary of the operating partnership, as borrower, the company, the operating partnership, and Digital Euro Finco, LLC, as guarantors, the banks, financial institutions and other institutional lenders party thereto, as lenders, Citibank, N.A., as administrative agent, and certain other parties thereto entered into a Term Loan Agreement (as amended, restated, amended and restated, supplemented or otherwise modified from time to time, the \u201cEuro Term Loan Agreement\u201d)."
+     ]
+    },
+    {
+     "counterparty": "SMFG",
+     "sentences": [
+      "On September 24, 2024, the operating partnership, together with its subsidiaries Digital Japan, LLC, as the initial borrower, the company and Digital Euro Finco, LLC, together with the operating partnership, as guarantors, the banks, financial institutions and other institutional lenders listed therein as the initial lenders, each issuing bank as listed therein and Sumitomo Mitsui Banking Corporation (\u201cSMBC\u201d), as administrative agent and sustainability structuring agent, and certain other parties, entered into a Second Amended and Restated Credit Agreement (the \u201c Yen Credit Agreement\u201d) which governs a \u00a542,511,000,000 senior unsecured revolving credit facility (the \u201cYen Revolving Credit Facility\u201d).",
+      "The Yen Credit Agreement amends and restates in its entirety that certain Amended and Restated Credit Agreement, dated as of November 18, 2021, among the operating partnership and the other initial borrowers named therein and additional borrowers party thereto, as borrowers, the company, Digital Euro Finco, LLC and the operating partnership, as guarantors, the subsidiary borrowers and additional guarantors named therein, the initial lenders and issuing banks named therein, SMBC, as administrative agent and sustainability structuring agent, and certain other parties."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-136186",
+   "filingDate": "2024-05-10",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312524136186/d825768d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "On May 7, 2024, Digital Realty Trust, Inc. and the operating partnership entered into an underwriting agreement with BofA Securities, Inc., Citigroup Global Markets Inc. and J.P.",
+      "Underwriting Agreement, dated as of May 7, 2024, among Digital Realty Trust, Inc., Digital Realty Trust, L.P. and BofA Securities, Inc., Citigroup Global Markets Inc. and J.P."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-044680",
+   "filingDate": "2024-02-23",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312524044680/d777642d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "(the \u201cOperating Partnership\u201d) entered into an amendment (the \u201cAmendment\u201d) of their existing ATM Equity Sales Agreement (as amended, the \u201cSales Agreement\u201d) with BofA Securities, Inc., Barclays Capital Inc., BMO Capital Markets Corp., BNP Paribas Securities Corp., BTIG, LLC, Capital One Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Huntington Securities, Inc., ING Financial Markets LLC, Jefferies LLC, J.P.",
+      "Amendment No. 1 to ATM Equity Sales Agreement, dated as of February 23, 2024, among Digital Realty Trust, Inc. and Digital Realty Trust, L.P. and BofA Securities, Inc., Barclays Capital Inc., BMO Capital Markets Corp., BNP Paribas Securities Corp., BTIG, LLC, Capital One Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Huntington Securities, Inc., ING Financial Markets LLC, Jefferies LLC, J.P."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(the \u201cOperating Partnership\u201d) entered into an amendment (the \u201cAmendment\u201d) of their existing ATM Equity Sales Agreement (as amended, the \u201cSales Agreement\u201d) with BofA Securities, Inc., Barclays Capital Inc., BMO Capital Markets Corp., BNP Paribas Securities Corp., BTIG, LLC, Capital One Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Huntington Securities, Inc., ING Financial Markets LLC, Jefferies LLC, J.P.",
+      "Amendment No. 1 to ATM Equity Sales Agreement, dated as of February 23, 2024, among Digital Realty Trust, Inc. and Digital Realty Trust, L.P. and BofA Securities, Inc., Barclays Capital Inc., BMO Capital Markets Corp., BNP Paribas Securities Corp., BTIG, LLC, Capital One Securities, Inc., Citigroup Global Markets Inc., Deutsche Bank Securities Inc., Huntington Securities, Inc., ING Financial Markets LLC, Jefferies LLC, J.P."
+     ]
+    },
+    {
+     "counterparty": "MUFG",
+     "sentences": [
+      "LLC, MUFG Securities EMEA plc, Nomura Global Financial Products, Inc., Royal Bank of Canada, The Bank of Nova Scotia, The Toronto-Dominion Bank, Truist Bank, UBS AG London Branch and Wells Fargo Bank, National Association, as forward purchasers (collectively, the \u201cforward purchasers\u201d), to increase the number of shares to be sold under the Sales Agreement pursuant to a continuing offering program."
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "LLC, MUFG Securities EMEA plc, Nomura Global Financial Products, Inc., Royal Bank of Canada, The Bank of Nova Scotia, The Toronto-Dominion Bank, Truist Bank, UBS AG London Branch and Wells Fargo Bank, National Association, as forward purchasers (collectively, the \u201cforward purchasers\u201d), to increase the number of shares to be sold under the Sales Agreement pursuant to a continuing offering program."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1297996/000110465926015365/dlr-20251231x10k.htm"
+}

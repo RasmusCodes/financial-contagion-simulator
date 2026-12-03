@@ -1,0 +1,331 @@
+{
+ "id": "JBL",
+ "name": "Jabil",
+ "cik": 898293,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-26-067038",
+  "filingDate": "2026-10-23",
+  "reportDate": "2026-08-31",
+  "primaryDocument": "jbl-20260831.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 27435000000.0,
+   "end": "2026-08-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-067038",
+   "form": "10-K",
+   "filed": "2026-10-23"
+  },
+  "equity": {
+   "value": 1613000000.0,
+   "end": "2026-08-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-26-067038",
+   "form": "10-K",
+   "filed": "2026-10-23"
+  },
+  "revenue": {
+   "value": 25282320000.0,
+   "end": "2019-08-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001193125-19-271646",
+   "form": "10-K",
+   "filed": "2019-10-22"
+  },
+  "cost_of_revenue": {
+   "value": 32637000000.0,
+   "end": "2026-08-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001628280-26-067038",
+   "form": "10-K",
+   "filed": "2026-10-23"
+  },
+  "operating_income": {
+   "value": 1704000000.0,
+   "end": "2026-08-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-26-067038",
+   "form": "10-K",
+   "filed": "2026-10-23"
+  },
+  "cash": {
+   "value": 1739000000.0,
+   "end": "2026-08-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001628280-26-067038",
+   "form": "10-K",
+   "filed": "2026-10-23"
+  },
+  "short_term_investments": null,
+  "long_term_debt": {
+   "value": 2880000000.0,
+   "end": "2026-08-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001628280-26-067038",
+   "form": "10-K",
+   "filed": "2026-10-23"
+  },
+  "current_debt": {
+   "value": 499000000.0,
+   "end": "2026-08-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001628280-26-067038",
+   "form": "10-K",
+   "filed": "2026-10-23"
+  },
+  "inventory": {
+   "value": 7413000000.0,
+   "end": "2026-08-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001628280-26-067038",
+   "form": "10-K",
+   "filed": "2026-10-23"
+  },
+  "receivables": {
+   "value": 3647000000.0,
+   "end": "2023-08-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001193125-23-259599",
+   "form": "10-K",
+   "filed": "2023-10-20"
+  },
+  "current_liabilities": {
+   "value": 21673000000.0,
+   "end": "2026-08-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001628280-26-067038",
+   "form": "10-K",
+   "filed": "2026-10-23"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.37,
+   "end": "2026-08-31",
+   "customer": "jbl:FiveLargestCustomersMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.9,
+   "end": "2026-08-31",
+   "customer": "jbl:SeventySixCustomersMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.2,
+   "end": "2026-08-31",
+   "customer": "jbl:CustomerAMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.16,
+   "end": "2025-08-31",
+   "customer": "jbl:CustomerAMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.33,
+   "end": "2026-08-31",
+   "customer": "jbl:CustomerAMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.24,
+   "end": "2025-08-31",
+   "customer": "jbl:CustomerAMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2024-08-31",
+   "customer": "jbl:CustomerBMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AMZN",
+   "sentences": [
+    "In December 2024, we issued a warrant to Amazon.com NV Investment Holdings LLC to acquire up to 1,158,539 of our ordinary shares as reported in a Current Report on Form 8-K filed on January 3, 2025.",
+    "On December 27, 2024, we issued a warrant (the \u201cWarrant\u201d) to Amazon.com NV Investment Holdings LLC (\u201cWarrantholder\u201d) to acquire up to 1,158,539 of our ordinary shares (\u201cWarrant Shares\u201d) at an initial exercise price of $137.7671 per share, which is the preceding 30 trading day VWAP.",
+    "Warrant to Purchase Common Stock, dated December 27, 2024, issued to Amazon.com, Inc.",
+    "The Company accounts for the warrant issued to Amazon.com NV Investment Holdings LLC as an equity instrument within additional paid-in-capital at its estimated fair value on the Consolidated Balance Sheets, and the provision for the warrant is recorded as a reduction to revenue on the Consolidated Statements of Operations.",
+    "On December 27, 2024, the Company issued a warrant (the \u201cWarrant\u201d) to Amazon.com NV Investment Holdings LLC (\u201cWarrantholder\u201d) to acquire up to 1,158,539 ordinary shares of the Company (\u201cWarrant Shares\u201d) at an initial exercise price of $137.7671 per share, which is the preceding 30 trading day VWAP."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "Citibank, N.A., as administrative agent;",
+    "Bank National Association, as co-documentation agents; and Citibank, N.A., BofA Securities, Inc., JPMorgan Chase Bank, N.A., BNP Paribas Securities Corp., Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S.",
+    "Underwriting Agreement, dated as of January 14, 2026, among the Company, BNP Paribas Securities Corp., Citigroup Global Markets Inc., Credit Agricole Securities (USA) Inc., and SMBC Nikko Securities America, Inc., as representatives of the several underwriters listed therein."
+   ]
+  },
+  {
+   "counterparty": "CLS",
+   "sentences": [
+    "The performance graph and table show a comparison of cumulative total stockholder return, assuming the reinvestment of dividends, from a $100 investment in the common stock of Jabil over the five-year period ending August 31, 2026, with the cumulative stockholder return of the (1) S&P 500 Index and (2) peer group which includes Celestica Inc., Flex Ltd., Hon-Hai Precision Industry Co."
+   ]
+  },
+  {
+   "counterparty": "FLEX",
+   "sentences": [
+    "The performance graph and table show a comparison of cumulative total stockholder return, assuming the reinvestment of dividends, from a $100 investment in the common stock of Jabil over the five-year period ending August 31, 2026, with the cumulative stockholder return of the (1) S&P 500 Index and (2) peer group which includes Celestica Inc., Flex Ltd., Hon-Hai Precision Industry Co."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Bank National Association, as co-documentation agents; and Citibank, N.A., BofA Securities, Inc., JPMorgan Chase Bank, N.A., BNP Paribas Securities Corp., Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S."
+   ]
+  },
+  {
+   "counterparty": "MFG",
+   "sentences": [
+    "BNP Paribas, Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S.",
+    "Bank National Association, as co-documentation agents; and Citibank, N.A., BofA Securities, Inc., JPMorgan Chase Bank, N.A., BNP Paribas Securities Corp., Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S."
+   ]
+  },
+  {
+   "counterparty": "SMFG",
+   "sentences": [
+    "BNP Paribas, Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S.",
+    "Bank National Association, as co-documentation agents; and Citibank, N.A., BofA Securities, Inc., JPMorgan Chase Bank, N.A., BNP Paribas Securities Corp., Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S.",
+    "Underwriting Agreement, dated as of January 14, 2026, among the Company, BNP Paribas Securities Corp., Citigroup Global Markets Inc., Credit Agricole Securities (USA) Inc., and SMBC Nikko Securities America, Inc., as representatives of the several underwriters listed therein."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "In fiscal year 2026, our five largest customers accounted for approximately 37% of our net revenue, and 76 customers accounted for approximately 90% of our net revenue.",
+  "For fiscal year 2026, the Company\u2019s five largest customers accounted for approximately 37% of its net revenue and 76 customers accounted for approximately 90% of its net revenue.",
+  "Sales to the following customers that accounted for 10% or more of the Company\u2019s net revenues, expressed as a percentage of consolidated net revenue, and the percentage of accounts receivable for the customers, were as follows:"
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-021086",
+   "filingDate": "2026-01-23",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/898293/000119312526021086/d211553d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "In connection with the Offering, the Company entered into an Underwriting Agreement (the \u201cUnderwriting Agreement\u201d) among the Company, BNP Paribas Securities Corp., Citigroup Global Markets Inc., Credit Agricole Securities (USA) Inc. and SMBC Nikko Securities America, Inc., as representatives of the several underwriters listed in Schedule I to the Underwriting Agreement, with respect to the offer and sale of the Notes.",
+      "Underwriting Agreement, dated as of January 14, 2026, among the Company, BNP Paribas Securities Corp., Citigroup Global Markets Inc., Credit Agricole Securities (USA) Inc. and SMBC Nikko Securities America, Inc., as representatives of the several underwriters listed therein"
+     ]
+    },
+    {
+     "counterparty": "SMFG",
+     "sentences": [
+      "In connection with the Offering, the Company entered into an Underwriting Agreement (the \u201cUnderwriting Agreement\u201d) among the Company, BNP Paribas Securities Corp., Citigroup Global Markets Inc., Credit Agricole Securities (USA) Inc. and SMBC Nikko Securities America, Inc., as representatives of the several underwriters listed in Schedule I to the Underwriting Agreement, with respect to the offer and sale of the Notes.",
+      "Underwriting Agreement, dated as of January 14, 2026, among the Company, BNP Paribas Securities Corp., Citigroup Global Markets Inc., Credit Agricole Securities (USA) Inc. and SMBC Nikko Securities America, Inc., as representatives of the several underwriters listed therein"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-145722",
+   "filingDate": "2025-06-24",
+   "items": "1.01,1.02,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/898293/000119312525145722/d98395d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Citibank, N.A., as administrative agent;",
+      "Bank National Association, as co-documentation agents; and Citibank, N.A., BofA Securities, Inc., JPMorgan Chase Bank, N.A., BNP Paribas Securities Corp., Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S.",
+      "Interest is charged at a rate equal to either 0.00% to 0.45% above the base rate or 0.90% to 1.45% above the benchmark rate (the \u201cApplicable Margin\u201d), as applicable, based on the Company\u2019s credit ratings, where the base rate represents the greatest of Citibank, N.A.\u2019s base rate, 0.50% above the federal funds rate, and 1.0% above one-month Term SOFR, but not less than zero, and the benchmark rate represents Term SOFR, EURIBOR, TIBOR or Daily Simple SOFR, as applicable, for the applicable interest period, but not less than zero, each as more fully described in the Agreement."
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "Bank National Association, as co-documentation agents; and Citibank, N.A., BofA Securities, Inc., JPMorgan Chase Bank, N.A., BNP Paribas Securities Corp., Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S."
+     ]
+    },
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "BNP Paribas, Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S.",
+      "Bank National Association, as co-documentation agents; and Citibank, N.A., BofA Securities, Inc., JPMorgan Chase Bank, N.A., BNP Paribas Securities Corp., Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S."
+     ]
+    },
+    {
+     "counterparty": "SMFG",
+     "sentences": [
+      "BNP Paribas, Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S.",
+      "Bank National Association, as co-documentation agents; and Citibank, N.A., BofA Securities, Inc., JPMorgan Chase Bank, N.A., BNP Paribas Securities Corp., Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S.",
+      "BNP Paribas, Credit Agricole Corporate and Investment Bank, Miztem uho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-046332",
+   "filingDate": "2024-02-26",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/898293/000119312524046332/d774043d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "Citibank, N.A., as administrative agent;",
+      "Bank National Association, as documentation agents; and Citibank, N.A., JPMorgan Chase Bank, N.A., BofA Securities, Inc., BNP Paribas Securities Corp., Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S."
+     ]
+    },
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "Bank National Association, as documentation agents; and Citibank, N.A., JPMorgan Chase Bank, N.A., BofA Securities, Inc., BNP Paribas Securities Corp., Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S."
+     ]
+    },
+    {
+     "counterparty": "MFG",
+     "sentences": [
+      "BNP Paribas, Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S.",
+      "Bank National Association, as documentation agents; and Citibank, N.A., JPMorgan Chase Bank, N.A., BofA Securities, Inc., BNP Paribas Securities Corp., Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S."
+     ]
+    },
+    {
+     "counterparty": "SMFG",
+     "sentences": [
+      "BNP Paribas, Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S.",
+      "Bank National Association, as documentation agents; and Citibank, N.A., JPMorgan Chase Bank, N.A., BofA Securities, Inc., BNP Paribas Securities Corp., Credit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd., Sumitomo Mitsui Banking Corporation and U.S."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm"
+}

@@ -88,6 +88,12 @@ def apply_shocks(net: Network, inp: EngineInputs, shocks: list[Shock], prm: Engi
             dr = s.bp / 100.0  # in percentage points
             hit = sens * inp.total_assets * dr + flo * (s.bp / 10_000.0) * prm.horizon_years
             st.equity_hit += np.where(mask, hit, 0.0)
+            # asset classes with a rate duration are repriced; holders are marked through the fire-sale layer
+            assets = [nd for nd in net.nodes if nd.kind == "asset_class"]
+            for k, a in enumerate(assets):
+                rd = a.attrs.get("rate_duration")
+                if rd:
+                    st.asset_return[k] += -float(rd) * dr
         elif s.type == "commodity_shock":
             ce = _attr_lists(net, inp.ids, "commodity_exposure")
             expo = np.array([float((d or {}).get(s.commodity, 0.0)) for d in ce])
@@ -100,7 +106,7 @@ def apply_shocks(net: Network, inp: EngineInputs, shocks: list[Shock], prm: Engi
             mask = tgt if tgt.any() else np.ones(n, bool)
             st.liquidity_outflow += np.where(mask, np.clip(s.severity, 0, 1) * std, 0.0)
     st.capacity_cut = 1.0 - own
-    st.initial_default &= ~inp.no_default
+    st.initial_default &= ~inp.immune_mask()
     return st
 
 

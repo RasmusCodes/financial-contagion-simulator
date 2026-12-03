@@ -1,0 +1,247 @@
+{
+ "id": "MOD",
+ "name": "Modine",
+ "cik": 67347,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001104659-26-066795",
+  "filingDate": "2026-05-27",
+  "reportDate": "2026-03-31",
+  "primaryDocument": "mod-20260331x10k.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 2674600000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001104659-26-066795",
+   "form": "10-K",
+   "filed": "2026-05-27"
+  },
+  "equity": {
+   "value": 1194500000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001104659-26-066795",
+   "form": "10-K",
+   "filed": "2026-05-27"
+  },
+  "revenue": {
+   "value": 1352500000.0,
+   "end": "2016-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001140361-16-067258",
+   "form": "10-K",
+   "filed": "2016-05-26"
+  },
+  "cost_of_revenue": {
+   "value": 2450000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001104659-26-066795",
+   "form": "10-K",
+   "filed": "2026-05-27"
+  },
+  "operating_income": {
+   "value": 342400000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001104659-26-066795",
+   "form": "10-K",
+   "filed": "2026-05-27"
+  },
+  "cash": {
+   "value": 73500000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001104659-26-066795",
+   "form": "10-K",
+   "filed": "2026-05-27"
+  },
+  "short_term_investments": {
+   "value": 0.0,
+   "end": "2024-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001140361-24-027133",
+   "form": "10-K",
+   "filed": "2024-05-22"
+  },
+  "long_term_debt": {
+   "value": 141892000.0,
+   "end": "2012-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001140361-12-030062",
+   "form": "10-K",
+   "filed": "2012-06-14"
+  },
+  "current_debt": {
+   "value": 500000.0,
+   "end": "2013-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001140361-13-023524",
+   "form": "10-K",
+   "filed": "2013-05-31"
+  },
+  "inventory": {
+   "value": 506100000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001104659-26-066795",
+   "form": "10-K",
+   "filed": "2026-05-27"
+  },
+  "receivables": {
+   "value": 731000000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001104659-26-066795",
+   "form": "10-K",
+   "filed": "2026-05-27"
+  },
+  "current_liabilities": {
+   "value": 728900000.0,
+   "end": "2026-03-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001104659-26-066795",
+   "form": "10-K",
+   "filed": "2026-05-27"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.49,
+   "end": "2026-03-31",
+   "customer": "mod:TopTenCustomersMember",
+   "benchmark": "us-gaap:SalesMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.43,
+   "end": "2025-03-31",
+   "customer": "mod:TopTenCustomersMember",
+   "benchmark": "us-gaap:SalesMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.4,
+   "end": "2024-03-31",
+   "customer": "mod:TopTenCustomersMember",
+   "benchmark": "us-gaap:SalesMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.53,
+   "end": "2026-03-31",
+   "customer": "mod:TopTenCustomersMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.43,
+   "end": "2025-03-31",
+   "customer": "mod:TopTenCustomersMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CreditConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Amended and Restated Collateral Agency Intercreditor Agreement (the \u201cOriginal Intercreditor Agreement\u201d) dated as of August 12, 2010 among the Lenders (as defined therein), the Noteholders (as defined therein) and JPMorgan Chase Bank, N.A. as Collateral Agent.",
+    "First Amendment to the Original Intercreditor Agreement, among the Lenders, the Note Holders and JPMorgan as Collateral Agent, pursuant to which the Lenders, the Note Holders and JPMorgan amended the Original Intercreditor Agreement."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Embargoes or sanctions imposed by the U.S. government or those abroad that restrict or prohibit sales to or purchases from specific persons or countries or based upon product classification may expose us to potential criminal and civil sanctions to the extent that we are alleged or found to be in violation, whether intentional or unintentional."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-112870",
+   "filingDate": "2026-10-01",
+   "items": "1.01,2.01,5.02,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926112870/tm2626618d1_8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "with JPMorgan Chase Bank, N.A., as administrative agent, and the lenders party thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-26-055654",
+   "filingDate": "2026-05-05",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926055654/mod-20260430x8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "On April 30, 2026, Modine Manufacturing Company (the \u201cCompany\u201d) and Airedale International Air Conditioning Limited, as borrowers (collectively, the \u201cBorrowers\u201d), entered into Amendment No. 2 (the \u201cAmendment\u201d) to the Sixth Amended and Restated Credit Agreement, dated as of July 10, 2025 (as previously amended, the \u201cCredit Agreement\u201d), by and among the Borrowers, the lenders party thereto, and JPMorgan Chase Bank, N.A., as administrative agent.",
+      "Amendment No. 2 to Sixth Amended and Restated Credit Agreement among the Company, the initial subsidiary borrower, the institutions party thereto as lenders, JPMorgan Chase Bank, N.A., as administrative agent, dated as of April 30, 2026"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001104659-25-124872",
+   "filingDate": "2025-12-29",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465925124872/mod-20251223x8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "On December 23, 2025, Modine Manufacturing Company (the \u201cCompany\u201d) and Airedale International Air Conditioning Limited, as borrowers (collectively, the \u201cBorrowers\u201d), entered into Amendment No. 1 (the \u201cAmendment\u201d) to the Sixth Amended and Restated Credit Agreement, dated as of July 10, 2025 (as amended by the Amendment, the \u201cCredit Agreement\u201d), by and among the Borrowers, the lenders party thereto, and JPMorgan Chase Bank, N.A., as administrative agent.",
+      "Amendment No. 1 to Credit Agreement among the Company, the initial subsidiary borrower, the institutions party thereto as lenders, and JPMorgan Chase Bank, N.A., as administrative agent, dated as of December 23, 2025"
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001558370-25-009258",
+   "filingDate": "2025-07-16",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/67347/000155837025009258/mod-20250710x8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "On July 10, 2025, Modine Manufacturing Company (the \u201cCompany\u201d) entered into the Sixth Amended and Restated Credit Agreement among the Company, the initial subsidiary borrower and the other subsidiary borrowers from time to time party thereto, the institutions party thereto as lenders, JPMorgan Chase Bank, N.A., as administrative agent and collateral agent, and the institutions party thereto as syndication agents and co-documentation agents (the \u201cAmended and Restated Credit Agreement\u201d), amending and restating its existing Fifth Amended and Restated Credit Agreement (the \u201cExisting Credit Agreement\u201d) previously scheduled to mature on October 12, 2027.",
+      "Sixth Amended and Restated Credit Agreement among the Company, the initial subsidiary borrower and the other subsidiary borrowers from time to time party thereto, the institutions party thereto as lenders, JPMorgan Chase Bank, N.A., as administrative agent and collateral agent, and the institutions party thereto as syndication agents and co-documentation agents, dated as of July 10, 2025"
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926066795/mod-20260331x10k.htm"
+}

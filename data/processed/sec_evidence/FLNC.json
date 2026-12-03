@@ -1,0 +1,182 @@
+{
+ "id": "FLNC",
+ "name": "Fluence Energy",
+ "cik": 1868941,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001868941-26-000057",
+  "filingDate": "2026-11-23",
+  "reportDate": "2026-09-30",
+  "primaryDocument": "flnc-20260930.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 2739471000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001868941-26-000057",
+   "form": "10-K",
+   "filed": "2026-11-23"
+  },
+  "equity": {
+   "value": 268621000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001868941-26-000057",
+   "form": "10-K",
+   "filed": "2026-11-23"
+  },
+  "revenue": {
+   "value": 2334064000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "accession": "0001868941-26-000057",
+   "form": "10-K",
+   "filed": "2026-11-23"
+  },
+  "cost_of_revenue": {
+   "value": 2268538000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfGoodsAndServicesSold",
+   "accession": "0001868941-26-000057",
+   "form": "10-K",
+   "filed": "2026-11-23"
+  },
+  "operating_income": null,
+  "cash": {
+   "value": 352810000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001868941-26-000057",
+   "form": "10-K",
+   "filed": "2026-11-23"
+  },
+  "short_term_investments": {
+   "value": 0.0,
+   "end": "2024-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001868941-24-000070",
+   "form": "10-K",
+   "filed": "2024-11-29"
+  },
+  "long_term_debt": {
+   "value": 0.0,
+   "end": "2024-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001868941-24-000070",
+   "form": "10-K",
+   "filed": "2024-11-29"
+  },
+  "current_debt": {
+   "value": 0.0,
+   "end": "2025-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001868941-25-000081",
+   "form": "10-K",
+   "filed": "2025-11-25"
+  },
+  "inventory": {
+   "value": 968616000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001868941-26-000057",
+   "form": "10-K",
+   "filed": "2026-11-23"
+  },
+  "receivables": {
+   "value": 298834000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001868941-26-000057",
+   "form": "10-K",
+   "filed": "2026-11-23"
+  },
+  "current_liabilities": {
+   "value": 1912822000.0,
+   "end": "2026-09-30",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001868941-26-000057",
+   "form": "10-K",
+   "filed": "2026-11-23"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.44,
+   "end": "2026-09-30",
+   "customer": "flnc:TwoCustomersMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.41000000000000003,
+   "end": "2025-09-30",
+   "customer": "flnc:TwoCustomersMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.5,
+   "end": "2024-09-30",
+   "customer": "flnc:TwoCustomersMember",
+   "benchmark": "us-gaap:RevenueFromContractWithCustomerMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "BCS",
+   "sentences": [
+    "On August 6, 2024, Fluence Energy, Inc. entered into Amendment Number Three to the existing asset-based syndicated credit agreement by and among Fluence Energy, LLC, as parent borrower, the Company, as parent, the other borrowers party thereto, the other guarantors party thereto, the lenders party thereto, and Citibank, N.A., as administrative agent (as successor to Barclays Bank PLC) (such agreement, as so amended, the \"2024 Credit Agreement\") converting the outstanding asset-based lending facility into a senior secured cash flow revolving credit facility in an initial aggregate principal amount of up to $500.0 million (the \"Revolver\").",
+    "On August 6, 2024, Fluence Energy, Inc. entered into Amendment Number Three (\"Amendment No. 3\") to the asset-based syndicated credit agreement by and among Fluence Energy, LLC, as parent borrower, the Company, as parent, the other borrowers party thereto, the other guarantors party thereto, the lenders party thereto, and Citibank, N.A., as administrative agent (as successor to Barclays Bank PLC) (such agreement, as so amended, the \"2024 Credit Agreement\") converting the outstanding asset-based lending facility into a senior secured cash flow revolving credit facility in an initial aggregate principal amount of up to $500.0 million (the \"Revolver\").",
+    "Syndicated Facility Agreement, dated as of November 22, 2023, among Fluence Energy, LLC as the Parent Borrower, the other borrowers party thereto, Fluence Energy, Inc., as the Parent, the other guarantors party thereto, the lenders party thereto, and Barclays Bank PLC, as Administrative Agent.",
+    "Master Assignment and Assumption and Issuing Bank Joinder dated as of December 15, 2023 to the Syndicated Facility Agreement, dated as of November 22, 2023, among Fluence Energy, LLC as the Parent Borrower, the other borrowers party thereto, Fluence Energy, Inc., as the Parent, the other guarantors party thereto, the lenders party thereto, and Barclays Bank PLC, as Administrative Agent.",
+    "Amendment No. 1, dated April 8, 2024, to the Syndicated Facility Agreement, dated as of November 22, 2023, among Fluence Energy, LLC as the Parent Borrower, the other borrowers party thereto, Fluence Energy, Inc., as the Parent, the other guarantors party thereto, the lenders party thereto, and Barclays Bank PLC, as Administrative Agent.",
+    "Amendment No. 2, dated May 8, 2024, to the Syndicated Facility Agreement, dated as of November 22, 2023, among Fluence Energy, LLC as the Parent Borrower, the other borrowers party thereto, Fluence Energy, Inc., as the Parent, the other guarantors party thereto, the lenders party thereto, and Barclays Bank PLC, as Administrative Agent."
+   ]
+  },
+  {
+   "counterparty": "C",
+   "sentences": [
+    "On August 6, 2024, Fluence Energy, Inc. entered into Amendment Number Three to the existing asset-based syndicated credit agreement by and among Fluence Energy, LLC, as parent borrower, the Company, as parent, the other borrowers party thereto, the other guarantors party thereto, the lenders party thereto, and Citibank, N.A., as administrative agent (as successor to Barclays Bank PLC) (such agreement, as so amended, the \"2024 Credit Agreement\") converting the outstanding asset-based lending facility into a senior secured cash flow revolving credit facility in an initial aggregate principal amount of up to $500.0 million (the \"Revolver\").",
+    "On August 6, 2024, Fluence Energy, Inc. entered into Amendment Number Three (\"Amendment No. 3\") to the asset-based syndicated credit agreement by and among Fluence Energy, LLC, as parent borrower, the Company, as parent, the other borrowers party thereto, the other guarantors party thereto, the lenders party thereto, and Citibank, N.A., as administrative agent (as successor to Barclays Bank PLC) (such agreement, as so amended, the \"2024 Credit Agreement\") converting the outstanding asset-based lending facility into a senior secured cash flow revolving credit facility in an initial aggregate principal amount of up to $500.0 million (the \"Revolver\").",
+    "Amendment Number Three to Syndicated Facility Agreement, dated as of August 6, 2024, by and among Fluence Energy, Inc., Fluence Energy, LLC, Fluence Energy Global Production Operation, LLC, the other guarantors party thereto, the parties thereto identified as \u201cExiting Lenders\u201d, the parties thereto identified as \u201cExisting Lenders\u201d, the parties thereto identified as \u201cNew Lenders\u201d, Barclays Bank PLC, in its capacity as resigning administrative agent, and Citibank, N.A., in its capacity as successor administrative agent.",
+    "Amendment Number Four to Syndicated Facility Agreement, dated as of March 31, 2026, by and among Fluence Energy, Inc., Fluence Energy, LLC, Fluence Energy Global Production Operation, LLC, the other guarantors party thereto, the lenders party thereto, and Citibank, N.A., as Administrative Agent.",
+    "Global Paying Services Agreement between Fluence Energy, LLC as the borrower, and Citibank, N.A."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "\u2022recent U.S. government actions restricting foreign-produced bulk-power system electric equipment could affect supply chain, increase costs and delay customer projects;",
+    "We continue to work to align our procurement strategy with U.S. government initiatives under the OBBBA, the IRA, and Section 45X advanced manufacturing production tax credits (\u201cthe AMPC\u201d).",
+    "The UFLPA imposes a presumptive, but rebuttable, ban on the importation of articles, merchandise, apparel, and goods mined, produced, or manufactured wholly or in part in the Xinjiang Uyghur Autonomous Region (\u201cXinjiang\u201d) of the People\u2019s Republic of China, or by entities identified by the U.S. government on the UFLPA Entity List.",
+    "Recent U.S. government actions restricting foreign-produced bulk-power system electric equipment could affect our supply chain, increase our costs, and delay customer projects.",
+    "Under Sections 3(a)(1)(A) and (C) of the 1940 Act, a company generally will be deemed to be an \u201cinvestment company\u201d for purposes of the 1940 Act if (1) it is, or holds itself out as being, engaged primarily, or proposes to engage primarily, in the business of investing, reinvesting or trading in securities, or (2) it engages, or proposes to engage, in the business of investing, reinvesting, owning, holding, or trading in securities and it owns or proposes to acquire investment securities having a value exceeding 40% of the value of its total assets (exclusive of U.S. government securities and cash items) on an unconsolidated basis."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "In fiscal year 2026, our three largest customers represented approximately 44% of our revenues.",
+  "For the fiscal year ended September 30, 2026, our three largest customers, in the aggregate, accounted for approximately 44% of our annual revenue.",
+  "For the fiscal year ended September 30, 2026, our top three customers, in the aggregate, accounted for approximately 44% of total revenue.",
+  "For the fiscal years ended 2025 and 2024, our top two customers, in the aggregate, accounted for approximately 41% and 50% of total revenue, respectively."
+ ],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000057/flnc-20260930.htm"
+}

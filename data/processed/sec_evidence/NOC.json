@@ -1,0 +1,152 @@
+{
+ "id": "NOC",
+ "name": "Northrop Grumman",
+ "cik": 1133421,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001133421-26-000003",
+  "filingDate": "2026-01-27",
+  "reportDate": "2025-12-31",
+  "primaryDocument": "noc-20251231.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 51377000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001133421-26-000003",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  },
+  "equity": {
+   "value": 16674000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001133421-26-000003",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  },
+  "revenue": {
+   "value": 41954000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001133421-26-000003",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  },
+  "cost_of_revenue": null,
+  "operating_income": {
+   "value": 4511000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001133421-26-000003",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  },
+  "cash": {
+   "value": 4403000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001133421-26-000003",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  },
+  "short_term_investments": {
+   "value": 250000000.0,
+   "end": "2011-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:MarketableSecuritiesCurrent",
+   "accession": "0001133421-13-000007",
+   "form": "10-K",
+   "filed": "2013-02-05"
+  },
+  "long_term_debt": {
+   "value": 15162000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001133421-26-000003",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  },
+  "current_debt": {
+   "value": 534000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001133421-26-000003",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  },
+  "inventory": {
+   "value": 1309000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001133421-26-000003",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  },
+  "receivables": {
+   "value": 1375000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001133421-26-000003",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  },
+  "current_liabilities": {
+   "value": 13882000000.0,
+   "end": "2025-12-31",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001133421-26-000003",
+   "form": "10-K",
+   "filed": "2026-01-27"
+  }
+ },
+ "concentrations": [],
+ "candidates": [
+  {
+   "counterparty": "BAC",
+   "sentences": [
+    "During the first quarter of 2023, the company entered into an accelerated share repurchase (ASR) agreement with Bank of America, N.A.",
+    "Under the agreement, we made a payment of $500 million to Bank of America and received an initial delivery of 0.9 million shares valued at $400 million that were immediately canceled by the company."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Credit Agreement, dated as of September 2, 2025, among Northrop Grumman Corporation, as Borrower; the lenders party thereto and JPMorgan Chase Bank, N.A., as Administrative Agent (incorporated by reference to Exhibit 10.1 to Form 8-K filed September 2, 2025)"
+   ]
+  },
+  {
+   "counterparty": "MS",
+   "sentences": [
+    "During the first quarter of 2024, the company entered into an ASR agreement with Morgan Stanley & Co.",
+    "Under the agreement, we made a payment of $1.0 billion to Morgan Stanley and received an initial delivery of 1.8 million shares valued at $800 million that were immediately canceled by the company."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Navy, other U.S. government agencies, and international customers.",
+    "Our largest customer is the U.S. government.",
+    "Sales to the U.S. government accounted for 84 percent, 87 percent and 86 percent of sales during the years ended December 31, 2025, 2024 and 2023, respectively.",
+    "The U.S. government typically holds licenses to patents developed in the performance of U.S. government contracts and may use or authorize others to use the inventions covered by these patents for certain purposes.",
+    "We generate the majority of our business from long-term contracts with the U.S. government for development, production and support activities.",
+    "Unless otherwise specified in a contract, allowable and allocable costs are billed to contracts with the U.S. government pursuant to the Federal Acquisition Regulation (FAR) and U.S. government Cost Accounting Standards (CAS), which are regulations that govern cost accounting requirements for government contracts."
+   ]
+  }
+ ],
+ "concentration_sentences": [],
+ "eightk": [],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000003/noc-20251231.htm"
+}

@@ -1,0 +1,766 @@
+{
+ "id": "LITE",
+ "name": "Lumentum",
+ "cik": 1633978,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001628280-26-057358",
+  "filingDate": "2026-08-17",
+  "reportDate": "2026-06-27",
+  "primaryDocument": "lite-20260627.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 7307500000.0,
+   "end": "2026-06-27",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001628280-26-057358",
+   "form": "10-K",
+   "filed": "2026-08-17"
+  },
+  "equity": {
+   "value": 4643900000.0,
+   "end": "2026-06-27",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001628280-26-057358",
+   "form": "10-K",
+   "filed": "2026-08-17"
+  },
+  "revenue": {
+   "value": 1247700000.0,
+   "end": "2018-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001633978-18-000108",
+   "form": "10-K",
+   "filed": "2018-08-28"
+  },
+  "cost_of_revenue": {
+   "value": 618900000.0,
+   "end": "2016-07-02",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001628280-16-019400",
+   "form": "10-K",
+   "filed": "2016-09-02"
+  },
+  "operating_income": {
+   "value": 524800000.0,
+   "end": "2026-06-27",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001628280-26-057358",
+   "form": "10-K",
+   "filed": "2026-08-17"
+  },
+  "cash": {
+   "value": 2043500000.0,
+   "end": "2026-06-27",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001628280-26-057358",
+   "form": "10-K",
+   "filed": "2026-08-17"
+  },
+  "short_term_investments": {
+   "value": 694900000.0,
+   "end": "2026-06-27",
+   "unit": "USD",
+   "tag": "us-gaap:ShortTermInvestments",
+   "accession": "0001628280-26-057358",
+   "form": "10-K",
+   "filed": "2026-08-17"
+  },
+  "long_term_debt": {
+   "value": 40500000.0,
+   "end": "2026-06-27",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001628280-26-057358",
+   "form": "10-K",
+   "filed": "2026-08-17"
+  },
+  "current_debt": {
+   "value": 1596900000.0,
+   "end": "2026-06-27",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtCurrent",
+   "accession": "0001628280-26-057358",
+   "form": "10-K",
+   "filed": "2026-08-17"
+  },
+  "inventory": {
+   "value": 691600000.0,
+   "end": "2026-06-27",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001628280-26-057358",
+   "form": "10-K",
+   "filed": "2026-08-17"
+  },
+  "receivables": {
+   "value": 197100000.0,
+   "end": "2018-06-30",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001633978-18-000108",
+   "form": "10-K",
+   "filed": "2018-08-28"
+  },
+  "current_liabilities": {
+   "value": 2480500000.0,
+   "end": "2026-06-27",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001628280-26-057358",
+   "form": "10-K",
+   "filed": "2026-08-17"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.3,
+   "end": "2026-06-27",
+   "customer": "lite:CustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2026-06-27",
+   "customer": "lite:CustomerTwoMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.13,
+   "end": "2025-06-28",
+   "customer": "lite:CustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2025-06-28",
+   "customer": "lite:CustomerTwoMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.20800000000000002,
+   "end": "2026-06-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.19,
+   "end": "2025-06-28",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.262,
+   "end": "2024-06-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:US"
+   }
+  },
+  {
+   "value": 0.147,
+   "end": "2026-06-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:MX"
+   }
+  },
+  {
+   "value": 0.09,
+   "end": "2025-06-28",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:MX"
+   }
+  },
+  {
+   "value": 0.067,
+   "end": "2024-06-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:MX"
+   }
+  },
+  {
+   "value": 0.004,
+   "end": "2026-06-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "lite:AmericasExcludingUnitedStatesAndMexicoMember"
+   }
+  },
+  {
+   "value": 0.012,
+   "end": "2025-06-28",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "lite:AmericasExcludingUnitedStatesAndMexicoMember"
+   }
+  },
+  {
+   "value": 0.003,
+   "end": "2024-06-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "lite:AmericasExcludingUnitedStatesAndMexicoMember"
+   }
+  },
+  {
+   "value": 0.359,
+   "end": "2026-06-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AmericasMember"
+   }
+  },
+  {
+   "value": 0.292,
+   "end": "2025-06-28",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AmericasMember"
+   }
+  },
+  {
+   "value": 0.332,
+   "end": "2024-06-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AmericasMember"
+   }
+  },
+  {
+   "value": 0.20800000000000002,
+   "end": "2026-06-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TH"
+   }
+  },
+  {
+   "value": 0.177,
+   "end": "2025-06-28",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TH"
+   }
+  },
+  {
+   "value": 0.135,
+   "end": "2024-06-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:TH"
+   }
+  },
+  {
+   "value": 0.172,
+   "end": "2026-06-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:HK"
+   }
+  },
+  {
+   "value": 0.242,
+   "end": "2025-06-28",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:HK"
+   }
+  },
+  {
+   "value": 0.193,
+   "end": "2024-06-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:HK"
+   }
+  },
+  {
+   "value": 0.094,
+   "end": "2026-06-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.057999999999999996,
+   "end": "2025-06-28",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.05,
+   "end": "2024-06-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:CN"
+   }
+  },
+  {
+   "value": 0.035,
+   "end": "2026-06-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:JP"
+   }
+  },
+  {
+   "value": 0.048,
+   "end": "2025-06-28",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:JP"
+   }
+  },
+  {
+   "value": 0.062000000000000006,
+   "end": "2024-06-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "country:JP"
+   }
+  },
+  {
+   "value": 0.073,
+   "end": "2026-06-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "lite:OtherAsiaPacificNotIndividuallyIdentifiedMember"
+   }
+  },
+  {
+   "value": 0.084,
+   "end": "2025-06-28",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "lite:OtherAsiaPacificNotIndividuallyIdentifiedMember"
+   }
+  },
+  {
+   "value": 0.134,
+   "end": "2024-06-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "lite:OtherAsiaPacificNotIndividuallyIdentifiedMember"
+   }
+  },
+  {
+   "value": 0.5820000000000001,
+   "end": "2026-06-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaPacificMember"
+   }
+  },
+  {
+   "value": 0.609,
+   "end": "2025-06-28",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaPacificMember"
+   }
+  },
+  {
+   "value": 0.574,
+   "end": "2024-06-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "srt:AsiaPacificMember"
+   }
+  },
+  {
+   "value": 0.059000000000000004,
+   "end": "2026-06-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:EMEAMember"
+   }
+  },
+  {
+   "value": 0.099,
+   "end": "2025-06-28",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:EMEAMember"
+   }
+  },
+  {
+   "value": 0.094,
+   "end": "2024-06-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:GeographicConcentrationRiskMember",
+   "other_dims": {
+    "StatementGeographicalAxis": "us-gaap:EMEAMember"
+   }
+  },
+  {
+   "value": 0.266,
+   "end": "2026-06-27",
+   "customer": "lite:CustomerAMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.154,
+   "end": "2025-06-28",
+   "customer": "lite:CustomerAMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.189,
+   "end": "2024-06-29",
+   "customer": "lite:CustomerAMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.15,
+   "end": "2026-06-27",
+   "customer": "lite:CustomerBMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.16,
+   "end": "2025-06-28",
+   "customer": "lite:CustomerBMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.114,
+   "end": "2024-06-29",
+   "customer": "lite:CustomerBMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.304,
+   "end": "2026-06-27",
+   "customer": "lite:CustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.132,
+   "end": "2025-06-28",
+   "customer": "lite:CustomerOneMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.107,
+   "end": "2026-06-27",
+   "customer": "lite:CustomerTwoMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.11,
+   "end": "2025-06-28",
+   "customer": "lite:CustomerTwoMember",
+   "benchmark": "us-gaap:AccountsReceivableMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  },
+  {
+   "value": 0.182,
+   "end": "2026-06-27",
+   "customer": "",
+   "benchmark": "lite:ManufacturerConcentrationMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "CounterpartyNameAxis": "lite:VendorMember"
+   }
+  },
+  {
+   "value": 0.251,
+   "end": "2025-06-28",
+   "customer": "",
+   "benchmark": "lite:ManufacturerConcentrationMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {
+    "CounterpartyNameAxis": "lite:VendorMember"
+   }
+  },
+  {
+   "value": 0.665,
+   "end": "2026-06-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "lite:ComponentsMember"
+   }
+  },
+  {
+   "value": 0.679,
+   "end": "2025-06-28",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "lite:ComponentsMember"
+   }
+  },
+  {
+   "value": 0.605,
+   "end": "2024-06-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "lite:ComponentsMember"
+   }
+  },
+  {
+   "value": 0.335,
+   "end": "2026-06-27",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "lite:SystemsMember"
+   }
+  },
+  {
+   "value": 0.321,
+   "end": "2025-06-28",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "lite:SystemsMember"
+   }
+  },
+  {
+   "value": 0.395,
+   "end": "2024-06-29",
+   "customer": "",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:ProductConcentrationRiskMember",
+   "other_dims": {
+    "StatementBusinessSegmentsAxis": "lite:SystemsMember"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "MFG",
+   "sentences": [
+    "On September 20, 2024, we entered into a term loan agreement (the \u201cMizuho Term Loan\u201d) with Mizuho Bank, Ltd.",
+    "(\u201cMizuho\u201d), in order to finance our planned manufacturing expansions.",
+    "The Mizuho Term Loan agreement requires that we and certain domestic subsidiaries comply with covenants relating to customary matters, including obtaining approval from Mizuho prior to transferring, creating a security interest, or disposing of the collateral assets; obtaining approval from Mizuho prior to a business transfer, business acquisition, corporate reorganization or changes such as mergers, company splits, share exchanges or share transfers or capital structure changes; obtaining approval from Mizuho prior to changing our indirect ownership in Lumentum Japan, Inc; and obtaining approval from Mizuho prior to a distribution of dividends by Lumentum Japan, Inc. to its shareholders.",
+    "In addition, under the Mizuho Term Loan, we maintain certain balance in U.S. dollar time and savings deposit accounts in accordance with the terms of the Mizuho Term Loan Agreement."
+   ]
+  },
+  {
+   "counterparty": "NVDA",
+   "sentences": [
+    "On March 2, 2026, we completed the issuance and sale of approximately 2.9 million shares of our Series A Convertible Preferred Stock, par value $0.001 per share (the \u201cPreferred Stock\u201d) to NVIDIA Corporation (\u201cNVIDIA\u201d), in a private placement pursuant to a Securities Purchase Agreement."
+   ]
+  },
+  {
+   "counterparty": "SMFG",
+   "sentences": [
+    "Cash from financing activities of $1,556.9 million during the year ended June 27, 2026, was attributable to $1,999.7 million of net proceeds from the issuance of Series A Convertible Preferred Stock, $1,254.7 million of net proceeds from the issuance of our 2032 Notes, $47.9 million of proceeds from SMBC term loans and $17.1 million of proceeds from employee stock plans, offset by $843.1 million of payments for the partial repurchase of the 2026 Notes, $520.0 million of payments for Notes conversions, $281.0 million of tax payments related to net share settlement of restricted stock, $102.0 million of payments for the 2032 Capped Call Options, $14.0 million of principal payments on term loans, and $2.4 million of payments for financing costs related to our revolving credit facility.",
+    "On August 9, 2024, we entered into a term loan agreement (the \u201cSMBC 2029 Term Loan\u201d) with Sumitomo Mitsui Banking Corporation (\u201cSMBC\u201d).",
+    "Under the loan agreement, we cannot prepay the outstanding loan without SMBC\u2019s approval.",
+    "In the event we prepay the outstanding loan with SMBC\u2019s approval, we shall pay SMBC a settlement amount calculated pursuant to the terms of the loan agreement.",
+    "On December 18, 2025, we entered into another term loan agreement (the \u201cSMBC 2026 Term Loan\u201d) with SMBC."
+   ]
+  },
+  {
+   "counterparty": "USGOV",
+   "sentences": [
+    "Similarly, the U.S. government has initiated additional investigations that could result in tariffs or other trade restrictions affecting our operations, supply chain, customers, or markets.",
+    "Any failure or alleged failure to comply with export controls laws and policies could have negative consequences, including significant legal costs, penalties, and potentially even denial of export privileges and debarment from participation in U.S. government contracts, any of which could have an adverse effect on our operations, reputation and financial condition.",
+    "Further, we cannot predict what additional actions the U.S. government may take with respect to Huawei beyond what is described above or to other of our customers, including modifications to or interpretations of Entity List restrictions, export restrictions, tariffs, or other trade limitations or barriers."
+   ]
+  },
+  {
+   "counterparty": "WFC",
+   "sentences": [
+    "On December 19, 2025, we entered into a credit agreement (the \u201cCredit Agreement\u201d) with the lenders party thereto and Wells Fargo Bank, National Association, as administrative and collateral agent.",
+    "Credit Agreement, dated as of December 19, 2025, among Lumentum Holdings Inc., as borrower, the lenders from time to time party thereto and Wells Fargo Bank, National Association, as administrative agent and collateral agent"
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "During fiscal years 2026, 2025, and 2024, net revenue from a single end customer which represented 10% or more of our total net revenue of the applicable fiscal year is summarized in the table below:",
+  "During our fiscal years 2026, 2025 and 2024, net revenue from a single end customer which represented 10% or greater of total net revenue is summarized as follows:",
+  "As of June 27, 2026, our accounts receivable from a single customer, which represented 10% or greater of the total accounts receivable, was concentrated with two customers, which represented 30% and 11% of gross accounts receivable, respectively.",
+  "As of June 28, 2025, our accounts receivable from a single customer, which represented 10% or greater of the total accounts receivable, was concentrated with two customer, which represented 13% and 11% of gross accounts receivable respectively.",
+  "During the years ended June 27, 2026, June 28, 2025, and June 29, 2024, net revenue from a single end customer which represented 10% or greater of total net revenue is summarized as follows:",
+  "The following table sets forth accounts receivable from a single customer that represented 10% or greater of the total accounts receivable for the periods presented:"
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-442758",
+   "filingDate": "2026-11-02",
+   "items": "1.01,5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633978/000119312526442758/d163169d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "MRVL",
+     "sentences": [
+      "On November 1, 2026, Lumentum Holdings Inc., a Delaware corporation (\u201cLumentum\u201d or the \u201cCompany\u201d), entered into an Agreement and Plan of Merger (the \u201cMerger Agreement\u201d) with Marvell Technology, Inc., a Delaware corporation (\u201cMarvell\u201d), Java Merger Sub, Inc., a Delaware corporation and a wholly owned subsidiary of Marvell (\u201cMerger Sub I\u201d) and Java Merger Sub II, Inc., a Delaware corporation and a wholly owned subsidiary of Marvell (\u201cMerger Sub II\u201d and together with Merger Sub I, each a \u201cMerger Sub\u201d and collectively the \u201cMerger Subs\u201d).",
+      "Upon the terms and subject to the conditions of the Merger Agreement, Merger Sub I will merge with and into Lumentum (the \u201cFirst Merger\u201d), with Lumentum continuing as the surviving corporation (the \u201cSurviving Corporation\u201d) and as a wholly owned subsidiary of Marvell, and promptly following the Effective Time (as defined below), the Surviving Corporation will merge with and into Merger Sub II (the \u201cSecond Merger\u201d and, collectively or in seriatim with the First Merger, as applicable, the \u201cMerger\u201d), with Merger Sub II continuing as the surviving corporation of the Second Merger (the \u201cSecond Surviving Corporation\u201d).",
+      "At the effective time of the First Merger (the \u201cEffective Time\u201d), each share of common stock, par value $0.001 per share, of Lumentum (the \u201cLumentum Common Stock\u201d) that is issued and outstanding immediately prior to the Effective Time, subject to certain exceptions in the Merger Agreement, will be converted into the right to receive 4.500 shares of common stock, par value $0.002 per share, of Marvell (the \u201cMarvell Common Stock,\u201d and such ratio, the \u201cExchange Ratio\u201d),with cash in lieu of fractional shares of Marvell Common Stock payable in accordance with the Merger Agreement (the \u201cCommon Stock Merger Consideration\u201d).",
+      "At the Effective Time, each share of preferred stock, par value $0.001 per share, of Lumentum designated as Series A Convertible Preferred Stock (the \u201cLumentum Series A Preferred Stock\u201d and, together with the Lumentum Common Stock, the \u201cLumentum Capital Stock\u201d) that is issued and outstanding immediately prior to the Effective Time, subject to certain exceptions in the Merger Agreement, will be converted into the right to receive a number of shares of Marvell Common Stock equal to the product of (a) the number of shares of Lumentum Common Stock into which such share of Lumentum Preferred Stock is convertible pursuant to its terms as of immediately prior to the Effective Time and (b) the Exchange Ratio, with cash in lieu of fractional shares of Marvell Common Stock payable in accordance with the Merger Agreement (the \u201cPreferred Common Stock Merger Consideration\u201d)."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-085412",
+   "filingDate": "2026-03-02",
+   "items": "3.02,5.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633978/000119312526085412/d41019d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "NVDA",
+     "sentences": [
+      "(the \u201cCompany\u201d) completed the issuance and sale of 2,876,415 shares of the Company\u2019s Series A Convertible Preferred Stock, par value $0.001 per share (the \u201cSeries A Preferred Stock\u201d) to NVIDIA Corporation (\u201cNVIDIA\u201d), pursuant to a Securities Purchase Agreement between the parties (the \u201cPurchase Agreement\u201d), dated as of March 2, 2026.",
+      "The joint press release issued by the Company and NVIDIA, dated March 2, 2026, announcing, among other things, the private placement pursuant to the Purchase Agreement and a strategic partnership to develop state of the art optics technology is furnished as Exhibit 99.1 to this Current Report on Form 8-K.",
+      "These risks include risks pertaining to the relationship between the Company and NVIDIA; the risk of litigation and/or regulatory actions related to the Transaction; changing supply and demand conditions in the industry; and general market, political, economic and business conditions."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-328691",
+   "filingDate": "2025-12-22",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633978/000119312525328691/d38670d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "On December 19, 2025 (the \u201cEffective Date\u201d), Lumentum Holdings Inc., a Delaware corporation (the \u201cCompany\u201d), entered into a credit agreement (the \u201cCredit Agreement\u201d), by and among the Company, as borrower, the lenders from time to time party thereto (the \u201cLenders\u201d) and Wells Fargo Bank, National Association, as administrative agent (in such capacity, the \u201cAdministrative Agent\u201d) and collateral agent.",
+      "Credit Agreement, dated as of December 19, 2025, among Lumentum Holdings Inc., as borrower, the lenders from time to time party thereto and Wells Fargo Bank, National Association, as administrative agent and collateral agent."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-198329",
+   "filingDate": "2025-09-08",
+   "items": "1.01,2.03,3.02,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633978/000119312525198329/d863090d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "On September 3, 2025, the Company entered into a purchase agreement (the \u201cPurchase Agreement\u201d) with Goldman Sachs & Co."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm"
+}

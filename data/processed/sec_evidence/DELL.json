@@ -1,0 +1,340 @@
+{
+ "id": "DELL",
+ "name": "Dell Technologies",
+ "cik": 1571996,
+ "annual": {
+  "form": "10-K",
+  "accession": "0001571996-26-000008",
+  "filingDate": "2026-03-16",
+  "reportDate": "2026-01-30",
+  "primaryDocument": "dell-20260130.htm",
+  "items": ""
+ },
+ "facts": {
+  "total_assets": {
+   "value": 101286000000.0,
+   "end": "2026-01-30",
+   "unit": "USD",
+   "tag": "us-gaap:Assets",
+   "accession": "0001571996-26-000008",
+   "form": "10-K",
+   "filed": "2026-03-16"
+  },
+  "equity": {
+   "value": -2470000000.0,
+   "end": "2026-01-30",
+   "unit": "USD",
+   "tag": "us-gaap:StockholdersEquity",
+   "accession": "0001571996-26-000008",
+   "form": "10-K",
+   "filed": "2026-03-16"
+  },
+  "revenue": {
+   "value": 113538000000.0,
+   "end": "2026-01-30",
+   "unit": "USD",
+   "tag": "us-gaap:Revenues",
+   "accession": "0001571996-26-000008",
+   "form": "10-K",
+   "filed": "2026-03-16"
+  },
+  "cost_of_revenue": {
+   "value": 90831000000.0,
+   "end": "2026-01-30",
+   "unit": "USD",
+   "tag": "us-gaap:CostOfRevenue",
+   "accession": "0001571996-26-000008",
+   "form": "10-K",
+   "filed": "2026-03-16"
+  },
+  "operating_income": {
+   "value": 8149000000.0,
+   "end": "2026-01-30",
+   "unit": "USD",
+   "tag": "us-gaap:OperatingIncomeLoss",
+   "accession": "0001571996-26-000008",
+   "form": "10-K",
+   "filed": "2026-03-16"
+  },
+  "cash": {
+   "value": 11528000000.0,
+   "end": "2026-01-30",
+   "unit": "USD",
+   "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+   "accession": "0001571996-26-000008",
+   "form": "10-K",
+   "filed": "2026-03-16"
+  },
+  "short_term_investments": {
+   "value": 2187000000.0,
+   "end": "2018-02-02",
+   "unit": "USD",
+   "tag": "us-gaap:AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+   "accession": "0001571996-18-000004",
+   "form": "10-K",
+   "filed": "2018-03-29"
+  },
+  "long_term_debt": {
+   "value": 23513000000.0,
+   "end": "2026-01-30",
+   "unit": "USD",
+   "tag": "us-gaap:LongTermDebtNoncurrent",
+   "accession": "0001571996-26-000008",
+   "form": "10-K",
+   "filed": "2026-03-16"
+  },
+  "current_debt": {
+   "value": 7990000000.0,
+   "end": "2026-01-30",
+   "unit": "USD",
+   "tag": "us-gaap:DebtCurrent",
+   "accession": "0001571996-26-000008",
+   "form": "10-K",
+   "filed": "2026-03-16"
+  },
+  "inventory": {
+   "value": 10437000000.0,
+   "end": "2026-01-30",
+   "unit": "USD",
+   "tag": "us-gaap:InventoryNet",
+   "accession": "0001571996-26-000008",
+   "form": "10-K",
+   "filed": "2026-03-16"
+  },
+  "receivables": {
+   "value": 17585000000.0,
+   "end": "2026-01-30",
+   "unit": "USD",
+   "tag": "us-gaap:AccountsReceivableNetCurrent",
+   "accession": "0001571996-26-000008",
+   "form": "10-K",
+   "filed": "2026-03-16"
+  },
+  "current_liabilities": {
+   "value": 63269000000.0,
+   "end": "2026-01-30",
+   "unit": "USD",
+   "tag": "us-gaap:LiabilitiesCurrent",
+   "accession": "0001571996-26-000008",
+   "form": "10-K",
+   "filed": "2026-03-16"
+  }
+ },
+ "concentrations": [
+  {
+   "value": 0.12,
+   "end": "2026-01-30",
+   "customer": "dell:OneCustomerMember",
+   "benchmark": "us-gaap:SalesRevenueNetMember",
+   "risk_type": "us-gaap:CustomerConcentrationRiskMember",
+   "other_dims": {}
+  }
+ ],
+ "candidates": [
+  {
+   "counterparty": "AVGO",
+   "sentences": [
+    "Relationship with VMware \u2014 In March 2024, following the acquisition of VMware by Broadcom, we terminated our Commercial Framework Agreement with VMware, whereby we acted as a distributor of VMware standalone products and services.",
+    "Pursuant to the Tax Matters Agreement, net receipts from VMware during the fiscal year ended February 2, 2024 were $286 million, a portion of which was received subsequent to the completion of Broadcom\u2019s acquisition of VMware."
+   ]
+  },
+  {
+   "counterparty": "CAT",
+   "sentences": [
+    "Rothberg served nearly eight years at Caterpillar Inc., an equipment manufacturing company, in senior legal roles in Nashville, Tennessee and Geneva, Switzerland."
+   ]
+  },
+  {
+   "counterparty": "JPM",
+   "sentences": [
+    "Credit Agreement, dated as of November 1, 2021, among Dell Technologies Inc., Denali Intermediate Inc., Dell Inc., Dell International L.L.C., as a borrower, EMC Corporation, as a borrower, JPMorgan Chase Bank, N.A., as administrative agent, and each of the lenders and other parties from time to time party thereto (incorporated by reference to Exhibit 10.2 to the Company\u2019s Current Report on Form 8-K filed with the Commission on November 1, 2021) (Commission File No. 001-37867).",
+    "First Amendment to the Credit Agreement, dated as of February 8, 2022, among Dell Technologies Inc., Denali Intermediate Inc., Dell Inc., Dell International L.L.C., as a borrower, EMC Corporation, as a borrower, JPMorgan Chase Bank, N.A., as administrative agent, and each of the lenders and other parties from time to time party thereto (incorporated by reference to Exhibit 10.47 to the Company\u2019s Annual Report on Form 10-K for the fiscal year ended February 3, 2023) (Commission File No. 001-37867).",
+    "Second Amendment to the Credit Agreement, dated as of November 10, 2022, among Dell Technologies Inc., Denali Intermediate Inc., Dell Inc., Dell International L.L.C., as a borrower, EMC Corporation, as a borrower, JPMorgan Chase Bank, N.A., as administrative agent, and each of the lenders and other parties from time to time party thereto (incorporated by reference to Exhibit 10.48 to the Company\u2019s Annual Report on Form 10-K for the fiscal year ended February 3, 2023) (Commission File No. 001-37867)."
+   ]
+  }
+ ],
+ "concentration_sentences": [
+  "One customer accounted for 12% of the Company\u2019s consolidated net revenue for the fiscal year ended January 30, 2026, with substantially all of such net revenue attributable to the sale of ISG offerings.",
+  "No single customer accounted for 10% or more of the Company\u2019s consolidated net revenue for the fiscal years ended January 31, 2025 and February 2, 2024."
+ ],
+ "eightk": [
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-387958",
+   "filingDate": "2026-09-10",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526387958/d150030d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "(\u201cDell International\u201d), EMC Corporation (together with Dell International, the \u201cIssuers\u201d) and the other Guarantors (as defined below) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Barclays Capital Inc., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated September 9, 2026, among Dell International L.L.C., EMC Corporation, Dell Technologies Inc., Dell Inc., Denali Intermediate Inc., and Barclays Capital Inc., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(\u201cDell International\u201d), EMC Corporation (together with Dell International, the \u201cIssuers\u201d) and the other Guarantors (as defined below) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Barclays Capital Inc., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated September 9, 2026, among Dell International L.L.C., EMC Corporation, Dell Technologies Inc., Dell Inc., Denali Intermediate Inc., and Barclays Capital Inc., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "(\u201cDell International\u201d), EMC Corporation (together with Dell International, the \u201cIssuers\u201d) and the other Guarantors (as defined below) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Barclays Capital Inc., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated September 9, 2026, among Dell International L.L.C., EMC Corporation, Dell Technologies Inc., Dell Inc., Denali Intermediate Inc., and Barclays Capital Inc., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "Morgan Securities LLC, TD Securities (USA) LLC and Wells Fargo Securities, LLC, as representatives of the several underwriters (together, the \u201cUnderwriters\u201d), pursuant to which the Issuers agreed to issue and sell to the Underwriters (i) $1,250,000,000 aggregate principal amount of their 5.100% Senior Notes due 2029 (the \u201c2029 Notes\u201d), (ii) $1,250,000,000 aggregate principal amount of their 5.400% Senior Notes due 2031 (the \u201c2031 Notes\u201d), (iii) $1,500,000,000 aggregate principal amount of their 5.600% Senior Notes due 2033 (the \u201c2033 Notes\u201d) and (iv) $1,000,000,000 aggregate principal amount of their 5.900% Senior Notes due 2037 (the \u201c2037 Notes\u201d and, together with the 2029 Notes, the 2031 Notes and the 2033 Notes, the \u201cNotes\u201d), in accordance with the terms and conditions set forth in the Underwriting Agreement."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-269594",
+   "filingDate": "2026-06-12",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526269594/d131151d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "(\u201cDell International\u201d), EMC Corporation (together with Dell International, the \u201cIssuers\u201d) and the other Guarantors (as defined below) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Barclays Capital Inc., BofA Securities, Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated June 11, 2026, among Dell International L.L.C., EMC Corporation, Dell Technologies Inc., Dell Inc., Denali Intermediate Inc., and Barclays Capital Inc., BofA Securities, Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "(\u201cDell International\u201d), EMC Corporation (together with Dell International, the \u201cIssuers\u201d) and the other Guarantors (as defined below) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Barclays Capital Inc., BofA Securities, Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated June 11, 2026, among Dell International L.L.C., EMC Corporation, Dell Technologies Inc., Dell Inc., Denali Intermediate Inc., and Barclays Capital Inc., BofA Securities, Inc., Goldman Sachs & Co."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-26-265877",
+   "filingDate": "2026-06-10",
+   "items": "1.01,1.02,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526265877/d98058d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "JPM",
+     "sentences": [
+      "(\u201cDell International\u201d), as a borrower, and EMC Corporation (\u201cEMC\u201d), as a borrower, entered into a Credit Agreement with JPMorgan Chase Bank, N.A., as administrative agent, and each of the lenders and other parties from time to time party thereto (the \u201cCredit Agreement\u201d), which provides for a senior unsecured revolving credit facility.",
+      "In connection with the entry into the Credit Agreement, on June 10, 2026, Dell International and EMC repaid all outstanding obligations under the credit agreement, dated as of November 1, 2021, among the Company, Denali Intermediate Inc., Dell Inc., Dell International, EMC, JPMorgan Chase Bank, N.A., as administrative agent, and each of the lenders and other parties from time to time party thereto (the \u201cExisting Credit Agreement\u201d), and terminated all obligations and commitments thereunder.",
+      "Credit Agreement, dated as of June 10, 2026, among Dell Technologies Inc., Denali Intermediate Inc., Dell Inc., Dell International L.L.C., as a borrower, EMC Corporation, as a borrower and JPMorgan Chase Bank, N.A., as administrative agent, and each of the lenders and other parties from time to time party thereto."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-213629",
+   "filingDate": "2025-09-23",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312525213629/d66554d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "(\u201cDell International\u201d), EMC Corporation (together with Dell International, the \u201cIssuers\u201d) and the other Guarantors (as defined below) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Barclays Capital Inc., BNP Paribas Securities Corp., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated September 22, 2025, among Dell International L.L.C., EMC Corporation, Dell Technologies Inc., Dell Inc., Denali Intermediate Inc., and Barclays Capital Inc., BNP Paribas Securities Corp., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(\u201cDell International\u201d), EMC Corporation (together with Dell International, the \u201cIssuers\u201d) and the other Guarantors (as defined below) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Barclays Capital Inc., BNP Paribas Securities Corp., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated September 22, 2025, among Dell International L.L.C., EMC Corporation, Dell Technologies Inc., Dell Inc., Denali Intermediate Inc., and Barclays Capital Inc., BNP Paribas Securities Corp., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "(\u201cDell International\u201d), EMC Corporation (together with Dell International, the \u201cIssuers\u201d) and the other Guarantors (as defined below) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Barclays Capital Inc., BNP Paribas Securities Corp., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated September 22, 2025, among Dell International L.L.C., EMC Corporation, Dell Technologies Inc., Dell Inc., Denali Intermediate Inc., and Barclays Capital Inc., BNP Paribas Securities Corp., BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "LLC and Wells Fargo Securities, LLC, as representatives of the several underwriters (together, the \u201cUnderwriters\u201d), pursuant to which the Issuers agreed to issue and sell to the Underwriters (i) $750,000,000 aggregate principal amount of their 4.150% Senior Notes due 2029 (the \u201c2029 Notes\u201d), (ii) $1,250,000,000 aggregate principal amount of their 4.500% Senior Notes due 2031 (the \u201c2031 Notes\u201d), (iii) $1,250,000,000 aggregate principal amount of their 4.750% Senior Notes due 2032 (the \u201c2032 Notes\u201d) and (iv) $1,250,000,000 aggregate principal amount of their 5.100% Senior Notes due 2036 (the \u201c2036 Notes\u201d and, together with the 2029 Notes, the 2031 Notes and the 2032 Notes, the \u201cNotes\u201d), in accordance with the terms and conditions set forth in the Underwriting Agreement."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-25-065594",
+   "filingDate": "2025-03-27",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312525065594/d906514d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(\u201cDell International\u201d), EMC Corporation (together with Dell International, the \u201cIssuers\u201d) and the other Guarantors (as defined below) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated March 26, 2025, among Dell International L.L.C., EMC Corporation, Dell Technologies Inc., Dell Inc., Denali Intermediate Inc., and BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "(\u201cDell International\u201d), EMC Corporation (together with Dell International, the \u201cIssuers\u201d) and the other Guarantors (as defined below) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated March 26, 2025, among Dell International L.L.C., EMC Corporation, Dell Technologies Inc., Dell Inc., Denali Intermediate Inc., and BofA Securities, Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "Morgan Securities LLC and Wells Fargo Securities, LLC, as representatives of the several underwriters (together, the \u201cUnderwriters\u201d), pursuant to which the Issuers agreed to issue and sell to the Underwriters (i) $1,000,000,000 aggregate principal amount of their 4.750% Senior Notes due 2028 (the \u201c2028 Notes\u201d), (ii) $1,000,000,000 aggregate principal amount of their 5.000% Senior Notes due 2030 (the \u201c2030 Notes\u201d), (iii) $1,000,000,000 aggregate principal amount of their 5.300% Senior Notes due 2032 (the \u201c2032 Notes\u201d) and (iv) $1,000,000,000 aggregate principal amount of their 5.500% Senior Notes due 2035 (the \u201c2035 Notes\u201d and, together with the 2028 Notes, the 2030 Notes and the 2032 Notes, the \u201cNotes\u201d), in accordance with the terms and conditions set forth in the Underwriting Agreement."
+     ]
+    }
+   ]
+  },
+  {
+   "form": "8-K",
+   "accession": "0001193125-24-231195",
+   "filingDate": "2024-10-02",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312524231195/d802942d8k.htm",
+   "candidates": [
+    {
+     "counterparty": "BCS",
+     "sentences": [
+      "(\u201cDell International\u201d), EMC Corporation (together with Dell International, the \u201cIssuers\u201d) and the other Guarantors (as defined below) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Barclays Capital Inc., Citigroup Global Markets Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated October 1, 2024, among Dell International L.L.C., EMC Corporation, Dell Technologies Inc., Dell Inc., Denali Intermediate Inc., and Barclays Capital Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "C",
+     "sentences": [
+      "(\u201cDell International\u201d), EMC Corporation (together with Dell International, the \u201cIssuers\u201d) and the other Guarantors (as defined below) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Barclays Capital Inc., Citigroup Global Markets Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated October 1, 2024, among Dell International L.L.C., EMC Corporation, Dell Technologies Inc., Dell Inc., Denali Intermediate Inc., and Barclays Capital Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "GS",
+     "sentences": [
+      "(\u201cDell International\u201d), EMC Corporation (together with Dell International, the \u201cIssuers\u201d) and the other Guarantors (as defined below) entered into an underwriting agreement (the \u201cUnderwriting Agreement\u201d) with Barclays Capital Inc., Citigroup Global Markets Inc., Goldman Sachs & Co.",
+      "Underwriting Agreement, dated October 1, 2024, among Dell International L.L.C., EMC Corporation, Dell Technologies Inc., Dell Inc., Denali Intermediate Inc., and Barclays Capital Inc., Citigroup Global Markets Inc., Goldman Sachs & Co."
+     ]
+    },
+    {
+     "counterparty": "WFC",
+     "sentences": [
+      "Morgan Securities LLC, SG Americas Securities, LLC and Wells Fargo Securities, LLC, as representatives of the several underwriters (together, the \u201cUnderwriters\u201d), pursuant to which the Issuers agreed to issue and sell to the Underwriters $700,000,000 aggregate principal amount of their 4.350% Senior Notes due 2030 (the \u201c2030 Notes\u201d) and $800,000,000 aggregate principal amount of their 4.850% Senior Notes due 2035 (the \u201c2035 Notes\u201d and, together with the 2030 Notes, the \u201cNotes\u201d), in accordance with the terms and conditions set forth in the Underwriting Agreement."
+     ]
+    }
+   ]
+  }
+ ],
+ "annual_url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
+}
