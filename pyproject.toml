@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,7 +7,8 @@ name = "fcsim"
 version = "1.0.0"
 description = "Financial contagion simulator: network mathematics, cascade models and Monte Carlo stress tests on bank, credit and supply-chain networks built from public data."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "RasmusCodes" }]
 requires-python = ">=3.11"
 dependencies = [
