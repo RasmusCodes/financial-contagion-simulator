@@ -62,5 +62,19 @@ def test_project_metadata():
     for o in p["outputs"]:
         if o["schema"].startswith("schemas/"):
             assert (ROOT / o["schema"]).exists(), o["schema"]
+
+    # The RTS terminal log: one entry per tested hypothesis, in the terminal's own vocabulary (else it drops the entry
+    # or mislabels it), every experiment id real, and real-data results never labelled synthetic.
+    metrics = {"sharpe", "sortino", "calmar", "alpha", "t_stat", "p_value", "ic", "ir", "hit_rate", "cagr", "ann_return",
+               "total_return", "max_drawdown", "volatility", "turnover", "beta", "r2", "mae", "rmse", "mape", "brier",
+               "log_loss", "auc", "accuracy", "pnl", "corr", "n_obs"}
+    kinds = {"historical_backtest", "simulation", "statistical_study", "forecast_evaluation", "live", "paper", "synthetic_demo"}
     rts = json.loads((ROOT / "results" / "rts_experiments.json").read_text(encoding="utf-8"))
-    assert {x["experiment_id"] for x in rts} == set(reg)
+    assert rts and {x["experiment_id"] for x in rts} <= set(reg)
+    for x in rts:
+        assert set(x["metrics"]) <= metrics and set(x["metrics"]) - {"n_obs", "corr", "beta", "volatility"}, x["name"]
+        assert x["result_kind"] in kinds, x["name"]
+        assert (x["result_kind"] == "synthetic_demo") == (reg[x["experiment_id"]]["kind"] == "synthetic"), x["name"]
+    tested = {e for e, v in reg.items() if v["preregistered"]}
+    assert tested <= {x["experiment_id"] for x in rts}
+    assert 'experiments: "sdk_only"' in (ROOT / "rts.yaml").read_text(encoding="utf-8")

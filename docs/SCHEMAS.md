@@ -90,5 +90,13 @@ own equity lost, averaged over every other node's default).
 `preregistered`, `verdict`, `created_at_utc`, `model_version`, `package_version`, `code` (`commit` and `dirty`:
 whether tracked files differed from that commit when it ran), `data` (dataset ids with sha256 and retrieval time),
 `params`, `seed`, `tables` (CSV files next to it) and `result` (with `headline_metrics`). `qros-run.json` next to
-it is the same run as a quant-research-os manifest; `results/rts_experiments.json` lists every experiment for the
-RTS quant terminal.
+it is the same run as a quant-research-os manifest.
+
+`results/rts_experiments.json` is the experiment log for the RTS quant terminal, written by
+`scripts/export_metadata.py` from the result files: one entry per tested hypothesis (A1-A3, B1, C1-C2, D1-D4, the
+labelled exploratory variants, S1, S3), each with `metrics` in the terminal's vocabulary (`t_stat`, `p_value`, `auc`,
+`ic`, `mae`, `n_obs`), a `result_kind` from its list (`statistical_study`, `forecast_evaluation`, `synthetic_demo`),
+`oos`, `verdict`, `hypothesis`, `period`, `dataset`, the `experiment_id` and a `note` on how each number is defined
+(for example: p-values are Holm-adjusted; a bootstrap p of zero is reported as the bound 1/n). Descriptive results
+without a test statistic (S2, S4, the industrial networks) are in `docs/REPORT.md` only. `rts.yaml` sets
+`experiments: "sdk_only"`, so the terminal uses this log instead of inferring results from the documents.

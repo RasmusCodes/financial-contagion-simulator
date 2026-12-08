@@ -25,26 +25,17 @@ SUMMARY = ("Systemic-risk laboratory: graph algorithms, absorbing Markov chains,
            "eight shock types and Monte Carlo; bank networks from FDIC and BIS data and industrial supply-chain "
            "networks from SEC filings; four pre-registered tests on real data.")
 
-# Per-experiment annotations for the RTS experiment log (what the result files do not say on their own).
-ANNOT = {
-    "FCS-A-us-banks-2023": {"period": "2022Q4 features -> 2023Q1 deposit growth", "oos": False, "hypothesis": "A1-A3",
-                            "dataset": "FDIC call reports (963 banks >= $1bn)"},
-    "FCS-B-us-banks-2008": {"period": "train 2007Q4 -> 2008-09 failures; test 2009Q4 -> 2010-11 failures", "oos": True,
-                            "hypothesis": "B1", "dataset": "FDIC call reports and failures"},
-    "FCS-C-supplier-contagion": {"period": "8-K Item 1.03 filings 2004-2024", "oos": False, "hypothesis": "C1, C2",
-                                 "dataset": "SEC EDGAR full-text search; Compustat segments and CRSP (WRDS, aggregates only)"},
-    "FCS-D-bis-reconstruction": {"period": "2005-Q1 to 2026-Q2", "oos": False, "hypothesis": "D1-D4",
-                                 "dataset": "BIS consolidated banking statistics"},
-    "FCS-D-bis-reconstruction-real-capital": {"period": "2013 onwards", "oos": False, "dataset": "BIS consolidated banking statistics"},
-    "FCS-I-industrial-systemic": {"oos": False, "dataset": "SEC filings (curated relationships)"},
-    "FCS-I-industrial-missing-links": {"oos": False, "dataset": "SEC filings; FactSet Revere via WRDS (counts only)"},
-    "FCS-S1-gai-kapadia-window": {"oos": False, "dataset": "synthetic"},
-    "FCS-S2-network-structure": {"oos": False, "dataset": "synthetic"},
-    "FCS-S3-centrality-predicts-contagion": {"oos": True, "dataset": "synthetic (200 training / 200 test networks)"},
-    "FCS-S4-interventions": {"oos": False, "dataset": "synthetic"},
-}
 DATA_CLASS = {"synthetic": "synthetic", "historical-preregistered": "historical", "historical-exploratory": "historical",
               "descriptive": "historical"}
+
+# The RTS quant terminal reads results/rts_experiments.json with its own vocabulary (quant-terminal rtshf/extract/common.py
+# METRIC_KEYS and the experiments.result_kind column): only these metric names are kept, one value of each per entry, and an
+# entry needs at least one of them besides n_obs / corr / beta / volatility. One entry per tested hypothesis therefore.
+RTS_METRICS = {"sharpe", "sortino", "calmar", "alpha", "t_stat", "p_value", "ic", "ir", "hit_rate", "cagr", "ann_return",
+               "total_return", "max_drawdown", "volatility", "turnover", "beta", "r2", "mae", "rmse", "mape", "brier",
+               "log_loss", "auc", "accuracy", "pnl", "corr", "n_obs"}
+RTS_RESULT_KINDS = {"historical_backtest", "simulation", "statistical_study", "forecast_evaluation", "live", "paper",
+                    "synthetic_demo"}
 
 MODELS = [
     {"name": "Strongly connected components (iterative Tarjan), bow-tie decomposition", "module": "fcsim.graph.algorithms", "checked_against": "networkx"},
@@ -149,24 +140,160 @@ def rts_yaml(p: dict) -> str:
              f"companies: [{', '.join(json.dumps(c) for c in p['companies'])}]",
              "data_sources: [" + ", ".join(json.dumps(d["name"]) for d in DATA_SOURCES) + "]",
              'outputs: ["web/data/networks/*.json", "results/experiments.json", "results/*/result.json", '
-             '"results/rts_experiments.json", "project.json"]']
+             '"results/rts_experiments.json", "project.json"]',
+             "# The experiment list is results/rts_experiments.json; results the terminal would infer from prose are not used.",
+             'experiments: "sdk_only"']
     return "\n".join(lines) + "\n"
 
 
+def _result(eid: str) -> dict:
+    return json.loads((ROOT / "results" / eid / "result.json").read_text(encoding="utf-8"))
+
+
+def _p_bound(p: float, n_boot: int) -> float:
+    """A bootstrap p of 0 means no draw went the other way: report the bound 1/n instead of an exact zero."""
+    return max(float(p), 1.0 / n_boot)
+
+
+def _entry(res: dict, name: str, kind: str, metrics: dict, *, oos: bool, verdict: str, hypothesis: str, period: str,
+           dataset: str, note: str = "") -> dict:
+    bad = set(metrics) - RTS_METRICS
+    if bad:
+        raise ValueError(f"{name}: metrics outside the RTS vocabulary: {sorted(bad)}")
+    if kind not in RTS_RESULT_KINDS:
+        raise ValueError(f"{name}: result_kind {kind!r} is not one of the RTS kinds")
+    return {"name": name, "metrics": {k: float(v) for k, v in metrics.items()}, "logged": res["created_at_utc"],
+            "oos": oos, "costs": None, "result_kind": kind, "period": period, "hypothesis": hypothesis, "verdict": verdict,
+            "dataset": dataset, "experiment_id": res["experiment_id"], "data_class": res["kind"],
+            "preregistered": res["preregistered"], "model_version": res["model_version"], "note": note}
+
+
 def rts_experiments() -> list[dict]:
+    """One entry per tested hypothesis, in the RTS terminal's vocabulary, every value read from results/<id>/result.json.
+
+    Descriptive results without a test statistic (S2, S4, the industrial networks) are in docs/REPORT.md only."""
     out = []
-    reg = json.loads((ROOT / "results" / "experiments.json").read_text(encoding="utf-8"))["experiments"]
-    for eid, v in sorted(reg.items()):
-        d = json.loads((ROOT / v["path"]).read_text(encoding="utf-8"))
-        hm = d["result"].get("headline_metrics") or {}
-        a = ANNOT.get(eid, {})
-        pv = {k: x for k, x in hm.items() if "p_holm" in k or k.startswith("p_")}
-        out.append({"name": f"{eid}: {d['title']}", "metrics": {k: x for k, x in hm.items() if isinstance(x, (int, float))},
-                    "logged": d["created_at_utc"], "oos": a.get("oos"), "costs": None,
-                    "result_kind": DATA_CLASS.get(d["kind"], d["kind"]), "period": a.get("period"),
-                    "hypothesis": a.get("hypothesis"), "verdict": d["verdict"], "dataset": a.get("dataset"),
-                    "p_values": pv or None, "preregistered": d["preregistered"], "experiment_id": eid,
-                    "model_version": d["model_version"]})
+    sup = lambda t: "supported" if t else "not supported"  # noqa: E731
+
+    a = _result("FCS-A-us-banks-2023")
+    feat = {"N1_glt_iv": "fire-sale indirect vulnerability (GLT)", "N2_overlap_centrality": "portfolio-overlap centrality",
+            "N3_interbank_debtrank": "interbank DebtRank on the reconstructed network"}
+    for h, t in sorted(a["result"]["main"]["tests"].items()):
+        out.append(_entry(a, f"FCS-A {h}: {feat[t['feature']]} adds to the balance sheet in explaining 2023Q1 deposit outflows",
+                          "statistical_study", {"t_stat": t["t"], "p_value": t["p_holm"], "n_obs": a["result"]["main"]["n"]},
+                          oos=False, verdict=sup(t["supported"]),
+                          hypothesis=f"{h}: negative coefficient on {feat[t['feature']]} in OLS of deposit growth on the "
+                                     "standardised balance sheet plus the measure (HC3), Holm-corrected over A1-A3",
+                          period="features 2022-12-31, outcome deposit growth 2022Q4 to 2023Q1",
+                          dataset="FDIC call reports: insured banks with assets of at least $1bn",
+                          note="p_value is Holm-adjusted and one-sided"))
+
+    b = _result("FCS-B-us-banks-2008")
+    r = b["result"]
+    per = "train: 2007Q4 features and 2008-09 failures; test: 2009Q4 features and 2010-11 failures"
+    ds = "FDIC call reports and failed-bank list: insured banks with assets of at least $100m"
+    out.append(_entry(b, "FCS-B B1: fire-sale vulnerability improves the prediction of 2010-11 bank failures",
+                      "forecast_evaluation", {"auc": r["B1"]["auc_new"], "p_value": _p_bound(r["B1"]["p_one_sided_le0"], r["B1"]["n_boot"]),
+                                              "n_obs": r["n_test"]},
+                      oos=True, verdict=sup(r["B1"]["supported"]),
+                      hypothesis="B1: test-sample AUC of balance sheet + GLT indirect vulnerability exceeds the balance sheet alone",
+                      period=per, dataset=ds,
+                      note=f"auc is the test AUC with the network term (balance sheet alone {r['B1']['auc_base']:.3f}); "
+                           f"p_value is a bound: no paired bootstrap draw of {r['B1']['n_boot']} reversed the sign"))
+    ex = r["exploratory"]
+    for key, label in (("direct_vs_baseline", "own loss / equity alone, no network term"),
+                       ("N1_beyond_direct", "network spillover beyond own loss / equity")):
+        x = ex[key]
+        out.append(_entry(b, f"FCS-B exploratory: {label}", "forecast_evaluation",
+                          {"auc": x["auc_new"], "p_value": _p_bound(x["p_one_sided_le0"], x["n_boot"]), "n_obs": ex["n_test"]},
+                          oos=True, verdict=f"exploratory: AUC +{x['diff']:.3f} (95% CI {x['lo']:.3f} to {x['hi']:.3f})",
+                          hypothesis="exploratory, added after the outcome data (docs/PREREGISTRATION.md, change 2)",
+                          period=per, dataset=ds, note="p_value is a bound from the paired bootstrap"))
+
+    c = _result("FCS-C-supplier-contagion")
+    m = c["result"]["main"]
+    per = "customer 8-K Item 1.03 filings 2004-08-23 to 2024-11-29"
+    ds = "SEC EDGAR full-text search; Compustat customer segments and CRSP daily returns via WRDS (aggregates only)"
+    car, plc = m["car_m1_p1"], c["result"]["placebo"]["car_m1_p1"]
+    out.append(_entry(c, "FCS-C C1: suppliers' 3-day abnormal return around a major customer's bankruptcy filing is negative",
+                      "statistical_study", {"t_stat": car["t"], "p_value": m["C1"]["p_holm"], "n_obs": m["n_pairs"]},
+                      oos=False, verdict=sup(m["C1"]["supported"]),
+                      hypothesis="C1: mean market-adjusted CAR[-1, +1] < 0, errors clustered by event, Holm over C1-C2",
+                      period=per, dataset=ds,
+                      note=f"mean CAR {car['mean'] * 100:.2f}% over {m['n_events']} filings; the same pairs a year earlier "
+                           f"{plc['mean'] * 100:.2f}% (t {plc['t']:.2f}); p_value is Holm-adjusted and one-sided"))
+    s = m["C2_slope"]
+    out.append(_entry(c, "FCS-C C2: the supplier's return falls with the customer's share of its sales", "statistical_study",
+                      {"t_stat": s["t"], "p_value": m["C2"]["p_holm"], "n_obs": s["n"]},
+                      oos=False, verdict=sup(m["C2"]["supported"]),
+                      hypothesis="C2: negative slope of CAR[-1, +1] on dependence (sales to the customer / supplier sales)",
+                      period=per, dataset=ds, note="p_value is Holm-adjusted and one-sided"))
+
+    for eid, tag in (("FCS-D-bis-reconstruction", ""), ("FCS-D-bis-reconstruction-real-capital", " (exploratory, reported capital)")):
+        d = _result(eid)
+        sm = d["result"]["summary"]
+        per = f"{sm['first']} to {sm['last']} ({sm['n_quarters']} quarters)"
+        ds = "BIS consolidated banking statistics: claims among reporting banking systems"
+        expl = bool(tag)
+        verdict = (lambda ok: ("exploratory: " if expl else "") + ("supported" if ok else "not supported"))
+        for h, label, key in (("D1", "maximum entropy understates the cascade after one system fails", "D1_ME_underestimates"),
+                              ("D2", "minimum density overstates it", "D2_MD_overestimates")):
+            x = sm[key]
+            out.append(_entry(d, f"FCS-D {h}{tag}: {label}", "statistical_study",
+                              {"p_value": x["sign_test"]["p"], "n_obs": x["sign_test"]["n_nonzero"]},
+                              oos=False, verdict=verdict(x["supported"]),
+                              hypothesis=f"{h}: sign of the difference in mean defaults per single trigger, reconstruction "
+                                         "minus true network, across quarters (sign test, ties dropped)",
+                              period=per, dataset=ds,
+                              note=f"{x['sign_test']['k']} of {x['sign_test']['n_nonzero']} quarters with a difference; mean "
+                                   f"{x['block_bootstrap']['mean']:+.3f} defaults (block-bootstrap 95% CI "
+                                   f"{x['block_bootstrap']['lo']:+.3f} to {x['block_bootstrap']['hi']:+.3f})"))
+        x = sm["D3_FE_beats_ME"]
+        out.append(_entry(d, f"FCS-D D3{tag}: the fitness ensemble has a lower DebtRank error than maximum entropy",
+                          "statistical_study", {"p_value": x["block_bootstrap"]["p_ge0"], "n_obs": sm["n_quarters"]},
+                          oos=False, verdict=verdict(x["supported"]),
+                          hypothesis="D3: mean absolute DebtRank error, fitness ensemble minus maximum entropy, below zero "
+                                     "(block bootstrap over years)",
+                          period=per, dataset=ds,
+                          note=f"difference {x['block_bootstrap']['mean']:+.4f}; the ensemble was better in "
+                               f"{x['share_quarters_FE_better'] * 100:.0f}% of quarters; p_value = share of bootstrap draws >= 0"))
+        x = sm["D4_ME_ranking"]
+        out.append(_entry(d, f"FCS-D D4{tag}: the maximum-entropy DebtRank ranking stays close to the true one",
+                          "statistical_study", {"ic": x["median_spearman"], "n_obs": sm["n_quarters"]},
+                          oos=False, verdict=verdict(x["supported"]),
+                          hypothesis="D4: Spearman correlation of reconstructed and true DebtRank >= 0.8 in at least 80% of quarters",
+                          period=per, dataset=ds,
+                          note=f"ic = median rank correlation across quarters; >= 0.8 in {x['share_spearman_ge_0.8'] * 100:.0f}% "
+                               f"of quarters; mean top-5 overlap {x['mean_top5_overlap'] * 100:.0f}%"))
+
+    s1 = _result("FCS-S1-gai-kapadia-window")
+    rows = [r for r in s1["result"]["rows"] if r["p_global_analytic"] > 0]
+    gaps = [abs(r["p_global_analytic"] - r["p_global_mc"]) for r in rows]
+    out.append(_entry(s1, "FCS-S1: Gai-Kapadia generating-function result vs simulation inside the contagion window",
+                      "synthetic_demo", {"mae": sum(gaps) / len(gaps), "n_obs": len(rows)},
+                      oos=False, verdict=s1["verdict"],
+                      hypothesis="probability of a global cascade after one default: analytic vs 300 simulations per mean degree",
+                      period="synthetic", dataset="synthetic directed random networks, 1,000 banks",
+                      note=f"mae over the {len(rows)} mean degrees inside the window; largest gap {max(gaps):.3f} at its edge"))
+
+    s3 = _result("FCS-S3-centrality-predicts-contagion")
+    for regime, g in sorted(s3["result"]["regimes"].items()):
+        perf = g["performance"]
+        best = max(perf, key=lambda k: perf[k]["mean_spearman"])
+        for measure, label in (("in_strength", "in-strength (how much others are exposed to the node)"),
+                               ("learned_combination", "learned combination of all measures")):
+            x = perf[measure]
+            others = sorted((k for k in perf if k != measure), key=lambda k: -perf[k]["mean_spearman"])
+            out.append(_entry(s3, f"FCS-S3 ({regime} regime, capital {g['capital_ratio'] * 100:.0f}%): {label} ranks "
+                                  "the damage each default causes", "synthetic_demo",
+                              {"ic": x["mean_spearman"], "n_obs": x["n_networks"]},
+                              oos=True, verdict=("best of the 9 measures" if measure == best else
+                                                 f"below {best.replace('_', '-')} ({perf[best]['mean_spearman']:.2f})"),
+                              hypothesis="rank correlation between a centrality measure and the losses a node's default "
+                                         "causes; combination fitted on 200 training networks, scored on 200 new ones",
+                              period="synthetic", dataset="synthetic random networks, 60 banks",
+                              note=f"ic = mean Spearman over test networks (se {x['se']:.3f}); next best: "
+                                   + ", ".join(f"{k} {perf[k]['mean_spearman']:.2f}" for k in others[:3])))
     return out
 
 
@@ -174,7 +301,9 @@ def main() -> None:
     p = project_json()
     write_text_lf(ROOT / "project.json", json.dumps(p, indent=2) + "\n")
     write_text_lf(ROOT / "rts.yaml", rts_yaml(p))
-    write_text_lf(ROOT / "results" / "rts_experiments.json", json.dumps(rts_experiments(), indent=1) + "\n")
+    log = rts_experiments()
+    write_text_lf(ROOT / "results" / "rts_experiments.json", json.dumps(log, indent=1) + "\n")
+    print(f"results/rts_experiments.json: {len(log)} entries")
     try:
         from fcsim.api.app import app
         write_text_lf(ROOT / "docs" / "openapi.json", json.dumps(app.openapi(), indent=1) + "\n")
