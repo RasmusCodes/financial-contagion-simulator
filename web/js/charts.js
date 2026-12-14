@@ -289,3 +289,95 @@ export function histogram(container, opts) {
   wrap.append(svg);
   container.append(wrap);
 }
+
+let netUid = 0;
+
+/**
+ * Small network diagram for the Math lab. opts: {nodes:[{label, x, y, r?, fill?, stroke?, strokeWidth?, tip?}],
+ * edges:[{s, t, w?, color?, dash?}], height?, title?}. x, y in [0, 1]; edge width grows with w; a pair of opposite
+ * edges curves apart. `tip` is HTML the caller has escaped.
+ */
+export function miniNet(container, opts) {
+  clear(container);
+  const W = 640, H = opts.height || 260, pad = 30;
+  const X = (v) => pad + v * (W - 2 * pad), Y = (v) => pad + v * (H - 2 * pad - 14);
+  const id = `cs-arrow-${++netUid}`;
+  const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": opts.title || "network diagram" });
+  // fixed-size arrowheads (the default marker units would scale them with the stroke width)
+  svg.append(s("defs", {}, s("marker", { id, viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 9, markerHeight: 9,
+    markerUnits: "userSpaceOnUse", orient: "auto-start-reverse" }, s("path", { d: "M0,0 L10,5 L0,10 z", style: "fill:var(--cs-muted)" }))));
+  const weighted = opts.edges.some((e) => e.w !== undefined);
+  const wmax = Math.max(1e-12, ...opts.edges.map((e) => e.w ?? 1));
+  const pairs = new Set(opts.edges.map((e) => `${e.s}>${e.t}`));
+  for (const e of opts.edges) {
+    const a = opts.nodes[e.s], b = opts.nodes[e.t];
+    const x1 = X(a.x), y1 = Y(a.y), x2 = X(b.x), y2 = Y(b.y);
+    const L = Math.hypot(x2 - x1, y2 - y1) || 1, ux = (x2 - x1) / L, uy = (y2 - y1) / L;
+    const ra = (a.r ?? 12) + 2, rb = (b.r ?? 12) + 5;
+    const sx = x1 + ux * ra, sy = y1 + uy * ra, tx = x2 - ux * rb, ty = y2 - uy * rb;
+    const bend = pairs.has(`${e.t}>${e.s}`) ? 16 : 0;
+    const mx = (sx + tx) / 2 - uy * bend, my = (sy + ty) / 2 + ux * bend;
+    svg.append(s("path", { d: bend ? `M${sx},${sy} Q${mx},${my} ${tx},${ty}` : `M${sx},${sy} L${tx},${ty}`, fill: "none",
+      style: `stroke:${e.color || "var(--cs-axis)"}`, "stroke-width": weighted ? 1 + 3 * ((e.w ?? 1) / wmax) : 1.5,
+      "stroke-dasharray": e.dash ? "4 3" : undefined, "marker-end": `url(#${id})` }));
+  }
+  const wrap = h("div.cs-chart");
+  const tip = makeTip(wrap);
+  for (const nd of opts.nodes) {
+    const r = nd.r ?? 12;
+    const g = s("g", {},
+      s("circle", { cx: X(nd.x), cy: Y(nd.y), r, style: `fill:${nd.fill || "var(--s1)"};stroke:${nd.stroke || "var(--cs-surface)"}`,
+        "stroke-width": nd.strokeWidth ?? 2 }),
+      s("text", { x: X(nd.x), y: Y(nd.y) + r + 13, "text-anchor": "middle", class: "lbl" }, document.createTextNode(nd.label)));
+    if (nd.tip) {
+      g.addEventListener("mousemove", (ev) => { const rr = wrap.getBoundingClientRect(); tip.show(nd.tip, ev.clientX - rr.left, ev.clientY - rr.top); });
+      g.addEventListener("mouseleave", () => tip.hide());
+    }
+    svg.append(g);
+  }
+  wrap.append(svg);
+  container.append(wrap);
+}
+
+/**
+ * Matrix as a heatmap in five sequential steps of one hue (light to dark; zero cells left blank), with the value
+ * printed in each cell when there is room. opts: {rows, cols, values, format?, left?, title?, labels?}
+ */
+export function heatmap(container, opts) {
+  clear(container);
+  const f = opts.format || String;
+  const n = opts.rows.length, m = opts.cols.length;
+  const vmax = Math.max(1e-12, ...opts.values.flat().filter((v) => Number.isFinite(v) && v > 0));
+  const cuts = [0.05, 0.15, 0.35, 0.6, 1.0].map((c) => c * vmax);
+  const step = (v) => (v > 0 ? cuts.findIndex((c) => v <= c * (1 + 1e-12)) : -1);
+  const left = opts.left ?? 110, top = 24, W = 640;
+  const cw = (W - left - 6) / m, ch = Math.min(34, Math.max(22, cw * 0.55));
+  const H = top + n * ch + 6;
+  const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": opts.title || "heatmap" });
+  opts.cols.forEach((c, j) => svg.append(s("text", { x: left + (j + 0.5) * cw, y: top - 8, "text-anchor": "middle" }, document.createTextNode(c))));
+  opts.rows.forEach((r, i) => svg.append(s("text", { x: left - 8, y: top + (i + 0.5) * ch + 4, "text-anchor": "end", class: "lbl" }, document.createTextNode(r))));
+  const wrap = h("div.cs-chart");
+  const tip = makeTip(wrap);
+  for (let i = 0; i < n; i++) {
+    for (let j = 0; j < m; j++) {
+      const v = opts.values[i][j], k = step(v);
+      const x = left + j * cw + 1, y = top + i * ch + 1, w = cw - 2, hh = ch - 2;
+      svg.append(s("rect", { x, y, width: w, height: hh, rx: 3, style: `fill:${k < 0 ? "var(--cs-surface-2)" : `var(--seq${k + 1})`}` }));
+      if (k >= 0 && opts.labels !== false && cw >= 40) {
+        svg.append(s("text", { x: x + w / 2, y: y + hh / 2 + 4, "text-anchor": "middle", style: `fill:var(--seqt${k + 1});font-size:11px` },
+          document.createTextNode(f(v))));
+      }
+      const hit = s("rect", { class: "hit", x, y, width: w, height: hh });
+      hit.addEventListener("mousemove", (ev) => {
+        const rr = wrap.getBoundingClientRect();
+        tip.show(`<b>${esc(opts.rows[i])} → ${esc(opts.cols[j])}</b><br>${esc(f(v))}`, ev.clientX - rr.left, ev.clientY - rr.top);
+      });
+      hit.addEventListener("mouseleave", () => tip.hide());
+      svg.append(hit);
+    }
+  }
+  wrap.append(svg);
+  container.append(wrap);
+  container.append(h("div.cs-legend", {}, ...cuts.map((c, k) => h("span", {}, h("i", { style: { background: `var(--seq${k + 1})` } }),
+    `${k === 0 ? "up to" : "≤"} ${f(c)}`)), h("span", {}, h("i", { style: { background: "var(--cs-surface-2)" } }), "none")));
+}

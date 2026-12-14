@@ -96,6 +96,10 @@ def main() -> None:
         "cum_pd_annualised": np.round(markov.cumulative_default_probabilities(Pa, d, hz), 6).tolist(),
         "cohort_3y_pd": np.round(P3[:, d], 6).tolist(), "cohort_10y_pd": np.round(P10[:, d], 6).tolist(),
         "eig_P10": sorted(np.real(np.linalg.eigvals(P10)).round(5).tolist())}}
+    # inputs of the other Math lab cards (the browser computes them; web/test/vectors.json holds the Python results)
+    from fcsim import mathlab
+    math_out["examples"] = mathlab.examples()
+    math_out["logm"] = mathlab.logm_steps()
     write_text_lf(WEB / "math.json", json.dumps(math_out, separators=(",", ":")))
     man = load_manifest()
     keep = {k: {f: v.get(f) for f in ("source", "url", "kind", "retrieved_at_utc", "sha256", "bytes", "license",

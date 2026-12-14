@@ -19,6 +19,8 @@
   --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100;
   --s5: #e87ba4; --s6: #008300; --s7: #6250d6; --s8: #e34948;
   --seq1: #cde2fb; --seq2: #86b6ef; --seq3: #3987e5; --seq4: #1c5cab; --seq5: #0d366b;
+  /* text on each sequential step (>= 4.5:1 in both themes) */
+  --seqt1: var(--cs-ink); --seqt2: var(--cs-ink); --seqt3: var(--cs-ink); --seqt4: var(--cs-surface); --seqt5: var(--cs-surface);
   --st-good: #0ca30c; --st-warn: #fab219; --st-serious: #ec835a; --st-critical: #d03b3b;
   --cs-sans: var(--sans, system-ui, -apple-system, "Segoe UI", sans-serif);
   --cs-mono: var(--mono, ui-monospace, Consolas, monospace);
@@ -34,6 +36,7 @@
     --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500;
     --s5: #d55181; --s6: #0ca30c; --s7: #9085e9; --s8: #e66767;
     --seq1: #184f95; --seq2: #1c5cab; --seq3: #3987e5; --seq4: #86b6ef; --seq5: #cde2fb;
+    --seqt1: var(--cs-ink); --seqt2: var(--cs-ink); --seqt3: var(--cs-surface); --seqt4: var(--cs-surface); --seqt5: var(--cs-surface);
   }
 }
 :root[data-theme="dark"] .cs-terminal {
@@ -44,6 +47,7 @@
   --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500;
   --s5: #d55181; --s6: #0ca30c; --s7: #9085e9; --s8: #e66767;
   --seq1: #184f95; --seq2: #1c5cab; --seq3: #3987e5; --seq4: #86b6ef; --seq5: #cde2fb;
+  --seqt1: var(--cs-ink); --seqt2: var(--cs-ink); --seqt3: var(--cs-surface); --seqt4: var(--cs-surface); --seqt5: var(--cs-surface);
 }
 
 .prose .cs-terminal, .cs-terminal.cs-wide {
@@ -161,6 +165,20 @@
 .cs-formula { font-size: 14px; padding: 8px 10px; background: var(--cs-surface-2); border-radius: 8px; overflow-x: auto; }
 .cs-formula math { font-size: 15px; }
 .cs-mathgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.cs-mathgrid > .cs-span { grid-column: 1 / -1; }
+/* no capitals in the Math lab's labels: they would turn ρ into Ρ (reads as P), α into Α, σ into Σ */
+.cs-mathgrid :is(.cs-ctl > label, h4, .cs-tile .k, .cs-label) { text-transform: none; letter-spacing: .01em; }
+.cs-mathnav { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 4px; }
+.cs-chip { border: 1px solid var(--cs-rule-strong); background: var(--cs-surface); color: var(--cs-ink-2); border-radius: 999px;
+  padding: 4px 11px; font: 550 12.5px/1.4 var(--cs-sans); cursor: pointer; }
+.cs-chip:hover { background: var(--cs-surface-2); }
+.cs-chip:focus-visible { outline: 2px solid var(--cs-accent); outline-offset: 1px; }
+h3.cs-mathsec { margin: 24px 0 10px; font: 650 12px/1.3 var(--cs-sans); text-transform: uppercase; letter-spacing: .07em;
+  color: var(--cs-muted); scroll-margin-top: 12px; }
+ol.cs-steps { position: relative; margin: 0; padding-left: 24px; max-height: 210px; overflow: auto; font-size: 12.5px;
+  color: var(--cs-ink-2); font-variant-numeric: tabular-nums; }
+ol.cs-steps li { padding: 1px 4px; border-radius: 4px; }
+ol.cs-steps li.cs-cur { background: var(--cs-accent-soft); color: var(--cs-ink); }
 details.cs-details > summary { cursor: pointer; font-weight: 600; font-size: 13px; color: var(--cs-ink); }
 .cs-loading { padding: 40px 16px; color: var(--cs-muted); text-align: center; }
 .cs-error { color: var(--st-critical); font-size: 13px; }

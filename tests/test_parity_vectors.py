@@ -93,3 +93,28 @@ def test_monte_carlo_vectors():
 def test_monte_carlo_inputs_match_terminal():
     for file, meta in vectors()["mc_meta"].items():
         assert mc_meta_from_payload(payload(file)) == meta
+
+
+def test_math_lab_reference_is_current():
+    """The Math lab inputs and Python results in vectors.json are what fcsim.mathlab computes now."""
+    from fcsim import mathlab
+    stored = vectors()["math"]
+    fresh = json.loads(json.dumps({"examples": mathlab.examples(), "reference": mathlab.reference()}))
+
+    def same(a, b, path="math"):
+        if isinstance(a, dict):
+            assert set(a) == set(b), path
+            for k in a:
+                same(a[k], b[k], f"{path}.{k}")
+        elif isinstance(a, list):
+            assert len(a) == len(b), path
+            for i, (x, y) in enumerate(zip(a, b)):
+                same(x, y, f"{path}[{i}]")
+        elif isinstance(a, float) or isinstance(b, float):
+            assert a == pytest.approx(b, rel=1e-10, abs=1e-14), path
+        else:
+            assert a == b, path
+
+    same(fresh, stored)
+    terminal = json.loads((ROOT / "web" / "data" / "math.json").read_text(encoding="utf-8"))["examples"]
+    assert json.loads(json.dumps(mathlab.examples())) == terminal

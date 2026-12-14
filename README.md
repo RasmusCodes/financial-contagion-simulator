@@ -86,8 +86,13 @@ known-answer example and the test that checks the implementation against a libra
 7. `docs/math/07-default-models-and-monte-carlo.md`
 8. `docs/math/08-network-reconstruction.md`
 
-The terminal's *Math lab* tab shows the intermediate steps interactively (clearing iterations, DebtRank rounds,
-percolation curves, the contagion window, absorbing chains, input-output multipliers).
+The terminal's *Math lab* tab shows the intermediate steps interactively, one card per algorithm family:
+centrality iterates, Tarjan's search step by step and Brandes' dependencies, Eisenberg-Noe and Rogers-Veraart
+clearing, DebtRank rounds, Greenwood-Landier-Thesmar fire sales round by round, Elliott-Golub-Jackson
+cross-holdings, percolation and the contagion window, input-output multipliers, absorbing chains, the matrix
+logarithm behind the annualised rating matrix, infectious defaults (exact chain, simulation, mean field), Merton's
+Newton steps, the Vasicek one-factor model and network reconstruction (RAS, minimum density, fitness). The example
+inputs come from `fcsim.mathlab`; `node web/test/parity.mjs` checks the browser's numbers against the package's.
 
 ## Repository layout
 

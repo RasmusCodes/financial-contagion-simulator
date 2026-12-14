@@ -92,6 +92,8 @@ def main() -> None:
             cfg = {"n_paths": 30, "seed": 20261127, "mode": "pd", "rho_global": 0.15, "rho_sector": 0.1,
                    "pd_default": 0.05, "asset_vol_default": 0.08, "systemic_threshold": 0.05}
             vec["mc"].append(mc_vector(f["file"], inp, params_from_payload(p), cfg, meta))
+    from fcsim import mathlab
+    vec["math"] = {"examples": mathlab.examples(), "reference": mathlab.reference()}
     write_text_lf(WEB / "test" / "vectors.json", json.dumps(vec))
     print("engine cases", len(vec["engine"]), "mc runs", len(vec["mc"]), "si", len(vec["si"]), "mc inputs", len(vec["mc_meta"]))
 

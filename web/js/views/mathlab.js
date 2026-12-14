@@ -2,9 +2,8 @@
 import { lineChart } from "../charts.js";
 import { Xoshiro128 } from "../rng.js";
 import { clear, fmt, h, slider, table } from "../ui.js";
-
-/** MathML helper: the formulas render natively in current browsers (no library). */
-const M = (s) => h("div.cs-formula", { html: `<math display="block">${s}</math>` });
+import { M, card, spanCard } from "./mathkit.js";
+import * as More from "./mathlab2.js";
 
 // ---------------------------------------------------------------- small exact solvers used by the cards
 function picard(L, e, iters = 40) {
@@ -144,15 +143,55 @@ function newmanZiff(n, z0, runs, seed) {
 }
 
 // ---------------------------------------------------------------- cards
+const SECTIONS = [["net", "Networks"], ["clear", "Clearing and cascades"], ["fire", "Fire sales and cross-holdings"],
+  ["perc", "Percolation"], ["prod", "Production networks"], ["markov", "Markov chains"], ["credit", "Credit risk"],
+  ["recon", "Reconstructing networks"]];
+
 export function mathView(panel, store) {
-  const grid = h("div.cs-mathgrid");
-  panel.append(h("p", { style: { marginBottom: "12px" } },
-    "Each card is a small, exactly solvable version of an algorithm in the package, recomputed as you move the sliders. Derivations: docs/math/ in the repository."), grid);
-  grid.append(enCard(), debtrankCard(), percolationCard(), gkCard(store), markovCard(store), leontiefCard());
+  const nav = h("div.cs-mathnav", { role: "navigation", "aria-label": "Math lab sections" });
+  panel.append(h("p", { style: { marginBottom: "10px" } },
+    "Each card is a small, exactly solvable version of an algorithm in the package, recomputed in your browser as you move the controls, with its intermediate steps shown. Derivations: docs/math/ in the repository."), nav);
+  const grids = {};
+  for (const [id, title] of SECTIONS) {
+    const head = h("h3.cs-mathsec", { id: `cs-math-${id}` }, title);
+    grids[id] = h("div.cs-mathgrid");
+    const chip = h("button.cs-chip", { type: "button" }, title);
+    chip.addEventListener("click", () => head.scrollIntoView({ behavior: "smooth", block: "start" }));
+    nav.append(chip);
+    panel.append(head, grids[id]);
+  }
+  // cards that need the example inputs in data/math.json fill their slots once it has loaded
+  const slot = (wide = false) => h(`div.cs-card${wide ? ".cs-span" : ""}`, {}, h("p.cs-loading", {}, "Loading…"));
+  const s = { cent: slot(true), comp: slot(true), rv: slot(true), glt: slot(true), egj: slot(true), logm: slot(true), inf: slot(),
+    merton: slot(), vas: slot(), recon: slot(true) };
+  grids.net.append(s.cent, s.comp);
+  grids.clear.append(enCard(), debtrankCard(), s.rv);
+  grids.fire.append(s.glt, s.egj);
+  grids.perc.append(percolationCard(), gkCard(store));
+  grids.prod.append(leontiefCard());
+  grids.markov.append(markovCard(store), s.inf, s.logm);
+  grids.credit.append(s.merton, s.vas);
+  grids.recon.append(s.recon);
+  store.json("data/math.json").then((mj) => {
+    const ex = mj.examples;
+    const put = (el, make) => {
+      try { el.replaceWith(make()); } catch (e) { el.replaceWith(h("div.cs-card", {}, h("p.cs-error", {}, `Card failed: ${e.message}`))); }
+    };
+    put(s.cent, () => More.centralityCard(ex.centrality));
+    put(s.comp, () => More.componentsCard(ex.components));
+    put(s.rv, () => More.rvCard(ex.clearing));
+    put(s.glt, () => More.gltCard(ex.firesale));
+    put(s.egj, () => More.egjCard(ex.crosshold));
+    put(s.inf, () => More.infectiousCard(ex.infectious));
+    put(s.logm, () => More.logmCard(mj.logm));
+    put(s.merton, () => More.mertonCard(ex.merton));
+    put(s.vas, () => More.vasicekCard(ex.vasicek));
+    put(s.recon, () => More.reconCard(ex.recon));
+  }).catch((e) => {
+    for (const el of Object.values(s)) el.replaceWith(h("div.cs-card", {}, h("p.cs-error", {}, `Math lab data unavailable: ${e.message}`)));
+  });
   return {};
 }
-
-function card(title, ...kids) { return h("div.cs-card", {}, h("h3", { style: { marginBottom: "8px" } }, title), h("div.cs-stack", {}, ...kids)); }
 
 function enCard() {
   const L = [[0, 6, 4, 0], [2, 0, 5, 3], [3, 3, 0, 4], [5, 2, 3, 0]];
@@ -299,11 +338,13 @@ function leontiefCard() {
       rounds.push([...total]);
     }
     lineChart(chart, { x: rounds.map((_, k) => k), series: ["chips", "electronics", "autos"].map((nm, i) => ({ name: nm, values: rounds.map((r) => r[i]) })),
-      xFormat: (v) => `round ${v}`, yFormat: (v) => `$${v.toFixed(3)}`, height: 210 });
+      xFormat: (v) => `round ${v}`, xTicks: [0, 2, 4, 6, 8, 10, 12, 14], yFormat: (v) => `$${v.toFixed(3)}`, height: 210 });
     note.textContent = `Output needed per $1 of car demand; each round adds the inputs of the previous round. Spectral radius of A = ${rho.toFixed(3)} (< 1, so the series converges to (I − A)⁻¹f). Direct chip input of autos: $0.08; with the network: $${rounds[rounds.length - 1][0].toFixed(3)}.`;
   }
   function spectral3(A) { let v = [1, 1, 1], lam = 0; for (let k = 0; k < 200; k++) { const w = [0, 1, 2].map((i) => A[i].reduce((s, x, j) => s + x * v[j], 0)); lam = Math.hypot(...w) / Math.hypot(...v); v = w.map((x) => x / Math.hypot(...w)); } return lam; }
   draw();
-  return card("Input-output multipliers (Leontief)", M("<mi>x</mi><mo>=</mo><msup><mrow><mo>(</mo><mi>I</mi><mo>−</mo><mi>A</mi><mo>)</mo></mrow><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>f</mi><mo>=</mo><mo>(</mo><mi>I</mi><mo>+</mo><mi>A</mi><mo>+</mo><msup><mi>A</mi><mn>2</mn></msup><mo>+</mo><mo>…</mo><mo>)</mo><mi>f</mi>"),
-    s1.el, chart, note);
+  // the only card in its section: full width, with the chart beside the controls
+  return spanCard("Input-output multipliers (Leontief)", h("div.cs-grid2e", {},
+    h("div.cs-stack", {}, M("<mi>x</mi><mo>=</mo><msup><mrow><mo>(</mo><mi>I</mi><mo>−</mo><mi>A</mi><mo>)</mo></mrow><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>f</mi><mo>=</mo><mo>(</mo><mi>I</mi><mo>+</mo><mi>A</mi><mo>+</mo><msup><mi>A</mi><mn>2</mn></msup><mo>+</mo><mo>…</mo><mo>)</mo><mi>f</mi>"),
+      s1.el, note), chart));
 }
