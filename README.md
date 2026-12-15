@@ -54,7 +54,7 @@ git clone https://github.com/RasmusCodes/financial-contagion-simulator
 cd financial-contagion-simulator
 python -m venv .venv && . .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -e ".[dev,research,api]"
-pytest                                               # 229 tests
+pytest                                               # 230 tests
 node web/test/parity.mjs                             # browser engine vs Python reference values
 ```
 
@@ -130,7 +130,7 @@ anywhere: SEC requests read a contact string from the `SEC_USER_AGENT` environme
 
 ## What works and what does not
 
-Works: everything listed above; 229 tests (known answers, comparisons with networkx / SciPy / statsmodels /
+Works: everything listed above; 230 tests (known answers, comparisons with networkx / SciPy / statsmodels /
 scikit-learn, reductions of the engine to the classical models, schema validation, CLI and API); Python and
 browser engines agree on every exported network.
 
